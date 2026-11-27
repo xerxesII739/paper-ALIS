@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+llama3.2:3b,confounder,full,0.521,1042,2000,2000,0.139,139,1000
+llama3.2:3b,chain,full,0.6635,1327,2000,2000,0.338,338,1000
+llama3.2:3b,collider,full,0.605,1210,2000,2000,0.255,255,1000

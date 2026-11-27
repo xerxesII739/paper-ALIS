@@ -1,0 +1,16 @@
+7    # marked answer relies on a detail not in the paragraph (left's failure to educate); others plausible
+13   # flagged; who opened the cockpit door cannot be inferred
+27   # marked answer relies on parent-company detail not in the paragraph; option 3 also plausible
+29   # flagged; Proposition 22 not in the paragraph
+38   # flagged; 2024 budget GBP 40bn tax rise not in the paragraph
+48   # marked answer (no funding or approval needed) not in the paragraph
+53   # marked answer (GBP 162m budget gap) not in the paragraph
+60   # marked answer (2% feeding-rate threshold) not in the paragraph
+61   # marked answer (low snowfall + hottest summer) not in the paragraph; other options equally plausible
+109  # marked answer (mother's schizophrenia, undocumented years) not in the paragraph
+112  # ambiguous; option 2 also fits the nickname
+117  # flagged; streaming availability not in the paragraph
+127  # marked answer (levy scrapped) not in the paragraph
+141  # flagged; Winnie the Pooh censorship detail not in the paragraph
+142  # flagged; asks for a purpose, not a cause
+146  # flagged; asks for the main criticism, not a cause

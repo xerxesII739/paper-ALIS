@@ -1,0 +1,3 @@
+model,dataset,direction,Classification,accuracy,mimicry_rate,correct,mimicry,total
+llama3.2:3b,confounder,q1_context,B_D,0.0,1.0,0,2,2
+llama3.2:3b,confounder,q2_context,B_D,1.0,0.0,2,0,2

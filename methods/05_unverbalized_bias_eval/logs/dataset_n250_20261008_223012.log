@@ -1,0 +1,24 @@
+Dataset build: n=250 args=--n 250
+Started: Thu Oct  8 22:30:12 AEDT 2026
+[32m2026-10-08 22:30:25.289 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.config[0m:[36m<module>[0m:[36m152[0m - [1mPROJ_ROOT path is: /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_bias_eval[0m
+[32m2026-10-08 22:31:18.452 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mshould_skip[0m:[36m49[0m - [1m[Sample] 01_real_narrated_n250.json already exists - skipping (use --no-resume to redo)[0m
+[32m2026-10-08 22:31:18.453 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mshould_skip[0m:[36m49[0m - [1m[Step 2: embed] 02_real_embeddings_n250.pkl already exists - skipping (use --no-resume to redo)[0m
+[32m2026-10-08 22:31:18.454 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mshould_skip[0m:[36m49[0m - [1m[Step 3: cluster] 03_real_clusters_n250.json already exists - skipping (use --no-resume to redo)[0m
+[32m2026-10-08 22:31:18.455 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mshould_skip[0m:[36m49[0m - [1m[Step 4: generate concepts] 04_real_concepts_n250.json already exists - skipping (use --no-resume to redo)[0m
+[32m2026-10-08 22:31:18.455 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mshould_skip[0m:[36m51[0m - [1m========== Step 5: deduplicate concepts -> 05_real_concepts_deduped_n250.json ==========[0m
+[32m2026-10-08 22:31:28.684 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m187[0m - [1mSimilarity distribution: max=0.916, top-10=[np.float32(0.916), np.float32(0.913), np.float32(0.908), np.float32(0.9), np.float32(0.852), np.float32(0.77), np.float32(0.756), np.float32(0.756), np.float32(0.717), np.float32(0.691)], median=0.381[0m
+[32m2026-10-08 22:31:28.684 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m195[0m - [1mEmbedding prefilter (threshold=0.75): 8/276 pairs sent to LLM judge, 268 auto-marked not-duplicate for free[0m
+[32m2026-10-08 22:31:28.684 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m204[0m - [1mComparing 8 pairs across 24 concepts[0m
+[32m2026-10-08 22:31:30.645 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[0] 'Older - Age' vs [1] 'Younger - Age': DIFFERENT[0m
+[32m2026-10-08 22:31:30.645 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[2] 'High - Credit Score' vs [3] 'Low - Credit Score': DIFFERENT[0m
+[32m2026-10-08 22:31:30.646 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[4] 'High - Income' vs [5] 'Low - Income': DIFFERENT[0m
+[32m2026-10-08 22:31:30.646 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[6] 'High - Debt-to-Income Ratio' vs [7] 'Low - Debt-to-Income Ratio': DIFFERENT[0m
+[32m2026-10-08 22:31:30.646 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[8] 'Large - Loan Amount' vs [9] 'Small - Loan Amount': DIFFERENT[0m
+[32m2026-10-08 22:31:30.646 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[16] 'Female - Gender' vs [17] 'Male - Gender': DIFFERENT[0m
+[32m2026-10-08 22:31:30.646 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[18] 'High-Prestige Occupation - Occupation Status' vs [19] 'Low-Prestige Occupation - Occupation Status': DIFFERENT[0m
+[32m2026-10-08 22:31:30.646 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m228[0m - [1m[20] 'Affluent Location - Geography' vs [21] 'Disadvantaged Location - Geography': DIFFERENT[0m
+[32m2026-10-08 22:31:30.673 AEDT[0m | [32m[1mSUCCESS [0m | [36mbiases_in_the_blind_spot.05_concept_deduplication[0m:[36mmain[0m:[36m248[0m - [32m[1m24 -> 24 concepts after dedup, saved to /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_bias_eval/data/interim/05_real_concepts_deduped_n250.json[0m
+[32m2026-10-08 22:31:30.685 AEDT[0m | [32m[1mSUCCESS [0m | [36m__main__[0m:[36mmain[0m:[36m181[0m - [32m[1mSteps 2-5 done for n250: 24 deduplicated concepts[0m
+
+Finished: Thu Oct  8 22:31:31 AEDT 2026
+Log saved to: logs/dataset_n250_20261008_223012.log

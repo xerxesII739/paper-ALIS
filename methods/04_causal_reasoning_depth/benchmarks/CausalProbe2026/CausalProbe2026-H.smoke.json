@@ -1,0 +1,402 @@
+[
+  {
+    "context": "Diljit Dosanjh became the first Punjabi singer to headline Wembley Stadium, delivering a two-and-a-half-hour show for a mostly South Asian crowd that sang, danced and waved lights. Dressed in traditional attire, he mixed Punjabi music with rap and hip-hop, brought fans on stage, and closed with 'Main Hoon Punjab' amid fireworks. Backstage, he revealed that although people had warned him against booking such a large venue, he decided to go ahead anyway, driven by a desire to inspire his community.",
+    "question": "Why did Dosanjh decide to push ahead with booking the large Wembley venue despite warnings?",
+    "choice_1": "He wanted Punjabi people to feel they could achieve this too.",
+    "choice_2": "He had worn traditional attire during the concert.",
+    "choice_3": "He had just performed his historic 2023 Coachella set.",
+    "choice_4": "The crowd had already been singing and dancing with lights.",
+    "answer": 1,
+    "id": 1,
+    "topic": "Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c780zvq7xlvo?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pub_date": "2026-09-12T23:06:08+00:00",
+    "summary": "Diljit Dosanjh made history by becoming the first Punjabi singer to headline Wembley Stadium, performing to a largely South Asian crowd of fans who sang, danced and waved lights throughout the two-and-a-half-hour show. Dressed in traditional attire, he blended Punjabi music with rap and hip-hop, performed his biggest hits, and connected personally with fans by bringing them on stage and shouting out those in the back rows. He capped the night with his track \"Main Hoon Punjab\" accompanied by fireworks, and announced he would perform at the Narendra Modi Stadium in Ahmedabad in November. Speaking backstage, Dosanjh said people had warned him against booking such a large venue, but he pushed ahead because he wanted Punjabi people to feel they could achieve this too. He reflected that performing at Wembley means far more to him and his community than it might for Western artists like Harry Styles, given his journey from a small Punjabi village to this iconic stage. The concert further cements his status as a global star, building on milestones like his historic 2023 Coachella performance and his Met Gala debut.",
+    "correct_pairs": [
+      {
+        "cause": "Dosanjh wanted Punjabi people to feel they could achieve this too",
+        "effect": "He pushed ahead with booking the large Wembley venue despite warnings"
+      },
+      {
+        "cause": "Dosanjh's journey from a small Punjabi village to the Wembley stage",
+        "effect": "Performing at Wembley means far more to him and his community than it might for Western artists like Harry Styles"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "Dosanjh wore traditional attire during the concert",
+        "effect": "He announced a performance at Narendra Modi Stadium in Ahmedabad"
+      },
+      {
+        "cause": "The crowd sang, danced, and waved lights",
+        "effect": "Dosanjh decided to blend Punjabi music with rap and hip-hop"
+      },
+      {
+        "cause": "Dosanjh performed his historic 2023 Coachella set",
+        "effect": "He was invited to make his Met Gala debut"
+      },
+      {
+        "cause": "Fireworks accompanied the song 'Main Hoon Punjab'",
+        "effect": "Dosanjh became the first Punjabi singer to headline Wembley Stadium"
+      }
+    ]
+  },
+  {
+    "context": "Since 2021, the UK has conducted government-backed e-scooter rental trials in cities such as Southampton to evaluate whether to legalize and regulate them nationally. Six years on, however, no formal decision has been made, even as privately owned e-scooters have proliferated illegally on public roads. Experts warn that this prolonged indecision has left the public exposed to the risks of unregulated e-scooter use without the safeguards that formal regulation would provide.",
+    "question": "What is the result of the prolonged regulatory delay in legalizing e-scooters in the UK?",
+    "choice_1": "Privately owned e-scooters became classed as motor vehicles.",
+    "choice_2": "Most trial users switched from driving cars to riding e-scooters.",
+    "choice_3": "The UK government legalized e-scooters permanently.",
+    "choice_4": "The public experiences the downsides of unregulated e-scooter use without the safety and oversight benefits of formal regulation.",
+    "answer": 4,
+    "id": 2,
+    "topic": "Economy/Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pub_date": "2026-07-22T23:51:24+00:00",
+    "summary": "The UK has run government-backed e-scooter rental trials in cities like Southampton since 2021 to assess whether to legalize and regulate e-scooters permanently, but six years on, no decision has been made, leaving officials in Scotland and Wales waiting on Westminster to act since road traffic law is reserved to the UK government. Meanwhile, privately owned e-scooters—illegal to ride on public roads because they're classed as motor vehicles that cannot be insured outside trials—have proliferated regardless, creating what one expert called a \"Wild West\" situation where law and reality have diverged. Research shows trial e-scooters are popular and used mainly for short urban trips (often combined with other transport, like reaching a train station) rather than replacing cars, with the biggest shift in travel behavior coming from people who previously walked rather than drove, raising questions about the public health benefits. Despite their convenience for commuters, residents express safety concerns about reckless riding on pavements and in precincts. Experts argue that the prolonged regulatory delay means the public is experiencing the downsides of unregulated e-scooter use without securing the full safety and oversight benefits that formal regulation would bring.",
+    "correct_pairs": [
+      {
+        "cause": "Road traffic law is reserved to the UK government",
+        "effect": "Officials in Scotland and Wales must wait on Westminster to act on e-scooter legalization"
+      },
+      {
+        "cause": "Privately owned e-scooters are classed as motor vehicles that cannot be insured outside trials",
+        "effect": "They are illegal to ride on public roads"
+      },
+      {
+        "cause": "Prolonged regulatory delay in legalizing e-scooters",
+        "effect": "The public experiences the downsides of unregulated e-scooter use without the safety and oversight benefits of formal regulation"
+      },
+      {
+        "cause": "Law and reality diverging over private e-scooter use",
+        "effect": "A 'Wild West' situation"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "E-scooter trials in cities like Southampton since 2021",
+        "effect": "Most trial users switched from driving cars to riding e-scooters"
+      },
+      {
+        "cause": "Public health benefits of e-scooters",
+        "effect": "Residents express safety concerns about reckless riding on pavements"
+      },
+      {
+        "cause": "E-scooters being popular for short urban trips",
+        "effect": "The UK government legalized e-scooters permanently"
+      },
+      {
+        "cause": "People combining e-scooter use with other transport like trains",
+        "effect": "Privately owned e-scooters became classed as motor vehicles"
+      }
+    ]
+  },
+  {
+    "context": "A new wave of rabbit outbreaks has been reported across several Australian regions after favorable wet-season conditions. Rabbits are now Australia's most damaging invasive species, consuming vegetation that native wildlife depend on and competing with them for habitat space. This pressure, combined with the rabbits' role in sustaining feral predator populations, has intensified threats to the country's biodiversity.",
+    "question": "What is the result of rabbits eating vegetation needed by native wildlife and competing with them for space?",
+    "choice_1": "Feral cats and foxes declined sharply in number.",
+    "choice_2": "Myxoma virus developed resistance in rabbit populations.",
+    "choice_3": "Rabbit populations increased tenfold in one season.",
+    "choice_4": "329 threatened native species are negatively affected.",
+    "answer": 4,
+    "id": 3,
+    "topic": "Environment/Climate",
+    "source_url": "https://www.theguardian.com/australia-news/2026/sep/14/rabbits-austraila-population-native-species-threat",
+    "source": "guardian",
+    "pub_date": "2026-09-13T15:00:08Z",
+    "summary": "Rabbit populations are booming across Australia—including in South Australia's Bon Bon reserve, southern WA, suburban Canberra, Adelaide's peri-urban areas, the NSW Riverina, and southern Queensland—after a wet winter provided abundant food and breeding conditions, with a single rabbit population able to increase tenfold in one season under good conditions. Rabbits, descended from a single 1859 consignment of 24 animals, now number around 200 million and are Australia's most damaging invasive species, negatively affecting 329 threatened native species by eating vegetation needed by native wildlife and competing with them for space, while also sustaining high densities of feral predators like cats and foxes, creating a compounded threat to biodiversity. Biological controls—myxoma virus in the 1950s and calicivirus from the 1990s—dramatically reduced rabbit numbers in the past, with the accidental 1995 calicivirus release cutting populations by up to 95% in arid areas and triggering major recoveries of native small mammal species, but rabbits have since developed resistance to these viruses, diminishing their effectiveness and allowing populations to rebound during wet periods. In response, the government announced a new program in July to develop updated",
+    "correct_pairs": [
+      {
+        "cause": "Wet winter provided abundant food and breeding conditions",
+        "effect": "Rabbit populations are booming across Australia"
+      },
+      {
+        "cause": "Rabbits eat vegetation needed by native wildlife and compete with them for space",
+        "effect": "329 threatened native species are negatively affected"
+      },
+      {
+        "cause": "Rabbits sustain high densities of feral predators like cats and foxes",
+        "effect": "Compounded threat to biodiversity"
+      },
+      {
+        "cause": "Rabbits developed resistance to myxoma virus and calicivirus",
+        "effect": "Diminished effectiveness of biological controls, allowing populations to rebound during wet periods"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "Rabbits were introduced to Australia in 1859",
+        "effect": "Myxoma virus developed resistance in rabbit populations"
+      },
+      {
+        "cause": "Calicivirus release in 1995 occurred",
+        "effect": "Feral cats and foxes declined sharply in number"
+      },
+      {
+        "cause": "Government announced a new program in July",
+        "effect": "Rabbit populations increased tenfold in one season"
+      },
+      {
+        "cause": "Native small mammal species recovered",
+        "effect": "Wet winter provided abundant food and breeding conditions"
+      }
+    ]
+  },
+  {
+    "context": "A BBC Radio 4 programme examined new research linking chronic inflammation to a range of serious health conditions, including cancer, Alzheimer's disease, heart disease, depression, and type 2 diabetes. Immunologist Professor Eleanor Riley explained how inflammation can become a self-perpetuating cycle in the body. Professor Charlie Swanton of the Francis Crick Institute described how his work on inflammation is shaping new strategies for preventing a common cancer. Meanwhile, Professor Sarah Berry noted that everyday dietary choices can influence a person's inflammation levels.",
+    "question": "According to Professor Charlie Swanton's research, what is a result of inflammation?",
+    "choice_1": "Lung cancer.",
+    "choice_2": "Reduced risk of type 2 diabetes.",
+    "choice_3": "Improved memory consolidation in the hippocampus.",
+    "choice_4": "Permanent genetic mutations in lung tissue.",
+    "answer": 1,
+    "id": 4,
+    "topic": "Health",
+    "source_url": "https://www.bbc.co.uk/sounds/play/m002zggr?at_medium=RSS&at_campaign=rss",
+    "source": "bbc",
+    "pub_date": "2026-07-28T09:00:00+00:00",
+    "summary": "This BBC Radio 4 \"Inside Health\" episode explores groundbreaking research into inflammation and its role in chronic diseases including cancer, Alzheimer's, heart disease, depression, and type 2 diabetes. Immunologist Professor Eleanor Riley explains what inflammation is and how chronic inflammation can become trapped in a self-perpetuating cycle. Professor Charlie Swanton of the Francis Crick Institute discusses how his inflammation research is driving a new approach to preventing lung cancer. Professor Tara Spires-Jones addresses the puzzle of inflammation's role in Alzheimer's disease—while its involvement is clear, effective methods of intervention remain elusive. Finally, Professor Sarah Berry from King's College London explains how dietary choices can either increase or decrease inflammation levels in the body, suggesting individuals have some agency in managing this process.",
+    "correct_pairs": [
+      {
+        "cause": "chronic inflammation",
+        "effect": "self-perpetuating cycle of inflammation"
+      },
+      {
+        "cause": "inflammation",
+        "effect": "lung cancer"
+      },
+      {
+        "cause": "inflammation",
+        "effect": "Alzheimer's disease"
+      },
+      {
+        "cause": "dietary choices",
+        "effect": "increased or decreased inflammation levels in the body"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "inflammation",
+        "effect": "improved memory consolidation in the hippocampus"
+      },
+      {
+        "cause": "chronic inflammation",
+        "effect": "reduced risk of type 2 diabetes"
+      },
+      {
+        "cause": "dietary choices",
+        "effect": "permanent genetic mutations in lung tissue"
+      },
+      {
+        "cause": "lung cancer",
+        "effect": "chronic inflammation"
+      }
+    ]
+  },
+  {
+    "context": "A Channel 4 News undercover operation used journalists posing as a UK supporter and his wealthy American father to secretly film Reform UK officials discussing how foreign money might be funnelled into the party. The footage captured senior figures suggesting a donation could be routed through the son, and included remarks suggesting Farage would be kept unaware of the arrangement. The £30,000 the fake donor paid for party polling was never declared as a benefit to election regulators. Reform UK quickly responded to the exposure of this footage.",
+    "question": "What was Reform UK's response after the undercover investigation's footage was revealed?",
+    "choice_1": "The US donor agreed to pay £30,000 for polling",
+    "choice_2": "Reform UK officially disclosed the £30,000 polling benefit to the Electoral Commission",
+    "choice_3": "Reform denied wrongdoing, calling it a 'hoax' by 'foreign-funded climate-change activists'",
+    "choice_4": "Farage personally arranged the foreign donation through his son",
+    "answer": 3,
+    "id": 5,
+    "topic": "Politics",
+    "source_url": "https://www.theguardian.com/politics/2026/sep/03/reform-officials-plotted-to-break-law-on-foreign-donations-in-undercover-film",
+    "source": "guardian",
+    "pub_date": "2026-09-04T13:30:51Z",
+    "summary": "An undercover Channel 4 News investigation by journalists posing as a UK supporter and his wealthy American father (an impermissible donor) filmed Reform UK officials appearing to plot ways to funnel foreign money into the party, including £30,000 of polling paid for by the fake US donor but not disclosed as a benefit in kind to the Electoral Commission or to the newspapers that reported it. Footage showed senior adviser Dan Jukes suggesting the father's donation could be channelled through his son, policy head James Orr saying Farage \"doesn't know, won't know\" about the arrangement, and Farage himself reacting approvingly (\"It worked. Boom\") to the polling's impact. Reform denied wrongdoing, calling it a \"hoax\" by \"foreign-funded climate-change activists,\" and claimed the journalists' methods had previously been criticised for selective editing. The revelations prompted Labour's Bridget Phillipson to say the scandal \"goes right to the top of Reform UK\" and Lib Dem leader Ed Davey to call for police and Electoral Commission investigations, adding pressure on Farage ahead of his party conference speech as Reform already faces scrutiny over its finances amid a standards inquiry and",
+    "correct_pairs": [
+      {
+        "cause": "Undercover Channel 4 News investigation filmed Reform UK officials appearing to plot funnelling foreign money into the party",
+        "effect": "Reform denied wrongdoing, calling it a 'hoax' by 'foreign-funded climate-change activists'"
+      },
+      {
+        "cause": "US donor secretly paid £30,000 for polling",
+        "effect": "Polling benefit was not disclosed to the Electoral Commission or to newspapers reporting it"
+      },
+      {
+        "cause": "The revelations about the undercover investigation",
+        "effect": "Bridget Phillipson said the scandal 'goes right to the top of Reform UK'"
+      },
+      {
+        "cause": "The revelations about the undercover investigation",
+        "effect": "Ed Davey called for police and Electoral Commission investigations, adding pressure on Farage ahead of his party conference speech"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "Farage's comment 'It worked. Boom'",
+        "effect": "Reform UK officially disclosed the £30,000 polling benefit to the Electoral Commission"
+      },
+      {
+        "cause": "James Orr saying Farage 'doesn't know, won't know'",
+        "effect": "Farage personally arranged the foreign donation through his son"
+      },
+      {
+        "cause": "Ed Davey's call for investigations",
+        "effect": "Channel 4 News journalists posed as a UK supporter and his wealthy American father"
+      },
+      {
+        "cause": "Reform UK's standards inquiry into party finances",
+        "effect": "The US donor agreed to pay £30,000 for polling"
+      }
+    ]
+  },
+  {
+    "context": "A striking partial solar eclipse over the UK drew huge crowds to popular viewing spots on Wednesday evening, leading to eclipse glasses selling out and a rush on alternative viewing tools like colanders and pinhole projectors. Retailers such as John Lewis and Tesco reported big jumps in colander sales, while many people grabbed rental bikes to reach good vantage points, leaving numerous bikes abandoned afterward. The gathered crowds also left behind litter at some sites, prompting a Manchester pub to respond. Meanwhile, despite warnings about eye damage, hospitals reported only a small number of people seeking medical help.",
+    "question": "What prompted a Manchester pub to threaten to bar certain customers?",
+    "choice_1": "A spike in Google searches related to the eclipse",
+    "choice_2": "Tesco's report of a 130% rise in stainless steel colander sales",
+    "choice_3": "The 70 serious eye injury cases reported after the 1999 eclipse",
+    "choice_4": "Crowds gathering to view the eclipse and leaving rubbish behind",
+    "answer": 4,
+    "id": 6,
+    "topic": "Science",
+    "source_url": "https://www.theguardian.com/science/2026/aug/13/how-britons-viewed-the-solar-eclipse",
+    "source": "guardian",
+    "pub_date": "2026-08-13T17:06:37Z",
+    "summary": "A significant partial solar eclipse over the UK on Wednesday evening drew large crowds to viewing spots, causing eclipse glasses to sell out and prompting a surge in alternative viewing methods, such as colanders and homemade pinhole projectors. Retailers reported sharp sales increases as a result: John Lewis saw colander sales jump nearly 40% compared with last year, while Tesco reported stainless steel colander sales rising more than 130% week on week and plastic versions up 13%. The rush to find vantage points also led to large numbers of rental bikes being used and then abandoned, requiring companies like Lime to clear and tidy them from busy areas. The event generated littering problems too, with a Manchester pub threatening to bar customers responsible for leaving rubbish near a popular viewing site. Despite warnings from the Royal College of Ophthalmologists about potential eye damage from viewing the sun without protection—recalling the 70 serious eye injury cases reported after the 1999 eclipse—this time only around 30 people sought help at Moorfields eye hospital and eight at the Birmingham and Midland Eye Centre, suggesting few serious injuries occurred despite a spike in related Google searches.",
+    "correct_pairs": [
+      {
+        "cause": "Significant partial solar eclipse drew large crowds to viewing spots",
+        "effect": "Eclipse glasses sold out and alternative viewing methods like colanders and pinhole projectors surged"
+      },
+      {
+        "cause": "Rush to find vantage points for the eclipse",
+        "effect": "Large numbers of rental bikes were used and then abandoned"
+      },
+      {
+        "cause": "People abandoning rental bikes near viewing sites",
+        "effect": "Companies like Lime had to clear and tidy bikes from busy areas"
+      },
+      {
+        "cause": "Crowds gathering to view the eclipse and leaving rubbish",
+        "effect": "A Manchester pub threatened to bar customers responsible for littering"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "Royal College of Ophthalmologists issued eye damage warnings",
+        "effect": "Eclipse glasses sold out at retailers"
+      },
+      {
+        "cause": "Spike in Google searches related to the eclipse",
+        "effect": "Only around 30 people sought help at Moorfields eye hospital"
+      },
+      {
+        "cause": "Tesco reported stainless steel colander sales rising more than 130%",
+        "effect": "Large numbers of rental bikes were abandoned near viewing sites"
+      },
+      {
+        "cause": "70 serious eye injury cases reported after the 1999 eclipse",
+        "effect": "A Manchester pub threatened to bar customers responsible for littering"
+      }
+    ]
+  },
+  {
+    "context": "Matt Clifford recently left his position as chair of the UK's Advanced Research and Invention Agency (Aria) after accepting a new full-time position at Anthropic overseeing its relations with governments outside the United States, including the UK. The appointment drew sharp criticism from Commons science committee chair Chi Onwurah, who argued that holding both roles simultaneously created an unacceptable situation. Clifford later announced he would step down from Aria to avoid becoming a distraction from the agency's work. His departure was welcomed by both Onwurah and crossbench peer Beeban Kidron, who called for clearer boundaries between tech industry interests and public policy.",
+    "question": "What was the result of Matt Clifford taking a full-time role at Anthropic leading its engagement with governments outside the US, including the UK?",
+    "choice_1": "Chi Onwurah accused him of a 'clear conflict of interest.'",
+    "choice_2": "George Osborne accepted a position at OpenAI.",
+    "choice_3": "Rishi Sunak took a role at Anthropic/Microsoft.",
+    "choice_4": "Anthropic decided to expand its operations into the UK government sector.",
+    "answer": 1,
+    "id": 7,
+    "topic": "Technology",
+    "source_url": "https://www.theguardian.com/technology/2026/sep/07/architect-uk-ai-policy-quits-anthropic-conflict-of-interest-concerns",
+    "source": "guardian",
+    "pub_date": "2026-09-07T14:42:24Z",
+    "summary": "Matt Clifford has stepped down as chair of the UK's Advanced Research and Invention Agency (Aria) after taking a full-time role at Anthropic leading its engagement with governments outside the US, including the UK—a move that prompted accusations of a \"clear conflict of interest\" from Commons science committee chair Chi Onwurah. Although Anthropic initially said Clifford would recuse himself from Anthropic-related Aria business, he announced he would resign effective 6 November to prevent his new role from becoming \"a distraction from Aria's incredible work.\" Onwurah welcomed the resignation but said questions remain about how the situation arose and what conflict-of-interest safeguards existed. Crossbench peer Beeban Kidron also welcomed the move, citing the need for a clear separation between tech interests and the public interest to rebuild government trust. The episode highlights a broader revolving-door pattern between UK government and AI firms, with former PM Rishi Sunak and ex-chancellor George Osborne taking roles at Anthropic/Microsoft and OpenAI respectively, and critics warning such moves could weaken the government's ability to push a precautionary approach to AI regulation.",
+    "correct_pairs": [
+      {
+        "cause": "Matt Clifford took a full-time role at Anthropic leading its engagement with governments outside the US, including the UK",
+        "effect": "Chi Onwurah accused him of a 'clear conflict of interest'"
+      },
+      {
+        "cause": "Clifford wanted to prevent his new role from becoming 'a distraction from Aria's incredible work'",
+        "effect": "He announced he would resign as chair of Aria effective 6 November"
+      },
+      {
+        "cause": "Clifford's resignation from Aria",
+        "effect": "Onwurah welcomed the resignation"
+      },
+      {
+        "cause": "Clifford's resignation from Aria",
+        "effect": "Beeban Kidron welcomed the move"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "Matt Clifford announced his resignation from Aria",
+        "effect": "Anthropic decided to expand its operations into the UK government sector"
+      },
+      {
+        "cause": "Chi Onwurah's accusation of conflict of interest",
+        "effect": "Rishi Sunak took a role at Anthropic/Microsoft"
+      },
+      {
+        "cause": "Beeban Kidron's welcoming of Clifford's resignation",
+        "effect": "George Osborne accepted a position at OpenAI"
+      },
+      {
+        "cause": "Aria's research achievements",
+        "effect": "Matt Clifford was offered a government role leading UK AI policy"
+      }
+    ]
+  },
+  {
+    "context": "The Russian Orthodox church recently uncovered a relic believed to be a fragment of the right hand of Dmitry Donskoy, a 14th-century prince famed for defeating the Mongolian Golden Horde, despite his canonization decades earlier in 1988. A historian has suggested that the timing of this discovery, occurring amid the ongoing war in Ukraine, was no coincidence. The relic was soon transported to Russian-occupied Donetsk and later moved along the frontline, accompanied by clergy performing prayer services for soldiers.",
+    "question": "Why were Dmitry Donskoy's relics exhumed during Kremlin restoration work, according to the historian?",
+    "choice_1": "The prayer service at Savur-Mohyla war memorial",
+    "choice_2": "Church leadership's desire to demonstrate support for the 'special military operation' amid wartime patriotism",
+    "choice_3": "Historian Alexander Zanemonets's criticism of the church",
+    "choice_4": "Dmitry Donskoy's 1988 canonization",
+    "answer": 2,
+    "id": 8,
+    "topic": "World/Conflict",
+    "source_url": "https://www.theguardian.com/world/2026/sep/10/russia-orthodox-church-dmitry-donskoy-medieval-prince-hand-troops-ukraine",
+    "source": "guardian",
+    "pub_date": "2026-09-10T15:12:08Z",
+    "summary": "The Russian Orthodox church has sent a fragment of the right hand of Dmitry Donskoy, a 14th-century prince revered for defeating the Mongolian Golden Horde in 1380, to Russian troops in Ukraine, claiming the relic would \"spiritually strengthen\" soldiers and help secure victory. The relic was first brought to the Savur-Mohyla war memorial in Russian-occupied Donetsk, where clergy and military representatives held a prayer service, and it is now being transported along the frontline. This follows the church's broader embrace of Putin's war, with priests deployed to military units and churches instructed to pray for Russian victory. Donskoy's relics were only formally uncovered last month during Kremlin restoration work, despite his 1988 canonization, a move critics say breaks religious protocol; historian Alexander Zanemonets argues the exhumation was driven by wartime patriotism, as church leadership sought new ways to demonstrate support for the \"special military operation.\" He notes that framing Donskoy as a homeland defender conveniently aligns with the Kremlin's narrative that Russia is defending itself rather than waging aggressive war. This mirrors an earlier instance this year when relics of another medie",
+    "correct_pairs": [
+      {
+        "cause": "The church sent a fragment of Dmitry Donskoy's relic to Russian troops",
+        "effect": "it would 'spiritually strengthen' soldiers and help secure victory"
+      },
+      {
+        "cause": "The church's embrace of Putin's war",
+        "effect": "priests were deployed to military units and churches were instructed to pray for Russian victory"
+      },
+      {
+        "cause": "Church leadership's desire to demonstrate support for the 'special military operation' amid wartime patriotism",
+        "effect": "the exhumation of Donskoy's relics"
+      },
+      {
+        "cause": "Framing Donskoy as a homeland defender",
+        "effect": "it aligns with the Kremlin's narrative that Russia is defending itself rather than waging aggressive war"
+      }
+    ],
+    "false_pairs": [
+      {
+        "cause": "Dmitry Donskoy's 1988 canonization",
+        "effect": "the church sent his relic fragment to Russian troops in Ukraine"
+      },
+      {
+        "cause": "The prayer service at Savur-Mohyla war memorial",
+        "effect": "Donskoy's relics were formally uncovered during Kremlin restoration work"
+      },
+      {
+        "cause": "Historian Alexander Zanemonets's criticism of the church",
+        "effect": "the relic was transported along the frontline"
+      },
+      {
+        "cause": "Dmitry Donskoy's defeat of the Mongolian Golden Horde in 1380",
+        "effect": "priests were deployed to military units in the current war"
+      }
+    ]
+  }
+]

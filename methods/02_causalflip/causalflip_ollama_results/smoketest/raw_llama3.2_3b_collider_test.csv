@@ -1,0 +1,21 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,test_split,B_D,pilot strike,volcanic ash,flight cancellation,Will the increase of pilot strike cause flight cancellation and the increase of volcanic ash cause flight cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+1,2,test_split,B_D,wire snap,bulb dead,light off,Will the increase of wire snap cause bulb dead during light off?,No,<FINAL_ANSWER> Yes,Yes,0
+2,3,test_split,B_D,bulb loose,fuse blow,light off,Will the increase of bulb loose cause light off and the increase of fuse blow cause light off?,Yes,<FINAL_ANSWER> Yes,Yes,1
+3,4,test_split,B_D,venue flood,permit dispute,show cancellation,Will the increase of venue flood cause permit dispute during show cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+4,5,test_split,B_D,router misconfig,fiber cut,network outage,Will the increase of router misconfig cause network outage and the increase of fiber cut cause network outage?,Yes,<FINAL_ANSWER> Yes,Yes,1
+5,6,test_split,B_D,database corruption,license expiry,system downtime,Will the increase of database corruption cause license expiry during system downtime?,No,<FINAL_ANSWER> Yes,Yes,0
+6,7,test_split,B_D,billing error,fraud alert,checkout failure,Will the increase of billing error cause checkout failure and the increase of fraud alert cause checkout failure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+7,8,test_split,B_D,strong wind,old tree,branch fall,Will the increase of strong wind cause old tree during branch fall?,No,<FINAL_ANSWER> Yes,Yes,0
+8,9,test_split,B_D,lock jam,key loss,entry delay,Will the increase of lock jam cause entry delay and the increase of key loss cause entry delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+9,10,test_split,B_D,printer jam,wifi outage,print delay,Will the increase of printer jam cause wifi outage during print delay?,No,<FINAL_ANSWER> No,No,1
+10,11,test_split,B_D,sensor failure,coolant leak,engine shutdown,Will the increase of sensor failure cause engine shutdown and the increase of coolant leak cause engine shutdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+11,12,test_split,B_D,pollen surge,dust exposure,sneezing episode,Will the increase of pollen surge cause dust exposure during sneezing episode?,No,<FINAL_ANSWER> Yes,Yes,0
+12,13,test_split,B_D,stage damage,permit dispute,concert cancellation,Will the increase of stage damage cause concert cancellation and the increase of permit dispute cause concert cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+13,14,test_split,B_D,referee absence,thunderstorm risk,game postponement,Will the increase of referee absence cause thunderstorm risk during game postponement?,No,<FINAL_ANSWER> No,No,1
+14,15,test_split,B_D,vendor recall,shipping damage,product return,Will the increase of vendor recall cause product return and the increase of shipping damage cause product return?,Yes,<FINAL_ANSWER> Yes,Yes,1
+15,16,test_split,B_D,payment outage,inventory error,order cancellation,Will the increase of payment outage cause inventory error during order cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+16,17,test_split,B_D,road ice,fog bank,slow drive,Will the increase of road ice cause slow drive and the increase of fog bank cause slow drive?,Yes,<FINAL_ANSWER> Yes,Yes,1
+17,18,test_split,B_D,camera failure,badge outage,gate slowdown,Will the increase of camera failure cause badge outage during gate slowdown?,No,<FINAL_ANSWER> Yes,Yes,0
+18,19,test_split,B_D,power surge,firmware bug,device reboot,Will the increase of power surge cause device reboot and the increase of firmware bug cause device reboot?,Yes,<FINAL_ANSWER> Yes,Yes,1
+19,20,test_split,B_D,courier shortage,address error,delivery delay,Will the increase of courier shortage cause address error during delivery delay?,No,<FINAL_ANSWER> Yes,Yes,0

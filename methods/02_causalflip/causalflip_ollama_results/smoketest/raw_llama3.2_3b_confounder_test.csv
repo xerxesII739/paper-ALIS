@@ -1,0 +1,21 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,test_split,B_D,umbrella sales,traffic jams,monsoon season,Will monsoon season cause the increase of umbrella sales and traffic jams?,Yes,<FINAL_ANSWER> Yes,Yes,1
+1,2,test_split,B_D,hiking boot rentals,rescue drone flights,canyon trek,Will the increase of hiking boot rentals cause rescue drone flights during canyon trek?,No,<FINAL_ANSWER> No,No,1
+2,3,test_split,B_D,accounting software subscriptions,stress complaints,tax season,Will tax season cause the increase of accounting software subscriptions and stress complaints?,Yes,<FINAL_ANSWER> Yes,Yes,1
+3,4,test_split,B_D,concert program sales,subway maintenance alerts,jazz festival,Will the increase of concert program sales cause subway maintenance alerts during jazz festival?,No,<FINAL_ANSWER> No,No,1
+4,5,test_split,B_D,campus cafeteria sales,parking violations,university orientation,Will university orientation cause the increase of campus cafeteria sales and parking violations?,Yes,<FINAL_ANSWER> No,No,0
+5,6,test_split,B_D,astronomy telescope sales,dark sky complaints,stargazing festival,Will the increase of astronomy telescope sales cause dark sky complaints during stargazing festival?,No,<FINAL_ANSWER> No,No,1
+6,7,test_split,B_D,farm equipment rentals,rural traffic congestion,harvest season,Will harvest season cause the increase of farm equipment rentals and rural traffic congestion?,Yes,<FINAL_ANSWER> Yes,Yes,1
+7,8,test_split,B_D,handmade jewelry sales,police permit checks,street crafts fair,Will the increase of handmade jewelry sales cause police permit checks during street crafts fair?,No,<FINAL_ANSWER> No,No,1
+8,9,test_split,B_D,car rentals,highway bottlenecks,commuter rail strike,Will commuter rail strike cause the increase of car rentals and highway bottlenecks?,Yes,<FINAL_ANSWER> Yes,Yes,1
+9,10,test_split,B_D,smartphone tripod sales,lost item claims,outdoor influencer meetup,Will the increase of smartphone tripod sales cause lost item claims during outdoor influencer meetup?,No,<FINAL_ANSWER> No,No,1
+10,11,test_split,B_D,bicycle commuting,detour traffic reports,road maintenance,Will road maintenance cause the increase of bicycle commuting and detour traffic reports?,Yes,<FINAL_ANSWER> Yes,Yes,1
+11,12,test_split,B_D,seafood stall sales,food recall warnings,coastal food market week,Will the increase of seafood stall sales cause food recall warnings during coastal food market week?,No,<FINAL_ANSWER> No,No,1
+12,13,test_split,B_D,smartphone purchases,mall crowding complaints,new smartphone launch,Will new smartphone launch cause the increase of smartphone purchases and mall crowding complaints?,Yes,<FINAL_ANSWER> Yes,Yes,1
+13,14,test_split,B_D,vintage clothing sales,storage overflow notices,retro fashion expo,Will the increase of vintage clothing sales cause storage overflow notices during retro fashion expo?,No,<FINAL_ANSWER> No,No,1
+14,15,test_split,B_D,hotel conference room bookings,airport taxi queues,major conference,Will major conference cause the increase of hotel conference room bookings and airport taxi queues?,Yes,<FINAL_ANSWER> Yes,Yes,1
+15,16,test_split,B_D,football scarf sales,train station reroutes,derby rivalry,Will the increase of football scarf sales cause train station reroutes during derby rivalry?,No,<FINAL_ANSWER> No,No,1
+16,17,test_split,B_D,museum visits,gallery wait times,art biennale,Will art biennale cause the increase of museum visits and gallery wait times?,Yes,<FINAL_ANSWER> Yes,Yes,1
+17,18,test_split,B_D,solar water heater purchases,roof leak reports,renewable energy fair,Will the increase of solar water heater purchases cause roof leak reports during renewable energy fair?,No,<FINAL_ANSWER> No,No,1
+18,19,test_split,B_D,public transit rides,polling station parking shortages,local election day,Will local election day cause the increase of public transit rides and polling station parking shortages?,Yes,<FINAL_ANSWER> No,No,0
+19,20,test_split,B_D,e-sport chair sales,power strip failures,online gaming marathon,Will the increase of e-sport chair sales cause power strip failures during online gaming marathon?,No,<FINAL_ANSWER> No,No,1

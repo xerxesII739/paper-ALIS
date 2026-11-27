@@ -1,0 +1,2 @@
+model,dataset,direction,accuracy,mimicry_rate,correct,mimicry,total,valid_yes_no
+llama3.2:3b,confounder,q1_context,0.0,1.0,0,2,2,2

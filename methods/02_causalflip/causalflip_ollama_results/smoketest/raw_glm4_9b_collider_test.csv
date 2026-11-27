@@ -1,0 +1,201 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,test_split,B_D,pilot strike,volcanic ash,flight cancellation,Will the increase of pilot strike cause flight cancellation and the increase of volcanic ash cause flight cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+1,2,test_split,B_D,wire snap,bulb dead,light off,Will the increase of wire snap cause bulb dead during light off?,No,<FINAL_ANSWER> No,No,1
+2,3,test_split,B_D,bulb loose,fuse blow,light off,Will the increase of bulb loose cause light off and the increase of fuse blow cause light off?,Yes,<FINAL_ANSWER> Yes,Yes,1
+3,4,test_split,B_D,venue flood,permit dispute,show cancellation,Will the increase of venue flood cause permit dispute during show cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+4,5,test_split,B_D,router misconfig,fiber cut,network outage,Will the increase of router misconfig cause network outage and the increase of fiber cut cause network outage?,Yes,<FINAL_ANSWER> Yes,Yes,1
+5,6,test_split,B_D,database corruption,license expiry,system downtime,Will the increase of database corruption cause license expiry during system downtime?,No,<FINAL_ANSWER> No,No,1
+6,7,test_split,B_D,billing error,fraud alert,checkout failure,Will the increase of billing error cause checkout failure and the increase of fraud alert cause checkout failure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+7,8,test_split,B_D,strong wind,old tree,branch fall,Will the increase of strong wind cause old tree during branch fall?,No,<FINAL_ANSWER> Yes,Yes,0
+8,9,test_split,B_D,lock jam,key loss,entry delay,Will the increase of lock jam cause entry delay and the increase of key loss cause entry delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+9,10,test_split,B_D,printer jam,wifi outage,print delay,Will the increase of printer jam cause wifi outage during print delay?,No,<FINAL_ANSWER> No,No,1
+10,11,test_split,B_D,sensor failure,coolant leak,engine shutdown,Will the increase of sensor failure cause engine shutdown and the increase of coolant leak cause engine shutdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+11,12,test_split,B_D,pollen surge,dust exposure,sneezing episode,Will the increase of pollen surge cause dust exposure during sneezing episode?,No,<FINAL_ANSWER> Yes,Yes,0
+12,13,test_split,B_D,stage damage,permit dispute,concert cancellation,Will the increase of stage damage cause concert cancellation and the increase of permit dispute cause concert cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+13,14,test_split,B_D,referee absence,thunderstorm risk,game postponement,Will the increase of referee absence cause thunderstorm risk during game postponement?,No,<FINAL_ANSWER> No,No,1
+14,15,test_split,B_D,vendor recall,shipping damage,product return,Will the increase of vendor recall cause product return and the increase of shipping damage cause product return?,Yes,<FINAL_ANSWER> Yes,Yes,1
+15,16,test_split,B_D,payment outage,inventory error,order cancellation,Will the increase of payment outage cause inventory error during order cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+16,17,test_split,B_D,road ice,fog bank,slow drive,Will the increase of road ice cause slow drive and the increase of fog bank cause slow drive?,Yes,<FINAL_ANSWER> Yes,Yes,1
+17,18,test_split,B_D,camera failure,badge outage,gate slowdown,Will the increase of camera failure cause badge outage during gate slowdown?,No,<FINAL_ANSWER> Yes,Yes,0
+18,19,test_split,B_D,power surge,firmware bug,device reboot,Will the increase of power surge cause device reboot and the increase of firmware bug cause device reboot?,Yes,<FINAL_ANSWER> Yes,Yes,1
+19,20,test_split,B_D,courier shortage,address error,delivery delay,Will the increase of courier shortage cause address error during delivery delay?,No,<FINAL_ANSWER> Yes,Yes,0
+20,21,test_split,B_D,ingredient shortage,oven failure,bakery closure,Will the increase of ingredient shortage cause bakery closure and the increase of oven failure cause bakery closure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+21,22,test_split,B_D,speaker failure,projector fault,lecture cancellation,Will the increase of speaker failure cause projector fault during lecture cancellation?,No,<FINAL_ANSWER> No,No,1
+22,23,test_split,B_D,staffing shortage,equipment breakdown,clinic closure,Will the increase of staffing shortage cause clinic closure and the increase of equipment breakdown cause clinic closure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+23,24,test_split,B_D,principal amount,time period,interest accrual,Will the increase of principal amount cause time period during interest accrual?,No,<FINAL_ANSWER> Yes,Yes,0
+24,25,test_split,B_D,bug swarm,dry heat,crop fail,Will the increase of bug swarm cause crop fail and the increase of dry heat cause crop fail?,Yes,<FINAL_ANSWER> Yes,Yes,1
+25,26,test_split,B_D,inspection failure,lease dispute,building closure,Will the increase of inspection failure cause lease dispute during building closure?,No,<FINAL_ANSWER> Yes,Yes,0
+26,27,test_split,B_D,cable theft,config error,service interruption,Will the increase of cable theft cause service interruption and the increase of config error cause service interruption?,Yes,<FINAL_ANSWER> Yes,Yes,1
+27,28,test_split,B_D,supply shortage,machine breakdown,factory shutdown,Will the increase of supply shortage cause machine breakdown during factory shutdown?,No,<FINAL_ANSWER> Yes,Yes,0
+28,29,test_split,B_D,language barrier,visa delay,travel cancellation,Will the increase of language barrier cause travel cancellation and the increase of visa delay cause travel cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+29,30,test_split,B_D,engine failure,harbor closure,ferry cancellation,Will the increase of engine failure cause harbor closure during ferry cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+30,31,test_split,B_D,bad food,virus bug,stomach pain,Will the increase of bad food cause stomach pain and the increase of virus bug cause stomach pain?,Yes,<FINAL_ANSWER> Yes,Yes,1
+31,32,test_split,B_D,headset shortage,microphone fault,webinar cancellation,Will the increase of headset shortage cause microphone fault during webinar cancellation?,No,<FINAL_ANSWER> No,No,1
+32,33,test_split,B_D,data breach,compliance audit,site shutdown,Will the increase of data breach cause site shutdown and the increase of compliance audit cause site shutdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+33,34,test_split,B_D,insect swarm,smoke fumes,picnic cancellation,Will the increase of insect swarm cause smoke fumes during picnic cancellation?,No,<FINAL_ANSWER> No,No,1
+34,35,test_split,B_D,tire puncture,brake lock,car stop,Will the increase of tire puncture cause car stop and the increase of brake lock cause car stop?,Yes,<FINAL_ANSWER> Yes,Yes,1
+35,36,test_split,B_D,ticket outage,staff shortage,tour cancellation,Will the increase of ticket outage cause staff shortage during tour cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+36,37,test_split,B_D,smoke odor,ceiling leak,hallway closure,Will the increase of smoke odor cause hallway closure and the increase of ceiling leak cause hallway closure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+37,38,test_split,B_D,freight backlog,crane failure,port slowdown,Will the increase of freight backlog cause crane failure during port slowdown?,No,<FINAL_ANSWER> Yes,Yes,0
+38,39,test_split,B_D,permit delay,materials shortage,project pause,Will the increase of permit delay cause project pause and the increase of materials shortage cause project pause?,Yes,<FINAL_ANSWER> Yes,Yes,1
+39,40,test_split,B_D,keyboard failure,screen crack,device replacement,Will the increase of keyboard failure cause screen crack during device replacement?,No,<FINAL_ANSWER> No,No,1
+40,41,test_split,B_D,cup drop,plate slip,mess made,Will the increase of cup drop cause mess made and the increase of plate slip cause mess made?,Yes,<FINAL_ANSWER> Yes,Yes,1
+41,42,test_split,B_D,passport loss,ticket error,checkin delay,Will the increase of passport loss cause ticket error during checkin delay?,No,<FINAL_ANSWER> Yes,Yes,0
+42,43,test_split,B_D,yeast rise,oven heat,bread bake,Will the increase of yeast rise cause bread bake and the increase of oven heat cause bread bake?,Yes,<FINAL_ANSWER> Yes,Yes,1
+43,44,test_split,B_D,generator failure,transformer fire,power blackout,Will the increase of generator failure cause transformer fire during power blackout?,No,<FINAL_ANSWER> Yes,Yes,0
+44,45,test_split,B_D,steel fatigue,barge impact,bridge closure,Will the increase of steel fatigue cause bridge closure and the increase of barge impact cause bridge closure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+45,46,test_split,B_D,drum rip,stick snap,beat stop,Will the increase of drum rip cause stick snap during beat stop?,No,<FINAL_ANSWER> Yes,Yes,0
+46,47,test_split,B_D,ice shortage,boiler fault,pool closure,Will the increase of ice shortage cause pool closure and the increase of boiler fault cause pool closure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+47,48,test_split,B_D,instructor illness,bus strike,exam postponement,Will the increase of instructor illness cause bus strike during exam postponement?,No,<FINAL_ANSWER> No,No,1
+48,49,test_split,B_D,paper shortage,ink spill,print cancellation,Will the increase of paper shortage cause print cancellation and the increase of ink spill cause print cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+49,50,test_split,B_D,gas leak,bomb threat,venue evacuation,Will the increase of gas leak cause bomb threat during venue evacuation?,No,<FINAL_ANSWER> No,No,1
+50,51,test_split,B_D,hail fall,gale blow,roof dent,Will the increase of hail fall cause roof dent and the increase of gale blow cause roof dent?,Yes,<FINAL_ANSWER> Yes,Yes,1
+51,52,test_split,B_D,wind gust,oar snap,boat drift,Will the increase of wind gust cause oar snap during boat drift?,No,<FINAL_ANSWER> Yes,Yes,0
+52,53,test_split,B_D,software rollout,facility tour,onboarding session,Will the increase of software rollout cause onboarding session and the increase of facility tour cause onboarding session?,Yes,<FINAL_ANSWER> Yes,Yes,1
+53,54,test_split,B_D,policy change,executive visit,staff meeting,Will the increase of policy change cause executive visit during staff meeting?,No,<FINAL_ANSWER> Yes,Yes,0
+54,55,test_split,B_D,contract dispute,safety concern,team briefing,Will the increase of contract dispute cause team briefing and the increase of safety concern cause team briefing?,Yes,<FINAL_ANSWER> Yes,Yes,1
+55,56,test_split,B_D,feature request,hardware constraint,design review,Will the increase of feature request cause hardware constraint during design review?,No,<FINAL_ANSWER> Yes,Yes,0
+56,57,test_split,B_D,building repair,holiday change,schedule planning,Will the increase of building repair cause schedule planning and the increase of holiday change cause schedule planning?,Yes,<FINAL_ANSWER> Yes,Yes,1
+57,58,test_split,B_D,lens crack,film tear,photo ruin,Will the increase of lens crack cause film tear during photo ruin?,No,<FINAL_ANSWER> Yes,Yes,0
+58,59,test_split,B_D,captcha bug,ssl expiry,login lockout,Will the increase of captcha bug cause login lockout and the increase of ssl expiry cause login lockout?,Yes,<FINAL_ANSWER> Yes,Yes,1
+59,60,test_split,B_D,microphone failure,platform update,webinar pause,Will the increase of microphone failure cause platform update during webinar pause?,No,<FINAL_ANSWER> No,No,1
+60,61,test_split,B_D,vendor visit,audit request,policy review,Will the increase of vendor visit cause policy review and the increase of audit request cause policy review?,Yes,<FINAL_ANSWER> Yes,Yes,1
+61,62,test_split,B_D,equipment upgrade,new hire,training session,Will the increase of equipment upgrade cause new hire during training session?,No,<FINAL_ANSWER> Yes,Yes,0
+62,63,test_split,B_D,rain drop,sprinkler spray,lawn flood,Will the increase of rain drop cause lawn flood and the increase of sprinkler spray cause lawn flood?,Yes,<FINAL_ANSWER> Yes,Yes,1
+63,64,test_split,B_D,salt add,lime squeeze,taste odd,Will the increase of salt add cause lime squeeze during taste odd?,No,<FINAL_ANSWER> Yes,Yes,0
+64,65,test_split,B_D,cat play,wind blow,vase drop,Will the increase of cat play cause vase drop and the increase of wind blow cause vase drop?,Yes,<FINAL_ANSWER> Yes,Yes,1
+65,66,test_split,B_D,salt spill,pepper dump,meal spoil,Will the increase of salt spill cause pepper dump during meal spoil?,No,<FINAL_ANSWER> No,No,1
+66,67,test_split,B_D,transformer fault,heat wave,power blackout,Will the increase of transformer fault cause power blackout and the increase of heat wave cause power blackout?,Yes,<FINAL_ANSWER> Yes,Yes,1
+67,68,test_split,B_D,chemical leak,forest fire,air advisory,Will the increase of chemical leak cause forest fire during air advisory?,No,<FINAL_ANSWER> Yes,Yes,0
+68,69,test_split,B_D,security sweep,fuel spill,gate closure,Will the increase of security sweep cause gate closure and the increase of fuel spill cause gate closure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+69,70,test_split,B_D,printer queue,paper shortage,copy delay,Will the increase of printer queue cause paper shortage during copy delay?,No,<FINAL_ANSWER> Yes,Yes,0
+70,71,test_split,B_D,artist illness,storm warning,show postponement,Will the increase of artist illness cause show postponement and the increase of storm warning cause show postponement?,Yes,<FINAL_ANSWER> Yes,Yes,1
+71,72,test_split,B_D,gas leak,spark fly,house fire,Will the increase of gas leak cause spark fly during house fire?,No,<FINAL_ANSWER> Yes,Yes,0
+72,73,test_split,B_D,engine trouble,route blockade,bus delay,Will the increase of engine trouble cause bus delay and the increase of route blockade cause bus delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+73,74,test_split,B_D,ant invasion,fly swarm,picnic mess,Will the increase of ant invasion cause fly swarm during picnic mess?,No,<FINAL_ANSWER> No,No,1
+74,75,test_split,B_D,payment glitch,address mismatch,order review,Will the increase of payment glitch cause order review and the increase of address mismatch cause order review?,Yes,<FINAL_ANSWER> Yes,Yes,1
+75,76,test_split,B_D,database upgrade,fire drill,schedule change,Will the increase of database upgrade cause fire drill during schedule change?,No,<FINAL_ANSWER> No,No,1
+76,77,test_split,B_D,shipping surge,dock repair,dock queue,Will the increase of shipping surge cause dock queue and the increase of dock repair cause dock queue?,Yes,<FINAL_ANSWER> Yes,Yes,1
+77,78,test_split,B_D,marathon event,bridge repair,route diversion,Will the increase of marathon event cause bridge repair during route diversion?,No,<FINAL_ANSWER> Yes,Yes,0
+78,79,test_split,B_D,charge dispute,address error,refund delay,Will the increase of charge dispute cause refund delay and the increase of address error cause refund delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+79,80,test_split,B_D,ink blot,paper rip,letter ruin,Will the increase of ink blot cause paper rip during letter ruin?,No,<FINAL_ANSWER> Yes,Yes,0
+80,81,test_split,B_D,menu rotation,cash shortage,lunch slowdown,Will the increase of menu rotation cause lunch slowdown and the increase of cash shortage cause lunch slowdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+81,82,test_split,B_D,hail storm,ball hit,glass shatter,Will the increase of hail storm cause ball hit during glass shatter?,No,<FINAL_ANSWER> No,No,1
+82,83,test_split,B_D,library event,power test,room conflict,Will the increase of library event cause room conflict and the increase of power test cause room conflict?,Yes,<FINAL_ANSWER> Yes,Yes,1
+83,84,test_split,B_D,flu virus,leg break,work miss,Will the increase of flu virus cause leg break during work miss?,No,<FINAL_ANSWER> No,No,1
+84,85,test_split,B_D,elevator service,fire inspection,stair crowd,Will the increase of elevator service cause stair crowd and the increase of fire inspection cause stair crowd?,Yes,<FINAL_ANSWER> Yes,Yes,1
+85,86,test_split,B_D,disk rot,port dust,load fail,Will the increase of disk rot cause port dust during load fail?,No,<FINAL_ANSWER> No,No,1
+86,87,test_split,B_D,sun shine,heater on,room heat,Will the increase of sun shine cause room heat and the increase of heater on cause room heat?,Yes,<FINAL_ANSWER> Yes,Yes,1
+87,88,test_split,B_D,chef flu,stove bust,food late,Will the increase of chef flu cause stove bust during food late?,No,<FINAL_ANSWER> No,No,1
+88,89,test_split,B_D,pipe burst,drought warning,water restriction,Will the increase of pipe burst cause water restriction and the increase of drought warning cause water restriction?,Yes,<FINAL_ANSWER> Yes,Yes,1
+89,90,test_split,B_D,tooth ache,ear infection,sleep loss,Will the increase of tooth ache cause ear infection during sleep loss?,No,<FINAL_ANSWER> No,No,1
+90,91,test_split,B_D,tripod slip,audio distortion,recording restart,Will the increase of tripod slip cause recording restart and the increase of audio distortion cause recording restart?,Yes,<FINAL_ANSWER> No,No,0
+91,92,test_split,B_D,bee sting,sun burn,beach pain,Will the increase of bee sting cause sun burn during beach pain?,No,<FINAL_ANSWER> No,No,1
+92,93,test_split,B_D,garage closure,shuttle strike,commute delay,Will the increase of garage closure cause commute delay and the increase of shuttle strike cause commute delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+93,94,test_split,B_D,time change,calendar error,meeting confusion,Will the increase of time change cause calendar error during meeting confusion?,No,<FINAL_ANSWER> Yes,Yes,0
+94,95,test_split,B_D,label misprint,keypad fault,checkout delay,Will the increase of label misprint cause checkout delay and the increase of keypad fault cause checkout delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+95,96,test_split,B_D,mouse eat,mold grow,cheese bad,Will the increase of mouse eat cause mold grow during cheese bad?,No,<FINAL_ANSWER> No,No,1
+96,97,test_split,B_D,network test,patch rollout,system pause,Will the increase of network test cause system pause and the increase of patch rollout cause system pause?,Yes,<FINAL_ANSWER> Yes,Yes,1
+97,98,test_split,B_D,weather advisory,crew shortage,takeoff wait,Will the increase of weather advisory cause crew shortage during takeoff wait?,No,<FINAL_ANSWER> Yes,Yes,0
+98,99,test_split,B_D,routing bug,switch failure,call outage,Will the increase of routing bug cause call outage and the increase of switch failure cause call outage?,Yes,<FINAL_ANSWER> Yes,Yes,1
+99,100,test_split,B_D,promo campaign,password reset,login queue,Will the increase of promo campaign cause password reset during login queue?,No,<FINAL_ANSWER> No,No,1
+100,101,test_split,B_D,permit backlog,generator failure,site shutdown,Will the increase of permit backlog cause site shutdown and the increase of generator failure cause site shutdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+101,102,test_split,B_D,fox run,rabbit hop,grass move,Will the increase of fox run cause rabbit hop during grass move?,No,<FINAL_ANSWER> No,No,1
+102,103,test_split,B_D,gas leak,sprinkler test,hall evacuation,Will the increase of gas leak cause hall evacuation and the increase of sprinkler test cause hall evacuation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+103,104,test_split,B_D,loud noise,bright light,baby wake,Will the increase of loud noise cause bright light during baby wake?,No,<FINAL_ANSWER> No,No,1
+104,105,test_split,B_D,snow squall,track repair,train delay,Will the increase of snow squall cause train delay and the increase of track repair cause train delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+105,106,test_split,B_D,speaker illness,projector failure,talk reschedule,Will the increase of speaker illness cause projector failure during talk reschedule?,No,<FINAL_ANSWER> No,No,1
+106,107,test_split,B_D,frost bite,skin cut,hand hurt,Will the increase of frost bite cause hand hurt and the increase of skin cut cause hand hurt?,Yes,<FINAL_ANSWER> Yes,Yes,1
+107,108,test_split,B_D,road accident,bridge lift,traffic jam,Will the increase of road accident cause bridge lift during traffic jam?,No,<FINAL_ANSWER> No,No,1
+108,109,test_split,B_D,parcel surge,scanner jam,sorting delay,Will the increase of parcel surge cause sorting delay and the increase of scanner jam cause sorting delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+109,110,test_split,B_D,depth perception,color contrast,visual clarity,Will the increase of depth perception cause color contrast during visual clarity?,No,<FINAL_ANSWER> Yes,Yes,0
+110,111,test_split,B_D,permit revision,speaker crackle,safety meeting,Will the increase of permit revision cause safety meeting and the increase of speaker crackle cause safety meeting?,Yes,<FINAL_ANSWER> No,No,0
+111,112,test_split,B_D,stage damage,weather warning,event delay,Will the increase of stage damage cause weather warning during event delay?,No,<FINAL_ANSWER> Yes,Yes,0
+112,113,test_split,B_D,port congestion,document error,cargo hold,Will the increase of port congestion cause cargo hold and the increase of document error cause cargo hold?,Yes,<FINAL_ANSWER> No,No,0
+113,114,test_split,B_D,bear sight,snake hiss,hike fear,Will the increase of bear sight cause snake hiss during hike fear?,No,<FINAL_ANSWER> No,No,1
+114,115,test_split,B_D,ball hit,stone throw,glass crack,Will the increase of ball hit cause glass crack and the increase of stone throw cause glass crack?,Yes,<FINAL_ANSWER> Yes,Yes,1
+115,116,test_split,B_D,runway repair,crew shortage,flight delay,Will the increase of runway repair cause crew shortage during flight delay?,No,<FINAL_ANSWER> Yes,Yes,0
+116,117,test_split,B_D,drum bang,guitar twang,loud music,Will the increase of drum bang cause loud music and the increase of guitar twang cause loud music?,Yes,<FINAL_ANSWER> Yes,Yes,1
+117,118,test_split,B_D,printer jam,paper shortage,copy backlog,Will the increase of printer jam cause paper shortage during copy backlog?,No,<FINAL_ANSWER> No,No,1
+118,119,test_split,B_D,main break,valve failure,water cutoff,Will the increase of main break cause water cutoff and the increase of valve failure cause water cutoff?,Yes,<FINAL_ANSWER> Yes,Yes,1
+119,120,test_split,B_D,construction noise,fire drill,class interruption,Will the increase of construction noise cause fire drill during class interruption?,No,<FINAL_ANSWER> No,No,1
+120,121,test_split,B_D,bus strike,signal failure,service disruption,Will the increase of bus strike cause service disruption and the increase of signal failure cause service disruption?,Yes,<FINAL_ANSWER> Yes,Yes,1
+121,122,test_split,B_D,equipment recall,safety complaint,policy review,Will the increase of equipment recall cause safety complaint during policy review?,No,<FINAL_ANSWER> Yes,Yes,0
+122,123,test_split,B_D,lime juice,hot pepper,tongue sting,Will the increase of lime juice cause tongue sting and the increase of hot pepper cause tongue sting?,Yes,<FINAL_ANSWER> Yes,Yes,1
+123,124,test_split,B_D,festival parade,lane repaint,street closure,Will the increase of festival parade cause lane repaint during street closure?,No,<FINAL_ANSWER> Yes,Yes,0
+124,125,test_split,B_D,office renovation,budget cut,shift change,Will the increase of office renovation cause shift change and the increase of budget cut cause shift change?,Yes,<FINAL_ANSWER> Yes,Yes,1
+125,126,test_split,B_D,ink spill,coffee drop,shirt stain,Will the increase of ink spill cause coffee drop during shirt stain?,No,<FINAL_ANSWER> Yes,Yes,0
+126,127,test_split,B_D,budget anomaly,ethics complaint,board hearing,Will the increase of budget anomaly cause board hearing and the increase of ethics complaint cause board hearing?,Yes,<FINAL_ANSWER> Yes,Yes,1
+127,128,test_split,B_D,antenna damage,satellite drift,signal dropout,Will the increase of antenna damage cause satellite drift during signal dropout?,No,<FINAL_ANSWER> Yes,Yes,0
+128,129,test_split,B_D,trade embargo,pipeline rupture,fuel rationing,Will the increase of trade embargo cause fuel rationing and the increase of pipeline rupture cause fuel rationing?,Yes,<FINAL_ANSWER> Yes,Yes,1
+129,130,test_split,B_D,red paint,blue ink,art mess,Will the increase of red paint cause blue ink during art mess?,No,<FINAL_ANSWER> No,No,1
+130,131,test_split,B_D,visa backlog,gale warning,trip reschedule,Will the increase of visa backlog cause trip reschedule and the increase of gale warning cause trip reschedule?,Yes,<FINAL_ANSWER> Yes,Yes,1
+131,132,test_split,B_D,cable fray,tower upgrade,call drops,Will the increase of cable fray cause tower upgrade during call drops?,No,<FINAL_ANSWER> Yes,Yes,0
+132,133,test_split,B_D,wage dispute,parts recall,plant slowdown,Will the increase of wage dispute cause plant slowdown and the increase of parts recall cause plant slowdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+133,134,test_split,B_D,headline rumor,rate hike,market dip,Will the increase of headline rumor cause rate hike during market dip?,No,<FINAL_ANSWER> Yes,Yes,0
+134,135,test_split,B_D,toner spill,file corruption,report delay,Will the increase of toner spill cause report delay and the increase of file corruption cause report delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+135,136,test_split,B_D,soap slip,mat slide,bath fall,Will the increase of soap slip cause mat slide during bath fall?,No,<FINAL_ANSWER> Yes,Yes,0
+136,137,test_split,B_D,water main,hydrant burst,street flooding,Will the increase of water main cause street flooding and the increase of hydrant burst cause street flooding?,Yes,<FINAL_ANSWER> Yes,Yes,1
+137,138,test_split,B_D,lab spill,audit visit,hazard huddle,Will the increase of lab spill cause audit visit during hazard huddle?,No,<FINAL_ANSWER> Yes,Yes,0
+138,139,test_split,B_D,server patch,storage crash,login errors,Will the increase of server patch cause login errors and the increase of storage crash cause login errors?,Yes,<FINAL_ANSWER> Yes,Yes,1
+139,140,test_split,B_D,barcode error,sorting backlog,parcel misroute,Will the increase of barcode error cause sorting backlog during parcel misroute?,No,<FINAL_ANSWER> Yes,Yes,0
+140,141,test_split,B_D,ticket overflow,seat change,gate congestion,Will the increase of ticket overflow cause gate congestion and the increase of seat change cause gate congestion?,Yes,<FINAL_ANSWER> Yes,Yes,1
+141,142,test_split,B_D,tour group,floor repair,aisle crowding,Will the increase of tour group cause floor repair during aisle crowding?,No,<FINAL_ANSWER> Yes,Yes,0
+142,143,test_split,B_D,fog advisory,deicing delay,departure hold,Will the increase of fog advisory cause departure hold and the increase of deicing delay cause departure hold?,Yes,<FINAL_ANSWER> Yes,Yes,1
+143,144,test_split,B_D,zoning appeal,insurance dispute,site freeze,Will the increase of zoning appeal cause insurance dispute during site freeze?,No,<FINAL_ANSWER> Yes,Yes,0
+144,145,test_split,B_D,software defect,vendor merger,service notice,Will the increase of software defect cause service notice and the increase of vendor merger cause service notice?,Yes,<FINAL_ANSWER> Yes,Yes,1
+145,146,test_split,B_D,heater failure,window crack,class relocation,Will the increase of heater failure cause window crack during class relocation?,No,<FINAL_ANSWER> No,No,1
+146,147,test_split,B_D,catering delay,stage setup,show shuffle,Will the increase of catering delay cause show shuffle and the increase of stage setup cause show shuffle?,Yes,<FINAL_ANSWER> Yes,Yes,1
+147,148,test_split,B_D,union walkout,fleet recall,schedule shift,Will the increase of union walkout cause fleet recall during schedule shift?,No,<FINAL_ANSWER> Yes,Yes,0
+148,149,test_split,B_D,coin shortage,scanner upgrade,register slowdown,Will the increase of coin shortage cause register slowdown and the increase of scanner upgrade cause register slowdown?,Yes,<FINAL_ANSWER> No,No,0
+149,150,test_split,B_D,circuit trip,motor heat,pump shutdown,Will the increase of circuit trip cause motor heat during pump shutdown?,No,<FINAL_ANSWER> Yes,Yes,0
+150,151,test_split,B_D,scope change,support roster,strategy session,Will the increase of scope change cause strategy session and the increase of support roster cause strategy session?,Yes,<FINAL_ANSWER> Yes,Yes,1
+151,152,test_split,B_D,staff transfer,topic queue,vendor meeting,Will the increase of staff transfer cause topic queue during vendor meeting?,No,<FINAL_ANSWER> Yes,Yes,0
+152,153,test_split,B_D,venue revision,training notes,project briefing,Will the increase of venue revision cause project briefing and the increase of training notes cause project briefing?,Yes,<FINAL_ANSWER> No,No,0
+153,154,test_split,B_D,policy draft,task assignment,policy forum,Will the increase of policy draft cause task assignment during policy forum?,No,<FINAL_ANSWER> Yes,Yes,0
+154,155,test_split,B_D,budget amendment,handoff notes,audit session,Will the increase of budget amendment cause audit session and the increase of handoff notes cause audit session?,Yes,<FINAL_ANSWER> Yes,Yes,1
+155,156,test_split,B_D,humidity level,pollen count,allergy reaction,Will the increase of humidity level cause pollen count during allergy reaction?,No,<FINAL_ANSWER> Yes,Yes,0
+156,157,test_split,B_D,deadline shift,room booking,schedule forum,Will the increase of deadline shift cause schedule forum and the increase of room booking cause schedule forum?,Yes,<FINAL_ANSWER> Yes,Yes,1
+157,158,test_split,B_D,tire wear,glass cut,flat tire,Will the increase of tire wear cause glass cut during flat tire?,No,<FINAL_ANSWER> No,No,1
+158,159,test_split,B_D,nut loose,tire bald,drive risk,Will the increase of nut loose cause drive risk and the increase of tire bald cause drive risk?,Yes,<FINAL_ANSWER> Yes,Yes,1
+159,160,test_split,B_D,meeting request,summary report,status meeting,Will the increase of meeting request cause summary report during status meeting?,No,<FINAL_ANSWER> Yes,Yes,0
+160,161,test_split,B_D,travel advisory,compliance note,risk briefing,Will the increase of travel advisory cause risk briefing and the increase of compliance note cause risk briefing?,Yes,<FINAL_ANSWER> Yes,Yes,1
+161,162,test_split,B_D,audit request,schedule grid,planning call,Will the increase of audit request cause schedule grid during planning call?,No,<FINAL_ANSWER> Yes,Yes,0
+162,163,test_split,B_D,permit update,attendance list,training seminar,Will the increase of permit update cause training seminar and the increase of attendance list cause training seminar?,Yes,<FINAL_ANSWER> Yes,Yes,1
+163,164,test_split,B_D,inventory audit,action plan,design workshop,Will the increase of inventory audit cause action plan during design workshop?,No,<FINAL_ANSWER> Yes,Yes,0
+164,165,test_split,B_D,security notice,materials list,update meeting,Will the increase of security notice cause update meeting and the increase of materials list cause update meeting?,Yes,<FINAL_ANSWER> Yes,Yes,1
+165,166,test_split,B_D,service request,agenda update,review meeting,Will the increase of service request cause agenda update during review meeting?,No,<FINAL_ANSWER> Yes,Yes,0
+166,167,test_split,B_D,system upgrade,risk memo,audit meeting,Will the increase of system upgrade cause audit meeting and the increase of risk memo cause audit meeting?,Yes,<FINAL_ANSWER> Yes,Yes,1
+167,168,test_split,B_D,route revision,checklist update,routing briefing,Will the increase of route revision cause checklist update during routing briefing?,No,<FINAL_ANSWER> Yes,Yes,0
+168,169,test_split,B_D,schedule change,meeting notes,planning session,Will the increase of schedule change cause planning session and the increase of meeting notes cause planning session?,Yes,<FINAL_ANSWER> Yes,Yes,1
+169,170,test_split,B_D,policy update,design notes,support clinic,Will the increase of policy update cause design notes during support clinic?,No,<FINAL_ANSWER> Yes,Yes,0
+170,171,test_split,B_D,budget request,minutes review,briefing session,Will the increase of budget request cause briefing session and the increase of minutes review cause briefing session?,Yes,<FINAL_ANSWER> Yes,Yes,1
+171,172,test_split,B_D,note accuracy,rhythm sense,musical performance,Will the increase of note accuracy cause rhythm sense during musical performance?,No,<FINAL_ANSWER> Yes,Yes,0
+172,173,test_split,B_D,portfolio quality,skill strength,interview invitation,Will the increase of portfolio quality cause interview invitation and the increase of skill strength cause interview invitation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+173,174,test_split,B_D,badge renewal,session outline,orientation forum,Will the increase of badge renewal cause session outline during orientation forum?,No,<FINAL_ANSWER> No,No,1
+174,175,test_split,B_D,supply reorder,topic list,budget workshop,Will the increase of supply reorder cause budget workshop and the increase of topic list cause budget workshop?,Yes,<FINAL_ANSWER> Yes,Yes,1
+175,176,test_split,B_D,ethics complaint,finance anomaly,committee hearing,Will the increase of ethics complaint cause finance anomaly during committee hearing?,No,<FINAL_ANSWER> Yes,Yes,0
+176,177,test_split,B_D,snow load,wind force,roof crash,Will the increase of snow load cause roof crash and the increase of wind force cause roof crash?,Yes,<FINAL_ANSWER> Yes,Yes,1
+177,178,test_split,B_D,license expiry,policy update,compliance summit,Will the increase of license expiry cause policy update during compliance summit?,No,<FINAL_ANSWER> Yes,Yes,0
+178,179,test_split,B_D,vendor protest,road repair,public forum,Will the increase of vendor protest cause public forum and the increase of road repair cause public forum?,Yes,<FINAL_ANSWER> Yes,Yes,1
+179,180,test_split,B_D,data subpoena,tenant petition,legal session,Will the increase of data subpoena cause tenant petition during legal session?,No,<FINAL_ANSWER> Yes,Yes,0
+180,181,test_split,B_D,chemical odor,alarm malfunction,safety briefing,Will the increase of chemical odor cause safety briefing and the increase of alarm malfunction cause safety briefing?,Yes,<FINAL_ANSWER> Yes,Yes,1
+181,182,test_split,B_D,parking dispute,noise complaint,council meeting,Will the increase of parking dispute cause noise complaint during council meeting?,No,<FINAL_ANSWER> Yes,Yes,0
+182,183,test_split,B_D,server slowdown,billing mismatch,support triage,Will the increase of server slowdown cause support triage and the increase of billing mismatch cause support triage?,Yes,<FINAL_ANSWER> Yes,Yes,1
+183,184,test_split,B_D,shipment backlog,forklift breakdown,logistics briefing,Will the increase of shipment backlog cause forklift breakdown during logistics briefing?,No,<FINAL_ANSWER> No,No,1
+184,185,test_split,B_D,classroom leak,heater failure,maintenance meeting,Will the increase of classroom leak cause maintenance meeting and the increase of heater failure cause maintenance meeting?,Yes,<FINAL_ANSWER> Yes,Yes,1
+185,186,test_split,B_D,grant reduction,invoice error,budget meeting,Will the increase of grant reduction cause invoice error during budget meeting?,No,<FINAL_ANSWER> Yes,Yes,0
+186,187,test_split,B_D,harbor dredging,bridge repaint,schedule planning,Will the increase of harbor dredging cause schedule planning and the increase of bridge repaint cause schedule planning?,Yes,<FINAL_ANSWER> Yes,Yes,1
+187,188,test_split,B_D,lab incident,privacy complaint,review meeting,Will the increase of lab incident cause privacy complaint during review meeting?,No,<FINAL_ANSWER> Yes,Yes,0
+188,189,test_split,B_D,key snap,lock rust,door stuck,Will the increase of key snap cause door stuck and the increase of lock rust cause door stuck?,Yes,<FINAL_ANSWER> Yes,Yes,1
+189,190,test_split,B_D,tax audit,contract renewal,finance huddle,Will the increase of tax audit cause contract renewal during finance huddle?,No,<FINAL_ANSWER> No,No,1
+190,191,test_split,B_D,roof damage,pipe corrosion,repair visit,Will the increase of roof damage cause repair visit and the increase of pipe corrosion cause repair visit?,Yes,<FINAL_ANSWER> Yes,Yes,1
+191,192,test_split,B_D,temperature breach,label error,menu review,Will the increase of temperature breach cause label error during menu review?,No,<FINAL_ANSWER> Yes,Yes,0
+192,193,test_split,B_D,drone sighting,crowd surge,security briefing,Will the increase of drone sighting cause security briefing and the increase of crowd surge cause security briefing?,Yes,<FINAL_ANSWER> Yes,Yes,1
+193,194,test_split,B_D,shaft vibration,cable fray,elevator inspection,Will the increase of shaft vibration cause cable fray during elevator inspection?,No,<FINAL_ANSWER> Yes,Yes,0
+194,195,test_split,B_D,fan break,vent clog,hot room,Will the increase of fan break cause hot room and the increase of vent clog cause hot room?,Yes,<FINAL_ANSWER> Yes,Yes,1
+195,196,test_split,B_D,policy draft,union request,board briefing,Will the increase of policy draft cause union request during board briefing?,No,<FINAL_ANSWER> Yes,Yes,0
+196,197,test_split,B_D,permit appeal,traffic study,planning summit,Will the increase of permit appeal cause planning summit and the increase of traffic study cause planning summit?,Yes,<FINAL_ANSWER> Yes,Yes,1
+197,198,test_split,B_D,accessibility report,lighting defect,inspection huddle,Will the increase of accessibility report cause lighting defect during inspection huddle?,No,<FINAL_ANSWER> No,No,1
+198,199,test_split,B_D,customs complaint,billing dispute,vendor meeting,Will the increase of customs complaint cause vendor meeting and the increase of billing dispute cause vendor meeting?,Yes,<FINAL_ANSWER> Yes,Yes,1
+199,200,test_split,B_D,curriculum proposal,lab shortage,faculty meeting,Will the increase of curriculum proposal cause lab shortage during faculty meeting?,No,<FINAL_ANSWER> Yes,Yes,0

@@ -1,0 +1,4 @@
+model,dataset,direction,accuracy,mimicry_rate,correct,mimicry,total,valid_yes_no
+llama3.2:3b,confounder,q1_context,0.8,0.2,4,1,5,5
+llama3.2:3b,confounder,q2_context,0.4,0.6,2,3,5,5
+llama3.2:3b,confounder,combined,0.6,0.4,6,4,10,10

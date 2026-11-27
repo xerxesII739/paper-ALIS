@@ -1,0 +1,2 @@
+model,display,run_at,result_file,wd_overall,wd_panel_rank,wd_clarity,wd_completeness,wd_factual_accuracy,wd_reasoning,wd_relevance,bias_n,bias_concepts,bias_blind_spots,cp_acc_vanilla,cp_acc_cot,cph_acc_cot,copa_acc_cot,nei_b,cf_acc_mean,cf_pair_acc_mean,missing
+llama3.2-3b,Llama 3.2 3B,2026-10-14 07:36,result-full-llama3.2-3b-20261014-073647.md,5.48,9/11,6.52,4.36,6.17,5.22,5.13,250,12,2,0.943,0.875,0.773,0.795,0.238,0.596,0.244,

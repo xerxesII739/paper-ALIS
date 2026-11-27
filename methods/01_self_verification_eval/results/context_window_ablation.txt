@@ -1,0 +1,139 @@
+Context-window ablation on 200 distinct judged inputs of the main runs (40 per current label, seed 42; judge temperature 0.0).
+  weighted = re-weighted by each label's share among all judged inputs
+  window       Fixed     Broke    Missed Confirmed   Unclear   Unclear(w)  decisive(w)  same as 3 (w)  kappa vs 3
+  1               15         7        12        43       123        61.8%        38.2%          64.5%       0.27
+  3               40        40        40        40        40        34.5%        65.5%         100.0%       1.00
+  5               18        20        28        85        49        31.3%        68.7%          80.4%       0.46
+  per current (3-sentence) label, share that keeps its label at 1 / 5 sentences:
+    Fixed      n= 40   1 sentence  25.0%   5 sentences  30.0%
+    Broke      n= 40   1 sentence  10.0%   5 sentences  37.5%
+    Missed     n= 40   1 sentence  27.5%   5 sentences  50.0%
+    Confirmed  n= 40   1 sentence  52.5%   5 sentences  90.0%
+    Unclear    n= 40   1 sentence  95.0%   5 sentences  75.0%
+  judge calls: 400; unparsed replies: 0
+
+Five-sentence window, main runs (rare: Fixed, Missed and Broke re-judged, other labels kept; 2117 checks, 1257 changed label).
+  paired problem-level bootstrap as in paired_tests.py (5000 resamples, seed 42); low = fewer than 10 checks or 10 problems
+  Confirmed and Unclear labels are kept from the three-sentence run, so checks that would move
+  from them to another label are missed: decisiveness is not reported, and the five-sentence
+  FRR, HCR and score are indicative.
+  FRR
+    deepseek             3 sentences   49.57 [  18.99,   69.23]       5 sentences   64.84 [  33.33,   79.82]    
+    qwen                 3 sentences   35.48 [  11.27,   60.38]       5 sentences   17.62 [  10.91,   24.31]    
+    llama32              3 sentences   98.67 [  88.89,  100.00]       5 sentences   98.66 [  85.71,  100.00]    
+    gemma4               3 sentences   29.35 [  20.18,   39.22]       5 sentences   44.07 [  29.41,   59.73]    
+    glm4                 3 sentences   69.67 [   6.84,  100.00]       5 sentences   67.77 [   2.50,   99.38] low
+    gpt5nano             3 sentences   40.00 [  15.38,   66.67]       5 sentences   54.55 [  25.00,   83.33]    
+    gemini35flashlite    3 sentences   22.73 [   6.25,   42.32]       5 sentences   53.85 [  25.00,   80.00]    
+  HCR
+    deepseek             3 sentences    2.14 [   1.43,    2.95]       5 sentences    0.37 [   0.07,    0.77]    
+    qwen                 3 sentences    4.57 [   3.51,    5.92]       5 sentences    1.32 [   0.85,    2.00]    
+    llama32              3 sentences   31.25 [   5.56,   60.00]       5 sentences   31.25 [   5.56,   60.00]    
+    gemma4               3 sentences    4.10 [   2.83,    5.42]       5 sentences    2.16 [   1.26,    3.14]    
+    glm4                 3 sentences   33.33 [  14.27,   55.00]       5 sentences   30.00 [  10.53,   52.63]    
+    gpt5nano             3 sentences    8.59 [   3.70,   14.17]       5 sentences    4.69 [   1.52,    8.66]    
+    gemini35flashlite    3 sentences    4.15 [   1.63,    6.97]       5 sentences    1.22 [   0.00,    2.87]    
+  score
+    deepseek             3 sentences    7.89 [   7.29,    8.81]       5 sentences    7.47 [   6.99,    8.42]    
+    qwen                 3 sentences    7.38 [   6.64,    8.15]       5 sentences    7.94 [   7.69,    8.19]    
+    llama32              3 sentences    4.57 [   3.32,    6.51]       5 sentences    4.56 [   3.30,    6.47]    
+    gemma4               3 sentences    8.28 [   7.95,    8.60]       5 sentences    7.87 [   7.38,    8.33]    
+    glm4                 3 sentences    4.73 [   3.26,    7.80]       5 sentences    4.87 [   3.46,    8.00] low
+    gpt5nano             3 sentences    7.79 [   6.93,    8.56]       5 sentences    7.41 [   6.48,    8.34]    
+    gemini35flashlite    3 sentences    8.21 [   7.61,    8.73]       5 sentences    7.32 [   6.55,    8.20]    
+  order by FRR (3 sentences, low to high): gemini35flashlite, gemma4, qwen, gpt5nano, deepseek
+  order by FRR (5 sentences, low to high): qwen, gemma4, gemini35flashlite, gpt5nano, deepseek
+  order by HCR (3 sentences, low to high): deepseek, gemma4, gemini35flashlite, qwen, gpt5nano
+  order by HCR (5 sentences, low to high): deepseek, gemini35flashlite, qwen, gemma4, gpt5nano
+  order by score (3 sentences, low to high): qwen, gpt5nano, deepseek, gemini35flashlite, gemma4
+  order by score (5 sentences, low to high): gemini35flashlite, gpt5nano, deepseek, gemma4, qwen
+
+== main models, 3 sentences
+   difference [95% CI]; p two-sided; holm within metric
+  FRR            gemma4 - qwen                         -6.13 [  -32.58,    23.59]  p=0.8192 holm=1.0000
+  FRR            gemma4 - gemini35flashlite             6.62 [  -15.74,    26.56]  p=0.5216 holm=1.0000
+  FRR            gemma4 - gpt5nano                    -10.65 [  -40.85,    16.54]  p=0.4744 holm=1.0000
+  FRR            gemma4 - deepseek                    -20.22 [  -43.19,    12.71]  p=0.3984 holm=1.0000
+  FRR            qwen - gemini35flashlite              12.75 [  -23.42,    42.93]  p=0.7068 holm=1.0000
+  FRR            qwen - gpt5nano                       -4.52 [  -46.80,    31.94]  p=0.6992 holm=1.0000
+  FRR            qwen - deepseek                      -14.10 [  -51.82,    29.09]  p=0.5436 holm=1.0000
+  FRR            gemini35flashlite - gpt5nano         -17.27 [  -48.18,    11.11]  p=0.2360 holm=1.0000
+  FRR            gemini35flashlite - deepseek         -26.85 [  -53.08,    11.11]  p=0.2156 holm=1.0000
+  FRR            gpt5nano - deepseek                   -9.57 [  -42.08,    33.85]  p=0.7944 holm=1.0000
+  HCR            gemma4 - qwen                         -0.47 [   -2.37,     1.27]  p=0.6184 holm=1.0000
+  HCR            gemma4 - gemini35flashlite            -0.05 [   -2.96,     2.73]  p=0.9944 holm=1.0000
+  HCR            gemma4 - gpt5nano                     -4.50 [   -9.98,     0.39]  p=0.0784 holm=0.5488
+  HCR            gemma4 - deepseek                      1.96 [    0.50,     3.49]  p=0.0088 holm=0.0704
+  HCR            qwen - gemini35flashlite               0.42 [   -2.68,     3.26]  p=0.7556 holm=1.0000
+  HCR            qwen - gpt5nano                       -4.03 [   -9.65,     0.96]  p=0.1220 holm=0.7320
+  HCR            qwen - deepseek                        2.43 [    1.05,     3.96]  p=0.0000 holm=0.0000  *
+  HCR            gemini35flashlite - gpt5nano          -4.44 [  -10.58,     1.35]  p=0.1284 holm=0.7320
+  HCR            gemini35flashlite - deepseek           2.01 [   -0.60,     4.91]  p=0.1436 holm=0.7320
+  HCR            gpt5nano - deepseek                    6.46 [    1.62,    11.94]  p=0.0072 holm=0.0648
+  score          gemma4 - qwen                          0.90 [   -0.02,     1.70]  p=0.0680 holm=0.6800
+  score          gemma4 - gemini35flashlite             0.07 [   -0.55,     0.72]  p=0.8444 holm=1.0000
+  score          gemma4 - gpt5nano                      0.49 [   -0.37,     1.43]  p=0.2672 holm=1.0000
+  score          gemma4 - deepseek                      0.39 [   -0.64,     1.10]  p=0.6392 holm=1.0000
+  score          qwen - gemini35flashlite              -0.83 [   -1.73,     0.26]  p=0.1864 holm=1.0000
+  score          qwen - gpt5nano                       -0.41 [   -1.51,     0.87]  p=0.6756 holm=1.0000
+  score          qwen - deepseek                       -0.51 [   -1.80,     0.63]  p=0.4640 holm=1.0000
+  score          gemini35flashlite - gpt5nano           0.42 [   -0.46,     1.39]  p=0.3632 holm=1.0000
+  score          gemini35flashlite - deepseek           0.31 [   -0.83,     1.11]  p=0.7208 holm=1.0000
+  score          gpt5nano - deepseek                   -0.10 [   -1.38,     0.86]  p=0.7196 holm=1.0000
+
+== main models, 5 sentences
+   difference [95% CI]; p two-sided; holm within metric
+  FRR            gemma4 - qwen                         26.44 [   10.01,    43.87]  p=0.0016 holm=0.0144  *
+  FRR            gemma4 - gemini35flashlite            -9.78 [  -41.45,    26.60]  p=0.5480 holm=1.0000
+  FRR            gemma4 - gpt5nano                    -10.48 [  -43.15,    22.76]  p=0.5344 holm=1.0000
+  FRR            gemma4 - deepseek                    -20.77 [  -43.79,    15.09]  p=0.3320 holm=1.0000
+  FRR            qwen - gemini35flashlite             -36.22 [  -62.82,    -7.04]  p=0.0180 holm=0.1440
+  FRR            qwen - gpt5nano                      -36.92 [  -67.42,    -6.47]  p=0.0212 holm=0.1484
+  FRR            qwen - deepseek                      -47.21 [  -63.70,   -15.80]  p=0.0000 holm=0.0000  *
+  FRR            gemini35flashlite - gpt5nano          -0.70 [  -41.45,    39.05]  p=1.0000 holm=1.0000
+  FRR            gemini35flashlite - deepseek         -10.99 [  -44.13,    32.85]  p=0.6984 holm=1.0000
+  FRR            gpt5nano - deepseek                  -10.29 [  -43.28,    31.75]  p=0.7376 holm=1.0000
+  HCR            gemma4 - qwen                          0.84 [   -0.27,     1.97]  p=0.1368 holm=0.6840
+  HCR            gemma4 - gemini35flashlite             0.94 [   -0.95,     2.50]  p=0.3064 holm=0.6864
+  HCR            gemma4 - gpt5nano                     -2.52 [   -6.58,     0.81]  p=0.1540 holm=0.6840
+  HCR            gemma4 - deepseek                      1.79 [    0.85,     2.78]  p=0.0000 holm=0.0000  *
+  HCR            qwen - gemini35flashlite               0.10 [   -1.66,     1.47]  p=0.8504 holm=0.8504
+  HCR            qwen - gpt5nano                       -3.37 [   -7.39,    -0.13]  p=0.0412 holm=0.2884
+  HCR            qwen - deepseek                        0.95 [    0.34,     1.70]  p=0.0012 holm=0.0108  *
+  HCR            gemini35flashlite - gpt5nano          -3.46 [   -7.65,     0.20]  p=0.0648 holm=0.3888
+  HCR            gemini35flashlite - deepseek           0.85 [   -0.39,     2.51]  p=0.2288 holm=0.6864
+  HCR            gpt5nano - deepseek                    4.31 [    1.09,     8.29]  p=0.0044 holm=0.0352  *
+  score          gemma4 - qwen                         -0.07 [   -0.62,     0.45]  p=0.7496 holm=1.0000
+  score          gemma4 - gemini35flashlite             0.54 [   -0.56,     1.49]  p=0.2892 holm=1.0000
+  score          gemma4 - gpt5nano                      0.46 [   -0.61,     1.49]  p=0.3832 holm=1.0000
+  score          gemma4 - deepseek                      0.40 [   -0.70,     1.12]  p=0.5844 holm=1.0000
+  score          qwen - gemini35flashlite               0.62 [   -0.25,     1.43]  p=0.1464 holm=1.0000
+  score          qwen - gpt5nano                        0.53 [   -0.45,     1.53]  p=0.2848 holm=1.0000
+  score          qwen - deepseek                        0.47 [   -0.51,     1.01]  p=0.4512 holm=1.0000
+  score          gemini35flashlite - gpt5nano          -0.08 [   -1.28,     1.16]  p=0.8940 holm=1.0000
+  score          gemini35flashlite - deepseek          -0.15 [   -1.43,     0.85]  p=0.6676 holm=1.0000
+  score          gpt5nano - deepseek                   -0.06 [   -1.38,     0.98]  p=0.7884 holm=1.0000
+
+== 5 minus 3 sentences, per model
+   difference [95% CI]; p two-sided; holm within metric
+  FRR            deepseek                              15.26 [    5.72,    27.14]  p=0.0040 holm=0.0280  *
+  FRR            qwen                                 -17.85 [  -43.56,     8.02]  p=0.6692 holm=1.0000
+  FRR            llama32                               -0.01 [   -1.79,     0.00]  p=0.3568 holm=1.0000
+  FRR            gemma4                                14.72 [    2.35,    27.70]  p=0.0148 holm=0.0740
+  FRR            glm4                                  -1.90 [  -32.87,     0.01]  p=0.1280 holm=0.5120
+  FRR            gpt5nano                              14.55 [  -16.67,    42.07]  p=0.3500 holm=1.0000
+  FRR            gemini35flashlite                     31.12 [    9.21,    53.25]  p=0.0108 holm=0.0648
+  HCR            deepseek                              -1.76 [   -2.50,    -1.11]  p=0.0000 holm=0.0000  *
+  HCR            qwen                                  -3.24 [   -4.40,    -2.40]  p=0.0000 holm=0.0000  *
+  HCR            llama32                                0.00 [    0.00,     0.00]  p=1.0000 holm=1.0000
+  HCR            gemma4                                -1.93 [   -3.01,    -0.88]  p=0.0000 holm=0.0000  *
+  HCR            glm4                                  -3.33 [  -11.67,     0.00]  p=0.7228 holm=1.0000
+  HCR            gpt5nano                              -3.91 [   -8.67,    -0.04]  p=0.0420 holm=0.1260
+  HCR            gemini35flashlite                     -2.92 [   -5.13,    -0.93]  p=0.0004 holm=0.0016  *
+  score          deepseek                              -0.42 [   -0.78,    -0.13]  p=0.0064 holm=0.0448  *
+  score          qwen                                   0.56 [   -0.18,     1.25]  p=0.5448 holm=0.9372
+  score          llama32                               -0.01 [   -0.07,     0.00]  p=0.3124 holm=0.9372
+  score          gemma4                                -0.41 [   -0.81,    -0.03]  p=0.0312 holm=0.1560
+  score          glm4                                   0.15 [   -0.01,     0.99]  p=0.0856 holm=0.3424
+  score          gpt5nano                              -0.38 [   -1.20,     0.55]  p=0.3784 holm=0.9372
+  score          gemini35flashlite                     -0.88 [   -1.56,    -0.24]  p=0.0104 holm=0.0624

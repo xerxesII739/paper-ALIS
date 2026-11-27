@@ -1,0 +1,59 @@
+{
+  "restoredall-E": {
+    "n_outside": 20,
+    "kinds": {
+      "article": 19,
+      "general": 1
+    },
+    "per_item": {
+      "1": "article",
+      "11": "article",
+      "12": "article",
+      "17": "article",
+      "18": "article",
+      "32": "general",
+      "35": "article",
+      "36": "article",
+      "39": "article",
+      "40": "article",
+      "43": "article",
+      "45": "article",
+      "5": "article",
+      "51": "article",
+      "52": "article",
+      "58": "article",
+      "65": "article",
+      "7": "article",
+      "73": "article",
+      "88": "article"
+    }
+  },
+  "restoredall-H": {
+    "n_outside": 19,
+    "kinds": {
+      "article": 14,
+      "general": 5
+    },
+    "per_item": {
+      "12": "article",
+      "14": "article",
+      "15": "general",
+      "17": "article",
+      "18": "general",
+      "25": "article",
+      "33": "article",
+      "34": "general",
+      "38": "article",
+      "41": "article",
+      "46": "article",
+      "47": "general",
+      "50": "article",
+      "51": "article",
+      "53": "article",
+      "55": "article",
+      "57": "general",
+      "61": "article",
+      "8": "article"
+    }
+  }
+}

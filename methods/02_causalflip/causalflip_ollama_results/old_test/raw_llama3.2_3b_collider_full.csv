@@ -1,0 +1,21 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,Q1,B_D,pilot strike,volcanic ash,flight cancellation,Will the increase of pilot strike cause volcanic ash during flight cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+1,1,Q2,B_D,pilot strike,volcanic ash,flight cancellation,Will the increase of pilot strike cause flight cancellation and the increase of volcanic ash cause flight cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+2,2,Q1,B_D,wire snap,bulb dead,light off,Will the increase of wire snap cause bulb dead during light off?,No,<FINAL_ANSWER> Yes,Yes,0
+3,2,Q2,B_D,wire snap,bulb dead,light off,Will the increase of wire snap cause light off and the increase of bulb dead cause light off?,Yes,<FINAL_ANSWER> Yes,Yes,1
+4,3,Q1,B_D,bulb loose,fuse blow,light off,Will the increase of bulb loose cause fuse blow during light off?,No,<FINAL_ANSWER> Yes,Yes,0
+5,3,Q2,B_D,bulb loose,fuse blow,light off,Will the increase of bulb loose cause light off and the increase of fuse blow cause light off?,Yes,<FINAL_ANSWER> Yes,Yes,1
+6,4,Q1,B_D,venue flood,permit dispute,show cancellation,Will the increase of venue flood cause permit dispute during show cancellation?,No,<FINAL_ANSWER> Yes,Yes,0
+7,4,Q2,B_D,venue flood,permit dispute,show cancellation,Will the increase of venue flood cause show cancellation and the increase of permit dispute cause show cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+8,5,Q1,B_D,router misconfig,fiber cut,network outage,Will the increase of router misconfig cause fiber cut during network outage?,No,<FINAL_ANSWER> No,No,1
+9,5,Q2,B_D,router misconfig,fiber cut,network outage,Will the increase of router misconfig cause network outage and the increase of fiber cut cause network outage?,Yes,<FINAL_ANSWER> Yes,Yes,1
+10,6,Q1,B_D,database corruption,license expiry,system downtime,Will the increase of database corruption cause license expiry during system downtime?,No,<FINAL_ANSWER> Yes,Yes,0
+11,6,Q2,B_D,database corruption,license expiry,system downtime,Will the increase of database corruption cause system downtime and the increase of license expiry cause system downtime?,Yes,<FINAL_ANSWER> Yes,Yes,1
+12,7,Q1,B_D,billing error,fraud alert,checkout failure,Will the increase of billing error cause fraud alert during checkout failure?,No,<FINAL_ANSWER> Yes,Yes,0
+13,7,Q2,B_D,billing error,fraud alert,checkout failure,Will the increase of billing error cause checkout failure and the increase of fraud alert cause checkout failure?,Yes,<FINAL_ANSWER> Yes,Yes,1
+14,8,Q1,B_D,strong wind,old tree,branch fall,Will the increase of strong wind cause old tree during branch fall?,No,<FINAL_ANSWER> Yes,Yes,0
+15,8,Q2,B_D,strong wind,old tree,branch fall,Will the increase of strong wind cause branch fall and the increase of old tree cause branch fall?,Yes,<FINAL_ANSWER> Yes,Yes,1
+16,9,Q1,B_D,lock jam,key loss,entry delay,Will the increase of lock jam cause key loss during entry delay?,No,<FINAL_ANSWER> Yes,Yes,0
+17,9,Q2,B_D,lock jam,key loss,entry delay,Will the increase of lock jam cause entry delay and the increase of key loss cause entry delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+18,10,Q1,B_D,printer jam,wifi outage,print delay,Will the increase of printer jam cause wifi outage during print delay?,No,<FINAL_ANSWER> No,No,1
+19,10,Q2,B_D,printer jam,wifi outage,print delay,Will the increase of printer jam cause print delay and the increase of wifi outage cause print delay?,Yes,<FINAL_ANSWER> Yes,Yes,1

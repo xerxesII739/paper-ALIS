@@ -1,0 +1,37 @@
+{
+  "paper-H-missing": {
+    "n": 25,
+    "labels": {
+      "implied": 3,
+      "outside": 14,
+      "stated": 8
+    },
+    "per_item": {
+      "58": "implied",
+      "61": "outside",
+      "63": "outside",
+      "65": "outside",
+      "67": "outside",
+      "68": "stated",
+      "69": "stated",
+      "70": "outside",
+      "71": "outside",
+      "73": "outside",
+      "74": "implied",
+      "75": "outside",
+      "76": "outside",
+      "77": "stated",
+      "78": "stated",
+      "79": "stated",
+      "80": "stated",
+      "81": "outside",
+      "82": "outside",
+      "83": "outside",
+      "84": "implied",
+      "85": "outside",
+      "86": "outside",
+      "87": "stated",
+      "88": "stated"
+    }
+  }
+}

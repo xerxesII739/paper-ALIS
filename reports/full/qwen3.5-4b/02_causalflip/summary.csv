@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+qwen3.5:4b,confounder,full,0.5635,1127,2000,2000,0.188,188,1000
+qwen3.5:4b,chain,full,0.6885,1377,2000,2000,0.406,406,1000
+qwen3.5:4b,collider,full,0.629,1258,2000,2000,0.289,289,1000

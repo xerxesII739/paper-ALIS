@@ -1,0 +1,97 @@
+{
+  "paper-E": {
+    "n_outside": 23,
+    "kinds": {
+      "general": 12,
+      "article": 11
+    },
+    "per_item": {
+      "10": "general",
+      "15": "general",
+      "18": "general",
+      "25": "general",
+      "31": "general",
+      "32": "general",
+      "34": "general",
+      "4": "general",
+      "40": "article",
+      "46": "article",
+      "48": "article",
+      "49": "general",
+      "53": "article",
+      "57": "article",
+      "59": "article",
+      "6": "article",
+      "62": "article",
+      "67": "general",
+      "71": "general",
+      "78": "article",
+      "80": "general",
+      "81": "article",
+      "87": "article"
+    }
+  },
+  "paper-H": {
+    "n_outside": 28,
+    "kinds": {
+      "general": 10,
+      "article": 18
+    },
+    "per_item": {
+      "11": "general",
+      "13": "article",
+      "14": "article",
+      "2": "article",
+      "20": "general",
+      "21": "article",
+      "22": "article",
+      "26": "general",
+      "31": "article",
+      "36": "article",
+      "37": "general",
+      "38": "article",
+      "39": "article",
+      "47": "general",
+      "50": "general",
+      "52": "general",
+      "53": "article",
+      "59": "article",
+      "60": "article",
+      "67": "article",
+      "71": "article",
+      "73": "article",
+      "75": "article",
+      "76": "article",
+      "81": "general",
+      "82": "article",
+      "83": "general",
+      "85": "general"
+    }
+  },
+  "our-E": {
+    "n_outside": 7,
+    "kinds": {
+      "article": 5,
+      "general": 2
+    },
+    "per_item": {
+      "19": "article",
+      "36": "article",
+      "4": "article",
+      "51": "general",
+      "52": "general",
+      "53": "article",
+      "78": "article"
+    }
+  },
+  "our-H": {
+    "n_outside": 2,
+    "kinds": {
+      "article": 2
+    },
+    "per_item": {
+      "10": "article",
+      "83": "article"
+    }
+  }
+}

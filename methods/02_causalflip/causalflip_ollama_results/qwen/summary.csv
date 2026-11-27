@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no
+qwen2.5:3b,confounder,test,0.506,506,1000,1000
+qwen2.5:3b,chain,test,0.51,510,1000,1000
+qwen2.5:3b,collider,test,0.5,500,1000,1000

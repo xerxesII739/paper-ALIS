@@ -1,0 +1,1001 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,test_split,B_D,transit voucher,clinic checkups,adherence consistency,Will transit voucher cause the increase of clinic checkups which in turn causes the increase of adherence consistency?,Yes,<FINAL_ANSWER> No,No,0
+1,2,test_split,B_D,library pass,study circles,concept retention,Will the increase of library pass directly cause concept retention during study circles?,No,<FINAL_ANSWER> No,No,1
+2,3,test_split,B_D,lab badge,calibration runs,instrument accuracy,Will lab badge cause the increase of calibration runs which in turn causes the increase of instrument accuracy?,Yes,<FINAL_ANSWER> No,No,0
+3,4,test_split,B_D,kitchen access,cooking trials,flavor judgment,Will the increase of kitchen access directly cause flavor judgment during cooking trials?,No,<FINAL_ANSWER> No,No,1
+4,5,test_split,B_D,speaker permit,talk sessions,speech clarity,Will speaker permit cause the increase of talk sessions which in turn causes the increase of speech clarity?,Yes,<FINAL_ANSWER> No,No,0
+5,6,test_split,B_D,survey permit,field surveys,map accuracy,Will the increase of survey permit directly cause map accuracy during field surveys?,No,<FINAL_ANSWER> No,No,1
+6,7,test_split,B_D,studio credits,recording takes,mix balance,Will studio credits cause the increase of recording takes which in turn causes the increase of mix balance?,Yes,<FINAL_ANSWER> No,No,0
+7,8,test_split,B_D,desk allocation,office hours,grade improvement,Will the increase of desk allocation directly cause grade improvement during office hours?,No,<FINAL_ANSWER> No,No,1
+8,9,test_split,B_D,chat allowance,dialogue turns,speaking fluency,Will chat allowance cause the increase of dialogue turns which in turn causes the increase of speaking fluency?,Yes,<FINAL_ANSWER> No,No,0
+9,10,test_split,B_D,swim membership,lap swims,lung capacity,Will the increase of swim membership directly cause lung capacity during lap swims?,No,<FINAL_ANSWER> No,No,1
+10,11,test_split,B_D,archive key,reading rounds,vocabulary growth,Will archive key cause the increase of reading rounds which in turn causes the increase of vocabulary growth?,Yes,<FINAL_ANSWER> No,No,0
+11,12,test_split,B_D,debate signup,debate rounds,argument clarity,Will the increase of debate signup directly cause argument clarity during debate rounds?,No,<FINAL_ANSWER> No,No,1
+12,13,test_split,B_D,garden lease,watering rounds,plant vigor,Will garden lease cause the increase of watering rounds which in turn causes the increase of plant vigor?,Yes,<FINAL_ANSWER> No,No,0
+13,14,test_split,B_D,club dues,meetup nights,social bonds,Will the increase of club dues directly cause social bonds during meetup nights?,No,<FINAL_ANSWER> No,No,1
+14,15,test_split,B_D,conference ticket,poster sessions,networking skill,Will conference ticket cause the increase of poster sessions which in turn causes the increase of networking skill?,Yes,<FINAL_ANSWER> No,No,0
+15,16,test_split,B_D,runway access,landing drills,pilot confidence,Will the increase of runway access directly cause pilot confidence during landing drills?,No,<FINAL_ANSWER> No,No,1
+16,17,test_split,B_D,ride credits,commute rides,attendance punctuality,Will ride credits cause the increase of commute rides which in turn causes the increase of attendance punctuality?,Yes,<FINAL_ANSWER> No,No,0
+17,18,test_split,B_D,tool checkout,build sessions,hand dexterity,Will the increase of tool checkout directly cause hand dexterity during build sessions?,No,<FINAL_ANSWER> No,No,1
+18,19,test_split,B_D,class permit,seminar days,topic mastery,Will class permit cause the increase of seminar days which in turn causes the increase of topic mastery?,Yes,<FINAL_ANSWER> No,No,0
+19,20,test_split,B_D,clinic transport,rehab visits,mobility improvement,Will the increase of clinic transport directly cause mobility improvement during rehab visits?,No,<FINAL_ANSWER> No,No,1
+20,21,test_split,B_D,stage rental,staging rehearsals,performance poise,Will stage rental cause the increase of staging rehearsals which in turn causes the increase of performance poise?,Yes,<FINAL_ANSWER> No,No,0
+21,22,test_split,B_D,museum voucher,exhibit tours,culture knowledge,Will the increase of museum voucher directly cause culture knowledge during exhibit tours?,No,<FINAL_ANSWER> No,No,1
+22,23,test_split,B_D,editor access,revision rounds,draft coherence,Will editor access cause the increase of revision rounds which in turn causes the increase of draft coherence?,Yes,<FINAL_ANSWER> No,No,0
+23,24,test_split,B_D,access slots,replicate tests,result precision,Will the increase of access slots directly cause result precision during replicate tests?,No,<FINAL_ANSWER> No,No,1
+24,25,test_split,B_D,camp registration,study retreats,focus stamina,Will camp registration cause the increase of study retreats which in turn causes the increase of focus stamina?,Yes,<FINAL_ANSWER> No,No,0
+25,26,test_split,B_D,ring bookings,sparring bouts,reaction speed,Will the increase of ring bookings directly cause reaction speed during sparring bouts?,No,<FINAL_ANSWER> No,No,1
+26,27,test_split,B_D,wheel allotment,pottery throws,shape control,Will wheel allotment cause the increase of pottery throws which in turn causes the increase of shape control?,Yes,<FINAL_ANSWER> No,No,0
+27,28,test_split,B_D,stage allotment,scene runthroughs,delivery confidence,Will the increase of stage allotment directly cause delivery confidence during scene runthroughs?,No,<FINAL_ANSWER> No,No,1
+28,29,test_split,B_D,replicate quota,assay repeats,signal accuracy,Will replicate quota cause the increase of assay repeats which in turn causes the increase of signal accuracy?,Yes,<FINAL_ANSWER> No,No,0
+29,30,test_split,B_D,choir roster,vocal rehearsals,pitch stability,Will the increase of choir roster directly cause pitch stability during vocal rehearsals?,No,<FINAL_ANSWER> No,No,1
+30,31,test_split,B_D,route assignments,mapping walks,map reliability,Will route assignments cause the increase of mapping walks which in turn causes the increase of map reliability?,Yes,<FINAL_ANSWER> No,No,0
+31,32,test_split,B_D,mentor matching,critique circles,essay cohesion,Will the increase of mentor matching directly cause essay cohesion during critique circles?,No,<FINAL_ANSWER> No,No,1
+32,33,test_split,B_D,instrument loan,rhythm exercises,tempo accuracy,Will instrument loan cause the increase of rhythm exercises which in turn causes the increase of tempo accuracy?,Yes,<FINAL_ANSWER> No,No,0
+33,34,test_split,B_D,workshop quota,build projects,tool mastery,Will the increase of workshop quota directly cause tool mastery during build projects?,No,<FINAL_ANSWER> No,No,1
+34,35,test_split,B_D,seat capacity,lecture visits,topic retention,Will seat capacity cause the increase of lecture visits which in turn causes the increase of topic retention?,Yes,<FINAL_ANSWER> No,No,0
+35,36,test_split,B_D,easel slots,sketch studies,line confidence,Will the increase of easel slots directly cause line confidence during sketch studies?,No,<FINAL_ANSWER> No,No,1
+36,37,test_split,B_D,interview roster,field interviews,insight quality,Will interview roster cause the increase of field interviews which in turn causes the increase of insight quality?,Yes,<FINAL_ANSWER> No,No,0
+37,38,test_split,B_D,flight tokens,simulator hours,landing accuracy,Will the increase of flight tokens directly cause landing accuracy during simulator hours?,No,<FINAL_ANSWER> No,No,1
+38,39,test_split,B_D,pharmacy staffing,immunization visits,immunity coverage,Will pharmacy staffing cause the increase of immunization visits which in turn causes the increase of immunity coverage?,Yes,<FINAL_ANSWER> No,No,0
+39,40,test_split,B_D,advisor quota,help appointments,grade recovery,Will the increase of advisor quota directly cause grade recovery during help appointments?,No,<FINAL_ANSWER> No,No,1
+40,41,test_split,B_D,oar rentals,rowing trips,endurance gain,Will oar rentals cause the increase of rowing trips which in turn causes the increase of endurance gain?,Yes,<FINAL_ANSWER> No,No,0
+41,42,test_split,B_D,shear supply,pruning cycles,fruit yield,Will the increase of shear supply directly cause fruit yield during pruning cycles?,No,<FINAL_ANSWER> No,No,1
+42,43,test_split,B_D,vendor slots,sales pitches,negotiation skill,Will vendor slots cause the increase of sales pitches which in turn causes the increase of negotiation skill?,Yes,<FINAL_ANSWER> No,No,0
+43,44,test_split,B_D,match slots,scrimmage games,team synergy,Will the increase of match slots directly cause team synergy during scrimmage games?,No,<FINAL_ANSWER> No,No,1
+44,45,test_split,B_D,staff hires,library hours,reading stamina,Will staff hires cause the increase of library hours which in turn causes the increase of reading stamina?,Yes,<FINAL_ANSWER> No,No,0
+45,46,test_split,B_D,rehearsal space,duet runthroughs,harmony accuracy,Will the increase of rehearsal space directly cause harmony accuracy during duet runthroughs?,No,<FINAL_ANSWER> No,No,1
+46,47,test_split,B_D,cafe roster,serving shifts,service skill,Will cafe roster cause the increase of serving shifts which in turn causes the increase of service skill?,Yes,<FINAL_ANSWER> No,No,0
+47,48,test_split,B_D,print quota,proof prints,layout accuracy,Will the increase of print quota directly cause layout accuracy during proof prints?,No,<FINAL_ANSWER> No,No,1
+48,49,test_split,B_D,review slots,grading passes,feedback quality,Will review slots cause the increase of grading passes which in turn causes the increase of feedback quality?,Yes,<FINAL_ANSWER> No,No,0
+49,50,test_split,B_D,moderator roster,question periods,idea refinement,Will the increase of moderator roster directly cause idea refinement during question periods?,No,<FINAL_ANSWER> No,No,1
+50,51,test_split,B_D,booth space,sales conversations,closing skill,Will booth space cause the increase of sales conversations which in turn causes the increase of closing skill?,Yes,<FINAL_ANSWER> No,No,0
+51,52,test_split,B_D,lab supplies,sample assays,measurement confidence,Will the increase of lab supplies directly cause measurement confidence during sample assays?,No,<FINAL_ANSWER> No,No,1
+52,53,test_split,B_D,client leads,sales calls,negotiation skill,Will client leads cause the increase of sales calls which in turn causes the increase of negotiation skill?,Yes,<FINAL_ANSWER> No,No,0
+53,54,test_split,B_D,gym shuttle,workout trips,strength gain,Will the increase of gym shuttle directly cause strength gain during workout trips?,No,<FINAL_ANSWER> No,No,1
+54,55,test_split,B_D,supply orders,build attempts,assembly speed,Will supply orders cause the increase of build attempts which in turn causes the increase of assembly speed?,Yes,<FINAL_ANSWER> No,No,0
+55,56,test_split,B_D,maker hours,welding tasks,joint quality,Will the increase of maker hours directly cause joint quality during welding tasks?,No,<FINAL_ANSWER> No,No,1
+56,57,test_split,B_D,fuel allowance,road trips,driving confidence,Will fuel allowance cause the increase of road trips which in turn causes the increase of driving confidence?,Yes,<FINAL_ANSWER> No,No,0
+57,58,test_split,B_D,podcast slots,recorded episodes,speaking cadence,Will the increase of podcast slots directly cause speaking cadence during recorded episodes?,No,<FINAL_ANSWER> No,No,1
+58,59,test_split,B_D,gig listings,concert gigs,stage presence,Will gig listings cause the increase of concert gigs which in turn causes the increase of stage presence?,Yes,<FINAL_ANSWER> No,No,0
+59,60,test_split,B_D,telescope bookings,sky observations,star knowledge,Will the increase of telescope bookings directly cause star knowledge during sky observations?,No,<FINAL_ANSWER> No,No,1
+60,61,test_split,B_D,movie coupons,cinema visits,genre awareness,Will movie coupons cause the increase of cinema visits which in turn causes the increase of genre awareness?,Yes,<FINAL_ANSWER> No,No,0
+61,62,test_split,B_D,garden plots,planting cycles,harvest yield,Will the increase of garden plots directly cause harvest yield during planting cycles?,No,<FINAL_ANSWER> No,No,1
+62,63,test_split,B_D,desk lamps,reading hours,word recall,Will desk lamps cause the increase of reading hours which in turn causes the increase of word recall?,Yes,<FINAL_ANSWER> No,No,0
+63,64,test_split,B_D,wifi coverage,online modules,coding fluency,Will the increase of wifi coverage directly cause coding fluency during online modules?,No,<FINAL_ANSWER> No,No,1
+64,65,test_split,B_D,team entries,relay races,baton control,Will team entries cause the increase of relay races which in turn causes the increase of baton control?,Yes,<FINAL_ANSWER> No,No,0
+65,66,test_split,B_D,gallery invites,gallery shows,style refinement,Will the increase of gallery invites directly cause style refinement during gallery shows?,No,<FINAL_ANSWER> No,No,1
+66,67,test_split,B_D,yoga mats,stretch routines,flexibility gain,Will yoga mats cause the increase of stretch routines which in turn causes the increase of flexibility gain?,Yes,<FINAL_ANSWER> No,No,0
+67,68,test_split,B_D,shift postings,kitchen shifts,service speed,Will the increase of shift postings directly cause service speed during kitchen shifts?,No,<FINAL_ANSWER> No,No,1
+68,69,test_split,B_D,repair tools,maintenance rounds,machine uptime,Will repair tools cause the increase of maintenance rounds which in turn causes the increase of machine uptime?,Yes,<FINAL_ANSWER> No,No,0
+69,70,test_split,B_D,lecture recordings,review cycles,test recall,Will the increase of lecture recordings directly cause test recall during review cycles?,No,<FINAL_ANSWER> No,No,1
+70,71,test_split,B_D,song catalog,singing bouts,breath control,Will song catalog cause the increase of singing bouts which in turn causes the increase of breath control?,Yes,<FINAL_ANSWER> No,No,0
+71,72,test_split,B_D,library hours,reading nights,plot insight,Will the increase of library hours directly cause plot insight during reading nights?,No,<FINAL_ANSWER> No,No,1
+72,73,test_split,B_D,flight clearance,drone flights,pilot accuracy,Will flight clearance cause the increase of drone flights which in turn causes the increase of pilot accuracy?,Yes,<FINAL_ANSWER> No,No,0
+73,74,test_split,B_D,lab timers,timed trials,reaction accuracy,Will the increase of lab timers directly cause reaction accuracy during timed trials?,No,<FINAL_ANSWER> No,No,1
+74,75,test_split,B_D,language credits,conversation clubs,accent control,Will language credits cause the increase of conversation clubs which in turn causes the increase of accent control?,Yes,<FINAL_ANSWER> No,No,0
+75,76,test_split,B_D,stage booking,monologue runs,delivery poise,Will the increase of stage booking directly cause delivery poise during monologue runs?,No,<FINAL_ANSWER> No,No,1
+76,77,test_split,B_D,lab quota,titration rounds,endpoint accuracy,Will lab quota cause the increase of titration rounds which in turn causes the increase of endpoint accuracy?,Yes,<FINAL_ANSWER> No,No,0
+77,78,test_split,B_D,clinic shuttle,therapy visits,mobility range,Will the increase of clinic shuttle directly cause mobility range during therapy visits?,No,<FINAL_ANSWER> No,No,1
+78,79,test_split,B_D,pool membership,stroke laps,breath capacity,Will pool membership cause the increase of stroke laps which in turn causes the increase of breath capacity?,Yes,<FINAL_ANSWER> No,No,0
+79,80,test_split,B_D,kiln rental,glaze firings,finish uniformity,Will the increase of kiln rental directly cause finish uniformity during glaze firings?,No,<FINAL_ANSWER> No,No,1
+80,81,test_split,B_D,gallery entry,figure drawings,proportion accuracy,Will gallery entry cause the increase of figure drawings which in turn causes the increase of proportion accuracy?,Yes,<FINAL_ANSWER> No,No,0
+81,82,test_split,B_D,mentor stipend,feedback chats,draft cohesion,Will the increase of mentor stipend directly cause draft cohesion during feedback chats?,No,<FINAL_ANSWER> No,No,1
+82,83,test_split,B_D,track pass,interval sprints,stamina gain,Will track pass cause the increase of interval sprints which in turn causes the increase of stamina gain?,Yes,<FINAL_ANSWER> No,No,0
+83,84,test_split,B_D,kitchen reservation,plating trials,garnish precision,Will the increase of kitchen reservation directly cause garnish precision during plating trials?,No,<FINAL_ANSWER> No,No,1
+84,85,test_split,B_D,scanner time,archive scans,index completeness,Will scanner time cause the increase of archive scans which in turn causes the increase of index completeness?,Yes,<FINAL_ANSWER> No,No,0
+85,86,test_split,B_D,simulator credits,landing attempts,touchdown precision,Will the increase of simulator credits directly cause touchdown precision during landing attempts?,No,<FINAL_ANSWER> No,No,1
+86,87,test_split,B_D,floor booking,dance sequences,posture steadiness,Will floor booking cause the increase of dance sequences which in turn causes the increase of posture steadiness?,Yes,<FINAL_ANSWER> No,No,0
+87,88,test_split,B_D,speaker badge,panel questions,response sharpness,Will the increase of speaker badge directly cause response sharpness during panel questions?,No,<FINAL_ANSWER> No,No,1
+88,89,test_split,B_D,boat tickets,sailing outings,rudder control,Will boat tickets cause the increase of sailing outings which in turn causes the increase of rudder control?,Yes,<FINAL_ANSWER> No,No,0
+89,90,test_split,B_D,warehouse keys,inventory counts,stock accuracy,Will the increase of warehouse keys directly cause stock accuracy during inventory counts?,No,<FINAL_ANSWER> No,No,1
+90,91,test_split,B_D,sampling budget,collection rounds,coverage diversity,Will sampling budget cause the increase of collection rounds which in turn causes the increase of coverage diversity?,Yes,<FINAL_ANSWER> No,No,0
+91,92,test_split,B_D,trade credits,market trades,pricing intuition,Will the increase of trade credits directly cause pricing intuition during market trades?,No,<FINAL_ANSWER> No,No,1
+92,93,test_split,B_D,media passes,press interviews,question skill,Will media passes cause the increase of press interviews which in turn causes the increase of question skill?,Yes,<FINAL_ANSWER> No,No,0
+93,94,test_split,B_D,orchard lease,picking trips,harvest timing,Will the increase of orchard lease directly cause harvest timing during picking trips?,No,<FINAL_ANSWER> No,No,1
+94,95,test_split,B_D,studio keys,ensemble jams,timing cohesion,Will studio keys cause the increase of ensemble jams which in turn causes the increase of timing cohesion?,Yes,<FINAL_ANSWER> No,No,0
+95,96,test_split,B_D,arena tickets,game watches,strategy insight,Will the increase of arena tickets directly cause strategy insight during game watches?,No,<FINAL_ANSWER> No,No,1
+96,97,test_split,B_D,tour tickets,museum walks,artifact knowledge,Will tour tickets cause the increase of museum walks which in turn causes the increase of artifact knowledge?,Yes,<FINAL_ANSWER> No,No,0
+97,98,test_split,B_D,clinic referral,checkup visits,risk awareness,Will the increase of clinic referral directly cause risk awareness during checkup visits?,No,<FINAL_ANSWER> No,No,1
+98,99,test_split,B_D,workshop tickets,coding contests,bug intuition,Will workshop tickets cause the increase of coding contests which in turn causes the increase of bug intuition?,Yes,<FINAL_ANSWER> No,No,0
+99,100,test_split,B_D,studio rental,chord drills,chord accuracy,Will the increase of studio rental directly cause chord accuracy during chord drills?,No,<FINAL_ANSWER> No,No,1
+100,101,test_split,B_D,permit approvals,survey walks,mapping accuracy,Will permit approvals cause the increase of survey walks which in turn causes the increase of mapping accuracy?,Yes,<FINAL_ANSWER> No,No,0
+101,102,test_split,B_D,visa renewals,border crossings,travel confidence,Will the increase of visa renewals directly cause travel confidence during border crossings?,No,<FINAL_ANSWER> No,No,1
+102,103,test_split,B_D,booth rental,vendor demos,pitch fluency,Will booth rental cause the increase of vendor demos which in turn causes the increase of pitch fluency?,Yes,<FINAL_ANSWER> No,No,0
+103,104,test_split,B_D,camp permits,canyon hikes,terrain sense,Will the increase of camp permits directly cause terrain sense during canyon hikes?,No,<FINAL_ANSWER> No,No,1
+104,105,test_split,B_D,clinic capacity,therapy checkins,mobility range,Will clinic capacity cause the increase of therapy checkins which in turn causes the increase of mobility range?,Yes,<FINAL_ANSWER> No,No,0
+105,106,test_split,B_D,venue capacity,debate matches,argument agility,Will the increase of venue capacity directly cause argument agility during debate matches?,No,<FINAL_ANSWER> No,No,1
+106,107,test_split,B_D,room keys,studio runthroughs,blend accuracy,Will room keys cause the increase of studio runthroughs which in turn causes the increase of blend accuracy?,Yes,<FINAL_ANSWER> No,No,0
+107,108,test_split,B_D,kiln slots,clay firings,surface smoothness,Will the increase of kiln slots directly cause surface smoothness during clay firings?,No,<FINAL_ANSWER> No,No,1
+108,109,test_split,B_D,journal access,paper readings,concept recall,Will journal access cause the increase of paper readings which in turn causes the increase of concept recall?,Yes,<FINAL_ANSWER> No,No,0
+109,110,test_split,B_D,coach assignments,tempo runs,stride efficiency,Will the increase of coach assignments directly cause stride efficiency during tempo runs?,No,<FINAL_ANSWER> No,No,1
+110,111,test_split,B_D,gallery admission,sculpture tours,style awareness,Will gallery admission cause the increase of sculpture tours which in turn causes the increase of style awareness?,Yes,<FINAL_ANSWER> No,No,0
+111,112,test_split,B_D,radio license,live segments,voice steadiness,Will the increase of radio license directly cause voice steadiness during live segments?,No,<FINAL_ANSWER> No,No,1
+112,113,test_split,B_D,flight clearance,drone sorties,path control,Will flight clearance cause the increase of drone sorties which in turn causes the increase of path control?,Yes,<FINAL_ANSWER> No,No,0
+113,114,test_split,B_D,tool insurance,repair jobs,fix expertise,Will the increase of tool insurance directly cause fix expertise during repair jobs?,No,<FINAL_ANSWER> No,No,1
+114,115,test_split,B_D,vendor license,stall shifts,pricing sense,Will vendor license cause the increase of stall shifts which in turn causes the increase of pricing sense?,Yes,<FINAL_ANSWER> No,No,0
+115,116,test_split,B_D,summit entry,poster chats,networking ease,Will the increase of summit entry directly cause networking ease during poster chats?,No,<FINAL_ANSWER> No,No,1
+116,117,test_split,B_D,bus subsidy,campus commutes,arrival punctuality,Will bus subsidy cause the increase of campus commutes which in turn causes the increase of arrival punctuality?,Yes,<FINAL_ANSWER> No,No,0
+117,118,test_split,B_D,editor pairing,critique chats,draft cohesion,Will the increase of editor pairing directly cause draft cohesion during critique chats?,No,<FINAL_ANSWER> No,No,1
+118,119,test_split,B_D,park hours,photo walks,composition sense,Will park hours cause the increase of photo walks which in turn causes the increase of composition sense?,Yes,<FINAL_ANSWER> No,No,0
+119,120,test_split,B_D,study enrollment,seminar meetups,concept mastery,Will the increase of study enrollment directly cause concept mastery during seminar meetups?,No,<FINAL_ANSWER> No,No,1
+120,121,test_split,B_D,boathouse entry,rowing days,stroke strength,Will boathouse entry cause the increase of rowing days which in turn causes the increase of stroke strength?,Yes,<FINAL_ANSWER> No,No,0
+121,122,test_split,B_D,kitchen lottery,tasting trials,seasoning balance,Will the increase of kitchen lottery directly cause seasoning balance during tasting trials?,No,<FINAL_ANSWER> No,No,1
+122,123,test_split,B_D,contest entries,logic puzzles,pattern recognition,Will contest entries cause the increase of logic puzzles which in turn causes the increase of pattern recognition?,Yes,<FINAL_ANSWER> No,No,0
+123,124,test_split,B_D,rink membership,skating loops,ankle stability,Will the increase of rink membership directly cause ankle stability during skating loops?,No,<FINAL_ANSWER> No,No,1
+124,125,test_split,B_D,theater booking,monologue runs,delivery poise,Will theater booking cause the increase of monologue runs which in turn causes the increase of delivery poise?,Yes,<FINAL_ANSWER> No,No,0
+125,126,test_split,B_D,lab scheduling,assay batches,measurement confidence,Will the increase of lab scheduling directly cause measurement confidence during assay batches?,No,<FINAL_ANSWER> No,No,1
+126,127,test_split,B_D,rehearsal slots,scene rehearsals,delivery poise,Will rehearsal slots cause the increase of scene rehearsals which in turn causes the increase of delivery poise?,Yes,<FINAL_ANSWER> No,No,0
+127,128,test_split,B_D,route assignments,delivery routes,timing consistency,Will the increase of route assignments directly cause timing consistency during delivery routes?,No,<FINAL_ANSWER> No,No,1
+128,129,test_split,B_D,range tokens,archery rounds,aim steadiness,Will range tokens cause the increase of archery rounds which in turn causes the increase of aim steadiness?,Yes,<FINAL_ANSWER> No,No,0
+129,130,test_split,B_D,clinic vans,therapy visits,joint mobility,Will the increase of clinic vans directly cause joint mobility during therapy visits?,No,<FINAL_ANSWER> No,No,1
+130,131,test_split,B_D,kitchen hours,prep rotations,station familiarity,Will kitchen hours cause the increase of prep rotations which in turn causes the increase of station familiarity?,Yes,<FINAL_ANSWER> No,No,0
+131,132,test_split,B_D,studio access,recording takes,tone control,Will the increase of studio access directly cause tone control during recording takes?,No,<FINAL_ANSWER> No,No,1
+132,133,test_split,B_D,broadcast slots,game watches,strategy insight,Will broadcast slots cause the increase of game watches which in turn causes the increase of strategy insight?,Yes,<FINAL_ANSWER> No,No,0
+133,134,test_split,B_D,seminar seats,question turns,response sharpness,Will the increase of seminar seats directly cause response sharpness during question turns?,No,<FINAL_ANSWER> No,No,1
+134,135,test_split,B_D,orchard transport,picking trips,harvest timing,Will orchard transport cause the increase of picking trips which in turn causes the increase of harvest timing?,Yes,<FINAL_ANSWER> No,No,0
+135,136,test_split,B_D,dock rentals,sailing outings,rudder control,Will the increase of dock rentals directly cause rudder control during sailing outings?,No,<FINAL_ANSWER> No,No,1
+136,137,test_split,B_D,club membership,reading circles,story recall,Will club membership cause the increase of reading circles which in turn causes the increase of story recall?,Yes,<FINAL_ANSWER> No,No,0
+137,138,test_split,B_D,meeting credits,critique rounds,draft polish,Will the increase of meeting credits directly cause draft polish during critique rounds?,No,<FINAL_ANSWER> No,No,1
+138,139,test_split,B_D,course seats,coding labs,debug fluency,Will course seats cause the increase of coding labs which in turn causes the increase of debug fluency?,Yes,<FINAL_ANSWER> No,No,0
+139,140,test_split,B_D,expo tickets,vendor demos,pitch fluency,Will the increase of expo tickets directly cause pitch fluency during vendor demos?,No,<FINAL_ANSWER> No,No,1
+140,141,test_split,B_D,studio time,mixing sessions,balance judgment,Will studio time cause the increase of mixing sessions which in turn causes the increase of balance judgment?,Yes,<FINAL_ANSWER> No,No,0
+141,142,test_split,B_D,transport access,field surveys,species knowledge,Will the increase of transport access directly cause species knowledge during field surveys?,No,<FINAL_ANSWER> No,No,1
+142,143,test_split,B_D,airspace quota,drone sorties,path control,Will airspace quota cause the increase of drone sorties which in turn causes the increase of path control?,Yes,<FINAL_ANSWER> No,No,0
+143,144,test_split,B_D,hall access,dance rehearsals,posture steadiness,Will the increase of hall access directly cause posture steadiness during dance rehearsals?,No,<FINAL_ANSWER> No,No,1
+144,145,test_split,B_D,watering schedule,watering turns,leaf fullness,Will watering schedule cause the increase of watering turns which in turn causes the increase of leaf fullness?,Yes,<FINAL_ANSWER> No,No,0
+145,146,test_split,B_D,tutor slots,help meetings,problem fluency,Will the increase of tutor slots directly cause problem fluency during help meetings?,No,<FINAL_ANSWER> No,No,1
+146,147,test_split,B_D,appointment slots,checkup visits,risk awareness,Will appointment slots cause the increase of checkup visits which in turn causes the increase of risk awareness?,Yes,<FINAL_ANSWER> No,No,0
+147,148,test_split,B_D,channel reach,support calls,issue insight,Will the increase of channel reach directly cause issue insight during support calls?,No,<FINAL_ANSWER> No,No,1
+148,149,test_split,B_D,rehearsal rooms,ensemble jams,timing cohesion,Will rehearsal rooms cause the increase of ensemble jams which in turn causes the increase of timing cohesion?,Yes,<FINAL_ANSWER> No,No,0
+149,150,test_split,B_D,gallery slots,exhibit visits,style awareness,Will the increase of gallery slots directly cause style awareness during exhibit visits?,No,<FINAL_ANSWER> No,No,1
+150,151,test_split,B_D,workbench rental,carving hours,chisel control,Will workbench rental cause the increase of carving hours which in turn causes the increase of chisel control?,Yes,<FINAL_ANSWER> No,No,0
+151,152,test_split,B_D,telescope pass,observatory visits,star knowledge,Will the increase of telescope pass directly cause star knowledge during observatory visits?,No,<FINAL_ANSWER> No,No,1
+152,153,test_split,B_D,river shuttle,paddle outings,steering confidence,Will river shuttle cause the increase of paddle outings which in turn causes the increase of steering confidence?,Yes,<FINAL_ANSWER> No,No,0
+153,154,test_split,B_D,archive membership,record searches,source familiarity,Will the increase of archive membership directly cause source familiarity during record searches?,No,<FINAL_ANSWER> No,No,1
+154,155,test_split,B_D,library voucher,reading blocks,vocabulary growth,Will library voucher cause the increase of reading blocks which in turn causes the increase of vocabulary growth?,Yes,<FINAL_ANSWER> No,No,0
+155,156,test_split,B_D,gallery entry,exhibit tours,palette sense,Will the increase of gallery entry directly cause palette sense during exhibit tours?,No,<FINAL_ANSWER> No,No,1
+156,157,test_split,B_D,hall booking,chorus runs,blend precision,Will hall booking cause the increase of chorus runs which in turn causes the increase of blend precision?,Yes,<FINAL_ANSWER> No,No,0
+157,158,test_split,B_D,garden permit,planting rounds,soil knowledge,Will the increase of garden permit directly cause soil knowledge during planting rounds?,No,<FINAL_ANSWER> No,No,1
+158,159,test_split,B_D,maker voucher,solder builds,joint reliability,Will maker voucher cause the increase of solder builds which in turn causes the increase of joint reliability?,Yes,<FINAL_ANSWER> No,No,0
+159,160,test_split,B_D,mountain pass,ridge hikes,terrain sense,Will the increase of mountain pass directly cause terrain sense during ridge hikes?,No,<FINAL_ANSWER> No,No,1
+160,161,test_split,B_D,kitchen lease,baking batches,timing intuition,Will kitchen lease cause the increase of baking batches which in turn causes the increase of timing intuition?,Yes,<FINAL_ANSWER> No,No,0
+161,162,test_split,B_D,rink access,skating loops,balance confidence,Will the increase of rink access directly cause balance confidence during skating loops?,No,<FINAL_ANSWER> No,No,1
+162,163,test_split,B_D,stage voucher,scene takes,expression control,Will stage voucher cause the increase of scene takes which in turn causes the increase of expression control?,Yes,<FINAL_ANSWER> No,No,0
+163,164,test_split,B_D,language credits,partner calls,speaking comfort,Will the increase of language credits directly cause speaking comfort during partner calls?,No,<FINAL_ANSWER> No,No,1
+164,165,test_split,B_D,pool entry,lap circuits,breath capacity,Will pool entry cause the increase of lap circuits which in turn causes the increase of breath capacity?,Yes,<FINAL_ANSWER> No,No,0
+165,166,test_split,B_D,studio schedule,photo shoots,composition sense,Will the increase of studio schedule directly cause composition sense during photo shoots?,No,<FINAL_ANSWER> No,No,1
+166,167,test_split,B_D,farm permit,sorting shifts,packing speed,Will farm permit cause the increase of sorting shifts which in turn causes the increase of packing speed?,Yes,<FINAL_ANSWER> No,No,0
+167,168,test_split,B_D,gym pass,climb routes,grip endurance,Will the increase of gym pass directly cause grip endurance during climb routes?,No,<FINAL_ANSWER> No,No,1
+168,169,test_split,B_D,bus subsidy,commute rides,route familiarity,Will bus subsidy cause the increase of commute rides which in turn causes the increase of route familiarity?,Yes,<FINAL_ANSWER> No,No,0
+169,170,test_split,B_D,press pass,interview turns,question skill,Will the increase of press pass directly cause question skill during interview turns?,No,<FINAL_ANSWER> No,No,1
+170,171,test_split,B_D,debate entry,debate rounds,argument agility,Will debate entry cause the increase of debate rounds which in turn causes the increase of argument agility?,Yes,<FINAL_ANSWER> No,No,0
+171,172,test_split,B_D,dock permit,sailing trips,tack judgment,Will the increase of dock permit directly cause tack judgment during sailing trips?,No,<FINAL_ANSWER> No,No,1
+172,173,test_split,B_D,café membership,tasting visits,flavor judgment,Will café membership cause the increase of tasting visits which in turn causes the increase of flavor judgment?,Yes,<FINAL_ANSWER> No,No,0
+173,174,test_split,B_D,museum badge,history walks,era knowledge,Will the increase of museum badge directly cause era knowledge during history walks?,No,<FINAL_ANSWER> No,No,1
+174,175,test_split,B_D,clinic capacity,therapy rounds,mobility range,Will clinic capacity cause the increase of therapy rounds which in turn causes the increase of mobility range?,Yes,<FINAL_ANSWER> No,No,0
+175,176,test_split,B_D,speaker slots,panel talks,answer fluency,Will the increase of speaker slots directly cause answer fluency during panel talks?,No,<FINAL_ANSWER> No,No,1
+176,177,test_split,B_D,run scheduling,trial runs,protocol stability,Will run scheduling cause the increase of trial runs which in turn causes the increase of protocol stability?,Yes,<FINAL_ANSWER> No,No,0
+177,178,test_split,B_D,docent staffing,guided walks,art insight,Will the increase of docent staffing directly cause art insight during guided walks?,No,<FINAL_ANSWER> No,No,1
+178,179,test_split,B_D,badge approvals,lab entries,equipment familiarity,Will badge approvals cause the increase of lab entries which in turn causes the increase of equipment familiarity?,Yes,<FINAL_ANSWER> No,No,0
+179,180,test_split,B_D,bus routing,campus commutes,route memory,Will the increase of bus routing directly cause route memory during campus commutes?,No,<FINAL_ANSWER> No,No,1
+180,181,test_split,B_D,shift postings,kitchen shifts,station confidence,Will shift postings cause the increase of kitchen shifts which in turn causes the increase of station confidence?,Yes,<FINAL_ANSWER> No,No,0
+181,182,test_split,B_D,dock reservations,harbor cruises,tack control,Will the increase of dock reservations directly cause tack control during harbor cruises?,No,<FINAL_ANSWER> No,No,1
+182,183,test_split,B_D,broadcast access,game viewings,play recognition,Will broadcast access cause the increase of game viewings which in turn causes the increase of play recognition?,Yes,<FINAL_ANSWER> No,No,0
+183,184,test_split,B_D,room rentals,dance runthroughs,timing cohesion,Will the increase of room rentals directly cause timing cohesion during dance runthroughs?,No,<FINAL_ANSWER> No,No,1
+184,185,test_split,B_D,shuttle credits,therapy checkins,movement range,Will shuttle credits cause the increase of therapy checkins which in turn causes the increase of movement range?,Yes,<FINAL_ANSWER> No,No,0
+185,186,test_split,B_D,archive indexing,catalog searches,source precision,Will the increase of archive indexing directly cause source precision during catalog searches?,No,<FINAL_ANSWER> No,No,1
+186,187,test_split,B_D,mic rentals,studio recordings,pitch steadiness,Will mic rentals cause the increase of studio recordings which in turn causes the increase of pitch steadiness?,Yes,<FINAL_ANSWER> No,No,0
+187,188,test_split,B_D,weeding tools,weeding rounds,plant vigor,Will the increase of weeding tools directly cause plant vigor during weeding rounds?,No,<FINAL_ANSWER> No,No,1
+188,189,test_split,B_D,training quota,safety drills,response readiness,Will training quota cause the increase of safety drills which in turn causes the increase of response readiness?,Yes,<FINAL_ANSWER> No,No,0
+189,190,test_split,B_D,league signups,team scrimmages,decision speed,Will the increase of league signups directly cause decision speed during team scrimmages?,No,<FINAL_ANSWER> No,No,1
+190,191,test_split,B_D,conference grants,poster sessions,contact breadth,Will conference grants cause the increase of poster sessions which in turn causes the increase of contact breadth?,Yes,<FINAL_ANSWER> No,No,0
+191,192,test_split,B_D,library holds,checkout trips,reading stamina,Will the increase of library holds directly cause reading stamina during checkout trips?,No,<FINAL_ANSWER> No,No,1
+192,193,test_split,B_D,airtime quota,drone flights,turn precision,Will airtime quota cause the increase of drone flights which in turn causes the increase of turn precision?,Yes,<FINAL_ANSWER> No,No,0
+193,194,test_split,B_D,climb permits,route ascents,hold strength,Will the increase of climb permits directly cause hold strength during route ascents?,No,<FINAL_ANSWER> No,No,1
+194,195,test_split,B_D,clinic referrals,screening visits,health insight,Will clinic referrals cause the increase of screening visits which in turn causes the increase of health insight?,Yes,<FINAL_ANSWER> No,No,0
+195,196,test_split,B_D,pickup points,service stops,routing skill,Will the increase of pickup points directly cause routing skill during service stops?,No,<FINAL_ANSWER> No,No,1
+196,197,test_split,B_D,equipment loans,tool trials,handling skill,Will equipment loans cause the increase of tool trials which in turn causes the increase of handling skill?,Yes,<FINAL_ANSWER> No,No,0
+197,198,test_split,B_D,class sections,lab attendance,error spotting,Will the increase of class sections directly cause error spotting during lab attendance?,No,<FINAL_ANSWER> No,No,1
+198,199,test_split,B_D,counselor hours,advice meetings,goal clarity,Will counselor hours cause the increase of advice meetings which in turn causes the increase of goal clarity?,Yes,<FINAL_ANSWER> No,No,0
+199,200,test_split,B_D,camera rentals,photo outings,framing skill,Will the increase of camera rentals directly cause framing skill during photo outings?,No,<FINAL_ANSWER> No,No,1
+200,201,test_split,B_D,ballet tuition,ballet classes,turnout control,Will ballet tuition cause the increase of ballet classes which in turn causes the increase of turnout control?,Yes,<FINAL_ANSWER> No,No,0
+201,202,test_split,B_D,lab stipend,bench sessions,pipette accuracy,Will the increase of lab stipend directly cause pipette accuracy during bench sessions?,No,<FINAL_ANSWER> No,No,1
+202,203,test_split,B_D,rehearsal budget,vocal runthroughs,pitch steadiness,Will rehearsal budget cause the increase of vocal runthroughs which in turn causes the increase of pitch steadiness?,Yes,<FINAL_ANSWER> No,No,0
+203,204,test_split,B_D,ferry coupons,island crossings,route confidence,Will the increase of ferry coupons directly cause route confidence during island crossings?,No,<FINAL_ANSWER> No,No,1
+204,205,test_split,B_D,workshop scholarships,craft lessons,tool fluency,Will workshop scholarships cause the increase of craft lessons which in turn causes the increase of tool fluency?,Yes,<FINAL_ANSWER> No,No,0
+205,206,test_split,B_D,trail shuttles,summit hikes,altitude stamina,Will the increase of trail shuttles directly cause altitude stamina during summit hikes?,No,<FINAL_ANSWER> No,No,1
+206,207,test_split,B_D,market vouchers,vendor chats,pricing intuition,Will market vouchers cause the increase of vendor chats which in turn causes the increase of pricing intuition?,Yes,<FINAL_ANSWER> No,No,0
+207,208,test_split,B_D,library dues,book borrowings,genre familiarity,Will the increase of library dues directly cause genre familiarity during book borrowings?,No,<FINAL_ANSWER> No,No,1
+208,209,test_split,B_D,oven rentals,baking trials,crust consistency,Will oven rentals cause the increase of baking trials which in turn causes the increase of crust consistency?,Yes,<FINAL_ANSWER> No,No,0
+209,210,test_split,B_D,conversation credits,tutor calls,speaking comfort,Will the increase of conversation credits directly cause speaking comfort during tutor calls?,No,<FINAL_ANSWER> No,No,1
+210,211,test_split,B_D,garden leases,mulch spreads,soil moisture,Will garden leases cause the increase of mulch spreads which in turn causes the increase of soil moisture?,Yes,<FINAL_ANSWER> No,No,0
+211,212,test_split,B_D,headset rentals,audio tours,era knowledge,Will the increase of headset rentals directly cause era knowledge during audio tours?,No,<FINAL_ANSWER> No,No,1
+212,213,test_split,B_D,mentor roster,feedback meetings,draft clarity,Will mentor roster cause the increase of feedback meetings which in turn causes the increase of draft clarity?,Yes,<FINAL_ANSWER> No,No,0
+213,214,test_split,B_D,seminar funding,talk attendance,topic recall,Will the increase of seminar funding directly cause topic recall during talk attendance?,No,<FINAL_ANSWER> No,No,1
+214,215,test_split,B_D,range allocations,target outings,aim steadiness,Will range allocations cause the increase of target outings which in turn causes the increase of aim steadiness?,Yes,<FINAL_ANSWER> No,No,0
+215,216,test_split,B_D,class discounts,dance classes,posture stability,Will the increase of class discounts directly cause posture stability during dance classes?,No,<FINAL_ANSWER> No,No,1
+216,217,test_split,B_D,orchard hires,picking shifts,sorting speed,Will orchard hires cause the increase of picking shifts which in turn causes the increase of sorting speed?,Yes,<FINAL_ANSWER> No,No,0
+217,218,test_split,B_D,fare discounts,transit rides,route memory,Will the increase of fare discounts directly cause route memory during transit rides?,No,<FINAL_ANSWER> No,No,1
+218,219,test_split,B_D,server credits,benchmark runs,tuning insight,Will server credits cause the increase of benchmark runs which in turn causes the increase of tuning insight?,Yes,<FINAL_ANSWER> No,No,0
+219,220,test_split,B_D,lesson vouchers,sailing lessons,knot skill,Will the increase of lesson vouchers directly cause knot skill during sailing lessons?,No,<FINAL_ANSWER> No,No,1
+220,221,test_split,B_D,clinic capacity,rehab checkins,recovery confidence,Will clinic capacity cause the increase of rehab checkins which in turn causes the increase of recovery confidence?,Yes,<FINAL_ANSWER> No,No,0
+221,222,test_split,B_D,choir seating,section rehearsals,blend precision,Will the increase of choir seating directly cause blend precision during section rehearsals?,No,<FINAL_ANSWER> No,No,1
+222,223,test_split,B_D,boat launches,canoe trips,steering confidence,Will boat launches cause the increase of canoe trips which in turn causes the increase of steering confidence?,Yes,<FINAL_ANSWER> No,No,0
+223,224,test_split,B_D,art staffing,studio critiques,palette sense,Will the increase of art staffing directly cause palette sense during studio critiques?,No,<FINAL_ANSWER> No,No,1
+224,225,test_split,B_D,market stalls,tasting events,flavor judgment,Will market stalls cause the increase of tasting events which in turn causes the increase of flavor judgment?,Yes,<FINAL_ANSWER> No,No,0
+225,226,test_split,B_D,scholarship funding,studio rehearsals,stage poise,Will the increase of scholarship funding directly cause stage poise during studio rehearsals?,No,<FINAL_ANSWER> No,No,1
+226,227,test_split,B_D,permit issuance,field surveys,species recall,Will permit issuance cause the increase of field surveys which in turn causes the increase of species recall?,Yes,<FINAL_ANSWER> No,No,0
+227,228,test_split,B_D,mentor roster,critique circles,draft cohesion,Will the increase of mentor roster directly cause draft cohesion during critique circles?,No,<FINAL_ANSWER> No,No,1
+228,229,test_split,B_D,equipment allotment,tool tryouts,handling skill,Will equipment allotment cause the increase of tool tryouts which in turn causes the increase of handling skill?,Yes,<FINAL_ANSWER> No,No,0
+229,230,test_split,B_D,ticket bundles,lecture attendances,topic retention,Will the increase of ticket bundles directly cause topic retention during lecture attendances?,No,<FINAL_ANSWER> No,No,1
+230,231,test_split,B_D,rink rentals,skating laps,balance confidence,Will rink rentals cause the increase of skating laps which in turn causes the increase of balance confidence?,Yes,<FINAL_ANSWER> No,No,0
+231,232,test_split,B_D,dock allotment,rowing outings,stroke rhythm,Will the increase of dock allotment directly cause stroke rhythm during rowing outings?,No,<FINAL_ANSWER> No,No,1
+232,233,test_split,B_D,route subsidies,commute trips,route memory,Will route subsidies cause the increase of commute trips which in turn causes the increase of route memory?,Yes,<FINAL_ANSWER> No,No,0
+233,234,test_split,B_D,rotation staffing,assay cycles,measurement precision,Will the increase of rotation staffing directly cause measurement precision during assay cycles?,No,<FINAL_ANSWER> No,No,1
+234,235,test_split,B_D,coach hiring,sparring bouts,guard reflex,Will coach hiring cause the increase of sparring bouts which in turn causes the increase of guard reflex?,Yes,<FINAL_ANSWER> No,No,0
+235,236,test_split,B_D,kitchen staffing,prep rotations,timing intuition,Will the increase of kitchen staffing directly cause timing intuition during prep rotations?,No,<FINAL_ANSWER> No,No,1
+236,237,test_split,B_D,library expansion,book borrowings,genre familiarity,Will library expansion cause the increase of book borrowings which in turn causes the increase of genre familiarity?,Yes,<FINAL_ANSWER> No,No,0
+237,238,test_split,B_D,clinic transport,therapy visits,recovery confidence,Will the increase of clinic transport directly cause recovery confidence during therapy visits?,No,<FINAL_ANSWER> No,No,1
+238,239,test_split,B_D,camera loans,portrait shoots,framing skill,Will camera loans cause the increase of portrait shoots which in turn causes the increase of framing skill?,Yes,<FINAL_ANSWER> No,No,0
+239,240,test_split,B_D,greenhouse access,sprout checks,growth insight,Will the increase of greenhouse access directly cause growth insight during sprout checks?,No,<FINAL_ANSWER> No,No,1
+240,241,test_split,B_D,ride credits,bus rides,route familiarity,Will ride credits cause the increase of bus rides which in turn causes the increase of route familiarity?,Yes,<FINAL_ANSWER> No,No,0
+241,242,test_split,B_D,archive permits,record searches,source precision,Will the increase of archive permits directly cause source precision during record searches?,No,<FINAL_ANSWER> No,No,1
+242,243,test_split,B_D,hall bookings,chorus rehearsals,blend precision,Will hall bookings cause the increase of chorus rehearsals which in turn causes the increase of blend precision?,Yes,<FINAL_ANSWER> No,No,0
+243,244,test_split,B_D,arena tickets,match viewings,play recognition,Will the increase of arena tickets directly cause play recognition during match viewings?,No,<FINAL_ANSWER> No,No,1
+244,245,test_split,B_D,travel grants,conference visits,network reach,Will travel grants cause the increase of conference visits which in turn causes the increase of network reach?,Yes,<FINAL_ANSWER> No,No,0
+245,246,test_split,B_D,climbing permits,boulder attempts,foot precision,Will the increase of climbing permits directly cause foot precision during boulder attempts?,No,<FINAL_ANSWER> No,No,1
+246,247,test_split,B_D,forge rentals,metal shaping,hammer control,Will forge rentals cause the increase of metal shaping which in turn causes the increase of hammer control?,Yes,<FINAL_ANSWER> No,No,0
+247,248,test_split,B_D,workshop sponsorship,robot demos,system insight,Will the increase of workshop sponsorship directly cause system insight during robot demos?,No,<FINAL_ANSWER> No,No,1
+248,249,test_split,B_D,rehearsal rooms,improv sets,timing agility,Will rehearsal rooms cause the increase of improv sets which in turn causes the increase of timing agility?,Yes,<FINAL_ANSWER> No,No,0
+249,250,test_split,B_D,orchard staffing,harvest shifts,packing speed,Will the increase of orchard staffing directly cause packing speed during harvest shifts?,No,<FINAL_ANSWER> No,No,1
+250,251,test_split,B_A,transit pass,therapy checkins,stress relief,An increase in transit pass leads to more therapy checkins and an increase in therapy checkins leads to more stress relief.,Yes,<FINAL_ANSWER> No,No,0
+251,252,test_split,B_A,challenge access,coding challenges,debugging skill,An increase in challenge access directly leads to more debugging skill during coding challenges.,No,<FINAL_ANSWER> No,No,1
+252,253,test_split,B_A,lab clearance,microscopy sessions,analysis accuracy,An increase in lab clearance leads to more microscopy sessions and an increase in microscopy sessions leads to more analysis accuracy.,Yes,<FINAL_ANSWER> No,No,0
+253,254,test_split,B_A,kitchen voucher,baking batches,timing control,An increase in kitchen voucher directly leads to more timing control during baking batches.,No,<FINAL_ANSWER> No,No,1
+254,255,test_split,B_A,studio access,dance routines,balance control,An increase in studio access leads to more dance routines and an increase in dance routines leads to more balance control.,Yes,<FINAL_ANSWER> No,No,0
+255,256,test_split,B_A,clinic vouchers,screening rounds,health insight,An increase in clinic vouchers directly leads to more health insight during screening rounds.,No,<FINAL_ANSWER> No,No,1
+256,257,test_split,B_A,rink tickets,skating laps,stability skill,An increase in rink tickets leads to more skating laps and an increase in skating laps leads to more stability skill.,Yes,<FINAL_ANSWER> No,No,0
+257,258,test_split,B_A,gallery access,sketch studies,shading mastery,An increase in gallery access directly leads to more shading mastery during sketch studies.,No,<FINAL_ANSWER> No,No,1
+258,259,test_split,B_A,tutor allowance,help meetings,solution accuracy,An increase in tutor allowance leads to more help meetings and an increase in help meetings leads to more solution accuracy.,Yes,<FINAL_ANSWER> Yes,Yes,1
+259,260,test_split,B_A,event listings,social gatherings,friendship closeness,An increase in event listings directly leads to more friendship closeness during social gatherings.,No,<FINAL_ANSWER> No,No,1
+260,261,test_split,B_A,help vouchers,tutor hours,score improvement,An increase in help vouchers leads to more tutor hours and an increase in tutor hours leads to more score improvement.,Yes,<FINAL_ANSWER> No,No,0
+261,262,test_split,B_A,booth permits,market fairs,sales confidence,An increase in booth permits directly leads to more sales confidence during market fairs.,No,<FINAL_ANSWER> No,No,1
+262,263,test_split,B_A,ride vouchers,shuttle rides,arrival promptness,An increase in ride vouchers leads to more shuttle rides and an increase in shuttle rides leads to more arrival promptness.,Yes,<FINAL_ANSWER> No,No,0
+263,264,test_split,B_A,submission quota,peer reviews,draft clarity,An increase in submission quota directly leads to more draft clarity during peer reviews.,No,<FINAL_ANSWER> No,No,1
+264,265,test_split,B_A,camera rental,photo shoots,framing skill,An increase in camera rental leads to more photo shoots and an increase in photo shoots leads to more framing skill.,Yes,<FINAL_ANSWER> No,No,0
+265,266,test_split,B_A,venue access,scene runthroughs,stage comfort,An increase in venue access directly leads to more stage comfort during scene runthroughs.,No,<FINAL_ANSWER> No,No,1
+266,267,test_split,B_A,test schedule,trial runs,result reliability,An increase in test schedule leads to more trial runs and an increase in trial runs leads to more result reliability.,Yes,<FINAL_ANSWER> No,No,0
+267,268,test_split,B_A,trail access,hiking outings,route memory,An increase in trail access directly leads to more route memory during hiking outings.,No,<FINAL_ANSWER> No,No,1
+268,269,test_split,B_A,stage slots,rehearsal nights,timing poise,An increase in stage slots leads to more rehearsal nights and an increase in rehearsal nights leads to more timing poise.,Yes,<FINAL_ANSWER> No,No,0
+269,270,test_split,B_A,service permits,volunteer shifts,empathy growth,An increase in service permits directly leads to more empathy growth during volunteer shifts.,No,<FINAL_ANSWER> No,No,1
+270,271,test_split,B_A,test accounts,sandbox trials,deployment confidence,An increase in test accounts leads to more sandbox trials and an increase in sandbox trials leads to more deployment confidence.,Yes,<FINAL_ANSWER> No,No,0
+271,272,test_split,B_A,fleet access,delivery routes,route fluency,An increase in fleet access directly leads to more route fluency during delivery routes.,No,<FINAL_ANSWER> No,No,1
+272,273,test_split,B_A,exam vouchers,mock interviews,answer clarity,An increase in exam vouchers leads to more mock interviews and an increase in mock interviews leads to more answer clarity.,Yes,<FINAL_ANSWER> No,No,0
+273,274,test_split,B_A,coach access,singing drills,pitch accuracy,An increase in coach access directly leads to more pitch accuracy during singing drills.,No,<FINAL_ANSWER> No,No,1
+274,275,test_split,B_A,instrument rental,rehearsal hours,finger agility,An increase in instrument rental leads to more rehearsal hours and an increase in rehearsal hours leads to more finger agility.,Yes,<FINAL_ANSWER> No,No,0
+275,276,test_split,B_A,seat availability,seminar attendance,topic exposure,An increase in seat availability directly leads to more topic exposure during seminar attendance.,No,<FINAL_ANSWER> No,No,1
+276,277,test_split,B_A,workshop badges,demo attempts,pitching skill,An increase in workshop badges leads to more demo attempts and an increase in demo attempts leads to more pitching skill.,Yes,<FINAL_ANSWER> No,No,0
+277,278,test_split,B_A,track passes,sprint repeats,stamina gain,An increase in track passes directly leads to more stamina gain during sprint repeats.,No,<FINAL_ANSWER> No,No,1
+278,279,test_split,B_A,trial allowance,titration trials,concentration accuracy,An increase in trial allowance leads to more titration trials and an increase in titration trials leads to more concentration accuracy.,Yes,<FINAL_ANSWER> No,No,0
+279,280,test_split,B_A,peer roster,feedback circles,draft improvement,An increase in peer roster directly leads to more draft improvement during feedback circles.,No,<FINAL_ANSWER> No,No,1
+280,281,test_split,B_A,audition slots,scene takes,acting confidence,An increase in audition slots leads to more scene takes and an increase in scene takes leads to more acting confidence.,Yes,<FINAL_ANSWER> No,No,0
+281,282,test_split,B_A,build supplies,prototype iterations,design intuition,An increase in build supplies directly leads to more design intuition during prototype iterations.,No,<FINAL_ANSWER> No,No,1
+282,283,test_split,B_A,metro credits,subway trips,arrival reliability,An increase in metro credits leads to more subway trips and an increase in subway trips leads to more arrival reliability.,Yes,<FINAL_ANSWER> No,No,0
+283,284,test_split,B_A,exhibit coupons,gallery strolls,culture awareness,An increase in exhibit coupons directly leads to more culture awareness during gallery strolls.,No,<FINAL_ANSWER> No,No,1
+284,285,test_split,B_A,journal supply,writing entries,insight depth,An increase in journal supply leads to more writing entries and an increase in writing entries leads to more insight depth.,Yes,<FINAL_ANSWER> No,No,0
+285,286,test_split,B_A,sheet bundle,sight readings,note accuracy,An increase in sheet bundle directly leads to more note accuracy during sight readings.,No,<FINAL_ANSWER> No,No,1
+286,287,test_split,B_A,call roster,support calls,customer empathy,An increase in call roster leads to more support calls and an increase in support calls leads to more customer empathy.,Yes,<FINAL_ANSWER> No,No,0
+287,288,test_split,B_A,pickup schedule,trash pickups,street cleanliness,An increase in pickup schedule directly leads to more street cleanliness during trash pickups.,No,<FINAL_ANSWER> No,No,1
+288,289,test_split,B_A,entry discount,exhibit visits,history knowledge,An increase in entry discount leads to more exhibit visits and an increase in exhibit visits leads to more history knowledge.,Yes,<FINAL_ANSWER> No,No,0
+289,290,test_split,B_A,scan quota,microscope scans,detection accuracy,An increase in scan quota directly leads to more detection accuracy during microscope scans.,No,<FINAL_ANSWER> No,No,1
+290,291,test_split,B_A,climb tokens,wall climbs,grip endurance,An increase in climb tokens leads to more wall climbs and an increase in wall climbs leads to more grip endurance.,Yes,<FINAL_ANSWER> No,No,0
+291,292,test_split,B_A,model kits,assembly builds,spatial reasoning,An increase in model kits directly leads to more spatial reasoning during assembly builds.,No,<FINAL_ANSWER> No,No,1
+292,293,test_split,B_A,staging accounts,deploy rehearsals,release stability,An increase in staging accounts leads to more deploy rehearsals and an increase in deploy rehearsals leads to more release stability.,Yes,<FINAL_ANSWER> No,No,0
+293,294,test_split,B_A,partner rotation,chat exchanges,speaking comfort,An increase in partner rotation directly leads to more speaking comfort during chat exchanges.,No,<FINAL_ANSWER> No,No,1
+294,295,test_split,B_A,rehearsal lineup,ensemble pieces,harmony precision,An increase in rehearsal lineup leads to more ensemble pieces and an increase in ensemble pieces leads to more harmony precision.,Yes,<FINAL_ANSWER> No,No,0
+295,296,test_split,B_A,video license,replay views,exam recall,An increase in video license directly leads to more exam recall during replay views.,No,<FINAL_ANSWER> No,No,1
+296,297,test_split,B_A,archive digitization,document reads,research knowledge,An increase in archive digitization leads to more document reads and an increase in document reads leads to more research knowledge.,Yes,<FINAL_ANSWER> No,No,0
+297,298,test_split,B_A,marathon entry,race attempts,pacing skill,An increase in marathon entry directly leads to more pacing skill during race attempts.,No,<FINAL_ANSWER> No,No,1
+298,299,test_split,B_A,quiz tokens,mock quizzes,answer speed,An increase in quiz tokens leads to more mock quizzes and an increase in mock quizzes leads to more answer speed.,Yes,<FINAL_ANSWER> No,No,0
+299,300,test_split,B_A,debate slots,speech deliveries,voice projection,An increase in debate slots directly leads to more voice projection during speech deliveries.,No,<FINAL_ANSWER> No,No,1
+300,301,test_split,B_A,server uptime,testing cycles,bug coverage,An increase in server uptime leads to more testing cycles and an increase in testing cycles leads to more bug coverage.,Yes,<FINAL_ANSWER> Yes,Yes,1
+301,302,test_split,B_A,tool availability,craft attempts,hand steadiness,An increase in tool availability directly leads to more hand steadiness during craft attempts.,No,<FINAL_ANSWER> No,No,1
+302,303,test_split,B_A,market hours,sales chats,pricing sense,An increase in market hours leads to more sales chats and an increase in sales chats leads to more pricing sense.,Yes,<FINAL_ANSWER> No,No,0
+303,304,test_split,B_A,kitchen space,baking batches,timing intuition,An increase in kitchen space directly leads to more timing intuition during baking batches.,No,<FINAL_ANSWER> No,No,1
+304,305,test_split,B_A,trail maps,hiking loops,navigation memory,An increase in trail maps leads to more hiking loops and an increase in hiking loops leads to more navigation memory.,Yes,<FINAL_ANSWER> No,No,0
+305,306,test_split,B_A,lab booking,microscope scans,detection skill,An increase in lab booking directly leads to more detection skill during microscope scans.,No,<FINAL_ANSWER> No,No,1
+306,307,test_split,B_A,paper supply,drawing pages,shading control,An increase in paper supply leads to more drawing pages and an increase in drawing pages leads to more shading control.,Yes,<FINAL_ANSWER> No,No,0
+307,308,test_split,B_A,music library,listening hours,rhythm sense,An increase in music library directly leads to more rhythm sense during listening hours.,No,<FINAL_ANSWER> No,No,1
+308,309,test_split,B_A,parking budget,driving outings,traffic patience,An increase in parking budget leads to more driving outings and an increase in driving outings leads to more traffic patience.,Yes,<FINAL_ANSWER> No,No,0
+309,310,test_split,B_A,mentor pool,feedback talks,writing tone,An increase in mentor pool directly leads to more writing tone during feedback talks.,No,<FINAL_ANSWER> No,No,1
+310,311,test_split,B_A,boat rentals,sailing trips,steering skill,An increase in boat rentals leads to more sailing trips and an increase in sailing trips leads to more steering skill.,Yes,<FINAL_ANSWER> No,No,0
+311,312,test_split,B_A,camera storage,photo walks,composition sense,An increase in camera storage directly leads to more composition sense during photo walks.,No,<FINAL_ANSWER> No,No,1
+312,313,test_split,B_A,meeting rooms,planning huddles,roadmap alignment,An increase in meeting rooms leads to more planning huddles and an increase in planning huddles leads to more roadmap alignment.,Yes,<FINAL_ANSWER> No,No,0
+313,314,test_split,B_A,hotline ads,help calls,issue insight,An increase in hotline ads directly leads to more issue insight during help calls.,No,<FINAL_ANSWER> No,No,1
+314,315,test_split,B_A,forum posts,question threads,solution depth,An increase in forum posts leads to more question threads and an increase in question threads leads to more solution depth.,Yes,<FINAL_ANSWER> No,No,0
+315,316,test_split,B_A,library shelves,browsing time,discovery joy,An increase in library shelves directly leads to more discovery joy during browsing time.,No,<FINAL_ANSWER> No,No,1
+316,317,test_split,B_A,talk listings,public talks,speaker confidence,An increase in talk listings leads to more public talks and an increase in public talks leads to more speaker confidence.,Yes,<FINAL_ANSWER> No,No,0
+317,318,test_split,B_A,job postings,interview rounds,hiring accuracy,An increase in job postings directly leads to more hiring accuracy during interview rounds.,No,<FINAL_ANSWER> No,No,1
+318,319,test_split,B_A,match schedule,friendly matches,team chemistry,An increase in match schedule leads to more friendly matches and an increase in friendly matches leads to more team chemistry.,Yes,<FINAL_ANSWER> No,No,0
+319,320,test_split,B_A,grant approvals,field expeditions,terrain knowledge,An increase in grant approvals directly leads to more terrain knowledge during field expeditions.,No,<FINAL_ANSWER> No,No,1
+320,321,test_split,B_A,desk booking,study meetups,concept grasp,An increase in desk booking leads to more study meetups and an increase in study meetups leads to more concept grasp.,Yes,<FINAL_ANSWER> No,No,0
+321,322,test_split,B_A,bike lanes,cycling commutes,balance control,An increase in bike lanes directly leads to more balance control during cycling commutes.,No,<FINAL_ANSWER> No,No,1
+322,323,test_split,B_A,gym coupons,lifting sets,posture control,An increase in gym coupons leads to more lifting sets and an increase in lifting sets leads to more posture control.,Yes,<FINAL_ANSWER> No,No,0
+323,324,test_split,B_A,camera permits,filming walks,framing accuracy,An increase in camera permits directly leads to more framing accuracy during filming walks.,No,<FINAL_ANSWER> No,No,1
+324,325,test_split,B_A,stall rentals,market stalls,pricing confidence,An increase in stall rentals leads to more market stalls and an increase in market stalls leads to more pricing confidence.,Yes,<FINAL_ANSWER> No,No,0
+325,326,test_split,B_A,gear allowance,wall ascents,grip stamina,An increase in gear allowance directly leads to more grip stamina during wall ascents.,No,<FINAL_ANSWER> No,No,1
+326,327,test_split,B_A,lab appointment,culture plates,colony accuracy,An increase in lab appointment leads to more culture plates and an increase in culture plates leads to more colony accuracy.,Yes,<FINAL_ANSWER> No,No,0
+327,328,test_split,B_A,kitchen booking,taste tests,seasoning balance,An increase in kitchen booking directly leads to more seasoning balance during taste tests.,No,<FINAL_ANSWER> No,No,1
+328,329,test_split,B_A,rink voucher,skating loops,ankle stability,An increase in rink voucher leads to more skating loops and an increase in skating loops leads to more ankle stability.,Yes,<FINAL_ANSWER> No,No,0
+329,330,test_split,B_A,debate ticket,podium speeches,voice power,An increase in debate ticket directly leads to more voice power during podium speeches.,No,<FINAL_ANSWER> No,No,1
+330,331,test_split,B_A,airspace permit,drone sorties,steering precision,An increase in airspace permit leads to more drone sorties and an increase in drone sorties leads to more steering precision.,Yes,<FINAL_ANSWER> No,No,0
+331,332,test_split,B_A,studio schedule,camera setups,shot consistency,An increase in studio schedule directly leads to more shot consistency during camera setups.,No,<FINAL_ANSWER> No,No,1
+332,333,test_split,B_A,volunteer badge,outreach shifts,empathy depth,An increase in volunteer badge leads to more outreach shifts and an increase in outreach shifts leads to more empathy depth.,Yes,<FINAL_ANSWER> No,No,0
+333,334,test_split,B_A,garden share,watering turns,leaf fullness,An increase in garden share directly leads to more leaf fullness during watering turns.,No,<FINAL_ANSWER> No,No,1
+334,335,test_split,B_A,coach stipend,sprint repeats,stride efficiency,An increase in coach stipend leads to more sprint repeats and an increase in sprint repeats leads to more stride efficiency.,Yes,<FINAL_ANSWER> No,No,0
+335,336,test_split,B_A,archive membership,document reviews,citation accuracy,An increase in archive membership directly leads to more citation accuracy during document reviews.,No,<FINAL_ANSWER> No,No,1
+336,337,test_split,B_A,conference badge,poster talks,networking ease,An increase in conference badge leads to more poster talks and an increase in poster talks leads to more networking ease.,Yes,<FINAL_ANSWER> No,No,0
+337,338,test_split,B_A,workshop pass,solder builds,joint strength,An increase in workshop pass directly leads to more joint strength during solder builds.,No,<FINAL_ANSWER> No,No,1
+338,339,test_split,B_A,lab voucher,measurement runs,signal precision,An increase in lab voucher leads to more measurement runs and an increase in measurement runs leads to more signal precision.,Yes,<FINAL_ANSWER> No,No,0
+339,340,test_split,B_A,studio lease,rhythm jams,timing cohesion,An increase in studio lease directly leads to more timing cohesion during rhythm jams.,No,<FINAL_ANSWER> No,No,1
+340,341,test_split,B_A,class stipend,lab seminars,concept grasp,An increase in class stipend leads to more lab seminars and an increase in lab seminars leads to more concept grasp.,Yes,<FINAL_ANSWER> No,No,0
+341,342,test_split,B_A,boat permit,rowing outings,stroke power,An increase in boat permit directly leads to more stroke power during rowing outings.,No,<FINAL_ANSWER> No,No,1
+342,343,test_split,B_A,kitchen quota,pastry cycles,timing instinct,An increase in kitchen quota leads to more pastry cycles and an increase in pastry cycles leads to more timing instinct.,Yes,<FINAL_ANSWER> No,No,0
+343,344,test_split,B_A,gallery pass,sculpture tours,art knowledge,An increase in gallery pass directly leads to more art knowledge during sculpture tours.,No,<FINAL_ANSWER> No,No,1
+344,345,test_split,B_A,library quota,reading chapters,plot recall,An increase in library quota leads to more reading chapters and an increase in reading chapters leads to more plot recall.,Yes,<FINAL_ANSWER> No,No,0
+345,346,test_split,B_A,tool budget,maintenance jobs,repair skill,An increase in tool budget directly leads to more repair skill during maintenance jobs.,No,<FINAL_ANSWER> No,No,1
+346,347,test_split,B_A,stage tickets,improv scenes,wit speed,An increase in stage tickets leads to more improv scenes and an increase in improv scenes leads to more wit speed.,Yes,<FINAL_ANSWER> No,No,0
+347,348,test_split,B_A,clinic credits,screening visits,diagnosis knowledge,An increase in clinic credits directly leads to more diagnosis knowledge during screening visits.,No,<FINAL_ANSWER> No,No,1
+348,349,test_split,B_A,mentor roster,critique notes,writing polish,An increase in mentor roster leads to more critique notes and an increase in critique notes leads to more writing polish.,Yes,<FINAL_ANSWER> No,No,0
+349,350,test_split,B_A,track entry,relay heats,baton handling,An increase in track entry directly leads to more baton handling during relay heats.,No,<FINAL_ANSWER> No,No,1
+350,351,test_split,B_A,route signage,delivery runs,timing accuracy,An increase in route signage leads to more delivery runs and an increase in delivery runs leads to more timing accuracy.,Yes,<FINAL_ANSWER> No,No,0
+351,352,test_split,B_A,workroom access,prototype builds,design intuition,An increase in workroom access directly leads to more design intuition during prototype builds.,No,<FINAL_ANSWER> No,No,1
+352,353,test_split,B_A,kiln availability,pottery firings,surface finish,An increase in kiln availability leads to more pottery firings and an increase in pottery firings leads to more surface finish.,Yes,<FINAL_ANSWER> No,No,0
+353,354,test_split,B_A,orchard permits,picking walks,harvest timing,An increase in orchard permits directly leads to more harvest timing during picking walks.,No,<FINAL_ANSWER> No,No,1
+354,355,test_split,B_A,seminar seating,question turns,response sharpness,An increase in seminar seating leads to more question turns and an increase in question turns leads to more response sharpness.,Yes,<FINAL_ANSWER> No,No,0
+355,356,test_split,B_A,trail shuttle,hiking loops,footing confidence,An increase in trail shuttle directly leads to more footing confidence during hiking loops.,No,<FINAL_ANSWER> No,No,1
+356,357,test_split,B_A,forum visibility,question threads,solution depth,An increase in forum visibility leads to more question threads and an increase in question threads leads to more solution depth.,Yes,<FINAL_ANSWER> No,No,0
+357,358,test_split,B_A,exhibit passes,gallery strolls,style refinement,An increase in exhibit passes directly leads to more style refinement during gallery strolls.,No,<FINAL_ANSWER> No,No,1
+358,359,test_split,B_A,class enrollment,study seminars,concept grasp,An increase in class enrollment leads to more study seminars and an increase in study seminars leads to more concept grasp.,Yes,<FINAL_ANSWER> Yes,Yes,1
+359,360,test_split,B_A,shift openings,kitchen shifts,service tempo,An increase in shift openings directly leads to more service tempo during kitchen shifts.,No,<FINAL_ANSWER> No,No,1
+360,361,test_split,B_A,jam invitations,ensemble plays,groove cohesion,An increase in jam invitations leads to more ensemble plays and an increase in ensemble plays leads to more groove cohesion.,Yes,<FINAL_ANSWER> No,No,0
+361,362,test_split,B_A,camp transport,field patrols,route awareness,An increase in camp transport directly leads to more route awareness during field patrols.,No,<FINAL_ANSWER> No,No,1
+362,363,test_split,B_A,library lending,reading nights,story recall,An increase in library lending leads to more reading nights and an increase in reading nights leads to more story recall.,Yes,<FINAL_ANSWER> No,No,0
+363,364,test_split,B_A,market listings,buyer chats,price intuition,An increase in market listings directly leads to more price intuition during buyer chats.,No,<FINAL_ANSWER> No,No,1
+364,365,test_split,B_A,clinic scheduling,health checkins,symptom awareness,An increase in clinic scheduling leads to more health checkins and an increase in health checkins leads to more symptom awareness.,Yes,<FINAL_ANSWER> No,No,0
+365,366,test_split,B_A,mentor directory,critique talks,draft polish,An increase in mentor directory directly leads to more draft polish during critique talks.,No,<FINAL_ANSWER> No,No,1
+366,367,test_split,B_A,track access,sprint repeats,endurance boost,An increase in track access leads to more sprint repeats and an increase in sprint repeats leads to more endurance boost.,Yes,<FINAL_ANSWER> No,No,0
+367,368,test_split,B_A,microphone access,voice takes,tone control,An increase in microphone access directly leads to more tone control during voice takes.,No,<FINAL_ANSWER> No,No,1
+368,369,test_split,B_A,cookware rental,baking batches,heat timing,An increase in cookware rental leads to more baking batches and an increase in baking batches leads to more heat timing.,Yes,<FINAL_ANSWER> No,No,0
+369,370,test_split,B_A,kayak rentals,paddle outings,stroke rhythm,An increase in kayak rentals directly leads to more stroke rhythm during paddle outings.,No,<FINAL_ANSWER> No,No,1
+370,371,test_split,B_A,workshop entry,solder builds,joint reliability,An increase in workshop entry leads to more solder builds and an increase in solder builds leads to more joint reliability.,Yes,<FINAL_ANSWER> No,No,0
+371,372,test_split,B_A,room reservation,planning huddles,roadmap alignment,An increase in room reservation directly leads to more roadmap alignment during planning huddles.,No,<FINAL_ANSWER> No,No,1
+372,373,test_split,B_A,arena seats,game watches,strategy insight,An increase in arena seats leads to more game watches and an increase in game watches leads to more strategy insight.,Yes,<FINAL_ANSWER> No,No,0
+373,374,test_split,B_A,therapy transport,rehab visits,motion range,An increase in therapy transport directly leads to more motion range during rehab visits.,No,<FINAL_ANSWER> No,No,1
+374,375,test_split,B_A,studio calendar,dance sequences,posture steadiness,An increase in studio calendar leads to more dance sequences and an increase in dance sequences leads to more posture steadiness.,Yes,<FINAL_ANSWER> No,No,0
+375,376,test_split,B_A,parking allowance,commute rides,route familiarity,An increase in parking allowance directly leads to more route familiarity during commute rides.,No,<FINAL_ANSWER> No,No,1
+376,377,test_split,B_A,seat expansion,workshop attendance,tool mastery,An increase in seat expansion leads to more workshop attendance and an increase in workshop attendance leads to more tool mastery.,Yes,<FINAL_ANSWER> No,No,0
+377,378,test_split,B_A,clinic scheduling,screening rounds,symptom awareness,An increase in clinic scheduling directly leads to more symptom awareness during screening rounds.,No,<FINAL_ANSWER> No,No,1
+378,379,test_split,B_A,studio capacity,improv scenes,wit speed,An increase in studio capacity leads to more improv scenes and an increase in improv scenes leads to more wit speed.,Yes,<FINAL_ANSWER> No,No,0
+379,380,test_split,B_A,reagent stock,culture plates,colony accuracy,An increase in reagent stock directly leads to more colony accuracy during culture plates.,No,<FINAL_ANSWER> No,No,1
+380,381,test_split,B_A,bike rentals,trail loops,balance control,An increase in bike rentals leads to more trail loops and an increase in trail loops leads to more balance control.,Yes,<FINAL_ANSWER> No,No,0
+381,382,test_split,B_A,outing signups,survey outings,mapping accuracy,An increase in outing signups directly leads to more mapping accuracy during survey outings.,No,<FINAL_ANSWER> No,No,1
+382,383,test_split,B_A,feedback slots,feedback exchanges,draft cohesion,An increase in feedback slots leads to more feedback exchanges and an increase in feedback exchanges leads to more draft cohesion.,Yes,<FINAL_ANSWER> No,No,0
+383,384,test_split,B_A,ticket supply,museum walks,artifact insight,An increase in ticket supply directly leads to more artifact insight during museum walks.,No,<FINAL_ANSWER> No,No,1
+384,385,test_split,B_A,studio openings,choreo runs,step precision,An increase in studio openings leads to more choreo runs and an increase in choreo runs leads to more step precision.,Yes,<FINAL_ANSWER> No,No,0
+385,386,test_split,B_A,shift postings,cook rotations,timing intuition,An increase in shift postings directly leads to more timing intuition during cook rotations.,No,<FINAL_ANSWER> No,No,1
+386,387,test_split,B_A,choir seats,voice rehearsals,pitch control,An increase in choir seats leads to more voice rehearsals and an increase in voice rehearsals leads to more pitch control.,Yes,<FINAL_ANSWER> No,No,0
+387,388,test_split,B_A,podium access,panel answers,speaking fluency,An increase in podium access directly leads to more speaking fluency during panel answers.,No,<FINAL_ANSWER> No,No,1
+388,389,test_split,B_A,watering credit,garden rounds,soil moisture,An increase in watering credit leads to more garden rounds and an increase in garden rounds leads to more soil moisture.,Yes,<FINAL_ANSWER> No,No,0
+389,390,test_split,B_A,invite volume,press interviews,question skill,An increase in invite volume directly leads to more question skill during press interviews.,No,<FINAL_ANSWER> No,No,1
+390,391,test_split,B_A,lab time,calibration tests,instrument accuracy,An increase in lab time leads to more calibration tests and an increase in calibration tests leads to more instrument accuracy.,Yes,<FINAL_ANSWER> Yes,Yes,1
+391,392,test_split,B_A,arena entry,match watches,play knowledge,An increase in arena entry directly leads to more play knowledge during match watches.,No,<FINAL_ANSWER> No,No,1
+392,393,test_split,B_A,dock schedule,rowing outings,stroke rhythm,An increase in dock schedule leads to more rowing outings and an increase in rowing outings leads to more stroke rhythm.,Yes,<FINAL_ANSWER> No,No,0
+393,394,test_split,B_A,flight quota,simulator sorties,flare control,An increase in flight quota directly leads to more flare control during simulator sorties.,No,<FINAL_ANSWER> No,No,1
+394,395,test_split,B_A,archive hours,source reviews,citation accuracy,An increase in archive hours leads to more source reviews and an increase in source reviews leads to more citation accuracy.,Yes,<FINAL_ANSWER> Yes,Yes,1
+395,396,test_split,B_A,farm share,picking shifts,sorting speed,An increase in farm share directly leads to more sorting speed during picking shifts.,No,<FINAL_ANSWER> No,No,1
+396,397,test_split,B_A,rehearsal allotment,orchestra runs,rhythm cohesion,An increase in rehearsal allotment leads to more orchestra runs and an increase in orchestra runs leads to more rhythm cohesion.,Yes,<FINAL_ANSWER> No,No,0
+397,398,test_split,B_A,hall capacity,health seminars,prevention knowledge,An increase in hall capacity directly leads to more prevention knowledge during health seminars.,No,<FINAL_ANSWER> No,No,1
+398,399,test_split,B_A,guide staffing,night patrols,hazard awareness,An increase in guide staffing leads to more night patrols and an increase in night patrols leads to more hazard awareness.,Yes,<FINAL_ANSWER> No,No,0
+399,400,test_split,B_A,pantry stock,meal batches,cook confidence,An increase in pantry stock directly leads to more cook confidence during meal batches.,No,<FINAL_ANSWER> No,No,1
+400,401,test_split,B_A,kiln coupons,firing cycles,glaze evenness,An increase in kiln coupons leads to more firing cycles and an increase in firing cycles leads to more glaze evenness.,Yes,<FINAL_ANSWER> No,No,0
+401,402,test_split,B_A,boat tickets,harbor outings,sail timing,An increase in boat tickets directly leads to more sail timing during harbor outings.,No,<FINAL_ANSWER> No,No,1
+402,403,test_split,B_A,tutor stipend,office visits,concept clarity,An increase in tutor stipend leads to more office visits and an increase in office visits leads to more concept clarity.,Yes,<FINAL_ANSWER> No,No,0
+403,404,test_split,B_A,archive permits,catalog reviews,citation accuracy,An increase in archive permits directly leads to more citation accuracy during catalog reviews.,No,<FINAL_ANSWER> No,No,1
+404,405,test_split,B_A,stage invitations,improv rounds,joke timing,An increase in stage invitations leads to more improv rounds and an increase in improv rounds leads to more joke timing.,Yes,<FINAL_ANSWER> No,No,0
+405,406,test_split,B_A,gallery vouchers,sketch walks,proportion sense,An increase in gallery vouchers directly leads to more proportion sense during sketch walks.,No,<FINAL_ANSWER> No,No,1
+406,407,test_split,B_A,pool passes,swim intervals,breath stamina,An increase in pool passes leads to more swim intervals and an increase in swim intervals leads to more breath stamina.,Yes,<FINAL_ANSWER> No,No,0
+407,408,test_split,B_A,map access,route walks,landmark memory,An increase in map access directly leads to more landmark memory during route walks.,No,<FINAL_ANSWER> No,No,1
+408,409,test_split,B_A,workshop keys,build attempts,tool mastery,An increase in workshop keys leads to more build attempts and an increase in build attempts leads to more tool mastery.,Yes,<FINAL_ANSWER> No,No,0
+409,410,test_split,B_A,studio vouchers,mixing rounds,balance judgment,An increase in studio vouchers directly leads to more balance judgment during mixing rounds.,No,<FINAL_ANSWER> No,No,1
+410,411,test_split,B_A,forge passes,metal shaping,hammer control,An increase in forge passes leads to more metal shaping and an increase in metal shaping leads to more hammer control.,Yes,<FINAL_ANSWER> No,No,0
+411,412,test_split,B_A,debate passes,argument rounds,rebuttal speed,An increase in debate passes directly leads to more rebuttal speed during argument rounds.,No,<FINAL_ANSWER> No,No,1
+412,413,test_split,B_A,greenhouse access,sprout checks,growth insight,An increase in greenhouse access leads to more sprout checks and an increase in sprout checks leads to more growth insight.,Yes,<FINAL_ANSWER> No,No,0
+413,414,test_split,B_A,music credits,rehearsal takes,tempo control,An increase in music credits directly leads to more tempo control during rehearsal takes.,No,<FINAL_ANSWER> No,No,1
+414,415,test_split,B_A,airline credits,simulator hours,landing precision,An increase in airline credits leads to more simulator hours and an increase in simulator hours leads to more landing precision.,Yes,<FINAL_ANSWER> Yes,Yes,1
+415,416,test_split,B_A,vineyard pass,tasting visits,aroma sense,An increase in vineyard pass directly leads to more aroma sense during tasting visits.,No,<FINAL_ANSWER> No,No,1
+416,417,test_split,B_A,podcast access,listening hours,topic recall,An increase in podcast access leads to more listening hours and an increase in listening hours leads to more topic recall.,Yes,<FINAL_ANSWER> No,No,0
+417,418,test_split,B_A,marina permit,sailing lessons,knot skill,An increase in marina permit directly leads to more knot skill during sailing lessons.,No,<FINAL_ANSWER> No,No,1
+418,419,test_split,B_A,trail permits,canyon hikes,footing confidence,An increase in trail permits leads to more canyon hikes and an increase in canyon hikes leads to more footing confidence.,Yes,<FINAL_ANSWER> No,No,0
+419,420,test_split,B_A,museum subscription,audio tours,exhibit knowledge,An increase in museum subscription directly leads to more exhibit knowledge during audio tours.,No,<FINAL_ANSWER> No,No,1
+420,421,test_split,B_A,chef stipend,kitchen shifts,station familiarity,An increase in chef stipend leads to more kitchen shifts and an increase in kitchen shifts leads to more station familiarity.,Yes,<FINAL_ANSWER> No,No,0
+421,422,test_split,B_A,mentor budget,review meetings,draft cohesion,An increase in mentor budget directly leads to more draft cohesion during review meetings.,No,<FINAL_ANSWER> No,No,1
+422,423,test_split,B_A,astronomy tickets,night watches,constellation recall,An increase in astronomy tickets leads to more night watches and an increase in night watches leads to more constellation recall.,Yes,<FINAL_ANSWER> No,No,0
+423,424,test_split,B_A,lecture tickets,seminar visits,concept recall,An increase in lecture tickets directly leads to more concept recall during seminar visits.,No,<FINAL_ANSWER> No,No,1
+424,425,test_split,B_A,harbor passes,rowing outings,stroke rhythm,An increase in harbor passes leads to more rowing outings and an increase in rowing outings leads to more stroke rhythm.,Yes,<FINAL_ANSWER> No,No,0
+425,426,test_split,B_A,advisor slots,planning chats,direction certainty,An increase in advisor slots directly leads to more direction certainty during planning chats.,No,<FINAL_ANSWER> No,No,1
+426,427,test_split,B_A,gallery hours,sketch walks,proportion sense,An increase in gallery hours leads to more sketch walks and an increase in sketch walks leads to more proportion sense.,Yes,<FINAL_ANSWER> No,No,0
+427,428,test_split,B_A,kitchen access,tasting rounds,flavor judgment,An increase in kitchen access directly leads to more flavor judgment during tasting rounds.,No,<FINAL_ANSWER> No,No,1
+428,429,test_split,B_A,clinic scheduling,screening rounds,prevention insight,An increase in clinic scheduling leads to more screening rounds and an increase in screening rounds leads to more prevention insight.,Yes,<FINAL_ANSWER> No,No,0
+429,430,test_split,B_A,field funding,survey outings,coverage breadth,An increase in field funding directly leads to more coverage breadth during survey outings.,No,<FINAL_ANSWER> No,No,1
+430,431,test_split,B_A,studio booking,dance sequences,posture steadiness,An increase in studio booking leads to more dance sequences and an increase in dance sequences leads to more posture steadiness.,Yes,<FINAL_ANSWER> No,No,0
+431,432,test_split,B_A,lab staffing,calibration runs,instrument accuracy,An increase in lab staffing directly leads to more instrument accuracy during calibration runs.,No,<FINAL_ANSWER> No,No,1
+432,433,test_split,B_A,archive permits,source reviews,reference precision,An increase in archive permits leads to more source reviews and an increase in source reviews leads to more reference precision.,Yes,<FINAL_ANSWER> No,No,0
+433,434,test_split,B_A,route signage,delivery loops,timing consistency,An increase in route signage directly leads to more timing consistency during delivery loops.,No,<FINAL_ANSWER> No,No,1
+434,435,test_split,B_A,studio rentals,voice sessions,tone stability,An increase in studio rentals leads to more voice sessions and an increase in voice sessions leads to more tone stability.,Yes,<FINAL_ANSWER> No,No,0
+435,436,test_split,B_A,dock quotas,paddle trips,steering confidence,An increase in dock quotas directly leads to more steering confidence during paddle trips.,No,<FINAL_ANSWER> No,No,1
+436,437,test_split,B_A,hall seating,seminar attendance,concept mastery,An increase in hall seating leads to more seminar attendance and an increase in seminar attendance leads to more concept mastery.,Yes,<FINAL_ANSWER> No,No,0
+437,438,test_split,B_A,farm transport,harvest shifts,sorting speed,An increase in farm transport directly leads to more sorting speed during harvest shifts.,No,<FINAL_ANSWER> No,No,1
+438,439,test_split,B_A,ranger staffing,trail patrols,risk vigilance,An increase in ranger staffing leads to more trail patrols and an increase in trail patrols leads to more risk vigilance.,Yes,<FINAL_ANSWER> No,No,0
+439,440,test_split,B_A,scanner access,microscope scans,detection skill,An increase in scanner access directly leads to more detection skill during microscope scans.,No,<FINAL_ANSWER> No,No,1
+440,441,test_split,B_A,clinic shuttle,rehab visits,balance recovery,An increase in clinic shuttle leads to more rehab visits and an increase in rehab visits leads to more balance recovery.,Yes,<FINAL_ANSWER> No,No,0
+441,442,test_split,B_A,studio permits,mixing sessions,balance judgment,An increase in studio permits directly leads to more balance judgment during mixing sessions.,No,<FINAL_ANSWER> No,No,1
+442,443,test_split,B_A,library privileges,borrow cycles,reading momentum,An increase in library privileges leads to more borrow cycles and an increase in borrow cycles leads to more reading momentum.,Yes,<FINAL_ANSWER> No,No,0
+443,444,test_split,B_A,expo funding,poster sessions,network reach,An increase in expo funding directly leads to more network reach during poster sessions.,No,<FINAL_ANSWER> No,No,1
+444,445,test_split,B_A,arena passes,match replays,strategy recall,An increase in arena passes leads to more match replays and an increase in match replays leads to more strategy recall.,Yes,<FINAL_ANSWER> No,No,0
+445,446,test_split,B_A,garden keys,greenhouse checks,growth insight,An increase in garden keys directly leads to more growth insight during greenhouse checks.,No,<FINAL_ANSWER> No,No,1
+446,447,test_split,B_A,runway permits,flight sorties,roll control,An increase in runway permits leads to more flight sorties and an increase in flight sorties leads to more roll control.,Yes,<FINAL_ANSWER> No,No,0
+447,448,test_split,B_A,theater booking,monologue runs,delivery poise,An increase in theater booking directly leads to more delivery poise during monologue runs.,No,<FINAL_ANSWER> No,No,1
+448,449,test_split,B_A,mentor budget,review meetings,draft cohesion,An increase in mentor budget leads to more review meetings and an increase in review meetings leads to more draft cohesion.,Yes,<FINAL_ANSWER> No,No,0
+449,450,test_split,B_A,drill schedule,evac drills,response agility,An increase in drill schedule directly leads to more response agility during evac drills.,No,<FINAL_ANSWER> No,No,1
+450,451,test_split,B_A,flight vouchers,simulator landings,flare control,An increase in flight vouchers leads to more simulator landings and an increase in simulator landings leads to more flare control.,Yes,<FINAL_ANSWER> No,No,0
+451,452,test_split,B_A,gear allowance,repair attempts,fix confidence,An increase in gear allowance directly leads to more fix confidence during repair attempts.,No,<FINAL_ANSWER> No,No,1
+452,453,test_split,B_A,badge issuance,field patrols,hazard awareness,An increase in badge issuance leads to more field patrols and an increase in field patrols leads to more hazard awareness.,Yes,<FINAL_ANSWER> No,No,0
+453,454,test_split,B_A,wardrobe budget,costume rehearsals,movement ease,An increase in wardrobe budget directly leads to more movement ease during costume rehearsals.,No,<FINAL_ANSWER> No,No,1
+454,455,test_split,B_A,printer quotas,draft printings,layout clarity,An increase in printer quotas leads to more draft printings and an increase in draft printings leads to more layout clarity.,Yes,<FINAL_ANSWER> No,No,0
+455,456,test_split,B_A,booking priority,titration trials,endpoint accuracy,An increase in booking priority directly leads to more endpoint accuracy during titration trials.,No,<FINAL_ANSWER> No,No,1
+456,457,test_split,B_A,studio keys,piano sessions,finger agility,An increase in studio keys leads to more piano sessions and an increase in piano sessions leads to more finger agility.,Yes,<FINAL_ANSWER> No,No,0
+457,458,test_split,B_A,coach stipend,sparring rounds,guard reflex,An increase in coach stipend directly leads to more guard reflex during sparring rounds.,No,<FINAL_ANSWER> No,No,1
+458,459,test_split,B_A,museum grants,curator talks,era insight,An increase in museum grants leads to more curator talks and an increase in curator talks leads to more era insight.,Yes,<FINAL_ANSWER> No,No,0
+459,460,test_split,B_A,lab bookings,bench experiments,measurement skill,An increase in lab bookings directly leads to more measurement skill during bench experiments.,No,<FINAL_ANSWER> No,No,1
+460,461,test_split,B_A,market permits,vendor tastings,flavor memory,An increase in market permits leads to more vendor tastings and an increase in vendor tastings leads to more flavor memory.,Yes,<FINAL_ANSWER> No,No,0
+461,462,test_split,B_A,race entries,track runs,pace awareness,An increase in race entries directly leads to more pace awareness during track runs.,No,<FINAL_ANSWER> No,No,1
+462,463,test_split,B_A,camera credits,portrait shoots,lighting sense,An increase in camera credits leads to more portrait shoots and an increase in portrait shoots leads to more lighting sense.,Yes,<FINAL_ANSWER> No,No,0
+463,464,test_split,B_A,language exchanges,conversation calls,accent comfort,An increase in language exchanges directly leads to more accent comfort during conversation calls.,No,<FINAL_ANSWER> No,No,1
+464,465,test_split,B_A,lab transport,sampling excursions,habitat knowledge,An increase in lab transport leads to more sampling excursions and an increase in sampling excursions leads to more habitat knowledge.,Yes,<FINAL_ANSWER> No,No,0
+465,466,test_split,B_A,rehearsal bookings,scene runthroughs,line recall,An increase in rehearsal bookings directly leads to more line recall during scene runthroughs.,No,<FINAL_ANSWER> No,No,1
+466,467,test_split,B_A,prep schedule,prep cycles,knife control,An increase in prep schedule leads to more prep cycles and an increase in prep cycles leads to more knife control.,Yes,<FINAL_ANSWER> No,No,0
+467,468,test_split,B_A,chorus funding,sectional rehearsals,blend precision,An increase in chorus funding directly leads to more blend precision during sectional rehearsals.,No,<FINAL_ANSWER> No,No,1
+468,469,test_split,B_A,debate funding,mock debates,rebuttal speed,An increase in debate funding leads to more mock debates and an increase in mock debates leads to more rebuttal speed.,Yes,<FINAL_ANSWER> No,No,0
+469,470,test_split,B_A,climb vouchers,boulder attempts,foot precision,An increase in climb vouchers directly leads to more foot precision during boulder attempts.,No,<FINAL_ANSWER> No,No,1
+470,471,test_split,B_A,stage coupons,improv sets,timing agility,An increase in stage coupons leads to more improv sets and an increase in improv sets leads to more timing agility.,Yes,<FINAL_ANSWER> No,No,0
+471,472,test_split,B_A,reading stipend,book discussions,theme insight,An increase in reading stipend directly leads to more theme insight during book discussions.,No,<FINAL_ANSWER> No,No,1
+472,473,test_split,B_A,workshop passes,robot demos,system insight,An increase in workshop passes leads to more robot demos and an increase in robot demos leads to more system insight.,Yes,<FINAL_ANSWER> No,No,0
+473,474,test_split,B_A,maker tickets,build demos,tool familiarity,An increase in maker tickets directly leads to more tool familiarity during build demos.,No,<FINAL_ANSWER> No,No,1
+474,475,test_split,B_A,lab clearance,sample analyses,result confidence,An increase in lab clearance leads to more sample analyses and an increase in sample analyses leads to more result confidence.,Yes,<FINAL_ANSWER> No,No,0
+475,476,test_split,B_A,studio grants,recording takes,tone control,An increase in studio grants directly leads to more tone control during recording takes.,No,<FINAL_ANSWER> No,No,1
+476,477,test_split,B_A,travel stipend,museum visits,artifact memory,An increase in travel stipend leads to more museum visits and an increase in museum visits leads to more artifact memory.,Yes,<FINAL_ANSWER> No,No,0
+477,478,test_split,B_A,lab permits,sampling trips,habitat knowledge,An increase in lab permits directly leads to more habitat knowledge during sampling trips.,No,<FINAL_ANSWER> No,No,1
+478,479,test_split,B_A,course seating,coding labs,bug intuition,An increase in course seating leads to more coding labs and an increase in coding labs leads to more bug intuition.,Yes,<FINAL_ANSWER> No,No,0
+479,480,test_split,B_A,arena bookings,scrimmage games,decision speed,An increase in arena bookings directly leads to more decision speed during scrimmage games.,No,<FINAL_ANSWER> No,No,1
+480,481,test_split,B_A,dock coupons,sailing lessons,tack judgment,An increase in dock coupons leads to more sailing lessons and an increase in sailing lessons leads to more tack judgment.,Yes,<FINAL_ANSWER> No,No,0
+481,482,test_split,B_A,clinic slots,rehab checkins,balance recovery,An increase in clinic slots directly leads to more balance recovery during rehab checkins.,No,<FINAL_ANSWER> No,No,1
+482,483,test_split,B_A,kitchen passes,prep shifts,knife control,An increase in kitchen passes leads to more prep shifts and an increase in prep shifts leads to more knife control.,Yes,<FINAL_ANSWER> No,No,0
+483,484,test_split,B_A,sponsor outreach,demo showcases,pitch fluency,An increase in sponsor outreach directly leads to more pitch fluency during demo showcases.,No,<FINAL_ANSWER> No,No,1
+484,485,test_split,B_A,grant travel,conference talks,network reach,An increase in grant travel leads to more conference talks and an increase in conference talks leads to more network reach.,Yes,<FINAL_ANSWER> No,No,0
+485,486,test_split,B_A,ticket allotment,theater matinees,line recall,An increase in ticket allotment directly leads to more line recall during theater matinees.,No,<FINAL_ANSWER> No,No,1
+486,487,test_split,B_A,field vehicles,survey outings,coverage breadth,An increase in field vehicles leads to more survey outings and an increase in survey outings leads to more coverage breadth.,Yes,<FINAL_ANSWER> No,No,0
+487,488,test_split,B_A,hall rentals,choir rehearsals,harmony balance,An increase in hall rentals directly leads to more harmony balance during choir rehearsals.,No,<FINAL_ANSWER> No,No,1
+488,489,test_split,B_A,gear sponsorship,climb outings,hold confidence,An increase in gear sponsorship leads to more climb outings and an increase in climb outings leads to more hold confidence.,Yes,<FINAL_ANSWER> No,No,0
+489,490,test_split,B_A,workshop access,build demos,tool familiarity,An increase in workshop access directly leads to more tool familiarity during build demos.,No,<FINAL_ANSWER> No,No,1
+490,491,test_split,B_A,garden leases,planting rounds,soil knowledge,An increase in garden leases leads to more planting rounds and an increase in planting rounds leads to more soil knowledge.,Yes,<FINAL_ANSWER> No,No,0
+491,492,test_split,B_A,press invites,interview turns,answer agility,An increase in press invites directly leads to more answer agility during interview turns.,No,<FINAL_ANSWER> No,No,1
+492,493,test_split,B_A,pilot vouchers,simulator sorties,landing precision,An increase in pilot vouchers leads to more simulator sorties and an increase in simulator sorties leads to more landing precision.,Yes,<FINAL_ANSWER> Yes,Yes,1
+493,494,test_split,B_A,rink discounts,skating loops,edge control,An increase in rink discounts directly leads to more edge control during skating loops.,No,<FINAL_ANSWER> No,No,1
+494,495,test_split,B_A,library funding,reading circles,theme insight,An increase in library funding leads to more reading circles and an increase in reading circles leads to more theme insight.,Yes,<FINAL_ANSWER> No,No,0
+495,496,test_split,B_A,studio time,mixing sessions,tone balance,An increase in studio time directly leads to more tone balance during mixing sessions.,No,<FINAL_ANSWER> No,No,1
+496,497,test_split,B_A,maker credits,solder builds,joint reliability,An increase in maker credits leads to more solder builds and an increase in solder builds leads to more joint reliability.,Yes,<FINAL_ANSWER> No,No,0
+497,498,test_split,B_A,fleet coverage,delivery rounds,timing consistency,An increase in fleet coverage directly leads to more timing consistency during delivery rounds.,No,<FINAL_ANSWER> No,No,1
+498,499,test_split,B_A,orchard transport,picking shifts,sorting speed,An increase in orchard transport leads to more picking shifts and an increase in picking shifts leads to more sorting speed.,Yes,<FINAL_ANSWER> No,No,0
+499,500,test_split,B_A,crew staffing,patrol routes,risk vigilance,An increase in crew staffing directly leads to more risk vigilance during patrol routes.,No,<FINAL_ANSWER> No,No,1
+500,501,test_split,O_D,heater output,chess tournaments,room warmth,Will heater output cause the increase of chess tournaments which in turn causes the increase of room warmth?,No,<FINAL_ANSWER> No,No,1
+501,502,test_split,O_D,fan speed,poetry readings,airflow volume,Will the increase of fan speed directly cause airflow volume during poetry readings?,Yes,<FINAL_ANSWER> No,No,0
+502,503,test_split,O_D,sugar dose,museum tours,drink sweetness,Will sugar dose cause the increase of museum tours which in turn causes the increase of drink sweetness?,No,<FINAL_ANSWER> No,No,1
+503,504,test_split,O_D,lens aperture,craft fairs,photo brightness,Will the increase of lens aperture directly cause photo brightness during craft fairs?,Yes,<FINAL_ANSWER> No,No,0
+504,505,test_split,O_D,brake pressure,garden walks,stop force,Will brake pressure cause the increase of garden walks which in turn causes the increase of stop force?,No,<FINAL_ANSWER> No,No,1
+505,506,test_split,O_D,ink density,choir rehearsals,print darkness,Will the increase of ink density directly cause print darkness during choir rehearsals?,Yes,<FINAL_ANSWER> No,No,0
+506,507,test_split,O_D,screen contrast,picnic lunches,text clarity,Will screen contrast cause the increase of picnic lunches which in turn causes the increase of text clarity?,No,<FINAL_ANSWER> No,No,1
+507,508,test_split,O_D,tire tread,cooking demos,grip strength,Will the increase of tire tread directly cause grip strength during cooking demos?,Yes,<FINAL_ANSWER> No,No,0
+508,509,test_split,O_D,pipe diameter,debate nights,flow volume,Will pipe diameter cause the increase of debate nights which in turn causes the increase of flow volume?,No,<FINAL_ANSWER> No,No,1
+509,510,test_split,O_D,lamp wattage,train rides,light brightness,Will the increase of lamp wattage directly cause light brightness during train rides?,Yes,<FINAL_ANSWER> No,No,0
+510,511,test_split,O_D,battery capacity,stamp trading,device runtime,Will battery capacity cause the increase of stamp trading which in turn causes the increase of device runtime?,No,<FINAL_ANSWER> No,No,1
+511,512,test_split,O_D,rope tension,stargazing nights,knot strength,Will the increase of rope tension directly cause knot strength during stargazing nights?,Yes,<FINAL_ANSWER> No,No,0
+512,513,test_split,O_D,motor torque,book clubs,wheel speed,Will motor torque cause the increase of book clubs which in turn causes the increase of wheel speed?,No,<FINAL_ANSWER> No,No,1
+513,514,test_split,O_D,oven heat,sewing circles,bake speed,Will the increase of oven heat directly cause bake speed during sewing circles?,Yes,<FINAL_ANSWER> No,No,0
+514,515,test_split,O_D,soap amount,campus tours,foam volume,Will soap amount cause the increase of campus tours which in turn causes the increase of foam volume?,No,<FINAL_ANSWER> No,No,1
+515,516,test_split,O_D,window tint,language chats,glare reduction,Will the increase of window tint directly cause glare reduction during language chats?,Yes,<FINAL_ANSWER> No,No,0
+516,517,test_split,O_D,nozzle width,art auctions,spray width,Will nozzle width cause the increase of art auctions which in turn causes the increase of spray width?,No,<FINAL_ANSWER> No,No,1
+517,518,test_split,O_D,paper weight,travel talks,page stiffness,Will the increase of paper weight directly cause page stiffness during travel talks?,Yes,<FINAL_ANSWER> No,No,0
+518,519,test_split,O_D,mic gain,yoga retreats,sound level,Will mic gain cause the increase of yoga retreats which in turn causes the increase of sound level?,No,<FINAL_ANSWER> No,No,1
+519,520,test_split,O_D,filter thickness,pottery classes,smoke removal,Will the increase of filter thickness directly cause smoke removal during pottery classes?,Yes,<FINAL_ANSWER> No,No,0
+520,521,test_split,O_D,paint pigment,bird surveys,color richness,Will paint pigment cause the increase of bird surveys which in turn causes the increase of color richness?,No,<FINAL_ANSWER> No,No,1
+521,522,test_split,O_D,ice cubes,coding sprints,cooling effect,Will the increase of ice cubes directly cause cooling effect during coding sprints?,Yes,<FINAL_ANSWER> No,No,0
+522,523,test_split,O_D,lens zoom,film screenings,image size,Will lens zoom cause the increase of film screenings which in turn causes the increase of image size?,No,<FINAL_ANSWER> No,No,1
+523,524,test_split,O_D,pipe angle,lunch breaks,drain speed,Will the increase of pipe angle directly cause drain speed during lunch breaks?,Yes,<FINAL_ANSWER> No,No,0
+524,525,test_split,O_D,spring stiffness,forum meetings,bounce height,Will spring stiffness cause the increase of forum meetings which in turn causes the increase of bounce height?,No,<FINAL_ANSWER> No,No,1
+525,526,test_split,O_D,brake pads,paper sorting,stopping power,Will the increase of brake pads directly cause stopping power during paper sorting?,Yes,<FINAL_ANSWER> No,No,0
+526,527,test_split,O_D,ink pigment,harvest festivals,color density,Will ink pigment cause the increase of harvest festivals which in turn causes the increase of color density?,No,<FINAL_ANSWER> No,No,1
+527,528,test_split,O_D,sugar syrup,budget workshops,drink sweetness,Will the increase of sugar syrup directly cause drink sweetness during budget workshops?,Yes,<FINAL_ANSWER> No,No,0
+528,529,test_split,O_D,fan blades,pet walks,airflow strength,Will fan blades cause the increase of pet walks which in turn causes the increase of airflow strength?,No,<FINAL_ANSWER> No,No,1
+529,530,test_split,O_D,lamp bulbs,tax audits,light brightness,Will the increase of lamp bulbs directly cause light brightness during tax audits?,Yes,<FINAL_ANSWER> No,No,0
+530,531,test_split,O_D,microphone gain,art critiques,sound volume,Will microphone gain cause the increase of art critiques which in turn causes the increase of sound volume?,No,<FINAL_ANSWER> No,No,1
+531,532,test_split,O_D,wire length,career fairs,signal delay,Will the increase of wire length directly cause signal delay during career fairs?,Yes,<FINAL_ANSWER> No,No,0
+532,533,test_split,O_D,battery size,evening lectures,device runtime,Will battery size cause the increase of evening lectures which in turn causes the increase of device runtime?,No,<FINAL_ANSWER> No,No,1
+533,534,test_split,O_D,contrast ratio,grocery trips,text clarity,Will the increase of contrast ratio directly cause text clarity during grocery trips?,Yes,<FINAL_ANSWER> No,No,0
+534,535,test_split,O_D,shutter time,music recitals,motion blur,Will shutter time cause the increase of music recitals which in turn causes the increase of motion blur?,No,<FINAL_ANSWER> No,No,1
+535,536,test_split,O_D,coolant level,holiday parades,engine cooling,Will the increase of coolant level directly cause engine cooling during holiday parades?,Yes,<FINAL_ANSWER> No,No,0
+536,537,test_split,O_D,salt crystals,beach outings,soup flavor,Will salt crystals cause the increase of beach outings which in turn causes the increase of soup flavor?,No,<FINAL_ANSWER> No,No,1
+537,538,test_split,O_D,padding depth,city tours,seat comfort,Will the increase of padding depth directly cause seat comfort during city tours?,Yes,<FINAL_ANSWER> No,No,0
+538,539,test_split,O_D,carbon filter,office socials,odor removal,Will carbon filter cause the increase of office socials which in turn causes the increase of odor removal?,No,<FINAL_ANSWER> No,No,1
+539,540,test_split,O_D,blanket thickness,volunteer drives,heat retention,Will the increase of blanket thickness directly cause heat retention during volunteer drives?,Yes,<FINAL_ANSWER> No,No,0
+540,541,test_split,O_D,burner power,coffee breaks,boil speed,Will burner power cause the increase of coffee breaks which in turn causes the increase of boil speed?,No,<FINAL_ANSWER> No,No,1
+541,542,test_split,O_D,fabric density,library tours,cloth stiffness,Will the increase of fabric density directly cause cloth stiffness during library tours?,Yes,<FINAL_ANSWER> No,No,0
+542,543,test_split,O_D,detergent dose,hiking meetups,foam volume,Will detergent dose cause the increase of hiking meetups which in turn causes the increase of foam volume?,No,<FINAL_ANSWER> No,No,1
+543,544,test_split,O_D,glass polish,family dinners,reflection clarity,Will the increase of glass polish directly cause reflection clarity during family dinners?,Yes,<FINAL_ANSWER> No,No,0
+544,545,test_split,O_D,sprayer angle,campus rallies,spray spread,Will sprayer angle cause the increase of campus rallies which in turn causes the increase of spray spread?,No,<FINAL_ANSWER> No,No,1
+545,546,test_split,O_D,pedal force,movie premieres,bike speed,Will the increase of pedal force directly cause bike speed during movie premieres?,Yes,<FINAL_ANSWER> No,No,0
+546,547,test_split,O_D,blue filter,training camps,eye comfort,Will blue filter cause the increase of training camps which in turn causes the increase of eye comfort?,No,<FINAL_ANSWER> No,No,1
+547,548,test_split,O_D,wire gauge,craft markets,current flow,Will the increase of wire gauge directly cause current flow during craft markets?,Yes,<FINAL_ANSWER> No,No,0
+548,549,test_split,O_D,charger power,garden picnics,charge speed,Will charger power cause the increase of garden picnics which in turn causes the increase of charge speed?,No,<FINAL_ANSWER> No,No,1
+549,550,test_split,O_D,thread tension,science seminars,stitch tightness,Will the increase of thread tension directly cause stitch tightness during science seminars?,Yes,<FINAL_ANSWER> No,No,0
+550,551,test_split,O_D,ink viscosity,tax filings,stroke thickness,Will ink viscosity cause the increase of tax filings which in turn causes the increase of stroke thickness?,No,<FINAL_ANSWER> No,No,1
+551,552,test_split,O_D,camera shake,cookie swaps,image blur,Will the increase of camera shake directly cause image blur during cookie swaps?,Yes,<FINAL_ANSWER> No,No,0
+552,553,test_split,O_D,tire pressure,stamp auctions,ride smoothness,Will tire pressure cause the increase of stamp auctions which in turn causes the increase of ride smoothness?,No,<FINAL_ANSWER> No,No,1
+553,554,test_split,O_D,lens smear,board games,photo haze,Will the increase of lens smear directly cause photo haze during board games?,Yes,<FINAL_ANSWER> No,No,0
+554,555,test_split,O_D,paint thickness,poetry workshops,coat opacity,Will paint thickness cause the increase of poetry workshops which in turn causes the increase of coat opacity?,No,<FINAL_ANSWER> No,No,1
+555,556,test_split,O_D,brake wear,puzzle marathons,stopping distance,Will the increase of brake wear directly cause stopping distance during puzzle marathons?,Yes,<FINAL_ANSWER> No,No,0
+556,557,test_split,O_D,oven timer,language chats,bake timing,Will oven timer cause the increase of language chats which in turn causes the increase of bake timing?,No,<FINAL_ANSWER> No,No,1
+557,558,test_split,O_D,nozzle clog,film talks,spray strength,Will the increase of nozzle clog directly cause spray strength during film talks?,Yes,<FINAL_ANSWER> No,No,0
+558,559,test_split,O_D,wire resistance,book swaps,heat output,Will wire resistance cause the increase of book swaps which in turn causes the increase of heat output?,No,<FINAL_ANSWER> No,No,1
+559,560,test_split,O_D,fabric weave,chess nights,cloth roughness,Will the increase of fabric weave directly cause cloth roughness during chess nights?,Yes,<FINAL_ANSWER> No,No,0
+560,561,test_split,O_D,lens scratch,recipe planning,photo streaks,Will lens scratch cause the increase of recipe planning which in turn causes the increase of photo streaks?,No,<FINAL_ANSWER> No,No,1
+561,562,test_split,O_D,pump speed,art galleries,water flow,Will the increase of pump speed directly cause water flow during art galleries?,Yes,<FINAL_ANSWER> No,No,0
+562,563,test_split,O_D,sugar crystals,travel journaling,graininess level,Will sugar crystals cause the increase of travel journaling which in turn causes the increase of graininess level?,No,<FINAL_ANSWER> No,No,1
+563,564,test_split,O_D,lamp angle,science fairs,shadow length,Will the increase of lamp angle directly cause shadow length during science fairs?,Yes,<FINAL_ANSWER> No,No,0
+564,565,test_split,O_D,soap concentration,puzzle nights,foam height,Will soap concentration cause the increase of puzzle nights which in turn causes the increase of foam height?,No,<FINAL_ANSWER> No,No,1
+565,566,test_split,O_D,coffee grind,choir lessons,brew strength,Will the increase of coffee grind directly cause brew strength during choir lessons?,Yes,<FINAL_ANSWER> No,No,0
+566,567,test_split,O_D,valve opening,craft markets,stream rate,Will valve opening cause the increase of craft markets which in turn causes the increase of stream rate?,No,<FINAL_ANSWER> No,No,1
+567,568,test_split,O_D,glass coating,meal prep,glare cutoff,Will the increase of glass coating directly cause glare cutoff during meal prep?,Yes,<FINAL_ANSWER> No,No,0
+568,569,test_split,O_D,needle size,tax seminars,stitch spacing,Will needle size cause the increase of tax seminars which in turn causes the increase of stitch spacing?,No,<FINAL_ANSWER> No,No,1
+569,570,test_split,O_D,gear ratio,puzzle breaks,bike cadence,Will the increase of gear ratio directly cause bike cadence during puzzle breaks?,Yes,<FINAL_ANSWER> No,No,0
+570,571,test_split,O_D,paper moisture,reading lunches,sheet curling,Will paper moisture cause the increase of reading lunches which in turn causes the increase of sheet curling?,No,<FINAL_ANSWER> No,No,1
+571,572,test_split,O_D,ink saturation,dinner chats,color depth,Will the increase of ink saturation directly cause color depth during dinner chats?,Yes,<FINAL_ANSWER> No,No,0
+572,573,test_split,O_D,handle length,museum queues,swing leverage,Will handle length cause the increase of museum queues which in turn causes the increase of swing leverage?,No,<FINAL_ANSWER> No,No,1
+573,574,test_split,O_D,mirror polish,cookie tastings,reflection sharpness,Will the increase of mirror polish directly cause reflection sharpness during cookie tastings?,Yes,<FINAL_ANSWER> No,No,0
+574,575,test_split,O_D,pan heat,board meetings,sear level,Will pan heat cause the increase of board meetings which in turn causes the increase of sear level?,No,<FINAL_ANSWER> No,No,1
+575,576,test_split,O_D,blade sharpness,charity auctions,cut precision,Will the increase of blade sharpness directly cause cut precision during charity auctions?,Yes,<FINAL_ANSWER> No,No,0
+576,577,test_split,O_D,fuel octane,art lectures,engine power,Will fuel octane cause the increase of art lectures which in turn causes the increase of engine power?,No,<FINAL_ANSWER> No,No,1
+577,578,test_split,O_D,screen resolution,career seminars,image detail,Will the increase of screen resolution directly cause image detail during career seminars?,Yes,<FINAL_ANSWER> No,No,0
+578,579,test_split,O_D,water salinity,cooking classes,buoyancy level,Will water salinity cause the increase of cooking classes which in turn causes the increase of buoyancy level?,No,<FINAL_ANSWER> No,No,1
+579,580,test_split,O_D,dimmer setting,book launches,light intensity,Will the increase of dimmer setting directly cause light intensity during book launches?,Yes,<FINAL_ANSWER> No,No,0
+580,581,test_split,O_D,glue viscosity,bus departures,bond strength,Will glue viscosity cause the increase of bus departures which in turn causes the increase of bond strength?,No,<FINAL_ANSWER> No,No,1
+581,582,test_split,O_D,air humidity,museum admissions,paper curling,Will the increase of air humidity directly cause paper curling during museum admissions?,Yes,<FINAL_ANSWER> No,No,0
+582,583,test_split,O_D,brake friction,language meetups,stop distance,Will brake friction cause the increase of language meetups which in turn causes the increase of stop distance?,No,<FINAL_ANSWER> No,No,1
+583,584,test_split,O_D,flour moisture,tax workshops,dough stickiness,Will the increase of flour moisture directly cause dough stickiness during tax workshops?,Yes,<FINAL_ANSWER> No,No,0
+584,585,test_split,O_D,filter grade,hiking permits,particle capture,Will filter grade cause the increase of hiking permits which in turn causes the increase of particle capture?,No,<FINAL_ANSWER> No,No,1
+585,586,test_split,O_D,speaker volume,theater lines,sound loudness,Will the increase of speaker volume directly cause sound loudness during theater lines?,Yes,<FINAL_ANSWER> No,No,0
+586,587,test_split,O_D,vinegar strength,book exchanges,taste tang,Will vinegar strength cause the increase of book exchanges which in turn causes the increase of taste tang?,No,<FINAL_ANSWER> No,No,1
+587,588,test_split,O_D,pump voltage,campfire stories,flow rate,Will the increase of pump voltage directly cause flow rate during campfire stories?,Yes,<FINAL_ANSWER> No,No,0
+588,589,test_split,O_D,sugar ratio,theater meetups,syrup thickness,Will sugar ratio cause the increase of theater meetups which in turn causes the increase of syrup thickness?,No,<FINAL_ANSWER> No,No,1
+589,590,test_split,O_D,battery voltage,gallery nights,motor speed,Will the increase of battery voltage directly cause motor speed during gallery nights?,Yes,<FINAL_ANSWER> No,No,0
+590,591,test_split,O_D,slope angle,park strolls,climb effort,Will slope angle cause the increase of park strolls which in turn causes the increase of climb effort?,No,<FINAL_ANSWER> No,No,1
+591,592,test_split,O_D,thread count,seminar talks,fabric softness,Will the increase of thread count directly cause fabric softness during seminar talks?,Yes,<FINAL_ANSWER> No,No,0
+592,593,test_split,O_D,bake duration,coffee tastings,crust firmness,Will bake duration cause the increase of coffee tastings which in turn causes the increase of crust firmness?,No,<FINAL_ANSWER> No,No,1
+593,594,test_split,O_D,refresh rate,commute rides,motion smoothness,Will the increase of refresh rate directly cause motion smoothness during commute rides?,Yes,<FINAL_ANSWER> No,No,0
+594,595,test_split,O_D,brake fluid,festival nights,pedal feel,Will brake fluid cause the increase of festival nights which in turn causes the increase of pedal feel?,No,<FINAL_ANSWER> No,No,1
+595,596,test_split,O_D,handle length,office lunches,swing leverage,Will the increase of handle length directly cause swing leverage during office lunches?,Yes,<FINAL_ANSWER> No,No,0
+596,597,test_split,O_D,nozzle angle,winter parades,spray arc,Will nozzle angle cause the increase of winter parades which in turn causes the increase of spray arc?,No,<FINAL_ANSWER> No,No,1
+597,598,test_split,O_D,mirror polish,craft circles,reflection sharpness,Will the increase of mirror polish directly cause reflection sharpness during craft circles?,Yes,<FINAL_ANSWER> No,No,0
+598,599,test_split,O_D,pan heat,lecture queues,sear level,Will pan heat cause the increase of lecture queues which in turn causes the increase of sear level?,No,<FINAL_ANSWER> No,No,1
+599,600,test_split,O_D,cable length,family dinners,signal lag,Will the increase of cable length directly cause signal lag during family dinners?,Yes,<FINAL_ANSWER> No,No,0
+600,601,test_split,O_D,heater setting,flower markets,room warmth,Will heater setting cause the increase of flower markets which in turn causes the increase of room warmth?,No,<FINAL_ANSWER> No,No,1
+601,602,test_split,O_D,screen brightness,library auctions,glare level,Will the increase of screen brightness directly cause glare level during library auctions?,Yes,<FINAL_ANSWER> No,No,0
+602,603,test_split,O_D,tire tread,art banquets,road grip,Will tire tread cause the increase of art banquets which in turn causes the increase of road grip?,No,<FINAL_ANSWER> No,No,1
+603,604,test_split,O_D,coffee roast,campus tours,bitterness level,Will the increase of coffee roast directly cause bitterness level during campus tours?,Yes,<FINAL_ANSWER> No,No,0
+604,605,test_split,O_D,fan speed,poetry readings,airflow strength,Will fan speed cause the increase of poetry readings which in turn causes the increase of airflow strength?,No,<FINAL_ANSWER> No,No,1
+605,606,test_split,O_D,paint pigment,science talks,color depth,Will the increase of paint pigment directly cause color depth during science talks?,Yes,<FINAL_ANSWER> No,No,0
+606,607,test_split,O_D,nozzle diameter,movie matinees,spray width,Will nozzle diameter cause the increase of movie matinees which in turn causes the increase of spray width?,No,<FINAL_ANSWER> No,No,1
+607,608,test_split,O_D,wire thickness,garden brunches,current strength,Will the increase of wire thickness directly cause current strength during garden brunches?,Yes,<FINAL_ANSWER> No,No,0
+608,609,test_split,O_D,foam density,history lectures,cushion firmness,Will foam density cause the increase of history lectures which in turn causes the increase of cushion firmness?,No,<FINAL_ANSWER> No,No,1
+609,610,test_split,O_D,yeast amount,craft fairs,dough rise,Will the increase of yeast amount directly cause dough rise during craft fairs?,Yes,<FINAL_ANSWER> No,No,0
+610,611,test_split,O_D,bulb wattage,book clubs,light intensity,Will bulb wattage cause the increase of book clubs which in turn causes the increase of light intensity?,No,<FINAL_ANSWER> No,No,1
+611,612,test_split,O_D,glass polish,cooking contests,reflection clarity,Will the increase of glass polish directly cause reflection clarity during cooking contests?,Yes,<FINAL_ANSWER> No,No,0
+612,613,test_split,O_D,water depth,film screenings,swim effort,Will water depth cause the increase of film screenings which in turn causes the increase of swim effort?,No,<FINAL_ANSWER> No,No,1
+613,614,test_split,O_D,pedal weight,lecture breaks,ride effort,Will the increase of pedal weight directly cause ride effort during lecture breaks?,Yes,<FINAL_ANSWER> No,No,0
+614,615,test_split,O_D,ink load,museum brunches,mark darkness,Will ink load cause the increase of museum brunches which in turn causes the increase of mark darkness?,No,<FINAL_ANSWER> No,No,1
+615,616,test_split,O_D,tap opening,dance socials,water flow,Will the increase of tap opening directly cause water flow during dance socials?,Yes,<FINAL_ANSWER> No,No,0
+616,617,test_split,O_D,pepper amount,garden tours,heat intensity,Will pepper amount cause the increase of garden tours which in turn causes the increase of heat intensity?,No,<FINAL_ANSWER> No,No,1
+617,618,test_split,O_D,spring stiffness,alumni dinners,bounce height,Will the increase of spring stiffness directly cause bounce height during alumni dinners?,Yes,<FINAL_ANSWER> No,No,0
+618,619,test_split,O_D,oil viscosity,campus picnics,engine drag,Will oil viscosity cause the increase of campus picnics which in turn causes the increase of engine drag?,No,<FINAL_ANSWER> No,No,1
+619,620,test_split,O_D,blade angle,theater nights,cut smoothness,Will the increase of blade angle directly cause cut smoothness during theater nights?,Yes,<FINAL_ANSWER> No,No,0
+620,621,test_split,O_D,aperture size,concert intervals,depth blur,Will aperture size cause the increase of concert intervals which in turn causes the increase of depth blur?,No,<FINAL_ANSWER> No,No,1
+621,622,test_split,O_D,rope diameter,campfire songs,tensile strength,Will the increase of rope diameter directly cause tensile strength during campfire songs?,Yes,<FINAL_ANSWER> No,No,0
+622,623,test_split,O_D,sugar crystals,market strolls,graininess level,Will sugar crystals cause the increase of market strolls which in turn causes the increase of graininess level?,No,<FINAL_ANSWER> No,No,1
+623,624,test_split,O_D,paper humidity,holiday banquets,page warping,Will the increase of paper humidity directly cause page warping during holiday banquets?,Yes,<FINAL_ANSWER> No,No,0
+624,625,test_split,O_D,amp gain,gallery openings,sound loudness,Will amp gain cause the increase of gallery openings which in turn causes the increase of sound loudness?,No,<FINAL_ANSWER> No,No,1
+625,626,test_split,O_D,thread tension,poetry circles,stitch tightness,Will the increase of thread tension directly cause stitch tightness during poetry circles?,Yes,<FINAL_ANSWER> No,No,0
+626,627,test_split,O_D,paper acidity,campus banquets,yellowing speed,Will paper acidity cause the increase of campus banquets which in turn causes the increase of yellowing speed?,No,<FINAL_ANSWER> No,No,1
+627,628,test_split,O_D,wick length,debate forums,flame height,Will the increase of wick length directly cause flame height during debate forums?,Yes,<FINAL_ANSWER> No,No,0
+628,629,test_split,O_D,air pressure,garden picnics,ball bounce,Will air pressure cause the increase of garden picnics which in turn causes the increase of ball bounce?,No,<FINAL_ANSWER> No,No,1
+629,630,test_split,O_D,ice thickness,karaoke nights,melt rate,Will the increase of ice thickness directly cause melt rate during karaoke nights?,Yes,<FINAL_ANSWER> No,No,0
+630,631,test_split,O_D,screw torque,book swaps,joint tightness,Will screw torque cause the increase of book swaps which in turn causes the increase of joint tightness?,No,<FINAL_ANSWER> No,No,1
+631,632,test_split,O_D,ink dryness,ferry rides,smudge risk,Will the increase of ink dryness directly cause smudge risk during ferry rides?,Yes,<FINAL_ANSWER> No,No,0
+632,633,test_split,O_D,soil salinity,film screenings,plant wilt,Will soil salinity cause the increase of film screenings which in turn causes the increase of plant wilt?,No,<FINAL_ANSWER> No,No,1
+633,634,test_split,O_D,metal weight,history walks,carry strain,Will the increase of metal weight directly cause carry strain during history walks?,Yes,<FINAL_ANSWER> No,No,0
+634,635,test_split,O_D,wire length,cafe chats,signal delay,Will wire length cause the increase of cafe chats which in turn causes the increase of signal delay?,No,<FINAL_ANSWER> No,No,1
+635,636,test_split,O_D,wind speed,museum socials,sail tilt,Will the increase of wind speed directly cause sail tilt during museum socials?,Yes,<FINAL_ANSWER> No,No,0
+636,637,test_split,O_D,oil thickness,market concerts,friction drag,Will oil thickness cause the increase of market concerts which in turn causes the increase of friction drag?,No,<FINAL_ANSWER> No,No,1
+637,638,test_split,O_D,grain size,office lunches,texture roughness,Will the increase of grain size directly cause texture roughness during office lunches?,Yes,<FINAL_ANSWER> No,No,0
+638,639,test_split,O_D,light angle,charity dinners,shadow shape,Will light angle cause the increase of charity dinners which in turn causes the increase of shadow shape?,No,<FINAL_ANSWER> No,No,1
+639,640,test_split,O_D,water heat,music meetups,steam output,Will the increase of water heat directly cause steam output during music meetups?,Yes,<FINAL_ANSWER> No,No,0
+640,641,test_split,O_D,rubber softness,seminar nights,grip traction,Will rubber softness cause the increase of seminar nights which in turn causes the increase of grip traction?,No,<FINAL_ANSWER> No,No,1
+641,642,test_split,O_D,funnel width,camp workshops,pour speed,Will the increase of funnel width directly cause pour speed during camp workshops?,Yes,<FINAL_ANSWER> No,No,0
+642,643,test_split,O_D,acid strength,river tours,rust speed,Will acid strength cause the increase of river tours which in turn causes the increase of rust speed?,No,<FINAL_ANSWER> No,No,1
+643,644,test_split,O_D,valve gap,craft fairs,leak rate,Will the increase of valve gap directly cause leak rate during craft fairs?,Yes,<FINAL_ANSWER> No,No,0
+644,645,test_split,O_D,brick density,train commutes,wall weight,Will brick density cause the increase of train commutes which in turn causes the increase of wall weight?,No,<FINAL_ANSWER> No,No,1
+645,646,test_split,O_D,sponge pores,family brunches,water uptake,Will the increase of sponge pores directly cause water uptake during family brunches?,Yes,<FINAL_ANSWER> No,No,0
+646,647,test_split,O_D,cloth weave,poster talks,fabric roughness,Will cloth weave cause the increase of poster talks which in turn causes the increase of fabric roughness?,No,<FINAL_ANSWER> No,No,1
+647,648,test_split,O_D,chain tension,science panels,pedal noise,Will the increase of chain tension directly cause pedal noise during science panels?,Yes,<FINAL_ANSWER> No,No,0
+648,649,test_split,O_D,steam pressure,alumni mixers,whistle pitch,Will steam pressure cause the increase of alumni mixers which in turn causes the increase of whistle pitch?,No,<FINAL_ANSWER> No,No,1
+649,650,test_split,O_D,water chlorine,coding meetups,pool odor,Will the increase of water chlorine directly cause pool odor during coding meetups?,Yes,<FINAL_ANSWER> No,No,0
+650,651,test_split,O_D,bulb wattage,mail volume,light brightness,Will bulb wattage cause the increase of mail volume which in turn causes the increase of light brightness?,No,<FINAL_ANSWER> No,No,1
+651,652,test_split,O_D,salt amount,meeting hours,soup saltiness,Will the increase of salt amount directly cause soup saltiness during meeting hours?,Yes,<FINAL_ANSWER> No,No,0
+652,653,test_split,O_D,shutter speed,traffic jam,motion blur,Will shutter speed cause the increase of traffic jam which in turn causes the increase of motion blur?,No,<FINAL_ANSWER> No,No,1
+653,654,test_split,O_D,lens zoom,lunch break,image scale,Will the increase of lens zoom directly cause image scale during lunch break?,Yes,<FINAL_ANSWER> No,No,0
+654,655,test_split,O_D,brake friction,airport queue,stop distance,Will brake friction cause the increase of airport queue which in turn causes the increase of stop distance?,No,<FINAL_ANSWER> No,No,1
+655,656,test_split,O_D,fan speed,exam pressure,airflow strength,Will the increase of fan speed directly cause airflow strength during exam pressure?,Yes,<FINAL_ANSWER> No,No,0
+656,657,test_split,O_D,dye concentration,budget talks,color vibrance,Will dye concentration cause the increase of budget talks which in turn causes the increase of color vibrance?,No,<FINAL_ANSWER> No,No,1
+657,658,test_split,O_D,nozzle pressure,museum line,spray force,Will the increase of nozzle pressure directly cause spray force during museum line?,Yes,<FINAL_ANSWER> No,No,0
+658,659,test_split,O_D,rope thickness,conference crowd,knot strength,Will rope thickness cause the increase of conference crowd which in turn causes the increase of knot strength?,No,<FINAL_ANSWER> No,No,1
+659,660,test_split,O_D,tire tread,campus rush,road grip,Will the increase of tire tread directly cause road grip during campus rush?,Yes,<FINAL_ANSWER> No,No,0
+660,661,test_split,O_D,sugar ratio,gallery crowd,syrup thickness,Will sugar ratio cause the increase of gallery crowd which in turn causes the increase of syrup thickness?,No,<FINAL_ANSWER> No,No,1
+661,662,test_split,O_D,paper weight,studio chatter,sheet stiffness,Will the increase of paper weight directly cause sheet stiffness during studio chatter?,Yes,<FINAL_ANSWER> No,No,0
+662,663,test_split,O_D,coffee roast,charity dinner,bitterness level,Will coffee roast cause the increase of charity dinner which in turn causes the increase of bitterness level?,No,<FINAL_ANSWER> No,No,1
+663,664,test_split,O_D,oil viscosity,movie intermission,friction drag,Will the increase of oil viscosity directly cause friction drag during movie intermission?,Yes,<FINAL_ANSWER> No,No,0
+664,665,test_split,O_D,water salinity,parking queue,buoyancy level,Will water salinity cause the increase of parking queue which in turn causes the increase of buoyancy level?,No,<FINAL_ANSWER> No,No,1
+665,666,test_split,O_D,screen brightness,storm alerts,glare level,Will the increase of screen brightness directly cause glare level during storm alerts?,Yes,<FINAL_ANSWER> No,No,0
+666,667,test_split,O_D,oven temperature,family dinner,cook rate,Will oven temperature cause the increase of family dinner which in turn causes the increase of cook rate?,No,<FINAL_ANSWER> No,No,1
+667,668,test_split,O_D,thread count,phone calls,fabric softness,Will the increase of thread count directly cause fabric softness during phone calls?,Yes,<FINAL_ANSWER> No,No,0
+668,669,test_split,O_D,pump voltage,library crowd,flow rate,Will pump voltage cause the increase of library crowd which in turn causes the increase of flow rate?,No,<FINAL_ANSWER> No,No,1
+669,670,test_split,O_D,spice dose,taxi waits,taste heat,Will the increase of spice dose directly cause taste heat during taxi waits?,Yes,<FINAL_ANSWER> No,No,0
+670,671,test_split,O_D,mirror polish,bus delays,reflection clarity,Will mirror polish cause the increase of bus delays which in turn causes the increase of reflection clarity?,No,<FINAL_ANSWER> No,No,1
+671,672,test_split,O_D,wire length,lunch crowd,signal delay,Will the increase of wire length directly cause signal delay during lunch crowd?,Yes,<FINAL_ANSWER> No,No,0
+672,673,test_split,O_D,pan heat,office meetings,sear level,Will pan heat cause the increase of office meetings which in turn causes the increase of sear level?,No,<FINAL_ANSWER> No,No,1
+673,674,test_split,O_D,ice thickness,school traffic,melt rate,Will the increase of ice thickness directly cause melt rate during school traffic?,Yes,<FINAL_ANSWER> No,No,0
+674,675,test_split,O_D,cloth weave,rain warnings,fabric roughness,Will cloth weave cause the increase of rain warnings which in turn causes the increase of fabric roughness?,No,<FINAL_ANSWER> No,No,1
+675,676,test_split,O_D,fuel octane,art lectures,engine power,Will the increase of fuel octane directly cause engine power during art lectures?,Yes,<FINAL_ANSWER> No,No,0
+676,677,test_split,O_D,lens coating,tax audits,glare reduction,Will lens coating cause the increase of tax audits which in turn causes the increase of glare reduction?,No,<FINAL_ANSWER> No,No,1
+677,678,test_split,O_D,speaker distance,garden harvests,echo level,Will the increase of speaker distance directly cause echo level during garden harvests?,Yes,<FINAL_ANSWER> No,No,0
+678,679,test_split,O_D,battery voltage,poetry slams,motor speed,Will battery voltage cause the increase of poetry slams which in turn causes the increase of motor speed?,No,<FINAL_ANSWER> No,No,1
+679,680,test_split,O_D,paper thickness,cargo inspections,card rigidity,Will the increase of paper thickness directly cause card rigidity during cargo inspections?,Yes,<FINAL_ANSWER> No,No,0
+680,681,test_split,O_D,blade sharpness,charity banquets,cut smoothness,Will blade sharpness cause the increase of charity banquets which in turn causes the increase of cut smoothness?,No,<FINAL_ANSWER> No,No,1
+681,682,test_split,O_D,water temperature,concert rehearsals,steam output,Will the increase of water temperature directly cause steam output during concert rehearsals?,Yes,<FINAL_ANSWER> No,No,0
+682,683,test_split,O_D,oven timer,visa renewals,bake duration,Will oven timer cause the increase of visa renewals which in turn causes the increase of bake duration?,No,<FINAL_ANSWER> No,No,1
+683,684,test_split,O_D,strap tension,science fairs,buckle security,Will the increase of strap tension directly cause buckle security during science fairs?,Yes,<FINAL_ANSWER> No,No,0
+684,685,test_split,O_D,pepper amount,airport pickups,heat intensity,Will pepper amount cause the increase of airport pickups which in turn causes the increase of heat intensity?,No,<FINAL_ANSWER> No,No,1
+685,686,test_split,O_D,bulb color,book exchanges,light tint,Will the increase of bulb color directly cause light tint during book exchanges?,Yes,<FINAL_ANSWER> No,No,0
+686,687,test_split,O_D,wheel diameter,budget meetings,roll distance,Will wheel diameter cause the increase of budget meetings which in turn causes the increase of roll distance?,No,<FINAL_ANSWER> No,No,1
+687,688,test_split,O_D,sensor latency,market strolls,capture delay,Will the increase of sensor latency directly cause capture delay during market strolls?,Yes,<FINAL_ANSWER> No,No,0
+688,689,test_split,O_D,pump torque,festival parades,flow pressure,Will pump torque cause the increase of festival parades which in turn causes the increase of flow pressure?,No,<FINAL_ANSWER> No,No,1
+689,690,test_split,O_D,yarn twist,committee meetings,stitch tightness,Will the increase of yarn twist directly cause stitch tightness during committee meetings?,Yes,<FINAL_ANSWER> No,No,0
+690,691,test_split,O_D,syrup density,hiking breaks,pour speed,Will syrup density cause the increase of hiking breaks which in turn causes the increase of pour speed?,No,<FINAL_ANSWER> No,No,1
+691,692,test_split,O_D,brick weight,movie nights,carry strain,Will the increase of brick weight directly cause carry strain during movie nights?,Yes,<FINAL_ANSWER> No,No,0
+692,693,test_split,O_D,font size,bus delays,reading ease,Will font size cause the increase of bus delays which in turn causes the increase of reading ease?,No,<FINAL_ANSWER> No,No,1
+693,694,test_split,O_D,tread pattern,music lessons,tire noise,Will the increase of tread pattern directly cause tire noise during music lessons?,Yes,<FINAL_ANSWER> No,No,0
+694,695,test_split,O_D,clay moisture,grant reviews,drying time,Will clay moisture cause the increase of grant reviews which in turn causes the increase of drying time?,No,<FINAL_ANSWER> No,No,1
+695,696,test_split,O_D,toner load,hotel checkins,print darkness,Will the increase of toner load directly cause print darkness during hotel checkins?,Yes,<FINAL_ANSWER> No,No,0
+696,697,test_split,O_D,spring tension,letter sorting,rebound force,Will spring tension cause the increase of letter sorting which in turn causes the increase of rebound force?,No,<FINAL_ANSWER> No,No,1
+697,698,test_split,O_D,paint gloss,job interviews,surface shine,Will the increase of paint gloss directly cause surface shine during job interviews?,Yes,<FINAL_ANSWER> No,No,0
+698,699,test_split,O_D,magnet strength,travel bookings,needle drift,Will magnet strength cause the increase of travel bookings which in turn causes the increase of needle drift?,No,<FINAL_ANSWER> No,No,1
+699,700,test_split,O_D,filter density,coffee breaks,light dimming,Will the increase of filter density directly cause light dimming during coffee breaks?,Yes,<FINAL_ANSWER> No,No,0
+700,701,test_split,O_D,laser power,campfire stories,cut depth,Will laser power cause the increase of campfire stories which in turn causes the increase of cut depth?,No,<FINAL_ANSWER> No,No,1
+701,702,test_split,O_D,acid ratio,board meetings,sourness bite,Will the increase of acid ratio directly cause sourness bite during board meetings?,Yes,<FINAL_ANSWER> No,No,0
+702,703,test_split,O_D,shutter duration,yoga retreats,motion smear,Will shutter duration cause the increase of yoga retreats which in turn causes the increase of motion smear?,No,<FINAL_ANSWER> No,No,1
+703,704,test_split,O_D,tire pressure,poetry readings,ride firmness,Will the increase of tire pressure directly cause ride firmness during poetry readings?,Yes,<FINAL_ANSWER> No,No,0
+704,705,test_split,O_D,heater setting,harbor festivals,room warmth,Will heater setting cause the increase of harbor festivals which in turn causes the increase of room warmth?,No,<FINAL_ANSWER> No,No,1
+705,706,test_split,O_D,glue amount,museum lectures,bond strength,Will the increase of glue amount directly cause bond strength during museum lectures?,Yes,<FINAL_ANSWER> No,No,0
+706,707,test_split,O_D,blade angle,office parties,slice width,Will blade angle cause the increase of office parties which in turn causes the increase of slice width?,No,<FINAL_ANSWER> No,No,1
+707,708,test_split,O_D,flour moisture,city tours,dough stickiness,Will the increase of flour moisture directly cause dough stickiness during city tours?,Yes,<FINAL_ANSWER> No,No,0
+708,709,test_split,O_D,water hardness,election debates,soap lather,Will water hardness cause the increase of election debates which in turn causes the increase of soap lather?,No,<FINAL_ANSWER> No,No,1
+709,710,test_split,O_D,router distance,camp classes,signal strength,Will the increase of router distance directly cause signal strength during camp classes?,Yes,<FINAL_ANSWER> No,No,0
+710,711,test_split,O_D,engine torque,garden seminars,pull force,Will engine torque cause the increase of pull force during garden seminars?,No,<FINAL_ANSWER> No,No,1
+711,712,test_split,O_D,paper grain,lunch socials,fold smoothness,Will the increase of paper grain directly cause fold smoothness during lunch socials?,Yes,<FINAL_ANSWER> No,No,0
+712,713,test_split,O_D,pepper grind,train layovers,spice heat,Will pepper grind cause the increase of train layovers which in turn causes the increase of spice heat?,No,<FINAL_ANSWER> No,No,1
+713,714,test_split,O_D,mirror angle,job fairs,reflection direction,Will the increase of mirror angle directly cause reflection direction during job fairs?,Yes,<FINAL_ANSWER> No,No,0
+714,715,test_split,O_D,hose diameter,study circles,flow volume,Will hose diameter cause the increase of study circles which in turn causes the increase of flow volume?,No,<FINAL_ANSWER> No,No,1
+715,716,test_split,O_D,battery charge,art auctions,device uptime,Will the increase of battery charge directly cause device uptime during art auctions?,Yes,<FINAL_ANSWER> No,No,0
+716,717,test_split,O_D,ice amount,film nights,drink chill,Will ice amount cause the increase of film nights which in turn causes the increase of drink chill?,No,<FINAL_ANSWER> No,No,1
+717,718,test_split,O_D,air temperature,music camps,evaporation speed,Will the increase of air temperature directly cause evaporation speed during music camps?,Yes,<FINAL_ANSWER> No,No,0
+718,719,test_split,O_D,bolt looseness,policy panels,wheel wobble,Will bolt looseness cause the increase of policy panels which in turn causes the increase of wheel wobble?,No,<FINAL_ANSWER> No,No,1
+719,720,test_split,O_D,brew time,dance recitals,coffee strength,Will the increase of brew time directly cause coffee strength during dance recitals?,Yes,<FINAL_ANSWER> No,No,0
+720,721,test_split,O_D,lens fog,festival dinners,image haze,Will lens fog cause the increase of festival dinners which in turn causes the increase of image haze?,No,<FINAL_ANSWER> No,No,1
+721,722,test_split,O_D,foam softness,survey meetings,seat comfort,Will the increase of foam softness directly cause seat comfort during survey meetings?,Yes,<FINAL_ANSWER> No,No,0
+722,723,test_split,O_D,sun angle,campus tours,shadow length,Will sun angle cause the increase of campus tours which in turn causes the increase of shadow length?,No,<FINAL_ANSWER> No,No,1
+723,724,test_split,O_D,paint pigment,charity hikes,color richness,Will the increase of paint pigment directly cause color richness during charity hikes?,Yes,<FINAL_ANSWER> No,No,0
+724,725,test_split,O_D,freezer setting,panel lunches,ice hardness,Will freezer setting cause the increase of panel lunches which in turn causes the increase of ice hardness?,No,<FINAL_ANSWER> No,No,1
+725,726,test_split,O_D,grain coarseness,piano recitals,surface roughness,Will the increase of grain coarseness directly cause surface roughness during piano recitals?,Yes,<FINAL_ANSWER> No,No,0
+726,727,test_split,O_D,salt content,debate lunches,water salinity,Will salt content cause the increase of debate lunches which in turn causes the increase of water salinity?,No,<FINAL_ANSWER> No,No,1
+727,728,test_split,O_D,filter clogging,gallery tours,flow resistance,Will the increase of filter clogging directly cause flow resistance during gallery tours?,Yes,<FINAL_ANSWER> No,No,0
+728,729,test_split,O_D,wick thickness,campus picnics,flame height,Will wick thickness cause the increase of campus picnics which in turn causes the increase of flame height?,No,<FINAL_ANSWER> No,No,1
+729,730,test_split,O_D,hinge looseness,charity banquets,door sag,Will the increase of hinge looseness directly cause door sag during charity banquets?,Yes,<FINAL_ANSWER> No,No,0
+730,731,test_split,O_D,hose pressure,winter markets,spray reach,Will hose pressure cause the increase of winter markets which in turn causes the increase of spray reach?,No,<FINAL_ANSWER> No,No,1
+731,732,test_split,O_D,paint viscosity,office breaks,brush drag,Will the increase of paint viscosity directly cause brush drag during office breaks?,Yes,<FINAL_ANSWER> No,No,0
+732,733,test_split,O_D,fuel mixture,seminar nights,exhaust smoke,Will fuel mixture cause the increase of seminar nights which in turn causes the increase of exhaust smoke?,No,<FINAL_ANSWER> No,No,1
+733,734,test_split,O_D,stitch tension,airport queues,seam tightness,Will the increase of stitch tension directly cause seam tightness during airport queues?,Yes,<FINAL_ANSWER> No,No,0
+734,735,test_split,O_D,brew ratio,city walks,taste strength,Will brew ratio cause the increase of city walks which in turn causes the increase of taste strength?,No,<FINAL_ANSWER> No,No,1
+735,736,test_split,O_D,soap dilution,film screenings,lather level,Will the increase of soap dilution directly cause lather level during film screenings?,Yes,<FINAL_ANSWER> No,No,0
+736,737,test_split,O_D,stone polish,book fairs,surface shine,Will stone polish cause the increase of book fairs which in turn causes the increase of surface shine?,No,<FINAL_ANSWER> No,No,1
+737,738,test_split,O_D,fiber content,street festivals,card stiffness,Will the increase of fiber content directly cause card stiffness during street festivals?,Yes,<FINAL_ANSWER> No,No,0
+738,739,test_split,O_D,sun exposure,job interviews,color fading,Will sun exposure cause the increase of job interviews which in turn causes the increase of color fading?,No,<FINAL_ANSWER> No,No,1
+739,740,test_split,O_D,tread depth,museum queues,skid risk,Will the increase of tread depth directly cause skid risk during museum queues?,Yes,<FINAL_ANSWER> No,No,0
+740,741,test_split,O_D,sensor noise,family dinners,image grain,Will sensor noise cause the increase of family dinners which in turn causes the increase of image grain?,No,<FINAL_ANSWER> No,No,1
+741,742,test_split,O_D,chili dose,lecture breaks,heat intensity,Will the increase of chili dose directly cause heat intensity during lecture breaks?,Yes,<FINAL_ANSWER> No,No,0
+742,743,test_split,O_D,lens aperture,harbor lunches,background blur,Will lens aperture cause the increase of harbor lunches which in turn causes the increase of background blur?,No,<FINAL_ANSWER> No,No,1
+743,744,test_split,O_D,ink pigment,dinner rush,color depth,Will the increase of ink pigment directly cause color depth during dinner rush?,Yes,<FINAL_ANSWER> No,No,0
+744,745,test_split,O_D,battery capacity,theater nights,device uptime,Will battery capacity cause the increase of theater nights which in turn causes the increase of device uptime?,No,<FINAL_ANSWER> No,No,1
+745,746,test_split,O_D,pump power,radio shows,flow rate,Will the increase of pump power directly cause flow rate during radio shows?,Yes,<FINAL_ANSWER> No,No,0
+746,747,test_split,O_D,sand moisture,wedding showers,clump rate,Will sand moisture cause the increase of wedding showers which in turn causes the increase of clump rate?,No,<FINAL_ANSWER> No,No,1
+747,748,test_split,O_D,speaker gain,harbor tours,sound volume,Will the increase of speaker gain directly cause sound volume during harbor tours?,Yes,<FINAL_ANSWER> No,No,0
+748,749,test_split,O_D,pipe width,art auctions,water throughput,Will pipe width cause the increase of art auctions which in turn causes the increase of water throughput?,No,<FINAL_ANSWER> No,No,1
+749,750,test_split,O_D,glaze thickness,mountain retreats,shine level,Will the increase of glaze thickness directly cause shine level during mountain retreats?,Yes,<FINAL_ANSWER> No,No,0
+750,751,test_split,O_A,heater setting,piano lessons,cabin warmth,An increase in heater setting leads to more piano lessons and an increase in piano lessons leads to more cabin warmth.,No,<FINAL_ANSWER> No,No,1
+751,752,test_split,O_A,vent power,pottery lessons,air output,An increase in vent power directly leads to more air output during pottery lessons.,Yes,<FINAL_ANSWER> No,No,0
+752,753,test_split,O_A,sugar spoon,craft lessons,tea sweetness,An increase in sugar spoon leads to more craft lessons and an increase in craft lessons leads to more tea sweetness.,No,<FINAL_ANSWER> No,No,1
+753,754,test_split,O_A,brake force,book signings,stop distance,An increase in brake force directly leads to more stop distance during book signings.,Yes,<FINAL_ANSWER> No,No,0
+754,755,test_split,O_A,screen zoom,hiking picnics,display scale,An increase in screen zoom leads to more hiking picnics and an increase in hiking picnics leads to more display scale.,No,<FINAL_ANSWER> No,No,1
+755,756,test_split,O_A,dye strength,gallery openings,shade depth,An increase in dye strength directly leads to more shade depth during gallery openings.,Yes,<FINAL_ANSWER> No,No,0
+756,757,test_split,O_A,lamp height,museum walks,light spread,An increase in lamp height leads to more museum walks and an increase in museum walks leads to more light spread.,No,<FINAL_ANSWER> No,No,1
+757,758,test_split,O_A,pipe slope,stamp sorting,water drainage,An increase in pipe slope directly leads to more water drainage during stamp sorting.,Yes,<FINAL_ANSWER> No,No,0
+758,759,test_split,O_A,tire width,study marathons,road traction,An increase in tire width leads to more study marathons and an increase in study marathons leads to more road traction.,No,<FINAL_ANSWER> No,No,1
+759,760,test_split,O_A,battery age,film premiers,voltage drop,An increase in battery age directly leads to more voltage drop during film premiers.,Yes,<FINAL_ANSWER> No,No,0
+760,761,test_split,O_A,filter mesh,garden tours,dust capture,An increase in filter mesh leads to more garden tours and an increase in garden tours leads to more dust capture.,No,<FINAL_ANSWER> No,No,1
+761,762,test_split,O_A,speaker power,campfire chats,audio loudness,An increase in speaker power directly leads to more audio loudness during campfire chats.,Yes,<FINAL_ANSWER> Yes,Yes,1
+762,763,test_split,O_A,burner heat,workplace meetings,boil speed,An increase in burner heat leads to more workplace meetings and an increase in workplace meetings leads to more boil speed.,No,<FINAL_ANSWER> No,No,1
+763,764,test_split,O_A,nozzle angle,campus festivals,spray pattern,An increase in nozzle angle directly leads to more spray pattern during campus festivals.,Yes,<FINAL_ANSWER> No,No,0
+764,765,test_split,O_A,visor shade,cooking lessons,glare control,An increase in visor shade leads to more cooking lessons and an increase in cooking lessons leads to more glare control.,No,<FINAL_ANSWER> No,No,1
+765,766,test_split,O_A,card stock,museum nights,sheet rigidity,An increase in card stock directly leads to more sheet rigidity during museum nights.,Yes,<FINAL_ANSWER> No,No,0
+766,767,test_split,O_A,cord tension,market visits,knot tightness,An increase in cord tension leads to more market visits and an increase in market visits leads to more knot tightness.,No,<FINAL_ANSWER> No,No,1
+767,768,test_split,O_A,ice packs,piano recitals,cooling power,An increase in ice packs directly leads to more cooling power during piano recitals.,Yes,<FINAL_ANSWER> No,No,0
+768,769,test_split,O_A,palette saturation,nature hikes,tone vibrance,An increase in palette saturation leads to more nature hikes and an increase in nature hikes leads to more tone vibrance.,No,<FINAL_ANSWER> No,No,1
+769,770,test_split,O_A,spring tension,poetry slams,rebound height,An increase in spring tension directly leads to more rebound height during poetry slams.,Yes,<FINAL_ANSWER> No,No,0
+770,771,test_split,O_A,engine torque,garden parties,axle speed,An increase in engine torque leads to more garden parties and an increase in garden parties leads to more axle speed.,No,<FINAL_ANSWER> No,No,1
+771,772,test_split,O_A,screen sharpness,class lectures,letter clarity,An increase in screen sharpness directly leads to more letter clarity during class lectures.,Yes,<FINAL_ANSWER> No,No,0
+772,773,test_split,O_A,filter density,lab tours,odor removal,An increase in filter density leads to more lab tours and an increase in lab tours leads to more odor removal.,No,<FINAL_ANSWER> No,No,1
+773,774,test_split,O_A,flash power,dance nights,image brightness,An increase in flash power directly leads to more image brightness during dance nights.,Yes,<FINAL_ANSWER> No,No,0
+774,775,test_split,O_A,valve opening,ski trips,water flow,An increase in valve opening leads to more ski trips and an increase in ski trips leads to more water flow.,No,<FINAL_ANSWER> No,No,1
+775,776,test_split,O_A,lens coating,tax returns,glare reduction,An increase in lens coating directly leads to more glare reduction during tax returns.,Yes,<FINAL_ANSWER> No,No,0
+776,777,test_split,O_A,soda bubbles,park concerts,fizz level,An increase in soda bubbles leads to more park concerts and an increase in park concerts leads to more fizz level.,No,<FINAL_ANSWER> No,No,1
+777,778,test_split,O_A,chair padding,museum lines,seat softness,An increase in chair padding directly leads to more seat softness during museum lines.,Yes,<FINAL_ANSWER> No,No,0
+778,779,test_split,O_A,marker pressure,beach games,stroke width,An increase in marker pressure leads to more beach games and an increase in beach games leads to more stroke width.,No,<FINAL_ANSWER> No,No,1
+779,780,test_split,O_A,screen brightness,choir concerts,battery drain,An increase in screen brightness directly leads to more battery drain during choir concerts.,Yes,<FINAL_ANSWER> No,No,0
+780,781,test_split,O_A,heater setting,lunch meetings,room heat,An increase in heater setting leads to more lunch meetings and an increase in lunch meetings leads to more room heat.,No,<FINAL_ANSWER> No,No,1
+781,782,test_split,O_A,fan voltage,science talks,airflow volume,An increase in fan voltage directly leads to more airflow volume during science talks.,Yes,<FINAL_ANSWER> No,No,0
+782,783,test_split,O_A,sugar granules,campus fairs,sweetness level,An increase in sugar granules leads to more campus fairs and an increase in campus fairs leads to more sweetness level.,No,<FINAL_ANSWER> No,No,1
+783,784,test_split,O_A,brush bristles,city parades,paint spread,An increase in brush bristles directly leads to more paint spread during city parades.,Yes,<FINAL_ANSWER> No,No,0
+784,785,test_split,O_A,tire alignment,movie queue,steering stability,An increase in tire alignment leads to more movie queue and an increase in movie queue leads to more steering stability.,No,<FINAL_ANSWER> No,No,1
+785,786,test_split,O_A,nozzle pressure,dance socials,spray distance,An increase in nozzle pressure directly leads to more spray distance during dance socials.,Yes,<FINAL_ANSWER> No,No,0
+786,787,test_split,O_A,paper density,study halls,page stiffness,An increase in paper density leads to more study halls and an increase in study halls leads to more page stiffness.,No,<FINAL_ANSWER> No,No,1
+787,788,test_split,O_A,cable length,cooking shows,signal lag,An increase in cable length directly leads to more signal lag during cooking shows.,Yes,<FINAL_ANSWER> No,No,0
+788,789,test_split,O_A,speaker wattage,garden tours,sound power,An increase in speaker wattage leads to more garden tours and an increase in garden tours leads to more sound power.,No,<FINAL_ANSWER> No,No,1
+789,790,test_split,O_A,battery charge,hiking trips,runtime hours,An increase in battery charge directly leads to more runtime hours during hiking trips.,Yes,<FINAL_ANSWER> Yes,Yes,1
+790,791,test_split,O_A,lens aperture,art markets,image brightness,An increase in lens aperture leads to more art markets and an increase in art markets leads to more image brightness.,No,<FINAL_ANSWER> No,No,1
+791,792,test_split,O_A,oven temperature,book swaps,bake rate,An increase in oven temperature directly leads to more bake rate during book swaps.,Yes,<FINAL_ANSWER> No,No,0
+792,793,test_split,O_A,soap concentration,bus stops,foam density,An increase in soap concentration leads to more bus stops and an increase in bus stops leads to more foam density.,No,<FINAL_ANSWER> No,No,1
+793,794,test_split,O_A,mirror angle,craft markets,reflection direction,An increase in mirror angle directly leads to more reflection direction during craft markets.,Yes,<FINAL_ANSWER> No,No,0
+794,795,test_split,O_A,pump speed,lecture breaks,water output,An increase in pump speed leads to more lecture breaks and an increase in lecture breaks leads to more water output.,No,<FINAL_ANSWER> No,No,1
+795,796,test_split,O_A,dye saturation,film festivals,color richness,An increase in dye saturation directly leads to more color richness during film festivals.,Yes,<FINAL_ANSWER> No,No,0
+796,797,test_split,O_A,spring stiffness,karaoke nights,rebound height,An increase in spring stiffness leads to more karaoke nights and an increase in karaoke nights leads to more rebound height.,No,<FINAL_ANSWER> No,No,1
+797,798,test_split,O_A,filter fiber,family visits,dust capture,An increase in filter fiber directly leads to more dust capture during family visits.,Yes,<FINAL_ANSWER> No,No,0
+798,799,test_split,O_A,panel spacing,beach picnics,light spread,An increase in panel spacing leads to more beach picnics and an increase in beach picnics leads to more light spread.,No,<FINAL_ANSWER> No,No,1
+799,800,test_split,O_A,thread thickness,cooking contests,stitch strength,An increase in thread thickness directly leads to more stitch strength during cooking contests.,Yes,<FINAL_ANSWER> No,No,0
+800,801,test_split,O_A,ink flow,recipe swaps,line darkness,An increase in ink flow leads to more recipe swaps and an increase in recipe swaps leads to more line darkness.,No,<FINAL_ANSWER> No,No,1
+801,802,test_split,O_A,lens fog,stamp trading,image haze,An increase in lens fog directly leads to more image haze during stamp trading.,Yes,<FINAL_ANSWER> No,No,0
+802,803,test_split,O_A,tire slip,museum visits,skid risk,An increase in tire slip leads to more museum visits and an increase in museum visits leads to more skid risk.,No,<FINAL_ANSWER> No,No,1
+803,804,test_split,O_A,pan oil,book browsing,sizzle noise,An increase in pan oil directly leads to more sizzle noise during book browsing.,Yes,<FINAL_ANSWER> No,No,0
+804,805,test_split,O_A,glue layer,chess breaks,bond strength,An increase in glue layer leads to more chess breaks and an increase in chess breaks leads to more bond strength.,No,<FINAL_ANSWER> No,No,1
+805,806,test_split,O_A,fabric heat,tax planning,warmth level,An increase in fabric heat directly leads to more warmth level during tax planning.,Yes,<FINAL_ANSWER> No,No,0
+806,807,test_split,O_A,nozzle tilt,cookie tastings,spray arc,An increase in nozzle tilt leads to more cookie tastings and an increase in cookie tastings leads to more spray arc.,No,<FINAL_ANSWER> No,No,1
+807,808,test_split,O_A,cable slack,travel chats,signal wobble,An increase in cable slack directly leads to more signal wobble during travel chats.,Yes,<FINAL_ANSWER> No,No,0
+808,809,test_split,O_A,paper gloss,puzzle nights,print shine,An increase in paper gloss leads to more puzzle nights and an increase in puzzle nights leads to more print shine.,No,<FINAL_ANSWER> No,No,1
+809,810,test_split,O_A,mirror tilt,craft lessons,reflection shift,An increase in mirror tilt directly leads to more reflection shift during craft lessons.,Yes,<FINAL_ANSWER> No,No,0
+810,811,test_split,O_A,valve twist,board games,stream burst,An increase in valve twist leads to more board games and an increase in board games leads to more stream burst.,No,<FINAL_ANSWER> No,No,1
+811,812,test_split,O_A,soap amount,lunch talks,bubble count,An increase in soap amount directly leads to more bubble count during lunch talks.,Yes,<FINAL_ANSWER> No,No,0
+812,813,test_split,O_A,ink dilution,choir rehearsals,color fade,An increase in ink dilution leads to more choir rehearsals and an increase in choir rehearsals leads to more color fade.,No,<FINAL_ANSWER> No,No,1
+813,814,test_split,O_A,gear rust,museum queues,wheel drag,An increase in gear rust directly leads to more wheel drag during museum queues.,Yes,<FINAL_ANSWER> No,No,0
+814,815,test_split,O_A,lamp wattage,cookie swaps,light glare,An increase in lamp wattage leads to more cookie swaps and an increase in cookie swaps leads to more light glare.,No,<FINAL_ANSWER> No,No,1
+815,816,test_split,O_A,paint solvent,stamp auctions,odor strength,An increase in paint solvent directly leads to more odor strength during stamp auctions.,Yes,<FINAL_ANSWER> No,No,0
+816,817,test_split,O_A,brake heat,reading lunches,fade risk,An increase in brake heat leads to more reading lunches and an increase in reading lunches leads to more fade risk.,No,<FINAL_ANSWER> No,No,1
+817,818,test_split,O_A,glass dust,recipe planning,scratch marks,An increase in glass dust directly leads to more scratch marks during recipe planning.,Yes,<FINAL_ANSWER> No,No,0
+818,819,test_split,O_A,coffee grounds,tax seminars,bitterness level,An increase in coffee grounds leads to more tax seminars and an increase in tax seminars leads to more bitterness level.,No,<FINAL_ANSWER> No,No,1
+819,820,test_split,O_A,pump torque,film talks,pressure output,An increase in pump torque directly leads to more pressure output during film talks.,Yes,<FINAL_ANSWER> No,No,0
+820,821,test_split,O_A,lens dust,art galleries,spot artifacts,An increase in lens dust leads to more art galleries and an increase in art galleries leads to more spot artifacts.,No,<FINAL_ANSWER> No,No,1
+821,822,test_split,O_A,tire grit,travel journaling,tread noise,An increase in tire grit directly leads to more tread noise during travel journaling.,Yes,<FINAL_ANSWER> No,No,0
+822,823,test_split,O_A,paper weight,science fairs,fold resistance,An increase in paper weight leads to more science fairs and an increase in science fairs leads to more fold resistance.,No,<FINAL_ANSWER> No,No,1
+823,824,test_split,O_A,ink pressure,language chats,mark depth,An increase in ink pressure directly leads to more mark depth during language chats.,Yes,<FINAL_ANSWER> No,No,0
+824,825,test_split,O_A,pan salt,puzzle marathons,flavor intensity,An increase in pan salt leads to more puzzle marathons and an increase in puzzle marathons leads to more flavor intensity.,No,<FINAL_ANSWER> No,No,1
+825,826,test_split,O_A,water temperature,poetry slams,melt water,An increase in water temperature directly leads to more melt water during poetry slams.,Yes,<FINAL_ANSWER> No,No,0
+826,827,test_split,O_A,blade angle,campus tours,cut smoothness,An increase in blade angle leads to more campus tours and an increase in campus tours leads to more cut smoothness.,No,<FINAL_ANSWER> No,No,1
+827,828,test_split,O_A,font size,picnic games,reading ease,An increase in font size directly leads to more reading ease during picnic games.,Yes,<FINAL_ANSWER> No,No,0
+828,829,test_split,O_A,fuel mixture,book fairs,engine power,An increase in fuel mixture leads to more book fairs and an increase in book fairs leads to more engine power.,No,<FINAL_ANSWER> No,No,1
+829,830,test_split,O_A,sugar amount,gallery nights,cookie sweetness,An increase in sugar amount directly leads to more cookie sweetness during gallery nights.,Yes,<FINAL_ANSWER> No,No,0
+830,831,test_split,O_A,brake tension,volunteer rallies,brake response,An increase in brake tension leads to more volunteer rallies and an increase in volunteer rallies leads to more brake response.,No,<FINAL_ANSWER> No,No,1
+831,832,test_split,O_A,pipe clog,conference breaks,drain backup,An increase in pipe clog directly leads to more drain backup during conference breaks.,Yes,<FINAL_ANSWER> No,No,0
+832,833,test_split,O_A,mesh size,orchard walks,dust capture,An increase in mesh size leads to more orchard walks and an increase in orchard walks leads to more dust capture.,No,<FINAL_ANSWER> No,No,1
+833,834,test_split,O_A,shutter speed,ferry rides,blur reduction,An increase in shutter speed directly leads to more blur reduction during ferry rides.,Yes,<FINAL_ANSWER> No,No,0
+834,835,test_split,O_A,spice level,market lunches,heat sensation,An increase in spice level leads to more market lunches and an increase in market lunches leads to more heat sensation.,No,<FINAL_ANSWER> No,No,1
+835,836,test_split,O_A,airflow setting,winter parades,cooling comfort,An increase in airflow setting directly leads to more cooling comfort during winter parades.,Yes,<FINAL_ANSWER> No,No,0
+836,837,test_split,O_A,dye concentration,seminar talks,color vibrance,An increase in dye concentration leads to more seminar talks and an increase in seminar talks leads to more color vibrance.,No,<FINAL_ANSWER> No,No,1
+837,838,test_split,O_A,cushion depth,craft circles,sitting comfort,An increase in cushion depth directly leads to more sitting comfort during craft circles.,Yes,<FINAL_ANSWER> No,No,0
+838,839,test_split,O_A,shade panel,lecture queues,glare blocking,An increase in shade panel leads to more lecture queues and an increase in lecture queues leads to more glare blocking.,No,<FINAL_ANSWER> No,No,1
+839,840,test_split,O_A,rope thickness,garden picnics,knot security,An increase in rope thickness directly leads to more knot security during garden picnics.,Yes,<FINAL_ANSWER> No,No,0
+840,841,test_split,O_A,card thickness,office socials,page rigidity,An increase in card thickness leads to more office socials and an increase in office socials leads to more page rigidity.,No,<FINAL_ANSWER> No,No,1
+841,842,test_split,O_A,tripod weight,theater meetups,camera stability,An increase in tripod weight directly leads to more camera stability during theater meetups.,Yes,<FINAL_ANSWER> No,No,0
+842,843,test_split,O_A,lid seal,commute rides,steam retention,An increase in lid seal leads to more commute rides and an increase in commute rides leads to more steam retention.,No,<FINAL_ANSWER> No,No,1
+843,844,test_split,O_A,salt content,park concerts,soup saltiness,An increase in salt content directly leads to more soup saltiness during park concerts.,Yes,<FINAL_ANSWER> No,No,0
+844,845,test_split,O_A,pen pressure,study retreats,ink darkness,An increase in pen pressure leads to more study retreats and an increase in study retreats leads to more ink darkness.,No,<FINAL_ANSWER> No,No,1
+845,846,test_split,O_A,wire thickness,family dinners,current strength,An increase in wire thickness directly leads to more current strength during family dinners.,Yes,<FINAL_ANSWER> No,No,0
+846,847,test_split,O_A,fan tilt,hiking meetups,airflow shift,An increase in fan tilt leads to more hiking meetups and an increase in hiking meetups leads to more airflow shift.,No,<FINAL_ANSWER> No,No,1
+847,848,test_split,O_A,cream amount,coffee tastings,coffee richness,An increase in cream amount directly leads to more coffee richness during coffee tastings.,Yes,<FINAL_ANSWER> No,No,0
+848,849,test_split,O_A,shock damping,library tours,ride comfort,An increase in shock damping leads to more library tours and an increase in library tours leads to more ride comfort.,No,<FINAL_ANSWER> No,No,1
+849,850,test_split,O_A,valve turn,festival nights,water flow,An increase in valve turn directly leads to more water flow during festival nights.,Yes,<FINAL_ANSWER> No,No,0
+850,851,test_split,O_A,lens focus,evening lectures,image sharpness,An increase in lens focus leads to more evening lectures and an increase in evening lectures leads to more image sharpness.,No,<FINAL_ANSWER> No,No,1
+851,852,test_split,O_A,salt dose,lunch gatherings,soup saltiness,An increase in salt dose directly leads to more soup saltiness during lunch gatherings.,Yes,<FINAL_ANSWER> No,No,0
+852,853,test_split,O_A,flame height,camp meetings,heat output,An increase in flame height leads to more camp meetings and an increase in camp meetings leads to more heat output.,No,<FINAL_ANSWER> No,No,1
+853,854,test_split,O_A,speaker distance,study lounges,echo level,An increase in speaker distance directly leads to more echo level during study lounges.,Yes,<FINAL_ANSWER> No,No,0
+854,855,test_split,O_A,door gap,winter gatherings,draft airflow,An increase in door gap leads to more winter gatherings and an increase in winter gatherings leads to more draft airflow.,No,<FINAL_ANSWER> No,No,1
+855,856,test_split,O_A,screen contrast,movie nights,text visibility,An increase in screen contrast directly leads to more text visibility during movie nights.,Yes,<FINAL_ANSWER> No,No,0
+856,857,test_split,O_A,oil temperature,cooking demos,sizzle loudness,An increase in oil temperature leads to more cooking demos and an increase in cooking demos leads to more sizzle loudness.,No,<FINAL_ANSWER> No,No,1
+857,858,test_split,O_A,brush stiffness,art meetups,stroke roughness,An increase in brush stiffness directly leads to more stroke roughness during art meetups.,Yes,<FINAL_ANSWER> No,No,0
+858,859,test_split,O_A,paper thickness,gift wrapping,card rigidity,An increase in paper thickness leads to more gift wrapping and an increase in gift wrapping leads to more card rigidity.,No,<FINAL_ANSWER> No,No,1
+859,860,test_split,O_A,nozzle pressure,garden parties,spray force,An increase in nozzle pressure directly leads to more spray force during garden parties.,Yes,<FINAL_ANSWER> No,No,0
+860,861,test_split,O_A,flash duration,concert encores,exposure level,An increase in flash duration leads to more concert encores and an increase in concert encores leads to more exposure level.,No,<FINAL_ANSWER> No,No,1
+861,862,test_split,O_A,clutch tension,city drives,pedal firmness,An increase in clutch tension directly leads to more pedal firmness during city drives.,Yes,<FINAL_ANSWER> No,No,0
+862,863,test_split,O_A,water turbidity,lake swims,visibility range,An increase in water turbidity leads to more lake swims and an increase in lake swims leads to more visibility range.,No,<FINAL_ANSWER> No,No,1
+863,864,test_split,O_A,glass tint,highway commutes,glare reduction,An increase in glass tint directly leads to more glare reduction during highway commutes.,Yes,<FINAL_ANSWER> No,No,0
+864,865,test_split,O_A,fan angle,office meetings,airflow direction,An increase in fan angle leads to more office meetings and an increase in office meetings leads to more airflow direction.,No,<FINAL_ANSWER> No,No,1
+865,866,test_split,O_A,salt granules,snack breaks,crunch texture,An increase in salt granules directly leads to more crunch texture during snack breaks.,Yes,<FINAL_ANSWER> No,No,0
+866,867,test_split,O_A,milk fat,cafe visits,coffee creaminess,An increase in milk fat leads to more cafe visits and an increase in cafe visits leads to more coffee creaminess.,No,<FINAL_ANSWER> No,No,1
+867,868,test_split,O_A,ice volume,summer picnics,cooling effect,An increase in ice volume directly leads to more cooling effect during summer picnics.,Yes,<FINAL_ANSWER> No,No,0
+868,869,test_split,O_A,strap tension,hiking stops,buckle security,An increase in strap tension leads to more hiking stops and an increase in hiking stops leads to more buckle security.,No,<FINAL_ANSWER> No,No,1
+869,870,test_split,O_A,lamp height,theater warmups,shadow size,An increase in lamp height directly leads to more shadow size during theater warmups.,Yes,<FINAL_ANSWER> No,No,0
+870,871,test_split,O_A,grinder size,tea tastings,particle size,An increase in grinder size leads to more tea tastings and an increase in tea tastings leads to more particle size.,No,<FINAL_ANSWER> No,No,1
+871,872,test_split,O_A,oven heat,dinner servings,browning level,An increase in oven heat directly leads to more browning level during dinner servings.,Yes,<FINAL_ANSWER> Yes,Yes,1
+872,873,test_split,O_A,tread pattern,bridge crossings,tire noise,An increase in tread pattern leads to more bridge crossings and an increase in bridge crossings leads to more tire noise.,No,<FINAL_ANSWER> No,No,1
+873,874,test_split,O_A,pen angle,note taking,line thickness,An increase in pen angle directly leads to more line thickness during note taking.,Yes,<FINAL_ANSWER> No,No,0
+874,875,test_split,O_A,wire gauge,museum lectures,current limit,An increase in wire gauge leads to more museum lectures and an increase in museum lectures leads to more current limit.,No,<FINAL_ANSWER> No,No,1
+875,876,test_split,O_A,glass thickness,poetry nights,break resistance,An increase in glass thickness directly leads to more break resistance during poetry nights.,Yes,<FINAL_ANSWER> No,No,0
+876,877,test_split,O_A,sauce acidity,coding lunches,taste tang,An increase in sauce acidity leads to more coding lunches and an increase in coding lunches leads to more taste tang.,No,<FINAL_ANSWER> No,No,1
+877,878,test_split,O_A,belt friction,museum socials,slip risk,An increase in belt friction directly leads to more slip risk during museum socials.,Yes,<FINAL_ANSWER> No,No,0
+878,879,test_split,O_A,coin weight,garden parties,pocket strain,An increase in coin weight leads to more garden parties and an increase in garden parties leads to more pocket strain.,No,<FINAL_ANSWER> No,No,1
+879,880,test_split,O_A,fog density,book fairs,visibility loss,An increase in fog density directly leads to more visibility loss during book fairs.,Yes,<FINAL_ANSWER> No,No,0
+880,881,test_split,O_A,brick size,ferry queues,stack height,An increase in brick size leads to more ferry queues and an increase in ferry queues leads to more stack height.,No,<FINAL_ANSWER> No,No,1
+881,882,test_split,O_A,rope fraying,art showcases,snap risk,An increase in rope fraying directly leads to more snap risk during art showcases.,Yes,<FINAL_ANSWER> No,No,0
+882,883,test_split,O_A,snow thickness,camp talks,plow effort,An increase in snow thickness leads to more camp talks and an increase in camp talks leads to more plow effort.,No,<FINAL_ANSWER> No,No,1
+883,884,test_split,O_A,copper purity,camp socials,conductivity level,An increase in copper purity directly leads to more conductivity level during camp socials.,Yes,<FINAL_ANSWER> No,No,0
+884,885,test_split,O_A,paint dryness,lecture walks,crack risk,An increase in paint dryness leads to more lecture walks and an increase in lecture walks leads to more crack risk.,No,<FINAL_ANSWER> No,No,1
+885,886,test_split,O_A,filter pores,river cruises,dust capture,An increase in filter pores directly leads to more dust capture during river cruises.,Yes,<FINAL_ANSWER> No,No,0
+886,887,test_split,O_A,foam firmness,parade routes,seat comfort,An increase in foam firmness leads to more parade routes and an increase in parade routes leads to more seat comfort.,No,<FINAL_ANSWER> No,No,1
+887,888,test_split,O_A,shade width,office dinners,glare blocking,An increase in shade width directly leads to more glare blocking during office dinners.,Yes,<FINAL_ANSWER> No,No,0
+888,889,test_split,O_A,torch angle,campus fairs,beam spread,An increase in torch angle leads to more campus fairs and an increase in campus fairs leads to more beam spread.,No,<FINAL_ANSWER> No,No,1
+889,890,test_split,O_A,pan curvature,seminar lunches,oil pooling,An increase in pan curvature directly leads to more oil pooling during seminar lunches.,Yes,<FINAL_ANSWER> No,No,0
+890,891,test_split,O_A,spring length,market strolls,stretch range,An increase in spring length leads to more market strolls and an increase in market strolls leads to more stretch range.,No,<FINAL_ANSWER> No,No,1
+891,892,test_split,O_A,oil content,movie marathons,smoke output,An increase in oil content directly leads to more smoke output during movie marathons.,Yes,<FINAL_ANSWER> No,No,0
+892,893,test_split,O_A,buckle tension,holiday parades,hold strength,An increase in buckle tension leads to more holiday parades and an increase in holiday parades leads to more hold strength.,No,<FINAL_ANSWER> No,No,1
+893,894,test_split,O_A,paper fiber,camp lunches,tear resistance,An increase in paper fiber directly leads to more tear resistance during camp lunches.,Yes,<FINAL_ANSWER> No,No,0
+894,895,test_split,O_A,sugar moisture,debate circles,clump rate,An increase in sugar moisture leads to more debate circles and an increase in debate circles leads to more clump rate.,No,<FINAL_ANSWER> No,No,1
+895,896,test_split,O_A,stone roughness,history talks,traction feel,An increase in stone roughness directly leads to more traction feel during history talks.,Yes,<FINAL_ANSWER> No,No,0
+896,897,test_split,O_A,needle length,lobby meetings,pierce depth,An increase in needle length leads to more lobby meetings and an increase in lobby meetings leads to more pierce depth.,No,<FINAL_ANSWER> No,No,1
+897,898,test_split,O_A,jar vacuum,arena tours,seal strength,An increase in jar vacuum directly leads to more seal strength during arena tours.,Yes,<FINAL_ANSWER> No,No,0
+898,899,test_split,O_A,wire gauge,gallery chats,current limit,An increase in wire gauge leads to more gallery chats and an increase in gallery chats leads to more current limit.,No,<FINAL_ANSWER> No,No,1
+899,900,test_split,O_A,ink load,town meetings,mark darkness,An increase in ink load directly leads to more mark darkness during town meetings.,Yes,<FINAL_ANSWER> No,No,0
+900,901,test_split,O_A,ink opacity,traffic volume,print darkness,An increase in ink opacity leads to more traffic volume and an increase in traffic volume leads to more print darkness.,No,<FINAL_ANSWER> No,No,1
+901,902,test_split,O_A,sugar amount,exam stress,cookie sweetness,An increase in sugar amount directly leads to more cookie sweetness during exam stress.,Yes,<FINAL_ANSWER> No,No,0
+902,903,test_split,O_A,lens scratch,office hours,image streaks,An increase in lens scratch leads to more office hours and an increase in office hours leads to more image streaks.,No,<FINAL_ANSWER> No,No,1
+903,904,test_split,O_A,brake tension,market crowd,pedal firmness,An increase in brake tension directly leads to more pedal firmness during market crowd.,Yes,<FINAL_ANSWER> No,No,0
+904,905,test_split,O_A,fan angle,meeting breaks,airflow direction,An increase in fan angle leads to more meeting breaks and an increase in meeting breaks leads to more airflow direction.,No,<FINAL_ANSWER> No,No,1
+905,906,test_split,O_A,dye dilution,train waits,color fade,An increase in dye dilution directly leads to more color fade during train waits.,Yes,<FINAL_ANSWER> No,No,0
+906,907,test_split,O_A,salt crystals,museum crowd,grain texture,An increase in salt crystals leads to more museum crowd and an increase in museum crowd leads to more grain texture.,No,<FINAL_ANSWER> No,No,1
+907,908,test_split,O_A,spring stiffness,cafe chatter,rebound force,An increase in spring stiffness directly leads to more rebound force during cafe chatter.,Yes,<FINAL_ANSWER> No,No,0
+908,909,test_split,O_A,nozzle width,seminar breaks,spray spread,An increase in nozzle width leads to more seminar breaks and an increase in seminar breaks leads to more spray spread.,No,<FINAL_ANSWER> No,No,1
+909,910,test_split,O_A,rope fraying,holiday traffic,snap risk,An increase in rope fraying directly leads to more snap risk during holiday traffic.,Yes,<FINAL_ANSWER> No,No,0
+910,911,test_split,O_A,mirror grime,theater crowd,reflection haze,An increase in mirror grime leads to more theater crowd and an increase in theater crowd leads to more reflection haze.,No,<FINAL_ANSWER> No,No,1
+911,912,test_split,O_A,paper humidity,rain alerts,page warping,An increase in paper humidity directly leads to more page warping during rain alerts.,Yes,<FINAL_ANSWER> No,No,0
+912,913,test_split,O_A,oil temperature,dinner rush,sizzle loudness,An increase in oil temperature leads to more dinner rush and an increase in dinner rush leads to more sizzle loudness.,No,<FINAL_ANSWER> No,No,1
+913,914,test_split,O_A,shutter delay,parking demand,capture lag,An increase in shutter delay directly leads to more capture lag during parking demand.,Yes,<FINAL_ANSWER> No,No,0
+914,915,test_split,O_A,coffee grind,ferry queues,flavor strength,An increase in coffee grind leads to more ferry queues and an increase in ferry queues leads to more flavor strength.,No,<FINAL_ANSWER> No,No,1
+915,916,test_split,O_A,water depth,festival crowd,swim effort,An increase in water depth directly leads to more swim effort during festival crowd.,Yes,<FINAL_ANSWER> No,No,0
+916,917,test_split,O_A,air humidity,office bustle,paper curling,An increase in air humidity leads to more office bustle and an increase in office bustle leads to more paper curling.,No,<FINAL_ANSWER> No,No,1
+917,918,test_split,O_A,thread tension,taxi demand,stitch tightness,An increase in thread tension directly leads to more stitch tightness during taxi demand.,Yes,<FINAL_ANSWER> No,No,0
+918,919,test_split,O_A,screen contrast,lunch rush,letter clarity,An increase in screen contrast leads to more lunch rush and an increase in lunch rush leads to more letter clarity.,No,<FINAL_ANSWER> No,No,1
+919,920,test_split,O_A,valve opening,forum chatter,flow surge,An increase in valve opening directly leads to more flow surge during forum chatter.,Yes,<FINAL_ANSWER> No,No,0
+920,921,test_split,O_A,stone roughness,campus crowd,traction feel,An increase in stone roughness leads to more campus crowd and an increase in campus crowd leads to more traction feel.,No,<FINAL_ANSWER> No,No,1
+921,922,test_split,O_A,foam density,movie trailers,cushion firmness,An increase in foam density directly leads to more cushion firmness during movie trailers.,Yes,<FINAL_ANSWER> No,No,0
+922,923,test_split,O_A,glass tint,snow flurries,glare reduction,An increase in glass tint leads to more snow flurries and an increase in snow flurries leads to more glare reduction.,No,<FINAL_ANSWER> No,No,1
+923,924,test_split,O_A,wire gauge,dawn traffic,current limit,An increase in wire gauge directly leads to more current limit during dawn traffic.,Yes,<FINAL_ANSWER> No,No,0
+924,925,test_split,O_A,grill heat,picnic games,crust browning,An increase in grill heat leads to more picnic games and an increase in picnic games leads to more crust browning.,No,<FINAL_ANSWER> No,No,1
+925,926,test_split,O_A,bolt torque,festival rehearsals,joint tightness,An increase in bolt torque directly leads to more joint tightness during festival rehearsals.,Yes,<FINAL_ANSWER> No,No,0
+926,927,test_split,O_A,lamp height,cafeteria lunches,shadow length,An increase in lamp height leads to more cafeteria lunches and an increase in cafeteria lunches leads to more shadow length.,No,<FINAL_ANSWER> No,No,1
+927,928,test_split,O_A,air moisture,museum queues,paper curling,An increase in air moisture directly leads to more paper curling during museum queues.,Yes,<FINAL_ANSWER> No,No,0
+928,929,test_split,O_A,carbonation level,study groups,fizz strength,An increase in carbonation level leads to more study groups and an increase in study groups leads to more fizz strength.,No,<FINAL_ANSWER> No,No,1
+929,930,test_split,O_A,wheel alignment,office commutes,steer drift,An increase in wheel alignment directly leads to more steer drift during office commutes.,Yes,<FINAL_ANSWER> No,No,0
+930,931,test_split,O_A,ink saturation,passport checks,print boldness,An increase in ink saturation leads to more passport checks and an increase in passport checks leads to more print boldness.,No,<FINAL_ANSWER> No,No,1
+931,932,test_split,O_A,foam thickness,camp reunions,cushion firmness,An increase in foam thickness directly leads to more cushion firmness during camp reunions.,Yes,<FINAL_ANSWER> No,No,0
+932,933,test_split,O_A,aperture size,mall visits,depth blur,An increase in aperture size leads to more mall visits and an increase in mall visits leads to more depth blur.,No,<FINAL_ANSWER> No,No,1
+933,934,test_split,O_A,chlorine dose,seminar breaks,pool odor,An increase in chlorine dose directly leads to more pool odor during seminar breaks.,Yes,<FINAL_ANSWER> No,No,0
+934,935,test_split,O_A,crystal size,bus arrivals,grain texture,An increase in crystal size leads to more bus arrivals and an increase in bus arrivals leads to more grain texture.,No,<FINAL_ANSWER> No,No,1
+935,936,test_split,O_A,cotton ratio,train commutes,fabric softness,An increase in cotton ratio directly leads to more fabric softness during train commutes.,Yes,<FINAL_ANSWER> No,No,0
+936,937,test_split,O_A,gas flow,alumni mixers,flame height,An increase in gas flow leads to more alumni mixers and an increase in alumni mixers leads to more flame height.,No,<FINAL_ANSWER> No,No,1
+937,938,test_split,O_A,sprayer tilt,garden picnics,spray arc,An increase in sprayer tilt directly leads to more spray arc during garden picnics.,Yes,<FINAL_ANSWER> No,No,0
+938,939,test_split,O_A,exposure time,theater matinees,motion blur,An increase in exposure time leads to more theater matinees and an increase in theater matinees leads to more motion blur.,No,<FINAL_ANSWER> No,No,1
+939,940,test_split,O_A,mirror polish,choir gatherings,reflection clarity,An increase in mirror polish directly leads to more reflection clarity during choir gatherings.,Yes,<FINAL_ANSWER> No,No,0
+940,941,test_split,O_A,spring length,lecture pauses,stretch range,An increase in spring length leads to more lecture pauses and an increase in lecture pauses leads to more stretch range.,No,<FINAL_ANSWER> No,No,1
+941,942,test_split,O_A,gear ratio,ferry crossings,engine speed,An increase in gear ratio directly leads to more engine speed during ferry crossings.,Yes,<FINAL_ANSWER> No,No,0
+942,943,test_split,O_A,rope diameter,picnic games,knot strength,An increase in rope diameter leads to more picnic games and an increase in picnic games leads to more knot strength.,No,<FINAL_ANSWER> No,No,1
+943,944,test_split,O_A,font weight,book signings,text clarity,An increase in font weight directly leads to more text clarity during book signings.,Yes,<FINAL_ANSWER> No,No,0
+944,945,test_split,O_A,visor shade,bus waits,glare blocking,An increase in visor shade leads to more bus waits and an increase in bus waits leads to more glare blocking.,No,<FINAL_ANSWER> No,No,1
+945,946,test_split,O_A,sunlight exposure,music showcases,yellowing speed,An increase in sunlight exposure directly leads to more yellowing speed during music showcases.,Yes,<FINAL_ANSWER> No,No,0
+946,947,test_split,O_A,grind size,conference lunches,flavor strength,An increase in grind size leads to more conference lunches and an increase in conference lunches leads to more flavor strength.,No,<FINAL_ANSWER> No,No,1
+947,948,test_split,O_A,ice volume,winter trips,cooling effect,An increase in ice volume directly leads to more cooling effect during winter trips.,Yes,<FINAL_ANSWER> No,No,0
+948,949,test_split,O_A,cable length,campus tours,signal delay,An increase in cable length leads to more campus tours and an increase in campus tours leads to more signal delay.,No,<FINAL_ANSWER> No,No,1
+949,950,test_split,O_A,brake pads,street parades,stopping power,An increase in brake pads directly leads to more stopping power during street parades.,Yes,<FINAL_ANSWER> No,No,0
+950,951,test_split,O_A,monitor glare,harvest festivals,vision fatigue,An increase in monitor glare leads to more harvest festivals and an increase in harvest festivals leads to more vision fatigue.,No,<FINAL_ANSWER> No,No,1
+951,952,test_split,O_A,pan temperature,budget hearings,sear browning,An increase in pan temperature directly leads to more sear browning during budget hearings.,Yes,<FINAL_ANSWER> No,No,0
+952,953,test_split,O_A,fabric weight,choir banquets,drape hang,An increase in fabric weight leads to more choir banquets and an increase in choir banquets leads to more drape hang.,No,<FINAL_ANSWER> No,No,1
+953,954,test_split,O_A,detergent dose,ship tours,foam volume,An increase in detergent dose directly leads to more foam volume during ship tours.,Yes,<FINAL_ANSWER> No,No,0
+954,955,test_split,O_A,brake wear,art meetings,squeal noise,An increase in brake wear leads to more art meetings and an increase in art meetings leads to more squeal noise.,No,<FINAL_ANSWER> No,No,1
+955,956,test_split,O_A,rain intensity,visa workshops,puddle depth,An increase in rain intensity directly leads to more puddle depth during visa workshops.,Yes,<FINAL_ANSWER> No,No,0
+956,957,test_split,O_A,lens fog,campus dinners,image haze,An increase in lens fog leads to more campus dinners and an increase in campus dinners leads to more image haze.,No,<FINAL_ANSWER> No,No,1
+957,958,test_split,O_A,ice shards,camp meetings,mouth numbness,An increase in ice shards directly leads to more mouth numbness during camp meetings.,Yes,<FINAL_ANSWER> No,No,0
+958,959,test_split,O_A,tire width,poetry workshops,corner grip,An increase in tire width leads to more poetry workshops and an increase in poetry workshops leads to more corner grip.,No,<FINAL_ANSWER> No,No,1
+959,960,test_split,O_A,wall distance,flower shows,echo delay,An increase in wall distance directly leads to more echo delay during flower shows.,Yes,<FINAL_ANSWER> No,No,0
+960,961,test_split,O_A,lamp angle,craft dinners,beam direction,An increase in lamp angle leads to more craft dinners and an increase in craft dinners leads to more beam direction.,No,<FINAL_ANSWER> No,No,1
+961,962,test_split,O_A,brew strength,market chats,caffeine buzz,An increase in brew strength directly leads to more caffeine buzz during market chats.,Yes,<FINAL_ANSWER> No,No,0
+962,963,test_split,O_A,paper stiffness,drama auditions,fold crack,An increase in paper stiffness leads to more drama auditions and an increase in drama auditions leads to more fold crack.,No,<FINAL_ANSWER> No,No,1
+963,964,test_split,O_A,resin amount,library tours,bond firmness,An increase in resin amount directly leads to more bond firmness during library tours.,Yes,<FINAL_ANSWER> No,No,0
+964,965,test_split,O_A,steel thickness,wedding dinners,bend resistance,An increase in steel thickness leads to more wedding dinners and an increase in wedding dinners leads to more bend resistance.,No,<FINAL_ANSWER> No,No,1
+965,966,test_split,O_A,air density,camp concerts,lift force,An increase in air density directly leads to more lift force during camp concerts.,Yes,<FINAL_ANSWER> No,No,0
+966,967,test_split,O_A,pipe diameter,office socials,water throughput,An increase in pipe diameter leads to more office socials and an increase in office socials leads to more water throughput.,No,<FINAL_ANSWER> No,No,1
+967,968,test_split,O_A,mic gain,train meetings,sound volume,An increase in mic gain directly leads to more sound volume during train meetings.,Yes,<FINAL_ANSWER> No,No,0
+968,969,test_split,O_A,dye amount,audit sessions,color depth,An increase in dye amount leads to more audit sessions and an increase in audit sessions leads to more color depth.,No,<FINAL_ANSWER> No,No,1
+969,970,test_split,O_A,fiber length,camp lectures,yarn strength,An increase in fiber length directly leads to more yarn strength during camp lectures.,Yes,<FINAL_ANSWER> No,No,0
+970,971,test_split,O_A,battery charge,banquet speeches,device uptime,An increase in battery charge leads to more banquet speeches and an increase in banquet speeches leads to more device uptime.,No,<FINAL_ANSWER> No,No,1
+971,972,test_split,O_A,cursor size,farm tours,icon visibility,An increase in cursor size directly leads to more icon visibility during farm tours.,Yes,<FINAL_ANSWER> No,No,0
+972,973,test_split,O_A,freezer setting,panel lunches,ice hardness,An increase in freezer setting leads to more panel lunches and an increase in panel lunches leads to more ice hardness.,No,<FINAL_ANSWER> No,No,1
+973,974,test_split,O_A,wax amount,music festivals,candle height,An increase in wax amount directly leads to more candle height during music festivals.,Yes,<FINAL_ANSWER> No,No,0
+974,975,test_split,O_A,radiator setting,charity galas,room warmth,An increase in radiator setting leads to more charity galas and an increase in charity galas leads to more room warmth.,No,<FINAL_ANSWER> No,No,1
+975,976,test_split,O_A,cocoa percent,river tours,chocolate bitterness,An increase in cocoa percent directly leads to more chocolate bitterness during river tours.,Yes,<FINAL_ANSWER> No,No,0
+976,977,test_split,O_A,spring stiffness,camp socials,rebound force,An increase in spring stiffness leads to more camp socials and an increase in camp socials leads to more rebound force.,No,<FINAL_ANSWER> No,No,1
+977,978,test_split,O_A,lamp angle,office luncheons,beam direction,An increase in lamp angle directly leads to more beam direction during office luncheons.,Yes,<FINAL_ANSWER> No,No,0
+978,979,test_split,O_A,glass thickness,stadium chants,break resistance,An increase in glass thickness leads to more stadium chants and an increase in stadium chants leads to more break resistance.,No,<FINAL_ANSWER> No,No,1
+979,980,test_split,O_A,gas pressure,garden lectures,whistle pitch,An increase in gas pressure directly leads to more whistle pitch during garden lectures.,Yes,<FINAL_ANSWER> No,No,0
+980,981,test_split,O_A,paper acidity,harbor dinners,yellowing speed,An increase in paper acidity leads to more harbor dinners and an increase in harbor dinners leads to more yellowing speed.,No,<FINAL_ANSWER> No,No,1
+981,982,test_split,O_A,marble weight,studio tours,carry strain,An increase in marble weight directly leads to more carry strain during studio tours.,Yes,<FINAL_ANSWER> No,No,0
+982,983,test_split,O_A,door weight,choir brunches,hinge wear,An increase in door weight leads to more choir brunches and an increase in choir brunches leads to more hinge wear.,No,<FINAL_ANSWER> No,No,1
+983,984,test_split,O_A,metal hardness,museum galas,scratch resistance,An increase in metal hardness directly leads to more scratch resistance during museum galas.,Yes,<FINAL_ANSWER> No,No,0
+984,985,test_split,O_A,air density,campus picnics,lift force,An increase in air density leads to more campus picnics and an increase in campus picnics leads to more lift force.,No,<FINAL_ANSWER> No,No,1
+985,986,test_split,O_A,ink dryness,theater breaks,smear risk,An increase in ink dryness directly leads to more smear risk during theater breaks.,Yes,<FINAL_ANSWER> No,No,0
+986,987,test_split,O_A,cotton ratio,market strolls,fabric softness,An increase in cotton ratio leads to more market strolls and an increase in market strolls leads to more fabric softness.,No,<FINAL_ANSWER> No,No,1
+987,988,test_split,O_A,ice density,lecture intermissions,melt rate,An increase in ice density directly leads to more melt rate during lecture intermissions.,Yes,<FINAL_ANSWER> No,No,0
+988,989,test_split,O_A,salt crystals,ferry stops,grain texture,An increase in salt crystals leads to more ferry stops and an increase in ferry stops leads to more grain texture.,No,<FINAL_ANSWER> No,No,1
+989,990,test_split,O_A,lens fogging,office meetings,image haze,An increase in lens fogging directly leads to more image haze during office meetings.,Yes,<FINAL_ANSWER> No,No,0
+990,991,test_split,O_A,rope fraying,charity walks,snap risk,An increase in rope fraying leads to more charity walks and an increase in charity walks leads to more snap risk.,No,<FINAL_ANSWER> No,No,1
+991,992,test_split,O_A,pan curvature,book readings,oil pooling,An increase in pan curvature directly leads to more oil pooling during book readings.,Yes,<FINAL_ANSWER> No,No,0
+992,993,test_split,O_A,sand grit,travel layovers,skin abrasion,An increase in sand grit leads to more travel layovers and an increase in travel layovers leads to more skin abrasion.,No,<FINAL_ANSWER> No,No,1
+993,994,test_split,O_A,wire length,study circles,signal delay,An increase in wire length directly leads to more signal delay during study circles.,Yes,<FINAL_ANSWER> No,No,0
+994,995,test_split,O_A,brush firmness,wedding toasts,stroke stiffness,An increase in brush firmness leads to more wedding toasts and an increase in wedding toasts leads to more stroke stiffness.,No,<FINAL_ANSWER> No,No,1
+995,996,test_split,O_A,mirror angle,street parades,reflection direction,An increase in mirror angle directly leads to more reflection direction during street parades.,Yes,<FINAL_ANSWER> No,No,0
+996,997,test_split,O_A,tire diameter,radio interviews,roll distance,An increase in tire diameter leads to more radio interviews and an increase in radio interviews leads to more roll distance.,No,<FINAL_ANSWER> No,No,1
+997,998,test_split,O_A,valve gap,gallery openings,leak rate,An increase in valve gap directly leads to more leak rate during gallery openings.,Yes,<FINAL_ANSWER> No,No,0
+998,999,test_split,O_A,batter thickness,lunch banquets,pour speed,An increase in batter thickness leads to more lunch banquets and an increase in lunch banquets leads to more pour speed.,No,<FINAL_ANSWER> No,No,1
+999,1000,test_split,O_A,coffee roast,evening concerts,bitterness level,An increase in coffee roast directly leads to more bitterness level during evening concerts.,Yes,<FINAL_ANSWER> No,No,0

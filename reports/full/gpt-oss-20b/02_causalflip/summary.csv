@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+gpt-oss:20b,confounder,full,0.6225,1245,2000,2000,0.271,271,1000
+gpt-oss:20b,chain,full,0.713,1426,2000,2000,0.435,435,1000
+gpt-oss:20b,collider,full,0.6985,1397,2000,2000,0.433,433,1000

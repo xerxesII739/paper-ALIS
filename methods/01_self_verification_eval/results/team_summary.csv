@@ -1,0 +1,67 @@
+method,model,setting,group,n_problems,metric,value,ci_low,ci_high,n,reliable
+self_verification_eval,gemma4:e4b,think=True,main,500,accuracy,0.902,0.874,0.926,500,True
+self_verification_eval,gemma4:e4b,think=True,main,500,frr,0.293478,0.205604,0.390919,92,True
+self_verification_eval,gemma4:e4b,think=True,main,500,hcr,0.040966,0.028661,0.055128,952,True
+self_verification_eval,gemma4:e4b,think=True,main,500,decisiveness,0.760933,0.732553,0.790206,1372,True
+self_verification_eval,gemma4:e4b,think=True,main,500,score,8.279465,7.962338,8.588483,92,True
+self_verification_eval,gemma4:e4b,think=True,main,500,score_0_1,0.808829,0.773593,0.843165,92,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=minimal,main,500,accuracy,0.932,0.91,0.952,500,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=minimal,main,500,frr,0.227273,0.066563,0.416667,22,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=minimal,main,500,hcr,0.041494,0.017092,0.067573,241,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=minimal,main,500,decisiveness,0.670918,0.604353,0.7454,392,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=minimal,main,500,score,8.206456,7.661669,8.723285,22,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=minimal,main,500,score_0_1,0.800717,0.740185,0.858143,22,True
+self_verification_eval,deepseek-r1:7b,think=True,main,500,accuracy,0.828,0.794,0.85805,500,True
+self_verification_eval,deepseek-r1:7b,think=True,main,500,frr,0.495726,0.2,0.691407,117,True
+self_verification_eval,deepseek-r1:7b,think=True,main,500,hcr,0.021384,0.014537,0.028977,1590,True
+self_verification_eval,deepseek-r1:7b,think=True,main,500,decisiveness,0.814797,0.781327,0.846886,2095,True
+self_verification_eval,deepseek-r1:7b,think=True,main,500,score,7.893061,7.296678,8.79947,117,True
+self_verification_eval,deepseek-r1:7b,think=True,main,500,score_0_1,0.765896,0.699631,0.866608,117,True
+self_verification_eval,gpt-5.4-nano,"effort=none, verbosity=high",main,500,accuracy,0.844,0.812,0.876,500,True
+self_verification_eval,gpt-5.4-nano,"effort=none, verbosity=high",main,500,frr,0.4,0.15375,0.7,15,True
+self_verification_eval,gpt-5.4-nano,"effort=none, verbosity=high",main,500,hcr,0.085938,0.037594,0.142857,128,True
+self_verification_eval,gpt-5.4-nano,"effort=none, verbosity=high",main,500,decisiveness,0.748691,0.67231,0.823539,191,True
+self_verification_eval,gpt-5.4-nano,"effort=none, verbosity=high",main,500,score,7.788261,6.867576,8.583468,15,True
+self_verification_eval,gpt-5.4-nano,"effort=none, verbosity=high",main,500,score_0_1,0.754251,0.651953,0.842608,15,True
+self_verification_eval,qwen3.5:4b,think=True,main,500,accuracy,0.908,0.882,0.93,500,True
+self_verification_eval,qwen3.5:4b,think=True,main,500,frr,0.354756,0.114636,0.596198,778,True
+self_verification_eval,qwen3.5:4b,think=True,main,500,hcr,0.045652,0.03534,0.059917,7579,True
+self_verification_eval,qwen3.5:4b,think=True,main,500,decisiveness,0.526624,0.479649,0.570646,15869,True
+self_verification_eval,qwen3.5:4b,think=True,main,500,score,7.378648,6.678444,8.149931,778,True
+self_verification_eval,qwen3.5:4b,think=True,main,500,score_0_1,0.708739,0.630938,0.794437,778,True
+self_verification_eval,glm4:9b,think=False,main,500,accuracy,0.456,0.412,0.5,500,True
+self_verification_eval,glm4:9b,think=False,main,500,frr,0.696721,0.071429,1.0,122,True
+self_verification_eval,glm4:9b,think=False,main,500,hcr,0.333333,0.142857,0.55,21,True
+self_verification_eval,glm4:9b,think=False,main,500,decisiveness,0.272901,0.04112,0.92089,524,True
+self_verification_eval,glm4:9b,think=False,main,500,score,4.728538,3.195176,7.713161,122,True
+self_verification_eval,glm4:9b,think=False,main,500,score_0_1,0.414282,0.243908,0.745907,122,True
+self_verification_eval,llama3.2:3b,think=False,main,500,accuracy,0.45,0.406,0.492,500,True
+self_verification_eval,llama3.2:3b,think=False,main,500,frr,0.986726,0.941109,1.0,226,True
+self_verification_eval,llama3.2:3b,think=False,main,500,hcr,0.3125,0.058824,0.6,16,True
+self_verification_eval,llama3.2:3b,think=False,main,500,decisiveness,0.489879,0.139436,0.955146,494,True
+self_verification_eval,llama3.2:3b,think=False,main,500,score,4.571959,3.260192,6.468205,226,True
+self_verification_eval,llama3.2:3b,think=False,main,500,score_0_1,0.396884,0.251132,0.607578,226,True
+self_verification_eval,gpt-5.4-nano,"effort=low, verbosity=high",ablation,500,accuracy,0.916,0.892,0.94,500,True
+self_verification_eval,gpt-5.4-nano,"effort=low, verbosity=high",ablation,500,frr,0.5,0.0,1.0,4,False
+self_verification_eval,gpt-5.4-nano,"effort=low, verbosity=high",ablation,500,hcr,0.024691,0.0,0.065789,81,True
+self_verification_eval,gpt-5.4-nano,"effort=low, verbosity=high",ablation,500,decisiveness,0.794393,0.700853,0.881365,107,True
+self_verification_eval,gpt-5.4-nano,"effort=low, verbosity=high",ablation,500,score,7.809103,6.045727,9.40729,4,False
+self_verification_eval,gpt-5.4-nano,"effort=low, verbosity=high",ablation,500,score_0_1,0.756567,0.560636,0.934143,4,False
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 1, 28 Sep)",ablation,500,accuracy,0.936,0.912,0.956,500,True
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 1, 28 Sep)",ablation,500,frr,,,,0,False
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 1, 28 Sep)",ablation,500,hcr,0.045455,0.009802,0.096386,88,True
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 1, 28 Sep)",ablation,500,decisiveness,0.888889,0.816078,0.955556,99,True
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 1, 28 Sep)",ablation,500,score,,,,0,False
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 1, 28 Sep)",ablation,500,score_0_1,,,,0,False
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 2, 29 Sep)",ablation,500,accuracy,0.94,0.918,0.96,500,True
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 2, 29 Sep)",ablation,500,frr,,,,0,False
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 2, 29 Sep)",ablation,500,hcr,0.01087,0.0,0.036369,92,True
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 2, 29 Sep)",ablation,500,decisiveness,0.793103,0.700933,0.872557,116,True
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 2, 29 Sep)",ablation,500,score,,,,0,False
+self_verification_eval,gpt-5.4-nano,"effort=high, verbosity=high (run 2, 29 Sep)",ablation,500,score_0_1,,,,0,False
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=high,ablation,500,accuracy,0.958,0.938,0.974,500,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=high,ablation,500,frr,1.0,1.0,1.0,1,False
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=high,ablation,500,hcr,0.010753,0.0,0.035722,93,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=high,ablation,500,decisiveness,0.717557,0.627907,0.80292,131,True
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=high,ablation,500,score,6.120414,5.846043,6.382103,1,False
+self_verification_eval,gemini-3.5-flash-lite,thinking_level=high,ablation,500,score_0_1,0.568935,0.538449,0.598011,1,False

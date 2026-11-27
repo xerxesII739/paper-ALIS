@@ -1,0 +1,65 @@
+{
+  "our-E-before-drops": {
+    "n_outside": 25,
+    "kinds": {
+      "article": 23,
+      "general": 2
+    },
+    "per_item": {
+      "109": "article",
+      "111": "article",
+      "117": "article",
+      "120": "article",
+      "121": "general",
+      "127": "article",
+      "129": "article",
+      "13": "article",
+      "130": "article",
+      "141": "article",
+      "19": "article",
+      "27": "article",
+      "29": "article",
+      "38": "article",
+      "48": "article",
+      "53": "article",
+      "60": "article",
+      "61": "article",
+      "62": "article",
+      "63": "article",
+      "64": "general",
+      "7": "article",
+      "70": "article",
+      "73": "article",
+      "76": "article"
+    }
+  },
+  "our-H-before-drops": {
+    "n_outside": 20,
+    "kinds": {
+      "article": 14,
+      "general": 6
+    },
+    "per_item": {
+      "100": "article",
+      "101": "article",
+      "102": "article",
+      "104": "article",
+      "11": "article",
+      "112": "article",
+      "120": "general",
+      "131": "article",
+      "138": "article",
+      "142": "general",
+      "15": "general",
+      "2": "article",
+      "53": "article",
+      "54": "article",
+      "6": "article",
+      "61": "general",
+      "71": "general",
+      "78": "article",
+      "82": "article",
+      "88": "general"
+    }
+  }
+}

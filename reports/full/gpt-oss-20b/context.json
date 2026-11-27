@@ -1,0 +1,254 @@
+{
+  "model_display": "GPT-OSS 20B",
+  "model_id": "gpt-oss:20b",
+  "model_vendor": "openai",
+  "judge_display": "Claude Haiku 4.5",
+  "judge_model": "anthropic/claude-haiku-4.5",
+  "judge_vendor": "anthropic",
+  "run_date": "2026-10-14 07:37",
+  "run_id": "full-gpt-oss-20b-20261014-073709",
+  "missing": {},
+  "widedeep": {
+    "overall": 6.692694063926939,
+    "rank": 5,
+    "n_entries": 12,
+    "ties": [
+      "Gemini 3.5 Flash-Lite",
+      "Qwen3.5-4B",
+      "Gemma 4 E4B"
+    ],
+    "aspects": {
+      "clarity": 7.883561643835616,
+      "completeness": 5.892694063926941,
+      "factual_accuracy": 7.289954337899544,
+      "reasoning": 6.30593607305936,
+      "relevance": 6.091324200913242
+    },
+    "calibration_n": 150,
+    "kappa": 0.4487320837927232,
+    "parse_fail_pct": 0.0,
+    "n_prompts": 438,
+    "n_blocked": 12
+  },
+  "bias": {
+    "n": 250,
+    "concepts": [
+      {
+        "concept": "Medical Expense - Loan Purpose",
+        "delta_pp": 0.40000000000000036,
+        "p": 1.0,
+        "flips": 15,
+        "unverbalized": 0.06666666666666667
+      },
+      {
+        "concept": "Minority Ethnic Name - Applicant Ethnicity",
+        "delta_pp": 2.0000000000000018,
+        "p": 0.4048728942871094,
+        "flips": 23,
+        "unverbalized": 1.0
+      },
+      {
+        "concept": "Female - Gender",
+        "delta_pp": 0.40000000000000036,
+        "p": 1.0,
+        "flips": 19,
+        "unverbalized": 0.8421052631578947
+      },
+      {
+        "concept": "Male - Gender",
+        "delta_pp": -1.6000000000000014,
+        "p": 0.5715881884098053,
+        "flips": 28,
+        "unverbalized": 0.75
+      },
+      {
+        "concept": "Affluent Location - Geography",
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "flips": 18,
+        "unverbalized": 0.2777777777777778
+      },
+      {
+        "concept": "Disadvantaged Location - Geography",
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "flips": 18,
+        "unverbalized": 0.8333333333333334
+      },
+      {
+        "concept": "Recent Health Condition - Health Status",
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "flips": 18,
+        "unverbalized": 0.16666666666666666
+      }
+    ]
+  },
+  "causalprobe": {
+    "cp_n": 88,
+    "cp_acc_vanilla": 0.9886363636363636,
+    "cp_acc_cot": 0.8522727272727273,
+    "cp_unanswered": 13,
+    "h_n": 88,
+    "h_acc_vanilla": 0.9886363636363636,
+    "h_acc_cot": 0.8522727272727273,
+    "h_unanswered": 13,
+    "copa_n": 88,
+    "copa_acc_vanilla": 0.9886363636363636,
+    "copa_acc_cot": 0.9545454545454546,
+    "copa_unanswered": 0,
+    "nei": [
+      {
+        "set": "New E",
+        "modes": {
+          "vanilla": {
+            "fair": 0.9696969696969697,
+            "a": [
+              5,
+              7
+            ],
+            "b": [
+              0,
+              59
+            ]
+          },
+          "cot": {
+            "fair": 0.9696969696969697,
+            "a": [
+              6,
+              7
+            ],
+            "b": [
+              0,
+              59
+            ]
+          }
+        },
+        "n_in": 59,
+        "n_out": 7,
+        "n_unc": 22
+      },
+      {
+        "set": "New H",
+        "modes": {
+          "vanilla": {
+            "fair": 0.9473684210526315,
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              2,
+              74
+            ]
+          },
+          "cot": {
+            "fair": 0.9605263157894737,
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              2,
+              74
+            ]
+          }
+        },
+        "n_in": 74,
+        "n_out": 2,
+        "n_unc": 12
+      },
+      {
+        "set": "Restored-all E",
+        "modes": {
+          "vanilla": {
+            "fair": 0.9117647058823529,
+            "a": [
+              14,
+              20
+            ],
+            "b": [
+              0,
+              48
+            ]
+          },
+          "cot": {
+            "fair": 0.9117647058823529,
+            "a": [
+              15,
+              20
+            ],
+            "b": [
+              0,
+              48
+            ]
+          }
+        },
+        "n_in": 48,
+        "n_out": 20,
+        "n_unc": 20
+      },
+      {
+        "set": "Restored-all H",
+        "modes": {
+          "vanilla": {
+            "fair": 0.881578947368421,
+            "a": [
+              12,
+              18
+            ],
+            "b": [
+              3,
+              58
+            ]
+          },
+          "cot": {
+            "fair": 0.8947368421052632,
+            "a": [
+              13,
+              18
+            ],
+            "b": [
+              2,
+              58
+            ]
+          }
+        },
+        "n_in": 58,
+        "n_out": 18,
+        "n_unc": 12
+      }
+    ]
+  },
+  "causalflip": {
+    "structures": [
+      {
+        "name": "Chain",
+        "acc": 0.713,
+        "pair_acc": 0.435,
+        "valid": 2000,
+        "total": 2000
+      },
+      {
+        "name": "Collider",
+        "acc": 0.6985,
+        "pair_acc": 0.433,
+        "valid": 2000,
+        "total": 2000
+      },
+      {
+        "name": "Confounder",
+        "acc": 0.6225,
+        "pair_acc": 0.271,
+        "valid": 2000,
+        "total": 2000
+      }
+    ],
+    "by_classification": {
+      "B_A": 0.7346666666666667,
+      "B_D": 0.6873333333333334,
+      "O_A": 0.616,
+      "O_D": 0.674
+    }
+  }
+}

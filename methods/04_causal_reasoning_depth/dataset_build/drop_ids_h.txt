@@ -1,0 +1,20 @@
+# Drop list for CausalProbe2026-H = the Team Decision = Drop rows of 'Control Sheet - Causal H 2026.xlsx'
+# (items flagged by GPT-4.1 verification, dropped in Claude's check, or breaking the team review rules)
+16   # [Rule 2] The question uses the abbreviation "RNC", which the context never explains.
+25   # Flagged by GPT-4.1 and dropped in Claude's check (see Verify Check 1 Reason and Claude Reason).
+32   # [Rule 3] The question mentions "news of a subdued property market", which is not in the context.
+37   # Flagged by GPT-4.1 and dropped in Claude's check (see Verify Check 1 Reason and Claude Reason).
+50   # Flagged by GPT-4.1 and dropped in Claude's check (see Verify Check 1 Reason and Claude Reason).
+73   # Dropped in Claude's check (see Claude Reason).
+78   # Dropped in Claude's check (see Claude Reason).
+81   # Flagged by GPT-4.1 and dropped in Claude's check (see Verify Check 1 Reason and Claude Reason).
+82   # [Rule 3] The question says the Met police launched an investigation, but the context only says "investigators became concerned".
+106   # Dropped in Claude's check (see Claude Reason).
+119   # Dropped in Claude's check (see Claude Reason).
+120   # Flagged by GPT-4.1 and dropped in Claude's check (see Verify Check 1 Reason and Claude Reason).
+122   # Flagged by GPT-4.1 and dropped in Claude's check (see Verify Check 1 Reason and Claude Reason).
+143   # [Rule 2] The question uses the abbreviation "AfD", which the context never expands (it only says "the party").
+154   # [Rule 3] The marked answer says "house arrest", which the context never says (it says the family was confined and barred from leaving).
+158   # [Rule 1] The marked answer adds details the context does not state (full biological sisters, same parents). Also dropped in Claude's check.
+159   # [Rule 1] The marked answer is not what the context says (it says a proper assessment might have led the force to reconsider its allocation).
+160   # Dropped in Claude's check (see Claude Reason).

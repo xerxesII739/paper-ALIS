@@ -1,0 +1,15 @@
+# Self-verification eval (methods/self_verification_eval)
+# Summaries only (summarize.py, bootstrap_ci.py, metrics.py): pandas, numpy
+# tools/rejudge.py, paired_tests.py and judge_retest.py also need requests (they import
+# run_experiment); rejudge.py also needs sympy (regrade) and openpyxl (validate)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7    # tools/paper_figures.py only
+# Running models (run_experiment.py / run_all.py):
+sympy>=1.12          # answer_check.py symbolic equivalence
+requests>=2.31       # Ollama backend
+datasets>=2.18       # MATH500 from Hugging Face
+anthropic>=1.9,<2    # external judge (Claude Haiku); results made with 1.9.0, which has no temperature argument
+openpyxl>=3.1        # tools/rejudge.py validate (reads the labelled xlsx)
+openai>=1.40         # gpt5nano runs (Responses API)
+google-genai>=1.0    # gemini35flashlite runs

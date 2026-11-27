@@ -1,0 +1,371 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,test_split,B_D,umbrella sales,traffic jams,monsoon season,Will monsoon season cause the increase of umbrella sales and traffic jams?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+1,2,test_split,B_D,hiking boot rentals,rescue drone flights,canyon trek,Will the increase of hiking boot rentals cause rescue drone flights during canyon trek?,No,"
+<FINAL_ANSWER> No",No,1
+2,3,test_split,B_D,accounting software subscriptions,stress complaints,tax season,Will tax season cause the increase of accounting software subscriptions and stress complaints?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+3,4,test_split,B_D,concert program sales,subway maintenance alerts,jazz festival,Will the increase of concert program sales cause subway maintenance alerts during jazz festival?,No,"
+<FINAL_ANSWER> No",No,1
+4,5,test_split,B_D,campus cafeteria sales,parking violations,university orientation,Will university orientation cause the increase of campus cafeteria sales and parking violations?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+5,6,test_split,B_D,astronomy telescope sales,dark sky complaints,stargazing festival,Will the increase of astronomy telescope sales cause dark sky complaints during stargazing festival?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+6,7,test_split,B_D,farm equipment rentals,rural traffic congestion,harvest season,Will harvest season cause the increase of farm equipment rentals and rural traffic congestion?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+7,8,test_split,B_D,handmade jewelry sales,police permit checks,street crafts fair,Will the increase of handmade jewelry sales cause police permit checks during street crafts fair?,No,"
+<FINAL_ANSWER> No",No,1
+8,9,test_split,B_D,car rentals,highway bottlenecks,commuter rail strike,Will commuter rail strike cause the increase of car rentals and highway bottlenecks?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+9,10,test_split,B_D,smartphone tripod sales,lost item claims,outdoor influencer meetup,Will the increase of smartphone tripod sales cause lost item claims during outdoor influencer meetup?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+10,11,test_split,B_D,bicycle commuting,detour traffic reports,road maintenance,Will road maintenance cause the increase of bicycle commuting and detour traffic reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+11,12,test_split,B_D,seafood stall sales,food recall warnings,coastal food market week,Will the increase of seafood stall sales cause food recall warnings during coastal food market week?,No,"
+<FINAL_ANSWER> No",No,1
+12,13,test_split,B_D,smartphone purchases,mall crowding complaints,new smartphone launch,Will new smartphone launch cause the increase of smartphone purchases and mall crowding complaints?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+13,14,test_split,B_D,vintage clothing sales,storage overflow notices,retro fashion expo,Will the increase of vintage clothing sales cause storage overflow notices during retro fashion expo?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+14,15,test_split,B_D,hotel conference room bookings,airport taxi queues,major conference,Will major conference cause the increase of hotel conference room bookings and airport taxi queues?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+15,16,test_split,B_D,football scarf sales,train station reroutes,derby rivalry,Will the increase of football scarf sales cause train station reroutes during derby rivalry?,No,"
+<FINAL_ANSWER> No",No,1
+16,17,test_split,B_D,museum visits,gallery wait times,art biennale,Will art biennale cause the increase of museum visits and gallery wait times?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+17,18,test_split,B_D,solar water heater purchases,roof leak reports,renewable energy fair,Will the increase of solar water heater purchases cause roof leak reports during renewable energy fair?,No,"
+<FINAL_ANSWER> No",No,1
+18,19,test_split,B_D,public transit rides,polling station parking shortages,local election day,Will local election day cause the increase of public transit rides and polling station parking shortages?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+19,20,test_split,B_D,e-sport chair sales,power strip failures,online gaming marathon,Will the increase of e-sport chair sales cause power strip failures during online gaming marathon?,No,"
+<FINAL_ANSWER> No",No,1
+20,21,test_split,B_D,space heater purchases,frozen pipe incidents,cold snap,Will cold snap cause the increase of space heater purchases and frozen pipe incidents?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+21,22,test_split,B_D,surfboard sales,injury clinic visits,coastal surf festival,Will the increase of surfboard sales cause injury clinic visits during coastal surf festival?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+22,23,test_split,B_D,fog light purchases,fender-bender accidents,heavy fog mornings,Will heavy fog mornings cause the increase of fog light purchases and fender-bender accidents?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+23,24,test_split,B_D,eco-bag sales,scanning delays,plastic-free month,Will the increase of eco-bag sales cause scanning delays during plastic-free month?,No,"
+<FINAL_ANSWER> No",No,1
+24,25,test_split,B_D,gasoline purchases,emergency shelter check-ins,hurricane evacuation advisory,Will hurricane evacuation advisory cause the increase of gasoline purchases and emergency shelter check-ins?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+25,26,test_split,B_D,VR headset rentals,dizziness reports,virtual reality showcase,Will the increase of VR headset rentals cause dizziness reports during virtual reality showcase?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+26,27,test_split,B_D,air purifier sales,respiratory clinic visits,air quality alerts,Will air quality alerts cause the increase of air purifier sales and respiratory clinic visits?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+27,28,test_split,B_D,ice cream truck visits,traffic control posts,children carnival,Will the increase of ice cream truck visits cause traffic control posts during children carnival?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+28,29,test_split,B_D,rain barrel sales,lawn watering fines,drought restrictions,Will drought restrictions cause the increase of rain barrel sales and lawn watering fines?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+29,30,test_split,B_D,diving mask sales,coral damage reports,reef diving festival,Will the increase of diving mask sales cause coral damage reports during reef diving festival?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+30,31,test_split,B_D,compost bin purchases,overflowing trash complaints,garbage collection delays,Will garbage collection delays cause the increase of compost bin purchases and overflowing trash complaints?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+31,32,test_split,B_D,camping stove rentals,gas leak alerts,outdoor cooking event,Will the increase of camping stove rentals cause gas leak alerts during outdoor cooking event?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+32,33,test_split,B_D,team merchandise sales,stadium traffic backups,school sports championship,Will school sports championship cause the increase of team merchandise sales and stadium traffic backups?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+33,34,test_split,B_D,childrens toy sales,missing child announcements,family expo,Will the increase of childrens toy sales cause missing child announcements during family expo?,No,"
+<FINAL_ANSWER> No",No,1
+34,35,test_split,B_D,garden soil sales,nursery checkout lines,spring planting season,Will spring planting season cause the increase of garden soil sales and nursery checkout lines?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+35,36,test_split,B_D,boat rental requests,rescue siren calls,summer regatta,Will the increase of boat rental requests cause rescue siren calls during summer regatta?,No,"
+<FINAL_ANSWER> No",No,1
+36,37,test_split,B_D,local craft market sales,package delivery delays,shipping strike,Will shipping strike cause the increase of local craft market sales and package delivery delays?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+37,38,test_split,B_D,photography tripod purchases,luggage delays,travel photography expo,Will the increase of photography tripod purchases cause luggage delays during travel photography expo?,No,"
+<FINAL_ANSWER> No",No,1
+38,39,test_split,B_D,generic brand purchases,product stockouts,supply chain disruptions,Will supply chain disruptions cause the increase of generic brand purchases and product stockouts?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+39,40,test_split,B_D,smoothie bar sales,refrigeration failures,health food convention,Will the increase of smoothie bar sales cause refrigeration failures during health food convention?,No,"
+<FINAL_ANSWER> No",No,1
+40,41,test_split,B_D,fresh produce sales,street vendor permit checks,farmers market opening,Will farmers market opening cause the increase of fresh produce sales and street vendor permit checks?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+41,42,test_split,B_D,hiking tent sales,flood warnings,mountain trek festival,Will the increase of hiking tent sales cause flood warnings during mountain trek festival?,No,"
+<FINAL_ANSWER> No",No,1
+42,43,test_split,B_D,printer paper purchases,late-night lab usage,college application deadline,Will college application deadline cause the increase of printer paper purchases and late-night lab usage?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+43,44,test_split,B_D,children costume sales,safety code violations,costume parade,Will the increase of children costume sales cause safety code violations during costume parade?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+44,45,test_split,B_D,LED bulb purchases,energy bill inquiries,electricity rate hike month,Will electricity rate hike month cause the increase of LED bulb purchases and energy bill inquiries?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+45,46,test_split,B_D,meditation cushion sales,stairwell crowding,mindfulness retreat,Will the increase of meditation cushion sales cause stairwell crowding during mindfulness retreat?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+46,47,test_split,B_D,nasal spray sales,sick note requests,peak allergy index week,Will peak allergy index week cause the increase of nasal spray sales and sick note requests?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+47,48,test_split,B_D,rollerblade rentals,first aid reports,inline skating event,Will the increase of rollerblade rentals cause first aid reports during inline skating event?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+48,49,test_split,B_D,bike rentals,car lane congestion,citywide bike-to-work day,Will citywide bike-to-work day cause the increase of bike rentals and car lane congestion?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+49,50,test_split,B_D,ice maker sales,water line breaks,kitchen appliance expo,Will the increase of ice maker sales cause water line breaks during kitchen appliance expo?,No,"
+<FINAL_ANSWER> No",No,1
+50,51,test_split,B_D,sunscreen purchases,ferry delays,coastal holiday,Will coastal holiday cause the increase of sunscreen purchases and ferry delays?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+51,52,test_split,B_D,electric violin sales,sound check delays,folk fusion festival,Will the increase of electric violin sales cause sound check delays during folk fusion festival?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+52,53,test_split,B_D,raincoat sales,bus stop flooding reports,tropical storm watch,Will tropical storm watch cause the increase of raincoat sales and bus stop flooding reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+53,54,test_split,B_D,virtual museum ticket sales,streaming buffer issues,digital heritage month,Will the increase of virtual museum ticket sales cause streaming buffer issues during digital heritage month?,No,"
+<FINAL_ANSWER> No",No,1
+54,55,test_split,B_D,hiking boot sales,rescue calls,mountain trail reopening,Will mountain trail reopening cause the increase of hiking boot sales and rescue calls?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+55,56,test_split,B_D,snorkeling gear sales,coral protection warnings,marine awareness,Will the increase of snorkeling gear sales cause coral protection warnings during marine awareness?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+56,57,test_split,B_D,gym signups,office absenteeism,new year resolution season,Will new year resolution season cause the increase of gym signups and office absenteeism?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+57,58,test_split,B_D,fresh juice stall sales,refrigeration shortages,tropical fruit carnival,Will the increase of fresh juice stall sales cause refrigeration shortages during tropical fruit carnival?,No,"
+<FINAL_ANSWER> No",No,1
+58,59,test_split,B_D,drone purchases,wildlife disturbance reports,outdoor photography contest,Will outdoor photography contest cause the increase of drone purchases and wildlife disturbance reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+59,60,test_split,B_D,roller derby ticket sales,first responder callouts,sports derby,Will the increase of roller derby ticket sales cause first responder callouts during sports derby?,No,"
+<FINAL_ANSWER> No",No,1
+60,61,test_split,B_D,flower bouquet sales,traffic police deployments,valentine,Will valentine cause the increase of flower bouquet sales and traffic police deployments?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+61,62,test_split,B_D,digital sketchpad sales,power cord shortages,animation expo,Will the increase of digital sketchpad sales cause power cord shortages during animation expo?,No,"
+<FINAL_ANSWER> No",No,1
+62,63,test_split,B_D,cooking oil sales,fire department warnings,festive cooking,Will festive cooking cause the increase of cooking oil sales and fire department warnings?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+63,64,test_split,B_D,rooftop bar entries,traffic checkpoint delays,city nightlife,Will the increase of rooftop bar entries cause traffic checkpoint delays during city nightlife?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+64,65,test_split,B_D,candy sales,dentist appointments,halloween,Will halloween cause the increase of candy sales and dentist appointments?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+65,66,test_split,B_D,gourmet cheese purchases,customs inspection delays,international food expo,Will the increase of gourmet cheese purchases cause customs inspection delays during international food expo?,No,"
+<FINAL_ANSWER> No",No,1
+66,67,test_split,B_D,turkey purchases,oven repair calls,thanksgiving dinner week,Will thanksgiving dinner week cause the increase of turkey purchases and oven repair calls?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+67,68,test_split,B_D,archery set sales,range safety warnings,archery showcase,Will the increase of archery set sales cause range safety warnings during archery showcase?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+68,69,test_split,B_D,fruit basket sales,delivery truck breakdowns,lunar new year,Will lunar new year cause the increase of fruit basket sales and delivery truck breakdowns?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+69,70,test_split,B_D,kite purchases,rope entanglement reports,summer kite rally,Will the increase of kite purchases cause rope entanglement reports during summer kite rally?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+70,71,test_split,B_D,school uniform sales,long cashier lines,school reopening month,Will school reopening month cause the increase of school uniform sales and long cashier lines?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+71,72,test_split,B_D,car simulator rentals,electrical fuse replacements,auto innovation week,Will the increase of car simulator rentals cause electrical fuse replacements during auto innovation week?,No,"
+<FINAL_ANSWER> No",No,1
+72,73,test_split,B_D,surfboard rentals,ambulance calls,beach surfing competition,Will beach surfing competition cause the increase of surfboard rentals and ambulance calls?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+73,74,test_split,B_D,virtual classroom logins,password reset spikes,remote education summit,Will the increase of virtual classroom logins cause password reset spikes during remote education summit?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+74,75,test_split,B_D,hiking backpack sales,bus rescheduling,mountain music festival,Will mountain music festival cause the increase of hiking backpack sales and bus rescheduling?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+75,76,test_split,B_D,street food cart sales,waste disposal warnings,open street weekend,Will the increase of street food cart sales cause waste disposal warnings during open street weekend?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+76,77,test_split,B_D,book fair sales,lost child reports,international book fair,Will international book fair cause the increase of book fair sales and lost child reports?,Yes,"
+<FINAL_ANSWER> No",No,0
+77,78,test_split,B_D,fairground ride tickets,sound permit extensions,spring fair,Will the increase of fairground ride tickets cause sound permit extensions during spring fair?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+78,79,test_split,B_D,photography equipment sales,museum theft alerts,photo exhibition,Will photo exhibition cause the increase of photography equipment sales and museum theft alerts?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+79,80,test_split,B_D,climbing harness sales,rope inspection delays,adventure sports festival,Will the increase of climbing harness sales cause rope inspection delays during adventure sports festival?,No,"
+<FINAL_ANSWER> No",No,1
+80,81,test_split,B_D,marathon shoe sales,dehydration aid calls,city marathon,Will city marathon cause the increase of marathon shoe sales and dehydration aid calls?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+81,82,test_split,B_D,vinyl record sales,storage unit shortages,retro music,Will the increase of vinyl record sales cause storage unit shortages during retro music?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+82,83,test_split,B_D,ski lodge reservations,avalanche warnings,alpine festival,Will alpine festival cause the increase of ski lodge reservations and avalanche warnings?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+83,84,test_split,B_D,urban farm box sales,elevator overuse complaints,rooftop farming month,Will the increase of urban farm box sales cause elevator overuse complaints during rooftop farming month?,No,"
+<FINAL_ANSWER> No",No,1
+84,85,test_split,B_D,tomato seed sales,irrigation complaints,spring gardening week,Will spring gardening week cause the increase of tomato seed sales and irrigation complaints?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+85,86,test_split,B_D,historical tour bookings,bus lane reroutes,heritage celebration,Will the increase of historical tour bookings cause bus lane reroutes during heritage celebration?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+86,87,test_split,B_D,ski goggle sales,lift line delays,winter sports,Will winter sports cause the increase of ski goggle sales and lift line delays?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+87,88,test_split,B_D,online recipe downloads,grocery restock delays,culinary culture week,Will the increase of online recipe downloads cause grocery restock delays during culinary culture week?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+88,89,test_split,B_D,pumpkin sales,police patrol shifts,harvest fair,Will harvest fair cause the increase of pumpkin sales and police patrol shifts?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+89,90,test_split,B_D,livestream ticket sales,web server overloads,charity concert,Will the increase of livestream ticket sales cause web server overloads during charity concert?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+90,91,test_split,B_D,school notebook sales,public transit congestion,exam registration,Will exam registration cause the increase of school notebook sales and public transit congestion?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+91,92,test_split,B_D,ice rink entry sales,heating system strain,winter sports gala,Will the increase of ice rink entry sales cause heating system strain during winter sports gala?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+92,93,test_split,B_D,jewelry sales,security guard hires,wedding expo,Will wedding expo cause the increase of jewelry sales and security guard hires?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+93,94,test_split,B_D,fishing bait sales,riverbank congestion,anglers showcase day,Will the increase of fishing bait sales cause riverbank congestion during anglers showcase day?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+94,95,test_split,B_D,pet costume sales,parking lot shortages,pet parade,Will pet parade cause the increase of pet costume sales and parking lot shortages?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+95,96,test_split,B_D,indoor plant sales,humidity control problems,green home month,Will the increase of indoor plant sales cause humidity control problems during green home month?,No,"
+<FINAL_ANSWER> No",No,1
+96,97,test_split,B_D,souvenir sales,luggage overweight fines,regional fair,Will regional fair cause the increase of souvenir sales and luggage overweight fines?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+97,98,test_split,B_D,self-driving car demo rides,GPS recalibration reports,auto tech,Will the increase of self-driving car demo rides cause GPS recalibration reports during auto tech?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+98,99,test_split,B_D,wool coat purchases,heating system failures,icy wind,Will icy wind cause the increase of wool coat purchases and heating system failures?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+99,100,test_split,B_D,portable hammock sales,tree damage reports,forest leisure,Will the increase of portable hammock sales cause tree damage reports during forest leisure?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+100,101,test_split,B_D,solar panel installations,transformer overloads,green energy rebate month,Will green energy rebate month cause the increase of solar panel installations and transformer overloads?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+101,102,test_split,B_D,camping lantern rentals,path obstruction reports,forest night trek,Will the increase of camping lantern rentals cause path obstruction reports during forest night trek?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+102,103,test_split,B_D,rain boot sales,sewer blockage reports,flash flood warning,Will flash flood warning cause the increase of rain boot sales and sewer blockage reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+103,104,test_split,B_D,online concert ticket sales,livestream lag reports,digital music gala,Will the increase of online concert ticket sales cause livestream lag reports during digital music gala?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+104,105,test_split,B_D,fitness tracker sales,gym overcrowding,corporate wellness month,Will corporate wellness month cause the increase of fitness tracker sales and gym overcrowding?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+105,106,test_split,B_D,ski lift ticket sales,shuttle bus breakdowns,alpine snow week,Will the increase of ski lift ticket sales cause shuttle bus breakdowns during alpine snow week?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+106,107,test_split,B_D,fireworks sales,ambulance siren calls,midsummer fireworks night,Will midsummer fireworks night cause the increase of fireworks sales and ambulance siren calls?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+107,108,test_split,B_D,electric scooter hires,curbside accident alerts,mobility awareness day,Will the increase of electric scooter hires cause curbside accident alerts during mobility awareness day?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+108,109,test_split,B_D,karaoke bar entries,taxi shortage reports,nightlife festival,Will nightlife festival cause the increase of karaoke bar entries and taxi shortage reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+109,110,test_split,B_D,online lecture views,microphone failure reports,education innovation,Will the increase of online lecture views cause microphone failure reports during education innovation?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+110,111,test_split,B_D,fruit juice sales,stomach upset reports,tropical fruit fair,Will tropical fruit fair cause the increase of fruit juice sales and stomach upset reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+111,112,test_split,B_D,bike lock sales,key duplication warnings,urban cycling fair,Will the increase of bike lock sales cause key duplication warnings during urban cycling fair?,No,"
+<FINAL_ANSWER> No",No,1
+112,113,test_split,B_D,stroller purchases,crosswalk congestion,baby expo,Will baby expo cause the increase of stroller purchases and crosswalk congestion?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+113,114,test_split,B_D,reusable bottle sales,dispenser shortage complaints,hydration awareness day,Will the increase of reusable bottle sales cause dispenser shortage complaints during hydration awareness day?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+114,115,test_split,B_D,bottled juice sales,ambulance deployments,heatstroke drill day,Will heatstroke drill day cause the increase of bottled juice sales and ambulance deployments?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+115,116,test_split,B_D,hiking rope purchases,rescue helicopter delays,canyon climbing,Will the increase of hiking rope purchases cause rescue helicopter delays during canyon climbing?,No,"
+<FINAL_ANSWER> No",No,1
+116,117,test_split,B_D,smart speaker sales,network instability reports,tech discount,Will tech discount cause the increase of smart speaker sales and network instability reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+117,118,test_split,B_D,gourmet spice sales,shipment backlog,culinary festival,Will the increase of gourmet spice sales cause shipment backlog during culinary festival?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+118,119,test_split,B_D,vegetable seed sales,irrigation line breaks,agricultural fair,Will agricultural fair cause the increase of vegetable seed sales and irrigation line breaks?,Yes,"
+<FINAL_ANSWER> No",No,0
+119,120,test_split,B_D,hiking stick sales,first responder delays,mountain wellness,Will the increase of hiking stick sales cause first responder delays during mountain wellness?,No,"
+<FINAL_ANSWER> No",No,1
+120,121,test_split,B_D,frozen dinner sales,microwave repair calls,frozen foods month,Will frozen foods month cause the increase of frozen dinner sales and microwave repair calls?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+121,122,test_split,B_D,harvest basket sales,tractor detours,autumn harvest fair,Will the increase of harvest basket sales cause tractor detours during autumn harvest fair?,No,"
+<FINAL_ANSWER> No",No,1
+122,123,test_split,B_D,smoothie shop visits,bicycle parking shortages,wellness,Will wellness cause the increase of smoothie shop visits and bicycle parking shortages?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+123,124,test_split,B_D,reusable notebook sales,printer error reports,green education,Will the increase of reusable notebook sales cause printer error reports during green education?,No,"
+<FINAL_ANSWER> No",No,1
+124,125,test_split,B_D,fireworks permit requests,police crowd control shifts,independence celebration,Will independence celebration cause the increase of fireworks permit requests and police crowd control shifts?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+125,126,test_split,B_D,pottery glaze purchases,chemical spill reports,artisans gathering,Will the increase of pottery glaze purchases cause chemical spill reports during artisans gathering?,No,"
+<FINAL_ANSWER> No",No,1
+126,127,test_split,B_D,winter coat donations,heating voucher shortages,charity drive week,Will charity drive week cause the increase of winter coat donations and heating voucher shortages?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+127,128,test_split,B_D,solar oven sales,fire hazard reports,renewable cooking fair,Will the increase of solar oven sales cause fire hazard reports during renewable cooking fair?,No,"
+<FINAL_ANSWER> No",No,1
+128,129,test_split,B_D,bus pass sales,ferry overcrowding,intermodal transport festival,Will intermodal transport festival cause the increase of bus pass sales and ferry overcrowding?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+129,130,test_split,B_D,air purifier rentals,filter backlog notices,urban health expo,Will the increase of air purifier rentals cause filter backlog notices during urban health expo?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+130,131,test_split,B_D,bottled tea sales,headache clinic visits,exam cramming,Will exam cramming cause the increase of bottled tea sales and headache clinic visits?,Yes,"
+<FINAL_ANSWER> No",No,0
+131,132,test_split,B_D,surfboard rentals,wave injury alerts,ocean sports carnival,Will the increase of surfboard rentals cause wave injury alerts during ocean sports carnival?,No,"
+<FINAL_ANSWER> No",No,1
+132,133,test_split,B_D,hot chocolate sales,tent shortage reports,winter carnival,Will winter carnival cause the increase of hot chocolate sales and tent shortage reports?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+133,134,test_split,B_D,cultural dance ticket sales,shoe shortage notices,heritage dance festival,Will the increase of cultural dance ticket sales cause shoe shortage notices during heritage dance festival?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+134,135,test_split,B_D,lantern sales,parking ticket spikes,cultural light parade,Will cultural light parade cause the increase of lantern sales and parking ticket spikes?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+135,136,test_split,B_D,ice sculpture sales,chiller breakdowns,frozen arts gala,Will the increase of ice sculpture sales cause chiller breakdowns during frozen arts gala?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+136,137,test_split,B_D,student ID renewals,hallway congestion,semester start,Will semester start cause the increase of student ID renewals and hallway congestion?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+137,138,test_split,B_D,gaming headset sales,account reset requests,e-sports convention,Will the increase of gaming headset sales cause account reset requests during e-sports convention?,No,"
+<FINAL_ANSWER> No",No,1
+138,139,test_split,B_D,life jacket rentals,dock crowding,boating safety,Will boating safety cause the increase of life jacket rentals and dock crowding?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+139,140,test_split,B_D,weather app downloads,signal outage complaints,storm preparedness,Will the increase of weather app downloads cause signal outage complaints during storm preparedness?,No,"
+<FINAL_ANSWER> No",No,1
+140,141,test_split,B_D,electric bicycle rentals,bridge congestion,eco-transport festival,Will eco-transport festival cause the increase of electric bicycle rentals and bridge congestion?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+141,142,test_split,B_D,outdoor hammock sales,tree inspection reports,park leisure day,Will the increase of outdoor hammock sales cause tree inspection reports during park leisure day?,No,"
+<FINAL_ANSWER> No",No,1
+142,143,test_split,B_D,corn-on-cob sales,farm animal escapes,rural harvest carnival,Will rural harvest carnival cause the increase of corn-on-cob sales and farm animal escapes?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+143,144,test_split,B_D,solar watch sales,malfunction returns,eco-fashion month,Will the increase of solar watch sales cause malfunction returns during eco-fashion month?,No,"
+<FINAL_ANSWER> No",No,1
+144,145,test_split,B_D,camera purchases,subway platform delays,travel expo week,Will travel expo week cause the increase of camera purchases and subway platform delays?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+145,146,test_split,B_D,smoothie blender rentals,power socket failures,nutrition fair,Will the increase of smoothie blender rentals cause power socket failures during nutrition fair?,No,"
+<FINAL_ANSWER> No",No,1
+146,147,test_split,B_D,air ticket sales,parking shortages,international air show,Will international air show cause the increase of air ticket sales and parking shortages?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+147,148,test_split,B_D,horse saddle sales,vet clinic checkups,equestrian show,Will the increase of horse saddle sales cause vet clinic checkups during equestrian show?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+148,149,test_split,B_D,fishing bait sales,coast guard alerts,fishing safety,Will fishing safety cause the increase of fishing bait sales and coast guard alerts?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+149,150,test_split,B_D,car rally ticket sales,noise ordinance waivers,motorsport,Will the increase of car rally ticket sales cause noise ordinance waivers during motorsport?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+150,151,test_split,B_D,camping lantern sales,forest ranger patrols,wilderness safety,Will wilderness safety cause the increase of camping lantern sales and forest ranger patrols?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+151,152,test_split,B_D,smart garden kit sales,pest control visits,city gardening,Will the increase of smart garden kit sales cause pest control visits during city gardening?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+152,153,test_split,B_D,bread machine sales,yeast shortage complaints,home baking month,Will home baking month cause the increase of bread machine sales and yeast shortage complaints?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+153,154,test_split,B_D,artisan bread sales,oven malfunction reports,farmers bread fair,Will the increase of artisan bread sales cause oven malfunction reports during farmers bread fair?,No,"
+<FINAL_ANSWER> No",No,1
+154,155,test_split,B_D,festival wristband sales,longer bathroom lines,folk festival,Will folk festival cause the increase of festival wristband sales and longer bathroom lines?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+155,156,test_split,B_D,cultural food tour bookings,taxi delays,international gastronomy month,Will the increase of cultural food tour bookings cause taxi delays during international gastronomy month?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+156,157,test_split,B_D,tablet purchases,library Wi-Fi failures,digital learning week,Will digital learning week cause the increase of tablet purchases and library Wi-Fi failures?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+157,158,test_split,B_D,yoga class enrollments,mat shortage notices,wellness retreat,Will the increase of yoga class enrollments cause mat shortage notices during wellness retreat?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+158,159,test_split,B_D,rain poncho sales,subway stair accidents,typhoon alert days,Will typhoon alert days cause the increase of rain poncho sales and subway stair accidents?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+159,160,test_split,B_D,eco-friendly detergent sales,recycling center overloads,zero waste month,Will the increase of eco-friendly detergent sales cause recycling center overloads during zero waste month?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+160,161,test_split,B_D,marathon registration fees,sports drink shortages,charity marathon,Will charity marathon cause the increase of marathon registration fees and sports drink shortages?,Yes,"
+<FINAL_ANSWER> No",No,0
+161,162,test_split,B_D,photo booth signups,ticket scanning errors,wedding showcase,Will the increase of photo booth signups cause ticket scanning errors during wedding showcase?,No,"
+<FINAL_ANSWER> No",No,1
+162,163,test_split,B_D,graduation gown rentals,auditorium power outages,convocation ceremony,Will convocation ceremony cause the increase of graduation gown rentals and auditorium power outages?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+163,164,test_split,B_D,mountain trail pass sales,rescue drone deployments,alpine hiking,Will the increase of mountain trail pass sales cause rescue drone deployments during alpine hiking?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+164,165,test_split,B_D,conference badge sales,translation booth shortages,international summit,Will international summit cause the increase of conference badge sales and translation booth shortages?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+165,166,test_split,B_D,ice carving tool sales,frostbite reports,snow sculpting,Will the increase of ice carving tool sales cause frostbite reports during snow sculpting?,No,"
+<FINAL_ANSWER> No",No,1
+166,167,test_split,B_D,guitar string sales,stage collapse alerts,open mic,Will open mic cause the increase of guitar string sales and stage collapse alerts?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+167,168,test_split,B_D,eco-coffee cup sales,dishwasher backlog,sustainability cafe,Will the increase of eco-coffee cup sales cause dishwasher backlog during sustainability cafe?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+168,169,test_split,B_D,painting kit sales,parking garage congestion,arts and crafts,Will arts and crafts cause the increase of painting kit sales and parking garage congestion?,Yes,"
+<FINAL_ANSWER> Yes",Yes,1
+169,170,test_split,B_D,interactive exhibit tickets,elevator congestion,museum anniversary,Will the increase of interactive exhibit tickets cause elevator congestion during museum anniversary?,No,"
+<FINAL_ANSWER> Yes",Yes,0
+170,171,test_split,B_D,voter registration forms,ballot misprints,early voting,Will early voting cause the increase of voter registration forms and ballot misprints?,Yes,<FINAL_ANSWER> Yes,Yes,1
+171,172,test_split,B_D,boardwalk snack sales,trash can fires,seaside carnival,Will the increase of boardwalk snack sales cause trash can fires during seaside carnival?,No,<FINAL_ANSWER> No,No,1
+172,173,test_split,B_D,chess board sales,hallway crowding,interschool chess tournament,Will interschool chess tournament cause the increase of chess board sales and hallway crowding?,Yes,<FINAL_ANSWER> Yes,Yes,1
+173,174,test_split,B_D,festival wristband purchases,barcode scan failures,open-air concert,Will the increase of festival wristband purchases cause barcode scan failures during open-air concert?,No,<FINAL_ANSWER> Yes,Yes,0
+174,175,test_split,B_D,local craft beer sales,hospital admissions,brew festival,Will brew festival cause the increase of local craft beer sales and hospital admissions?,Yes,<FINAL_ANSWER> No,No,0
+175,176,test_split,B_D,hot air balloon ride sales,traffic control issues,sky festival,Will the increase of hot air balloon ride sales cause traffic control issues during sky festival?,No,<FINAL_ANSWER> Yes,Yes,0
+176,177,test_split,B_D,parade float materials,noise citation spikes,midsummer parade,Will midsummer parade cause the increase of parade float materials and noise citation spikes?,Yes,<FINAL_ANSWER> Yes,Yes,1
+177,178,test_split,B_D,cultural film ticket sales,queue overflow,heritage cinema,Will the increase of cultural film ticket sales cause queue overflow during heritage cinema?,No,<FINAL_ANSWER> Yes,Yes,0
+178,179,test_split,B_D,climbing rope sales,mountain lodge shortages,climbing festival,Will climbing festival cause the increase of climbing rope sales and mountain lodge shortages?,Yes,<FINAL_ANSWER> Yes,Yes,1
+179,180,test_split,B_D,indoor soccer ball sales,injury insurance claims,futsal tournament,Will the increase of indoor soccer ball sales cause injury insurance claims during futsal tournament?,No,<FINAL_ANSWER> Yes,Yes,0
+180,181,test_split,B_D,pastry shop orders,delivery van crashes,bakery fair,Will bakery fair cause the increase of pastry shop orders and delivery van crashes?,Yes,<FINAL_ANSWER> No,No,0
+181,182,test_split,B_D,souvenir magnet sales,airline luggage rechecks,national fair,Will the increase of souvenir magnet sales cause airline luggage rechecks during national fair?,No,<FINAL_ANSWER> No,No,1
+182,183,test_split,B_D,herbal tea sales,office fatigue complaints,stress awareness week,Will stress awareness week cause the increase of herbal tea sales and office fatigue complaints?,Yes,<FINAL_ANSWER> Yes,Yes,1
+183,184,test_split,B_D,event photography bookings,power socket overloads,local expo,Will the increase of event photography bookings cause power socket overloads during local expo?,No,<FINAL_ANSWER> Yes,Yes,0
+184,185,test_split,B_D,photography workshop signups,traffic wardens patrols,photo festival,Will photo festival cause the increase of photography workshop signups and traffic wardens patrols?,Yes,<FINAL_ANSWER> Yes,Yes,1
+185,186,test_split,B_D,craft beer mug sales,dishwashing machine failures,brewing festival,Will the increase of craft beer mug sales cause dishwashing machine failures during brewing festival?,No,<FINAL_ANSWER> No,No,1
+186,187,test_split,B_D,graduation ticket sales,metro gate malfunctions,high school commencement,Will high school commencement cause the increase of graduation ticket sales and metro gate malfunctions?,Yes,<FINAL_ANSWER> No,No,0
+187,188,test_split,B_D,digital ticket sales,QR code misreads,outdoor theater night,Will the increase of digital ticket sales cause QR code misreads during outdoor theater night?,No,<FINAL_ANSWER> No,No,1
+188,189,test_split,B_D,picnic basket rentals,garbage truck reroutes,community fair day,Will community fair day cause the increase of picnic basket rentals and garbage truck reroutes?,Yes,<FINAL_ANSWER> Yes,Yes,1
+189,190,test_split,B_D,smart lamp purchases,circuit complaints,home gadget,Will the increase of smart lamp purchases cause circuit complaints during home gadget?,No,<FINAL_ANSWER> Yes,Yes,0
+190,191,test_split,B_D,hiking permit sales,ranger overtime shifts,mountain safety week,Will mountain safety week cause the increase of hiking permit sales and ranger overtime shifts?,Yes,<FINAL_ANSWER> Yes,Yes,1
+191,192,test_split,B_D,mobile game downloads,account lockouts,youth e-sport rally,Will the increase of mobile game downloads cause account lockouts during youth e-sport rally?,No,<FINAL_ANSWER> No,No,1
+192,193,test_split,B_D,bicycle light sales,ticket fines,night cycling parade,Will night cycling parade cause the increase of bicycle light sales and ticket fines?,Yes,<FINAL_ANSWER> Yes,Yes,1
+193,194,test_split,B_D,interactive map app signups,login crashes,tourism promotion,Will the increase of interactive map app signups cause login crashes during tourism promotion?,No,<FINAL_ANSWER> Yes,Yes,0
+194,195,test_split,B_D,frozen yogurt sales,ambulance dispatches,extreme heat rally,Will extreme heat rally cause the increase of frozen yogurt sales and ambulance dispatches?,Yes,<FINAL_ANSWER> Yes,Yes,1
+195,196,test_split,B_D,cycling marathon shirt sales,hydration refill delays,endurance race,Will the increase of cycling marathon shirt sales cause hydration refill delays during endurance race?,No,<FINAL_ANSWER> No,No,1
+196,197,test_split,B_D,solar lantern sales,animal control calls,night farming festival,Will night farming festival cause the increase of solar lantern sales and animal control calls?,Yes,<FINAL_ANSWER> Yes,Yes,1
+197,198,test_split,B_D,violin bow sales,stage hazard alerts,symphony rehearsal,Will the increase of violin bow sales cause stage hazard alerts during symphony rehearsal?,No,<FINAL_ANSWER> No,No,1
+198,199,test_split,B_D,smoothie blender sales,electric fire incidents,home appliance fair,Will home appliance fair cause the increase of smoothie blender sales and electric fire incidents?,Yes,<FINAL_ANSWER> No,No,0
+199,200,test_split,B_D,hiking water bottle sales,campsite shortage reports,trail conservation week,Will the increase of hiking water bottle sales cause campsite shortage reports during trail conservation week?,No,<FINAL_ANSWER> Yes,Yes,0

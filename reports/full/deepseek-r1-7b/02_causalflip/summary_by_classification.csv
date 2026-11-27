@@ -1,0 +1,13 @@
+model,dataset,split,Classification,accuracy,correct,total,pair_accuracy,pairs_both_correct,pairs_total
+deepseek-r1:7b,confounder,full,B_A,0.59,295,500,0.26,65,250
+deepseek-r1:7b,confounder,full,B_D,0.614,307,500,0.296,74,250
+deepseek-r1:7b,confounder,full,O_A,0.596,298,500,0.308,77,250
+deepseek-r1:7b,confounder,full,O_D,0.7,350,500,0.444,111,250
+deepseek-r1:7b,chain,full,B_A,0.646,323,500,0.308,77,250
+deepseek-r1:7b,chain,full,B_D,0.774,387,500,0.568,142,250
+deepseek-r1:7b,chain,full,O_A,0.55,275,500,0.212,53,250
+deepseek-r1:7b,chain,full,O_D,0.68,340,500,0.436,109,250
+deepseek-r1:7b,collider,full,B_A,0.564,282,500,0.268,67,250
+deepseek-r1:7b,collider,full,B_D,0.69,345,500,0.46,115,250
+deepseek-r1:7b,collider,full,O_A,0.572,286,500,0.284,71,250
+deepseek-r1:7b,collider,full,O_D,0.606,303,500,0.32,80,250

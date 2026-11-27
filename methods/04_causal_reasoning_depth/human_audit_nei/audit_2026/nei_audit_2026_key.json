@@ -1,0 +1,356 @@
+{
+ "seed": 2026,
+ "sampling": "all 38 outside questions in restored-all E and H (both judges agree) + 3 in-paragraph questions (both judges agree) at random from each of new E, new H, restored-all E, restored-all H",
+ "items": {
+  "B01": {
+   "dataset": "restoredall-H",
+   "item_id": "50",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B02": {
+   "dataset": "new-E",
+   "item_id": "12",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "B03": {
+   "dataset": "restoredall-E",
+   "item_id": "5",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B04": {
+   "dataset": "restoredall-E",
+   "item_id": "35",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B05": {
+   "dataset": "new-E",
+   "item_id": "47",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "B06": {
+   "dataset": "restoredall-E",
+   "item_id": "11",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B07": {
+   "dataset": "restoredall-E",
+   "item_id": "76",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "B08": {
+   "dataset": "new-H",
+   "item_id": "78",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "B09": {
+   "dataset": "restoredall-H",
+   "item_id": "57",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B10": {
+   "dataset": "restoredall-E",
+   "item_id": "12",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B11": {
+   "dataset": "restoredall-H",
+   "item_id": "17",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B12": {
+   "dataset": "restoredall-H",
+   "item_id": "25",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B13": {
+   "dataset": "restoredall-H",
+   "item_id": "82",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "B14": {
+   "dataset": "restoredall-H",
+   "item_id": "12",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B15": {
+   "dataset": "restoredall-H",
+   "item_id": "33",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B16": {
+   "dataset": "restoredall-E",
+   "item_id": "51",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B17": {
+   "dataset": "new-H",
+   "item_id": "16",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "B18": {
+   "dataset": "restoredall-E",
+   "item_id": "36",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B19": {
+   "dataset": "restoredall-E",
+   "item_id": "88",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B20": {
+   "dataset": "restoredall-E",
+   "item_id": "65",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B21": {
+   "dataset": "restoredall-H",
+   "item_id": "14",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B22": {
+   "dataset": "restoredall-E",
+   "item_id": "39",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B23": {
+   "dataset": "restoredall-E",
+   "item_id": "7",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B24": {
+   "dataset": "restoredall-H",
+   "item_id": "53",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B25": {
+   "dataset": "restoredall-H",
+   "item_id": "67",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "implied"
+  },
+  "B26": {
+   "dataset": "restoredall-H",
+   "item_id": "15",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B27": {
+   "dataset": "restoredall-E",
+   "item_id": "43",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B28": {
+   "dataset": "restoredall-H",
+   "item_id": "47",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B29": {
+   "dataset": "restoredall-H",
+   "item_id": "41",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B30": {
+   "dataset": "restoredall-H",
+   "item_id": "38",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B31": {
+   "dataset": "restoredall-E",
+   "item_id": "40",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B32": {
+   "dataset": "restoredall-E",
+   "item_id": "58",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B33": {
+   "dataset": "restoredall-H",
+   "item_id": "18",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B34": {
+   "dataset": "restoredall-E",
+   "item_id": "45",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B35": {
+   "dataset": "restoredall-H",
+   "item_id": "8",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B36": {
+   "dataset": "restoredall-H",
+   "item_id": "49",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "implied"
+  },
+  "B37": {
+   "dataset": "new-H",
+   "item_id": "35",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "B38": {
+   "dataset": "restoredall-E",
+   "item_id": "78",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "B39": {
+   "dataset": "restoredall-E",
+   "item_id": "18",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B40": {
+   "dataset": "restoredall-E",
+   "item_id": "73",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B41": {
+   "dataset": "restoredall-E",
+   "item_id": "32",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B42": {
+   "dataset": "restoredall-E",
+   "item_id": "17",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B43": {
+   "dataset": "new-E",
+   "item_id": "30",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "B44": {
+   "dataset": "restoredall-E",
+   "item_id": "1",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B45": {
+   "dataset": "restoredall-E",
+   "item_id": "52",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B46": {
+   "dataset": "restoredall-H",
+   "item_id": "34",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B47": {
+   "dataset": "restoredall-H",
+   "item_id": "61",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B48": {
+   "dataset": "restoredall-H",
+   "item_id": "46",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "B49": {
+   "dataset": "restoredall-E",
+   "item_id": "72",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "B50": {
+   "dataset": "restoredall-H",
+   "item_id": "55",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  }
+ }
+}

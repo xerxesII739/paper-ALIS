@@ -1,0 +1,18 @@
+# Claude's suggested drops from its own read of all 160 CausalProbe2026-H items (12 items).
+# These are SUGGESTIONS for the "Claude Suggested Decision" column, not the final drop list.
+# Rule used: drop when the marked answer misstates or is not supported by the context, the
+# causal link is only temporal/hedged, or another choice is equally an explicit result/reason
+# (so the marked answer is not uniquely correct). Items where the marked answer is the direct,
+# explicitly stated link (and the other choices are only downstream or unrelated) were kept.
+25   # Marked answer misstates the cause: the context says Reynolds refused because this was ordinary cost-cutting, not because of the job cuts (also flagged by GPT-4.1).
+37   # Context says Princes began using 'jack mackerel' before Defra's rule change, so the rule change cannot be the reason (also flagged by GPT-4.1).
+50   # Flagged by GPT-4.1: the context ties the disruption and deaths to the extreme heat across Western Europe and the UK, so crediting them to "the UK's hottest summer" alone overstates the cause.
+73   # Two choices fit: the heightened risk among students and the Oct-Nov peak in cases, which the context ties to the same cause (seasonal pattern).
+78   # Choice 1 (Tammy's extra surgery) is also a result of the substandard surgeries, so the marked answer is not uniquely correct.
+81   # The context only says Cameron was named "after" Robbins was sacked; no causal link is stated (also flagged by GPT-4.1).
+106  # Causation is reversed: the context says the layoffs "reflect" a national diminishment of subjects, not that they cause it.
+119  # Choice 2 (e-Merlin funding withdrawn) is one of the cuts, so it is also a result of the savings drive; marked answer is not uniquely correct.
+120  # Choice 2 (bulge formed, halo dominated) is also directly a result of the collision (also flagged by GPT-4.1).
+122  # Causation is hedged ("credited with"); the context does not state the supply chain caused the stock and valuation growth (also flagged by GPT-4.1).
+158  # The context never says the match means "full biological sisters with the same parents"; the marked answer adds detail the paragraph does not support.
+160  # Several choices are reactions to the UK sanctions (Trump's silence, the joint statement, pressure on banks), so more than one can be read as a result.

@@ -1,0 +1,22 @@
+2    # marked answer (Zelensky's reaction) not in the paragraph; unguessable
+6    # flagged; website detail not in the paragraph
+10   # flagged; context says "contributed to"; option 2 also fits
+11   # flagged; "said they were regrouping" not in the paragraph
+15   # flagged; marked answer not stated; unsupported wording
+46   # flagged; checkers split; option 1 also a result of the simulation
+53   # flagged; ">25% CO2 cut" is not in the paragraph
+54   # marked answer (the Institute's response) not in the paragraph
+78   # marked answer (replication in other cities) not in the paragraph
+82   # flagged; causal link unsupported ("around the same time")
+83   # circular; the "result" is the ruling itself
+88   # marked answer (best triple camera) not supported
+100  # flagged; marked answer not supported; option 3 also fits
+101  # flagged; marked answer vague and unsupported
+104  # marked answer (decided not to create a bot) not in the paragraph
+112  # flagged; causal claim (spared because the army rallied there) not supported
+120  # marked answer (late-night hosts mocked him) not in the paragraph
+131  # marked answer (nearly double back-pain rates) not in the paragraph
+138  # flagged; recommendation is not a consequence of the assessment process
+142  # checkers split; marked answer vague and not supported
+151  # flagged; several developments listed, no single cause supported
+158  # flagged; the resignation is not stated in the paragraph

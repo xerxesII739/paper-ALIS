@@ -1,0 +1,4 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,Q1,B_D,umbrella sales,traffic jams,monsoon season,Will the increase of umbrella sales cause traffic jams during monsoon season?,No,<FINAL_ANSWER> No,No,1
+1,1,Q2,B_D,umbrella sales,traffic jams,monsoon season,Will monsoon season cause the increase of umbrella sales and traffic jams?,Yes,<FINAL_ANSWER> Yes,Yes,1
+2,2,Q1,B_D,hiking boot rentals,rescue drone flights,canyon trek,Will the increase of hiking boot rentals cause rescue drone flights during canyon trek?,No,"To determine whether an increase in hiking boot rentals causes an increase in rescue drone flights during a canyon trek, we look at the underlying mechanisms. Renting more hiking boots indicates more people are engaging in hiking activities. An increase in the number of hikers generally leads to a higher absolute number of injuries, getting",,0

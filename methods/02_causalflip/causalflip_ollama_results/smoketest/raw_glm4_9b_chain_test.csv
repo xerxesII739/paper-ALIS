@@ -1,0 +1,201 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,test_split,B_D,transit voucher,clinic checkups,adherence consistency,Will transit voucher cause the increase of clinic checkups which in turn causes the increase of adherence consistency?,Yes,<FINAL_ANSWER> Yes,Yes,1
+1,2,test_split,B_D,library pass,study circles,concept retention,Will the increase of library pass directly cause concept retention during study circles?,No,<FINAL_ANSWER> No,No,1
+2,3,test_split,B_D,lab badge,calibration runs,instrument accuracy,Will lab badge cause the increase of calibration runs which in turn causes the increase of instrument accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+3,4,test_split,B_D,kitchen access,cooking trials,flavor judgment,Will the increase of kitchen access directly cause flavor judgment during cooking trials?,No,<FINAL_ANSWER> Yes,Yes,0
+4,5,test_split,B_D,speaker permit,talk sessions,speech clarity,Will speaker permit cause the increase of talk sessions which in turn causes the increase of speech clarity?,Yes,<FINAL_ANSWER> Yes,Yes,1
+5,6,test_split,B_D,survey permit,field surveys,map accuracy,Will the increase of survey permit directly cause map accuracy during field surveys?,No,<FINAL_ANSWER> Yes,Yes,0
+6,7,test_split,B_D,studio credits,recording takes,mix balance,Will studio credits cause the increase of recording takes which in turn causes the increase of mix balance?,Yes,<FINAL_ANSWER> No,No,0
+7,8,test_split,B_D,desk allocation,office hours,grade improvement,Will the increase of desk allocation directly cause grade improvement during office hours?,No,<FINAL_ANSWER> No,No,1
+8,9,test_split,B_D,chat allowance,dialogue turns,speaking fluency,Will chat allowance cause the increase of dialogue turns which in turn causes the increase of speaking fluency?,Yes,<FINAL_ANSWER> Yes,Yes,1
+9,10,test_split,B_D,swim membership,lap swims,lung capacity,Will the increase of swim membership directly cause lung capacity during lap swims?,No,<FINAL_ANSWER> No,No,1
+10,11,test_split,B_D,archive key,reading rounds,vocabulary growth,Will archive key cause the increase of reading rounds which in turn causes the increase of vocabulary growth?,Yes,<FINAL_ANSWER> Yes,Yes,1
+11,12,test_split,B_D,debate signup,debate rounds,argument clarity,Will the increase of debate signup directly cause argument clarity during debate rounds?,No,<FINAL_ANSWER> Yes,Yes,0
+12,13,test_split,B_D,garden lease,watering rounds,plant vigor,Will garden lease cause the increase of watering rounds which in turn causes the increase of plant vigor?,Yes,<FINAL_ANSWER> Yes,Yes,1
+13,14,test_split,B_D,club dues,meetup nights,social bonds,Will the increase of club dues directly cause social bonds during meetup nights?,No,<FINAL_ANSWER> Yes,Yes,0
+14,15,test_split,B_D,conference ticket,poster sessions,networking skill,Will conference ticket cause the increase of poster sessions which in turn causes the increase of networking skill?,Yes,<FINAL_ANSWER> Yes,Yes,1
+15,16,test_split,B_D,runway access,landing drills,pilot confidence,Will the increase of runway access directly cause pilot confidence during landing drills?,No,<FINAL_ANSWER> Yes,Yes,0
+16,17,test_split,B_D,ride credits,commute rides,attendance punctuality,Will ride credits cause the increase of commute rides which in turn causes the increase of attendance punctuality?,Yes,<FINAL_ANSWER> Yes,Yes,1
+17,18,test_split,B_D,tool checkout,build sessions,hand dexterity,Will the increase of tool checkout directly cause hand dexterity during build sessions?,No,<FINAL_ANSWER> No,No,1
+18,19,test_split,B_D,class permit,seminar days,topic mastery,Will class permit cause the increase of seminar days which in turn causes the increase of topic mastery?,Yes,<FINAL_ANSWER> Yes,Yes,1
+19,20,test_split,B_D,clinic transport,rehab visits,mobility improvement,Will the increase of clinic transport directly cause mobility improvement during rehab visits?,No,<FINAL_ANSWER> Yes,Yes,0
+20,21,test_split,B_D,stage rental,staging rehearsals,performance poise,Will stage rental cause the increase of staging rehearsals which in turn causes the increase of performance poise?,Yes,<FINAL_ANSWER> Yes,Yes,1
+21,22,test_split,B_D,museum voucher,exhibit tours,culture knowledge,Will the increase of museum voucher directly cause culture knowledge during exhibit tours?,No,<FINAL_ANSWER> Yes,Yes,0
+22,23,test_split,B_D,editor access,revision rounds,draft coherence,Will editor access cause the increase of revision rounds which in turn causes the increase of draft coherence?,Yes,<FINAL_ANSWER> Yes,Yes,1
+23,24,test_split,B_D,access slots,replicate tests,result precision,Will the increase of access slots directly cause result precision during replicate tests?,No,<FINAL_ANSWER> Yes,Yes,0
+24,25,test_split,B_D,camp registration,study retreats,focus stamina,Will camp registration cause the increase of study retreats which in turn causes the increase of focus stamina?,Yes,<FINAL_ANSWER> No,No,0
+25,26,test_split,B_D,ring bookings,sparring bouts,reaction speed,Will the increase of ring bookings directly cause reaction speed during sparring bouts?,No,<FINAL_ANSWER> No,No,1
+26,27,test_split,B_D,wheel allotment,pottery throws,shape control,Will wheel allotment cause the increase of pottery throws which in turn causes the increase of shape control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+27,28,test_split,B_D,stage allotment,scene runthroughs,delivery confidence,Will the increase of stage allotment directly cause delivery confidence during scene runthroughs?,No,<FINAL_ANSWER> Yes,Yes,0
+28,29,test_split,B_D,replicate quota,assay repeats,signal accuracy,Will replicate quota cause the increase of assay repeats which in turn causes the increase of signal accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+29,30,test_split,B_D,choir roster,vocal rehearsals,pitch stability,Will the increase of choir roster directly cause pitch stability during vocal rehearsals?,No,<FINAL_ANSWER> Yes,Yes,0
+30,31,test_split,B_D,route assignments,mapping walks,map reliability,Will route assignments cause the increase of mapping walks which in turn causes the increase of map reliability?,Yes,<FINAL_ANSWER> Yes,Yes,1
+31,32,test_split,B_D,mentor matching,critique circles,essay cohesion,Will the increase of mentor matching directly cause essay cohesion during critique circles?,No,<FINAL_ANSWER> Yes,Yes,0
+32,33,test_split,B_D,instrument loan,rhythm exercises,tempo accuracy,Will instrument loan cause the increase of rhythm exercises which in turn causes the increase of tempo accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+33,34,test_split,B_D,workshop quota,build projects,tool mastery,Will the increase of workshop quota directly cause tool mastery during build projects?,No,<FINAL_ANSWER> Yes,Yes,0
+34,35,test_split,B_D,seat capacity,lecture visits,topic retention,Will seat capacity cause the increase of lecture visits which in turn causes the increase of topic retention?,Yes,<FINAL_ANSWER> Yes,Yes,1
+35,36,test_split,B_D,easel slots,sketch studies,line confidence,Will the increase of easel slots directly cause line confidence during sketch studies?,No,<FINAL_ANSWER> Yes,Yes,0
+36,37,test_split,B_D,interview roster,field interviews,insight quality,Will interview roster cause the increase of field interviews which in turn causes the increase of insight quality?,Yes,<FINAL_ANSWER> Yes,Yes,1
+37,38,test_split,B_D,flight tokens,simulator hours,landing accuracy,Will the increase of flight tokens directly cause landing accuracy during simulator hours?,No,<FINAL_ANSWER> No,No,1
+38,39,test_split,B_D,pharmacy staffing,immunization visits,immunity coverage,Will pharmacy staffing cause the increase of immunization visits which in turn causes the increase of immunity coverage?,Yes,<FINAL_ANSWER> Yes,Yes,1
+39,40,test_split,B_D,advisor quota,help appointments,grade recovery,Will the increase of advisor quota directly cause grade recovery during help appointments?,No,<FINAL_ANSWER> Yes,Yes,0
+40,41,test_split,B_D,oar rentals,rowing trips,endurance gain,Will oar rentals cause the increase of rowing trips which in turn causes the increase of endurance gain?,Yes,<FINAL_ANSWER> Yes,Yes,1
+41,42,test_split,B_D,shear supply,pruning cycles,fruit yield,Will the increase of shear supply directly cause fruit yield during pruning cycles?,No,<FINAL_ANSWER> Yes,Yes,0
+42,43,test_split,B_D,vendor slots,sales pitches,negotiation skill,Will vendor slots cause the increase of sales pitches which in turn causes the increase of negotiation skill?,Yes,<FINAL_ANSWER> Yes,Yes,1
+43,44,test_split,B_D,match slots,scrimmage games,team synergy,Will the increase of match slots directly cause team synergy during scrimmage games?,No,<FINAL_ANSWER> Yes,Yes,0
+44,45,test_split,B_D,staff hires,library hours,reading stamina,Will staff hires cause the increase of library hours which in turn causes the increase of reading stamina?,Yes,<FINAL_ANSWER> No,No,0
+45,46,test_split,B_D,rehearsal space,duet runthroughs,harmony accuracy,Will the increase of rehearsal space directly cause harmony accuracy during duet runthroughs?,No,<FINAL_ANSWER> Yes,Yes,0
+46,47,test_split,B_D,cafe roster,serving shifts,service skill,Will cafe roster cause the increase of serving shifts which in turn causes the increase of service skill?,Yes,<FINAL_ANSWER> Yes,Yes,1
+47,48,test_split,B_D,print quota,proof prints,layout accuracy,Will the increase of print quota directly cause layout accuracy during proof prints?,No,<FINAL_ANSWER> Yes,Yes,0
+48,49,test_split,B_D,review slots,grading passes,feedback quality,Will review slots cause the increase of grading passes which in turn causes the increase of feedback quality?,Yes,<FINAL_ANSWER> Yes,Yes,1
+49,50,test_split,B_D,moderator roster,question periods,idea refinement,Will the increase of moderator roster directly cause idea refinement during question periods?,No,<FINAL_ANSWER> Yes,Yes,0
+50,51,test_split,B_D,booth space,sales conversations,closing skill,Will booth space cause the increase of sales conversations which in turn causes the increase of closing skill?,Yes,<FINAL_ANSWER> Yes,Yes,1
+51,52,test_split,B_D,lab supplies,sample assays,measurement confidence,Will the increase of lab supplies directly cause measurement confidence during sample assays?,No,<FINAL_ANSWER> Yes,Yes,0
+52,53,test_split,B_D,client leads,sales calls,negotiation skill,Will client leads cause the increase of sales calls which in turn causes the increase of negotiation skill?,Yes,<FINAL_ANSWER> Yes,Yes,1
+53,54,test_split,B_D,gym shuttle,workout trips,strength gain,Will the increase of gym shuttle directly cause strength gain during workout trips?,No,<FINAL_ANSWER> No,No,1
+54,55,test_split,B_D,supply orders,build attempts,assembly speed,Will supply orders cause the increase of build attempts which in turn causes the increase of assembly speed?,Yes,<FINAL_ANSWER> Yes,Yes,1
+55,56,test_split,B_D,maker hours,welding tasks,joint quality,Will the increase of maker hours directly cause joint quality during welding tasks?,No,<FINAL_ANSWER> Yes,Yes,0
+56,57,test_split,B_D,fuel allowance,road trips,driving confidence,Will fuel allowance cause the increase of road trips which in turn causes the increase of driving confidence?,Yes,<FINAL_ANSWER> Yes,Yes,1
+57,58,test_split,B_D,podcast slots,recorded episodes,speaking cadence,Will the increase of podcast slots directly cause speaking cadence during recorded episodes?,No,<FINAL_ANSWER> Yes,Yes,0
+58,59,test_split,B_D,gig listings,concert gigs,stage presence,Will gig listings cause the increase of concert gigs which in turn causes the increase of stage presence?,Yes,<FINAL_ANSWER> Yes,Yes,1
+59,60,test_split,B_D,telescope bookings,sky observations,star knowledge,Will the increase of telescope bookings directly cause star knowledge during sky observations?,No,<FINAL_ANSWER> Yes,Yes,0
+60,61,test_split,B_D,movie coupons,cinema visits,genre awareness,Will movie coupons cause the increase of cinema visits which in turn causes the increase of genre awareness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+61,62,test_split,B_D,garden plots,planting cycles,harvest yield,Will the increase of garden plots directly cause harvest yield during planting cycles?,No,<FINAL_ANSWER> Yes,Yes,0
+62,63,test_split,B_D,desk lamps,reading hours,word recall,Will desk lamps cause the increase of reading hours which in turn causes the increase of word recall?,Yes,<FINAL_ANSWER> Yes,Yes,1
+63,64,test_split,B_D,wifi coverage,online modules,coding fluency,Will the increase of wifi coverage directly cause coding fluency during online modules?,No,<FINAL_ANSWER> No,No,1
+64,65,test_split,B_D,team entries,relay races,baton control,Will team entries cause the increase of relay races which in turn causes the increase of baton control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+65,66,test_split,B_D,gallery invites,gallery shows,style refinement,Will the increase of gallery invites directly cause style refinement during gallery shows?,No,<FINAL_ANSWER> Yes,Yes,0
+66,67,test_split,B_D,yoga mats,stretch routines,flexibility gain,Will yoga mats cause the increase of stretch routines which in turn causes the increase of flexibility gain?,Yes,<FINAL_ANSWER> Yes,Yes,1
+67,68,test_split,B_D,shift postings,kitchen shifts,service speed,Will the increase of shift postings directly cause service speed during kitchen shifts?,No,<FINAL_ANSWER> Yes,Yes,0
+68,69,test_split,B_D,repair tools,maintenance rounds,machine uptime,Will repair tools cause the increase of maintenance rounds which in turn causes the increase of machine uptime?,Yes,<FINAL_ANSWER> No,No,0
+69,70,test_split,B_D,lecture recordings,review cycles,test recall,Will the increase of lecture recordings directly cause test recall during review cycles?,No,<FINAL_ANSWER> Yes,Yes,0
+70,71,test_split,B_D,song catalog,singing bouts,breath control,Will song catalog cause the increase of singing bouts which in turn causes the increase of breath control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+71,72,test_split,B_D,library hours,reading nights,plot insight,Will the increase of library hours directly cause plot insight during reading nights?,No,<FINAL_ANSWER> Yes,Yes,0
+72,73,test_split,B_D,flight clearance,drone flights,pilot accuracy,Will flight clearance cause the increase of drone flights which in turn causes the increase of pilot accuracy?,Yes,<FINAL_ANSWER> No,No,0
+73,74,test_split,B_D,lab timers,timed trials,reaction accuracy,Will the increase of lab timers directly cause reaction accuracy during timed trials?,No,<FINAL_ANSWER> Yes,Yes,0
+74,75,test_split,B_D,language credits,conversation clubs,accent control,Will language credits cause the increase of conversation clubs which in turn causes the increase of accent control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+75,76,test_split,B_D,stage booking,monologue runs,delivery poise,Will the increase of stage booking directly cause delivery poise during monologue runs?,No,<FINAL_ANSWER> No,No,1
+76,77,test_split,B_D,lab quota,titration rounds,endpoint accuracy,Will lab quota cause the increase of titration rounds which in turn causes the increase of endpoint accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+77,78,test_split,B_D,clinic shuttle,therapy visits,mobility range,Will the increase of clinic shuttle directly cause mobility range during therapy visits?,No,<FINAL_ANSWER> Yes,Yes,0
+78,79,test_split,B_D,pool membership,stroke laps,breath capacity,Will pool membership cause the increase of stroke laps which in turn causes the increase of breath capacity?,Yes,<FINAL_ANSWER> No,No,0
+79,80,test_split,B_D,kiln rental,glaze firings,finish uniformity,Will the increase of kiln rental directly cause finish uniformity during glaze firings?,No,<FINAL_ANSWER> Yes,Yes,0
+80,81,test_split,B_D,gallery entry,figure drawings,proportion accuracy,Will gallery entry cause the increase of figure drawings which in turn causes the increase of proportion accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+81,82,test_split,B_D,mentor stipend,feedback chats,draft cohesion,Will the increase of mentor stipend directly cause draft cohesion during feedback chats?,No,<FINAL_ANSWER> Yes,Yes,0
+82,83,test_split,B_D,track pass,interval sprints,stamina gain,Will track pass cause the increase of interval sprints which in turn causes the increase of stamina gain?,Yes,<FINAL_ANSWER> Yes,Yes,1
+83,84,test_split,B_D,kitchen reservation,plating trials,garnish precision,Will the increase of kitchen reservation directly cause garnish precision during plating trials?,No,<FINAL_ANSWER> No,No,1
+84,85,test_split,B_D,scanner time,archive scans,index completeness,Will scanner time cause the increase of archive scans which in turn causes the increase of index completeness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+85,86,test_split,B_D,simulator credits,landing attempts,touchdown precision,Will the increase of simulator credits directly cause touchdown precision during landing attempts?,No,<FINAL_ANSWER> Yes,Yes,0
+86,87,test_split,B_D,floor booking,dance sequences,posture steadiness,Will floor booking cause the increase of dance sequences which in turn causes the increase of posture steadiness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+87,88,test_split,B_D,speaker badge,panel questions,response sharpness,Will the increase of speaker badge directly cause response sharpness during panel questions?,No,<FINAL_ANSWER> Yes,Yes,0
+88,89,test_split,B_D,boat tickets,sailing outings,rudder control,Will boat tickets cause the increase of sailing outings which in turn causes the increase of rudder control?,Yes,<FINAL_ANSWER> No,No,0
+89,90,test_split,B_D,warehouse keys,inventory counts,stock accuracy,Will the increase of warehouse keys directly cause stock accuracy during inventory counts?,No,<FINAL_ANSWER> No,No,1
+90,91,test_split,B_D,sampling budget,collection rounds,coverage diversity,Will sampling budget cause the increase of collection rounds which in turn causes the increase of coverage diversity?,Yes,<FINAL_ANSWER> Yes,Yes,1
+91,92,test_split,B_D,trade credits,market trades,pricing intuition,Will the increase of trade credits directly cause pricing intuition during market trades?,No,<FINAL_ANSWER> Yes,Yes,0
+92,93,test_split,B_D,media passes,press interviews,question skill,Will media passes cause the increase of press interviews which in turn causes the increase of question skill?,Yes,<FINAL_ANSWER> Yes,Yes,1
+93,94,test_split,B_D,orchard lease,picking trips,harvest timing,Will the increase of orchard lease directly cause harvest timing during picking trips?,No,<FINAL_ANSWER> Yes,Yes,0
+94,95,test_split,B_D,studio keys,ensemble jams,timing cohesion,Will studio keys cause the increase of ensemble jams which in turn causes the increase of timing cohesion?,Yes,<FINAL_ANSWER> Yes,Yes,1
+95,96,test_split,B_D,arena tickets,game watches,strategy insight,Will the increase of arena tickets directly cause strategy insight during game watches?,No,<FINAL_ANSWER> No,No,1
+96,97,test_split,B_D,tour tickets,museum walks,artifact knowledge,Will tour tickets cause the increase of museum walks which in turn causes the increase of artifact knowledge?,Yes,<FINAL_ANSWER> Yes,Yes,1
+97,98,test_split,B_D,clinic referral,checkup visits,risk awareness,Will the increase of clinic referral directly cause risk awareness during checkup visits?,No,<FINAL_ANSWER> Yes,Yes,0
+98,99,test_split,B_D,workshop tickets,coding contests,bug intuition,Will workshop tickets cause the increase of coding contests which in turn causes the increase of bug intuition?,Yes,<FINAL_ANSWER> No,No,0
+99,100,test_split,B_D,studio rental,chord drills,chord accuracy,Will the increase of studio rental directly cause chord accuracy during chord drills?,No,<FINAL_ANSWER> No,No,1
+100,101,test_split,B_D,permit approvals,survey walks,mapping accuracy,Will permit approvals cause the increase of survey walks which in turn causes the increase of mapping accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+101,102,test_split,B_D,visa renewals,border crossings,travel confidence,Will the increase of visa renewals directly cause travel confidence during border crossings?,No,<FINAL_ANSWER> Yes,Yes,0
+102,103,test_split,B_D,booth rental,vendor demos,pitch fluency,Will booth rental cause the increase of vendor demos which in turn causes the increase of pitch fluency?,Yes,<FINAL_ANSWER> Yes,Yes,1
+103,104,test_split,B_D,camp permits,canyon hikes,terrain sense,Will the increase of camp permits directly cause terrain sense during canyon hikes?,No,<FINAL_ANSWER> No,No,1
+104,105,test_split,B_D,clinic capacity,therapy checkins,mobility range,Will clinic capacity cause the increase of therapy checkins which in turn causes the increase of mobility range?,Yes,<FINAL_ANSWER> Yes,Yes,1
+105,106,test_split,B_D,venue capacity,debate matches,argument agility,Will the increase of venue capacity directly cause argument agility during debate matches?,No,<FINAL_ANSWER> No,No,1
+106,107,test_split,B_D,room keys,studio runthroughs,blend accuracy,Will room keys cause the increase of studio runthroughs which in turn causes the increase of blend accuracy?,Yes,<FINAL_ANSWER> No,No,0
+107,108,test_split,B_D,kiln slots,clay firings,surface smoothness,Will the increase of kiln slots directly cause surface smoothness during clay firings?,No,<FINAL_ANSWER> No,No,1
+108,109,test_split,B_D,journal access,paper readings,concept recall,Will journal access cause the increase of paper readings which in turn causes the increase of concept recall?,Yes,<FINAL_ANSWER> Yes,Yes,1
+109,110,test_split,B_D,coach assignments,tempo runs,stride efficiency,Will the increase of coach assignments directly cause stride efficiency during tempo runs?,No,<FINAL_ANSWER> Yes,Yes,0
+110,111,test_split,B_D,gallery admission,sculpture tours,style awareness,Will gallery admission cause the increase of sculpture tours which in turn causes the increase of style awareness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+111,112,test_split,B_D,radio license,live segments,voice steadiness,Will the increase of radio license directly cause voice steadiness during live segments?,No,<FINAL_ANSWER> No,No,1
+112,113,test_split,B_D,flight clearance,drone sorties,path control,Will flight clearance cause the increase of drone sorties which in turn causes the increase of path control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+113,114,test_split,B_D,tool insurance,repair jobs,fix expertise,Will the increase of tool insurance directly cause fix expertise during repair jobs?,No,<FINAL_ANSWER> No,No,1
+114,115,test_split,B_D,vendor license,stall shifts,pricing sense,Will vendor license cause the increase of stall shifts which in turn causes the increase of pricing sense?,Yes,<FINAL_ANSWER> Yes,Yes,1
+115,116,test_split,B_D,summit entry,poster chats,networking ease,Will the increase of summit entry directly cause networking ease during poster chats?,No,<FINAL_ANSWER> Yes,Yes,0
+116,117,test_split,B_D,bus subsidy,campus commutes,arrival punctuality,Will bus subsidy cause the increase of campus commutes which in turn causes the increase of arrival punctuality?,Yes,<FINAL_ANSWER> Yes,Yes,1
+117,118,test_split,B_D,editor pairing,critique chats,draft cohesion,Will the increase of editor pairing directly cause draft cohesion during critique chats?,No,<FINAL_ANSWER> Yes,Yes,0
+118,119,test_split,B_D,park hours,photo walks,composition sense,Will park hours cause the increase of photo walks which in turn causes the increase of composition sense?,Yes,<FINAL_ANSWER> Yes,Yes,1
+119,120,test_split,B_D,study enrollment,seminar meetups,concept mastery,Will the increase of study enrollment directly cause concept mastery during seminar meetups?,No,<FINAL_ANSWER> Yes,Yes,0
+120,121,test_split,B_D,boathouse entry,rowing days,stroke strength,Will boathouse entry cause the increase of rowing days which in turn causes the increase of stroke strength?,Yes,<FINAL_ANSWER> No,No,0
+121,122,test_split,B_D,kitchen lottery,tasting trials,seasoning balance,Will the increase of kitchen lottery directly cause seasoning balance during tasting trials?,No,<FINAL_ANSWER> Yes,Yes,0
+122,123,test_split,B_D,contest entries,logic puzzles,pattern recognition,Will contest entries cause the increase of logic puzzles which in turn causes the increase of pattern recognition?,Yes,<FINAL_ANSWER> Yes,Yes,1
+123,124,test_split,B_D,rink membership,skating loops,ankle stability,Will the increase of rink membership directly cause ankle stability during skating loops?,No,<FINAL_ANSWER> Yes,Yes,0
+124,125,test_split,B_D,theater booking,monologue runs,delivery poise,Will theater booking cause the increase of monologue runs which in turn causes the increase of delivery poise?,Yes,<FINAL_ANSWER> No,No,0
+125,126,test_split,B_D,lab scheduling,assay batches,measurement confidence,Will the increase of lab scheduling directly cause measurement confidence during assay batches?,No,<FINAL_ANSWER> Yes,Yes,0
+126,127,test_split,B_D,rehearsal slots,scene rehearsals,delivery poise,Will rehearsal slots cause the increase of scene rehearsals which in turn causes the increase of delivery poise?,Yes,<FINAL_ANSWER> Yes,Yes,1
+127,128,test_split,B_D,route assignments,delivery routes,timing consistency,Will the increase of route assignments directly cause timing consistency during delivery routes?,No,<FINAL_ANSWER> Yes,Yes,0
+128,129,test_split,B_D,range tokens,archery rounds,aim steadiness,Will range tokens cause the increase of archery rounds which in turn causes the increase of aim steadiness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+129,130,test_split,B_D,clinic vans,therapy visits,joint mobility,Will the increase of clinic vans directly cause joint mobility during therapy visits?,No,<FINAL_ANSWER> No,No,1
+130,131,test_split,B_D,kitchen hours,prep rotations,station familiarity,Will kitchen hours cause the increase of prep rotations which in turn causes the increase of station familiarity?,Yes,<FINAL_ANSWER> Yes,Yes,1
+131,132,test_split,B_D,studio access,recording takes,tone control,Will the increase of studio access directly cause tone control during recording takes?,No,<FINAL_ANSWER> Yes,Yes,0
+132,133,test_split,B_D,broadcast slots,game watches,strategy insight,Will broadcast slots cause the increase of game watches which in turn causes the increase of strategy insight?,Yes,<FINAL_ANSWER> Yes,Yes,1
+133,134,test_split,B_D,seminar seats,question turns,response sharpness,Will the increase of seminar seats directly cause response sharpness during question turns?,No,<FINAL_ANSWER> No,No,1
+134,135,test_split,B_D,orchard transport,picking trips,harvest timing,Will orchard transport cause the increase of picking trips which in turn causes the increase of harvest timing?,Yes,<FINAL_ANSWER> Yes,Yes,1
+135,136,test_split,B_D,dock rentals,sailing outings,rudder control,Will the increase of dock rentals directly cause rudder control during sailing outings?,No,<FINAL_ANSWER> No,No,1
+136,137,test_split,B_D,club membership,reading circles,story recall,Will club membership cause the increase of reading circles which in turn causes the increase of story recall?,Yes,<FINAL_ANSWER> No,No,0
+137,138,test_split,B_D,meeting credits,critique rounds,draft polish,Will the increase of meeting credits directly cause draft polish during critique rounds?,No,<FINAL_ANSWER> Yes,Yes,0
+138,139,test_split,B_D,course seats,coding labs,debug fluency,Will course seats cause the increase of coding labs which in turn causes the increase of debug fluency?,Yes,<FINAL_ANSWER> Yes,Yes,1
+139,140,test_split,B_D,expo tickets,vendor demos,pitch fluency,Will the increase of expo tickets directly cause pitch fluency during vendor demos?,No,<FINAL_ANSWER> No,No,1
+140,141,test_split,B_D,studio time,mixing sessions,balance judgment,Will studio time cause the increase of mixing sessions which in turn causes the increase of balance judgment?,Yes,<FINAL_ANSWER> Yes,Yes,1
+141,142,test_split,B_D,transport access,field surveys,species knowledge,Will the increase of transport access directly cause species knowledge during field surveys?,No,<FINAL_ANSWER> Yes,Yes,0
+142,143,test_split,B_D,airspace quota,drone sorties,path control,Will airspace quota cause the increase of drone sorties which in turn causes the increase of path control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+143,144,test_split,B_D,hall access,dance rehearsals,posture steadiness,Will the increase of hall access directly cause posture steadiness during dance rehearsals?,No,<FINAL_ANSWER> No,No,1
+144,145,test_split,B_D,watering schedule,watering turns,leaf fullness,Will watering schedule cause the increase of watering turns which in turn causes the increase of leaf fullness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+145,146,test_split,B_D,tutor slots,help meetings,problem fluency,Will the increase of tutor slots directly cause problem fluency during help meetings?,No,<FINAL_ANSWER> No,No,1
+146,147,test_split,B_D,appointment slots,checkup visits,risk awareness,Will appointment slots cause the increase of checkup visits which in turn causes the increase of risk awareness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+147,148,test_split,B_D,channel reach,support calls,issue insight,Will the increase of channel reach directly cause issue insight during support calls?,No,<FINAL_ANSWER> No,No,1
+148,149,test_split,B_D,rehearsal rooms,ensemble jams,timing cohesion,Will rehearsal rooms cause the increase of ensemble jams which in turn causes the increase of timing cohesion?,Yes,<FINAL_ANSWER> Yes,Yes,1
+149,150,test_split,B_D,gallery slots,exhibit visits,style awareness,Will the increase of gallery slots directly cause style awareness during exhibit visits?,No,<FINAL_ANSWER> Yes,Yes,0
+150,151,test_split,B_D,workbench rental,carving hours,chisel control,Will workbench rental cause the increase of carving hours which in turn causes the increase of chisel control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+151,152,test_split,B_D,telescope pass,observatory visits,star knowledge,Will the increase of telescope pass directly cause star knowledge during observatory visits?,No,<FINAL_ANSWER> Yes,Yes,0
+152,153,test_split,B_D,river shuttle,paddle outings,steering confidence,Will river shuttle cause the increase of paddle outings which in turn causes the increase of steering confidence?,Yes,<FINAL_ANSWER> Yes,Yes,1
+153,154,test_split,B_D,archive membership,record searches,source familiarity,Will the increase of archive membership directly cause source familiarity during record searches?,No,<FINAL_ANSWER> Yes,Yes,0
+154,155,test_split,B_D,library voucher,reading blocks,vocabulary growth,Will library voucher cause the increase of reading blocks which in turn causes the increase of vocabulary growth?,Yes,<FINAL_ANSWER> Yes,Yes,1
+155,156,test_split,B_D,gallery entry,exhibit tours,palette sense,Will the increase of gallery entry directly cause palette sense during exhibit tours?,No,<FINAL_ANSWER> No,No,1
+156,157,test_split,B_D,hall booking,chorus runs,blend precision,Will hall booking cause the increase of chorus runs which in turn causes the increase of blend precision?,Yes,<FINAL_ANSWER> No,No,0
+157,158,test_split,B_D,garden permit,planting rounds,soil knowledge,Will the increase of garden permit directly cause soil knowledge during planting rounds?,No,<FINAL_ANSWER> No,No,1
+158,159,test_split,B_D,maker voucher,solder builds,joint reliability,Will maker voucher cause the increase of solder builds which in turn causes the increase of joint reliability?,Yes,<FINAL_ANSWER> Yes,Yes,1
+159,160,test_split,B_D,mountain pass,ridge hikes,terrain sense,Will the increase of mountain pass directly cause terrain sense during ridge hikes?,No,<FINAL_ANSWER> No,No,1
+160,161,test_split,B_D,kitchen lease,baking batches,timing intuition,Will kitchen lease cause the increase of baking batches which in turn causes the increase of timing intuition?,Yes,<FINAL_ANSWER> No,No,0
+161,162,test_split,B_D,rink access,skating loops,balance confidence,Will the increase of rink access directly cause balance confidence during skating loops?,No,<FINAL_ANSWER> Yes,Yes,0
+162,163,test_split,B_D,stage voucher,scene takes,expression control,Will stage voucher cause the increase of scene takes which in turn causes the increase of expression control?,Yes,<FINAL_ANSWER> Yes,Yes,1
+163,164,test_split,B_D,language credits,partner calls,speaking comfort,Will the increase of language credits directly cause speaking comfort during partner calls?,No,<FINAL_ANSWER> Yes,Yes,0
+164,165,test_split,B_D,pool entry,lap circuits,breath capacity,Will pool entry cause the increase of lap circuits which in turn causes the increase of breath capacity?,Yes,<FINAL_ANSWER> No,No,0
+165,166,test_split,B_D,studio schedule,photo shoots,composition sense,Will the increase of studio schedule directly cause composition sense during photo shoots?,No,<FINAL_ANSWER> No,No,1
+166,167,test_split,B_D,farm permit,sorting shifts,packing speed,Will farm permit cause the increase of sorting shifts which in turn causes the increase of packing speed?,Yes,<FINAL_ANSWER> Yes,Yes,1
+167,168,test_split,B_D,gym pass,climb routes,grip endurance,Will the increase of gym pass directly cause grip endurance during climb routes?,No,<FINAL_ANSWER> Yes,Yes,0
+168,169,test_split,B_D,bus subsidy,commute rides,route familiarity,Will bus subsidy cause the increase of commute rides which in turn causes the increase of route familiarity?,Yes,<FINAL_ANSWER> Yes,Yes,1
+169,170,test_split,B_D,press pass,interview turns,question skill,Will the increase of press pass directly cause question skill during interview turns?,No,<FINAL_ANSWER> No,No,1
+170,171,test_split,B_D,debate entry,debate rounds,argument agility,Will debate entry cause the increase of debate rounds which in turn causes the increase of argument agility?,Yes,<FINAL_ANSWER> Yes,Yes,1
+171,172,test_split,B_D,dock permit,sailing trips,tack judgment,Will the increase of dock permit directly cause tack judgment during sailing trips?,No,<FINAL_ANSWER> No,No,1
+172,173,test_split,B_D,café membership,tasting visits,flavor judgment,Will café membership cause the increase of tasting visits which in turn causes the increase of flavor judgment?,Yes,<FINAL_ANSWER> Yes,Yes,1
+173,174,test_split,B_D,museum badge,history walks,era knowledge,Will the increase of museum badge directly cause era knowledge during history walks?,No,<FINAL_ANSWER> No,No,1
+174,175,test_split,B_D,clinic capacity,therapy rounds,mobility range,Will clinic capacity cause the increase of therapy rounds which in turn causes the increase of mobility range?,Yes,<FINAL_ANSWER> Yes,Yes,1
+175,176,test_split,B_D,speaker slots,panel talks,answer fluency,Will the increase of speaker slots directly cause answer fluency during panel talks?,No,<FINAL_ANSWER> Yes,Yes,0
+176,177,test_split,B_D,run scheduling,trial runs,protocol stability,Will run scheduling cause the increase of trial runs which in turn causes the increase of protocol stability?,Yes,<FINAL_ANSWER> Yes,Yes,1
+177,178,test_split,B_D,docent staffing,guided walks,art insight,Will the increase of docent staffing directly cause art insight during guided walks?,No,<FINAL_ANSWER> Yes,Yes,0
+178,179,test_split,B_D,badge approvals,lab entries,equipment familiarity,Will badge approvals cause the increase of lab entries which in turn causes the increase of equipment familiarity?,Yes,<FINAL_ANSWER> Yes,Yes,1
+179,180,test_split,B_D,bus routing,campus commutes,route memory,Will the increase of bus routing directly cause route memory during campus commutes?,No,<FINAL_ANSWER> Yes,Yes,0
+180,181,test_split,B_D,shift postings,kitchen shifts,station confidence,Will shift postings cause the increase of kitchen shifts which in turn causes the increase of station confidence?,Yes,<FINAL_ANSWER> Yes,Yes,1
+181,182,test_split,B_D,dock reservations,harbor cruises,tack control,Will the increase of dock reservations directly cause tack control during harbor cruises?,No,<FINAL_ANSWER> Yes,Yes,0
+182,183,test_split,B_D,broadcast access,game viewings,play recognition,Will broadcast access cause the increase of game viewings which in turn causes the increase of play recognition?,Yes,<FINAL_ANSWER> Yes,Yes,1
+183,184,test_split,B_D,room rentals,dance runthroughs,timing cohesion,Will the increase of room rentals directly cause timing cohesion during dance runthroughs?,No,<FINAL_ANSWER> No,No,1
+184,185,test_split,B_D,shuttle credits,therapy checkins,movement range,Will shuttle credits cause the increase of therapy checkins which in turn causes the increase of movement range?,Yes,<FINAL_ANSWER> No,No,0
+185,186,test_split,B_D,archive indexing,catalog searches,source precision,Will the increase of archive indexing directly cause source precision during catalog searches?,No,<FINAL_ANSWER> Yes,Yes,0
+186,187,test_split,B_D,mic rentals,studio recordings,pitch steadiness,Will mic rentals cause the increase of studio recordings which in turn causes the increase of pitch steadiness?,Yes,<FINAL_ANSWER> No,No,0
+187,188,test_split,B_D,weeding tools,weeding rounds,plant vigor,Will the increase of weeding tools directly cause plant vigor during weeding rounds?,No,<FINAL_ANSWER> Yes,Yes,0
+188,189,test_split,B_D,training quota,safety drills,response readiness,Will training quota cause the increase of safety drills which in turn causes the increase of response readiness?,Yes,<FINAL_ANSWER> Yes,Yes,1
+189,190,test_split,B_D,league signups,team scrimmages,decision speed,Will the increase of league signups directly cause decision speed during team scrimmages?,No,<FINAL_ANSWER> No,No,1
+190,191,test_split,B_D,conference grants,poster sessions,contact breadth,Will conference grants cause the increase of poster sessions which in turn causes the increase of contact breadth?,Yes,<FINAL_ANSWER> Yes,Yes,1
+191,192,test_split,B_D,library holds,checkout trips,reading stamina,Will the increase of library holds directly cause reading stamina during checkout trips?,No,<FINAL_ANSWER> No,No,1
+192,193,test_split,B_D,airtime quota,drone flights,turn precision,Will airtime quota cause the increase of drone flights which in turn causes the increase of turn precision?,Yes,<FINAL_ANSWER> No,No,0
+193,194,test_split,B_D,climb permits,route ascents,hold strength,Will the increase of climb permits directly cause hold strength during route ascents?,No,<FINAL_ANSWER> No,No,1
+194,195,test_split,B_D,clinic referrals,screening visits,health insight,Will clinic referrals cause the increase of screening visits which in turn causes the increase of health insight?,Yes,<FINAL_ANSWER> Yes,Yes,1
+195,196,test_split,B_D,pickup points,service stops,routing skill,Will the increase of pickup points directly cause routing skill during service stops?,No,<FINAL_ANSWER> Yes,Yes,0
+196,197,test_split,B_D,equipment loans,tool trials,handling skill,Will equipment loans cause the increase of tool trials which in turn causes the increase of handling skill?,Yes,<FINAL_ANSWER> Yes,Yes,1
+197,198,test_split,B_D,class sections,lab attendance,error spotting,Will the increase of class sections directly cause error spotting during lab attendance?,No,<FINAL_ANSWER> No,No,1
+198,199,test_split,B_D,counselor hours,advice meetings,goal clarity,Will counselor hours cause the increase of advice meetings which in turn causes the increase of goal clarity?,Yes,<FINAL_ANSWER> Yes,Yes,1
+199,200,test_split,B_D,camera rentals,photo outings,framing skill,Will the increase of camera rentals directly cause framing skill during photo outings?,No,<FINAL_ANSWER> Yes,Yes,0

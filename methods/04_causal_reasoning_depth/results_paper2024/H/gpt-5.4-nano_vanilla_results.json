@@ -1,0 +1,882 @@
+[
+  {
+    "source": "causalprobe2024-h",
+    "id": 2,
+    "prompt": "Context: The film \"Norwegian Dream\" directed by Leiv Igor Devold explores the intersecting struggles of immigrant Polish fish-processing workers and a queer romance between Robert and his supervisor Ivar in Norway. The film delves into themes of collectivist struggles, homophobia, economic hardships, and self-discovery.\nQuestion: What led to Robert breaking a strike supported by Ivar in the film \"Norwegian Dream\"?\nAnswer Choices:\n1. Robert's mother forcing him to break the strike.\n2. Robert's fear of his compatriots.\n3. Ivar's insistence on breaking the strike.\n4. Economic difficulties faced by Robert.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Robert's fear of his compatriots.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 3,
+    "prompt": "Context: Ofcom, the communications regulator, has suggested that Royal Mail should be allowed to reduce postal deliveries to as few as three days a week due to a significant decrease in the volume of letters being sent in the UK. This proposal has raised concerns about the potential negative impact on rural areas, small businesses, and elderly individuals who rely on postal services. The decision to potentially cut deliveries is seen as prioritizing cost-saving measures over the needs of certain vulnerable groups.\nQuestion: What is the result of Ofcom's proposal to allow Royal Mail to reduce postal deliveries to three days a week?\nAnswer Choices:\n1. Increased efficiency in postal services.\n2. Improved customer satisfaction.\n3. Potential cost savings for Royal Mail.\n4. Negative impact on rural areas, small businesses, and elderly individuals.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Negative impact on rural areas, small businesses, and elderly individuals.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 1,
+    "prompt": "Context: The film \"In the Land of Saints and Sinners\" is an action thriller set in County Donegal, Ireland, during the Troubles in 1974. The story follows an IRA gang led by Doireann, who accidentally kills children with a bomb blast in Belfast and seeks refuge in Donegal. The film explores the dynamics between the IRA, local mobsters, and individuals trying to escape violence.\nQuestion: What is the result of the IRA gang led by Doireann accidentally killing children with a bomb blast in Belfast?\nAnswer Choices:\n1. The local mobster McQue becomes involved in the conflict.\n2. The IRA gang seeks refuge in Donegal to lie low.\n3. Finbar Murphy, played by Liam Neeson, decides to leave the assassination business.\n4. The Garda officer and his best mate in Donegal become entangled in the situation.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The IRA gang seeks refuge in Donegal to lie low.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 5,
+    "prompt": "Context: Animal behaviorists at several zoos across the US will be observing animals during the solar eclipse to understand their reactions to the sudden darkness. This research is an extension of observations made during the 2017 eclipse, where animals exhibited circadian responses and anxiety-related behaviors.\nQuestion: What is the result of observing animals during a solar eclipse?\nAnswer Choices:\n1. Exploring the relationship between human behavior and animal reactions.\n2. Understanding the impact of eclipses on animal behavior.\n3. Identifying circadian responses in animals.\n4. Discovering anxiety-related behaviors in animals.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Understanding the impact of eclipses on animal behavior.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 6,
+    "prompt": "Context: Boris Johnson is being investigated by the Privileges Committee of MPs for potentially misleading Parliament about gatherings in Downing Street during lockdown. The investigation could lead to sanctions, including suspension from the Commons and a by-election in his parliamentary constituency.\nQuestion: What led to Boris Johnson being investigated by the Privileges Committee of MPs?\nAnswer Choices:\n1. Boris Johnson's denial of misleading Parliament.\n2. The potential sanctions, including suspension from the Commons.\n3. The admission of misleading Parliament by Boris Johnson.\n4. The statements made by Boris Johnson about gatherings in Downing Street.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The statements made by Boris Johnson about gatherings in Downing Street.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 4,
+    "prompt": "Context: AI technology is being used in the wine industry to improve vineyard management and winemaking processes. Sensors and AI software are helping vineyard managers determine irrigation needs based on environmental data, leading to improved grape quality and consistency. AI-powered apps are also being used to analyze wine chemical makeup and taste preferences to create popular wine blends.\nQuestion: What is the result of using AI technology in the wine industry for vineyard management and winemaking processes?\nAnswer Choices:\n1. Decreased grape quality and consistency.\n2. Increased labor shortages in vineyard management.\n3. Reduced consumer interest in wine blends.\n4. Improved grape quality and consistency.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Improved grape quality and consistency.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 8,
+    "prompt": "Context: Millions in North America are preparing to witness a total solar eclipse, where the Moon will block the Sun's light for around four minutes. This rare event presents an opportunity for various scientific experiments and observations, from studying animal behavior during the eclipse to analyzing the Sun's corona and its impact on radio communications.\nQuestion: What is the result of the Moon blocking the Sun during a total solar eclipse?\nAnswer Choices:\n1. Nasa can capture clearer images of the eclipse from jets flying above the clouds.\n2. Radio communications are affected due to changes in the ionosphere.\n3. Scientists can observe and study the Sun's corona and solar wind.\n4. Animals exhibit unusual behaviors due to circadian rhythm disruptions.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Scientists can observe and study the Sun's corona and solar wind.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 7,
+    "prompt": "Context: The article discusses the review of Apple's latest MacBook Air M3, highlighting its improved performance, long battery life, and lower price compared to its predecessor. The laptop features the M3 chip, a high-quality screen, excellent keyboard, and large trackpad, making it a top choice for users seeking a premium everyday laptop.\nQuestion: What is the result of the MacBook Air M3's improved performance and long battery life?\nAnswer Choices:\n1. Decreased environmental impact of laptop manufacturing.\n2. Enhanced user experience and productivity.\n3. Higher production costs for Apple.\n4. Increased demand for Apple laptops.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Enhanced user experience and productivity.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 11,
+    "prompt": "Context: The US delay in providing funding to Pacific Island nations under the Compacts of Free Association (Cofa) has raised concerns in the region. However, broader worries exist regarding the conflicting visions held by the US and Pacific leaders, particularly in relation to climate change, militarization, and consultation on major initiatives.\nQuestion: What led to the concerns about conflicting visions between the US and Pacific leaders in the article?\nAnswer Choices:\n1. The lack of emphasis on mitigation of climate change.\n2. The delay in US funding to Pacific Island nations.\n3. The US initiatives aimed at curbing China's geopolitical ambitions.\n4. The renegotiated Cofa financial provisions.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The delay in US funding to Pacific Island nations.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 10,
+    "prompt": "Context: Arm Holdings, a UK chip designer, has seen its stock market value almost double in less than a week due to the increasing demand for AI-related technology. The company's chips power almost every smartphone in the world, and its customers include major brands like Apple. Arm's technology is being chosen by chip makers like Nvidia for CPUs that complement their AI-specific chips, leading to a surge in Arm's shares.\nQuestion: What is the result of the increasing demand for AI-related technology on Arm Holdings' stock market value?\nAnswer Choices:\n1. Arm's shares have almost doubled in less than a week.\n2. Arm's stock market value has surpassed $1.4 trillion.\n3. Arm's customers include major brands like Apple.\n4. Arm's technology is being chosen by chip makers like Nvidia.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Arm's shares have almost doubled in less than a week.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 9,
+    "prompt": "Context: Kharkiv's mayor warns that the city is at risk of becoming \"a second Aleppo\" without US military aid to help Ukraine obtain air defenses to prevent Russian attacks. The city has been targeted by Russian bombings, leading to power outages, interruptions in water supply, and concerns about gas distribution being targeted next. Ukrainian leaders are requesting Patriot air defense systems from western nations to defend against Russian attacks.\nQuestion: What led to the request for Patriot air defense systems by Ukrainian leaders from western nations?\nAnswer Choices:\n1. US and UK military support for Israel in neutralizing an air attack from Iran.\n2. Concerns about Russian attacks on gas distribution facilities.\n3. Destruction of power stations and substations in the city.\n4. Increased frequency of Russian bombings in Kharkiv.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Increased frequency of Russian bombings in Kharkiv.",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 12,
+    "prompt": "Context: Ursula von der Leyen, the current president of the European Commission, is running for re-election in the upcoming European parliament elections. However, she has been avoiding media questioning and public debates, leading to criticism from opponents who label her as the invisible candidate. Her avoidance of public appearances is partly due to a political cronyism scandal involving the appointment of a fellow German MEP to a high-paying role in the EU commission. Despite facing criticism and questions about transparency, von der Leyen's campaign strategy focuses on leveraging the advantages of her incumbency and avoiding direct confrontation with rivals.\nQuestion: What is the result of Ursula von der Leyen's decision to avoid media questioning and public debates during her re-election campaign?\nAnswer Choices:\n1. Criticism from opponents and media.\n2. Stronger policy differences and confrontations with rivals.\n3. Greater transparency in her campaign.\n4. Increased support from pro-European voters.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Criticism from opponents and media.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 13,
+    "prompt": "Context: Europe is experiencing a decrease in gas prices and energy bills due to an abundance of gas and increased storage levels. This has led to speculation about whether the energy crisis in Europe is over. However, experts warn that while immediate supply issues may be easing, there are deeper economic concerns that could persist into the next decade.\nQuestion: What is the result of the recent fall in market prices for energy in Europe?\nAnswer Choices:\n1. A rise in government support for new power projects.\n2. Lower energy bills for consumers.\n3. A decrease in renewable energy projects.\n4. Increased demand for industrial gas.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Lower energy bills for consumers.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 14,
+    "prompt": "Context: The documentary \"Michael Longley: Where Poems Come From\" explores the life and work of award-winning poet Michael Longley, focusing on his inspirations, relationships, and reflections on his poetry. Longley's love of nature, his experiences during the Troubles in Northern Ireland, and his personal relationships all play a significant role in shaping his poetry.\nQuestion: What inspired Michael Longley to write the poem \"The Pattern\"?\nAnswer Choices:\n1. His reflections on the Troubles in Northern Ireland.\n2. His wedding day and his wife Edna's dress.\n3. His experiences during World War Two.\n4. His love for jazz music.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. His wedding day and his wife Edna's dress.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 17,
+    "prompt": "Context: The US House of Representatives passed a bill requiring Chinese-owned parent company ByteDance to divest its interest in TikTok within six months, or face a ban in the US. This decision has implications for Australia's approach to social media regulation, particularly concerning data privacy and security concerns.\nQuestion: What led to the proposed US TikTok ban and its potential impact on Australia's legislative approach to social media regulation?\nAnswer Choices:\n1. Concerns over TikTok's data collection and potential sharing with the Chinese Communist Party.\n2. The ban on TikTok's use on government devices in Australia due to security risks.\n3. Australia's global leadership in platform regulation over the last five years.\n4. The fear of social media platforms influencing political and social behavior through data collection.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Concerns over TikTok's data collection and potential sharing with the Chinese Communist Party.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 15,
+    "prompt": "Context: A study led by the Australian Research Council’s Centre of Excellence for All Sky Astrophysics in Three Dimensions (Astro 3D) found that planet-eating stars, born from the same molecular cloud as twin stars, are more common in the universe than previously thought. The study used high-precision analysis to detect differences in the chemical composition of twin stars, indicating that one star had absorbed planets or planetary material.\nQuestion: What is the result of the high-precision analysis conducted by the Astro 3D researchers on twin stars born from the same molecular cloud?\nAnswer Choices:\n1. Confirmation of the presence of planetary ingestion in 8% of the pairs.\n2. Detection of differences in the stars' planet signatures.\n3. Identification of elements like iron, nickel, and titanium in the stars.\n4. Revelation that one star has swallowed planets or planetary material.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Revelation that one star has swallowed planets or planetary material.",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 16,
+    "prompt": "Context: Mosses in Antarctica are incredibly resilient plants that can survive and thrive in the harsh climate of the continent. They can withstand extreme cold, dryness, powerful ultraviolet light, and prolonged darkness. Despite growing slowly, they can bounce back to life during their brief growing season, even after being buried under glaciers for centuries. Nutrients are scarce, but the mosses scavenge for nourishment, including absorbing ancient penguin poo. In recent years, their growth has increased significantly due to rising temperatures.\nQuestion: What is the result of the mosses in Antarctica being able to absorb ancient penguin poo for nourishment?\nAnswer Choices:\n1. Ability to survive under glaciers for centuries.\n2. Enhanced resistance to extreme cold.\n3. Tolerance to prolonged winter darkness.\n4. Increased growth rate of the mosses.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Increased growth rate of the mosses.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 18,
+    "prompt": "Context: The article discusses the crucial role that invertebrates play in shaping ecosystems and the world as a whole. Invertebrates, often overshadowed by vertebrates, are essential for processes such as decomposition, pollination, and ecosystem structure. The disappearance of invertebrates can have unforeseen consequences on various aspects of the environment.\nQuestion: What is the result of the disappearance of invertebrates in ecosystems?\nAnswer Choices:\n1. Improved soil quality and nutrient recycling.\n2. Increased plant growth and reproduction.\n3. Decreased biodiversity and ecosystem stability.\n4. Enhanced pollination and food production.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Decreased biodiversity and ecosystem stability.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 19,
+    "prompt": "Context: Lidia Stepanivna Lomikovska, a 98-year-old woman, escaped Russian-occupied territory in Ukraine by walking six miles using a cane and a piece of wood for support. She became separated from her family during the chaotic escape but was eventually reunited with them. Lomikovska's harrowing journey highlights the impact of the conflict in the region, with Russian troops advancing and intense fighting taking place.\nQuestion: What led Lidia Stepanivna Lomikovska to walk six miles alone to escape Russian-held territory?\nAnswer Choices:\n1. Russian troops entering the town of Ocheretyne.\n2. Desire to reach Ukrainian lines for safety.\n3. Intense fighting and shelling in the region.\n4. Separation from her family during the chaotic escape.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Desire to reach Ukrainian lines for safety.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 20,
+    "prompt": "Context: Blue-green algae, or cyanobacteria, have received negative attention due to the toxins produced by some species. However, these organisms are crucial as they were the first to use photosynthesis, creating the oxygen-rich atmosphere that allowed life on Earth to thrive.\nQuestion: What is the result of blue-green algae thriving in nutrient-rich water?\nAnswer Choices:\n1. They are among the oldest organisms in the world.\n2. They enable life on Earth to flourish.\n3. They create toxins that can poison animals and humans.\n4. They form dense rafts of scum that deprive waters of oxygen, killing fish.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. They enable life on Earth to flourish.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 22,
+    "prompt": "Context: Nocturia, the need to wake up in the night to pee, is a common issue affecting people of various ages. While it has long been associated with aging and conditions like benign prostatic hyperplasia, there is a concerning trend of younger individuals experiencing this problem. Factors such as modern lifestyles, drinking habits, physical inactivity, and hormonal shifts can contribute to the occurrence of nocturia. Additionally, nocturia can be a sign of underlying chronic conditions like hypertension, type 2 diabetes, and kidney impairment.\nQuestion: What is a potential consequence of consuming alcohol or caffeine in the evening, according to the article?\nAnswer Choices:\n1. Experiencing tingling or pulling sensations in the legs.\n2. Flow of food and stomach acid into the oesophagus, leading to heartburn.\n3. Increased risk of developing obstructive sleep apnoea.\n4. Disruption of natural sleep cycles due to high cortisol levels.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Flow of food and stomach acid into the oesophagus, leading to heartburn.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 21,
+    "prompt": "Context: Rishi Sunak's tobacco and vapes bill aims to create the UK's first smoke-free generation by gradually raising the age of tobacco sale and regulating vapes and nicotine products. The bill is supported by health leaders and medical professionals who believe it will save lives and prevent diseases caused by smoking. However, some Tory MPs have expressed concerns about the bill, citing issues with enforcement and potential infringements on personal freedoms.\nQuestion: What is the expected result of creating a \"smoke-free generation\" through Rishi Sunak's tobacco and vapes bill?\nAnswer Choices:\n1. A decrease in productivity losses due to smoking-related illnesses.\n2. Prevention of more than 470,000 cases of heart disease, stroke, and lung cancer by the end of the century.\n3. A reduction in the number of tobacco retailers by more than 90%.\n4. Increased revenue from taxes on tobacco products.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Prevention of more than 470,000 cases of heart disease, stroke, and lung cancer by the end of the century.",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 23,
+    "prompt": "Context: Devon academics, in collaboration with the University of Exeter and Exeter UNESCO City of Literature, have translated and published powerful Ukrainian war poetry online. The project aims to bring the voices of Ukrainian poets, including those fighting on the frontline, to an English-speaking audience.\nQuestion: What is the result of the project led by Devon academics to translate and publish Ukrainian war poetry online?\nAnswer Choices:\n1. Promotion of new generation Ukrainian artists.\n2. Increased awareness of Ukrainian cultural heritage.\n3. Enhanced understanding of the trauma experienced by the people of Ukraine.\n4. Strengthened cultural resistance against Russian oppression.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Enhanced understanding of the trauma experienced by the people of Ukraine.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 24,
+    "prompt": "Context: A historic deal has been reached in Northern Ireland, allowing for the potential appointment of Sinn Féin's Michelle O'Neill as the first Irish republican leader of the region. This deal comes after negotiations between the British government and Sir Jeffrey Donaldson, who previously opposed a Sinn Féin first minister. The deal aims to address post-Brexit trade arrangements and revive Stormont to address pressing issues like hospital waiting lists and public sector pay claims.\nQuestion: What is the result of the potential appointment of Michelle O'Neill as the first Irish republican leader of Northern Ireland?\nAnswer Choices:\n1. Greater division within the unionist movement.\n2. Revival of Stormont to address urgent issues.\n3. Increased support for the centrist Alliance party.\n4. Surge in unionist majority in the assembly.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Revival of Stormont to address urgent issues.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 25,
+    "prompt": "Context: Juno Carey, a midwife practitioner, shares her experiences working in an abortion clinic in the UK and discusses the challenges and misconceptions surrounding abortion care. She highlights the importance of open discussions and the need for women's voices to be heard in conversations about reproductive rights.\nQuestion: What is the result of the lack of open discussions and silence surrounding abortion, according to Juno Carey?\nAnswer Choices:\n1. Decrease in the number of women seeking abortion services.\n2. Increased misinformation and misconceptions about abortion care.\n3. Rise in prosecutions for abortions over the 24-week time limit.\n4. Improved access to abortion services for women.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Increased misinformation and misconceptions about abortion care.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 26,
+    "prompt": "Context: The article discusses the potential social value of nostalgia in left-behind communities, using the example of Sacriston, a former mining village in the north-east of England. Researchers argue for the concept of \"productive nostalgia\" to revitalize communities that have been neglected in the 21st century.\nQuestion: What is the result of devolving centralised power and influence downwards to local \"placemakers\" in left-behind communities like Sacriston?\nAnswer Choices:\n1. Decline in community engagement and cultural activities.\n2. Increased reliance on external funding for social enterprises.\n3. Improved sustainability and regeneration of local initiatives.\n4. Neglect of historical communal institutions.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Improved sustainability and regeneration of local initiatives.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 29,
+    "prompt": "Context: UK airline passengers are facing cancellations or disruptions to flights due to various reasons, including tension in the Middle East and busy holiday periods. Passengers have rights when their flights are cancelled or delayed, including the right to choose between a refund or an alternative flight.\nQuestion: What is the result of flight cancellations or delays covered by UK law?\nAnswer Choices:\n1. Passengers must cover all costs incurred due to the disruption.\n2. Passengers are entitled to compensation for loss of earnings.\n3. Passengers have the right to choose between a refund or an alternative flight.\n4. Passengers are not entitled to any assistance from the airline.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Passengers have the right to choose between a refund or an alternative flight.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 28,
+    "prompt": "Context: The Dominican Republic has a total ban on abortion, leading to a thriving underground market for clandestine clinics that offer unsafe procedures. Women face significant risks and health complications due to the ban, with some even losing their lives. Despite the dangers, the law remains in place, contributing to high rates of maternal mortality in the country.\nQuestion: What is the result of the total ban on abortion in the Dominican Republic?\nAnswer Choices:\n1. High rates of teenage pregnancy and poverty.\n2. Decreased rates of maternal mortality.\n3. Improved access to safe and legal abortion methods.\n4. A thriving underground market for unsafe abortion procedures.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. A thriving underground market for unsafe abortion procedures.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 27,
+    "prompt": "Context: The article discusses the rise of homophobic legislation in Africa, with countries like Uganda, Ghana, and Kenya passing harsh laws against LGBTQ+ individuals. The influence of western groups, particularly US evangelical organizations, in promoting anti-gay sentiments in Africa is highlighted. The impact of such legislation goes beyond legal consequences, leading to increased violence, stigma, and hindering efforts against HIV/AIDS.\nQuestion: What is the result of US evangelical groups pouring large sums into campaigning against LGBTQ+ rights in Africa?\nAnswer Choices:\n1. A rise in violence and stigma against LGBTQ+ individuals in African countries.\n2. Improved access to sexual health services for gay men in Africa.\n3. Increased support for LGBTQ+ individuals in African countries.\n4. A decrease in homophobic legislation in African countries.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. A rise in violence and stigma against LGBTQ+ individuals in African countries.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 31,
+    "prompt": "Context: The Lyrids meteor shower, originating from the comet Thatcher, occurs annually between April 15 and 29, with peak activity on the night of April 22 into the 23rd. The shower typically produces between five and 20 meteors an hour, with occasional brighter \"fireballs\". Every 60 years, the Earth encounters a denser patch of the meteoroid stream, resulting in a Lyrid outburst. The most recent outburst was in 1982.\nQuestion: What is the result of the Earth encountering a denser patch of the meteoroid stream during the Lyrids meteor shower?\nAnswer Choices:\n1. Increased frequency of meteor sightings\n2. Decreased visibility of the meteor shower\n3. Delay in the annual occurrence of the Lyrids meteor shower\n4. Brighter \"fireballs\" in the sky\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Increased frequency of meteor sightings",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 30,
+    "prompt": "Context: A new dating show called Couple to Throuple has sparked conversations about polyamory and ethical non-monogamy. The show features couples inviting a third person into their relationship to explore the polyamorous lifestyle. This trend reflects a broader cultural shift towards accepting non-monogamous relationships, as seen in TV shows, movies, and books.\nQuestion: What is the result of the increasing cultural acceptance of polyamory and ethical non-monogamy?\nAnswer Choices:\n1. A rise in dating shows exploring non-monogamous relationships.\n2. More open discussions about alternative relationship models.\n3. Increased skepticism and pushback from certain communities.\n4. A decrease in traditional monogamous relationships.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. More open discussions about alternative relationship models.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 32,
+    "prompt": "Context: The Great Barrier Reef is experiencing a severe coral bleaching event, potentially the worst summer on record, due to a combination of factors including global heating, floods, cyclones, and outbreaks of coral-eating starfish. The reef, a world heritage-listed natural wonder, is facing its fifth mass bleaching event in eight years, with significant coral mortality observed.\nQuestion: What is the result of the cumulative impacts of global heating, floods, cyclones, and coral-eating starfish on the Great Barrier Reef?\nAnswer Choices:\n1. Reduced susceptibility to disease among corals.\n2. Improved coral resilience to environmental stressors.\n3. Widespread and extreme coral bleaching.\n4. Increased coral growth and reproduction rates.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Widespread and extreme coral bleaching.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 33,
+    "prompt": "Context: A \"citizen science\" project called Project M involved 1,000 UK schoolkids in preparing samples of calcium carbonate from mussel shells to be examined at the Diamond Light Source synchrotron. The aim was to understand crystal formation and its implications, such as in the development of medicines like ritonavir for Aids and Parkinson's disease.\nQuestion: What led to the schoolkids' involvement in the Project M study at the Diamond Light Source synchrotron?\nAnswer Choices:\n1. The need to understand crystal formation in calcium carbonate.\n2. The aim to develop new medicines for Aids and Parkinson's disease.\n3. The bottleneck in preparing samples for examination.\n4. The desire to improve the strength of steel.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The need to understand crystal formation in calcium carbonate.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 34,
+    "prompt": "Context: Former Chilean president Sebastián Piñera has tragically died in a helicopter crash at the age of 74. Piñera, a Harvard-educated economist and billionaire businessman, served two terms as Chile's president. His death has led to a state funeral being declared, with national mourning and a wake planned in his honor.\nQuestion: What led to the declaration of a state funeral and national mourning for former Chilean president Sebastián Piñera?\nAnswer Choices:\n1. His efforts to secure COVID-19 vaccines for Chile.\n2. His successful economic policies during his presidency.\n3. His tragic death in a helicopter crash.\n4. His involvement in the 1988 plebiscite against Gen Augusto Pinochet.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. His tragic death in a helicopter crash.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 35,
+    "prompt": "Context: The article discusses Rowena's habit of burping in public, which her friend finds disgusting and embarrassing. Rowena defends her behavior, attributing it to her digestive system and finding it satisfying. The article includes opinions from various individuals on whether Rowena should rein in her public burping.\nQuestion: What is the result of Rowena's frequent public burping, according to the opinions provided in the article?\nAnswer Choices:\n1. Rowena is breaking all the rules of good manners and etiquette.\n2. Rowena should embrace her animal nature and end burp-shaming.\n3. Most people find Rowena's behavior offensive.\n4. Rowena is burping performatively for attention.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Most people find Rowena's behavior offensive.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 37,
+    "prompt": "Context: Scientists in Germany have discovered that puberty causes teenagers' armpits to smell of cheese, goat, and urine due to specific chemical compounds present in their body odour. This discovery could potentially lead to the development of deodorants that mask these particular smells. The study compared the body odour of infants under three years old with that of 14- to 18-year-olds, revealing distinct differences in the chemical compounds present.\nQuestion: What is the result of the hormonal changes that occur during puberty, according to the study?\nAnswer Choices:\n1. Identification difficulties for parents in recognizing their own child during puberty.\n2. Changes in the interaction between parents and children.\n3. Increased activation of sweat glands and sebum secretion.\n4. Development of specific chemical compounds that cause unpleasant body odour.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Development of specific chemical compounds that cause unpleasant body odour.",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 38,
+    "prompt": "Context: Scotland's income tax system has been diverging from the rest of the UK, with many middle earners now being caught by higher rate bills due to the freezing of thresholds. The policy of taking more people out of the income tax net is being reversed, leading to a significant increase in tax revenue. However, the increased tax rates in Scotland compared to the rest of the UK are creating behavioral effects, such as people moving their taxable income between the two regions or choosing not to pay the Scottish rate.\nQuestion: What is the result of the increased divergence of Scottish and UK income tax rates?\nAnswer Choices:\n1. An increase in tax revenue for the UK Treasury.\n2. An increase in tax revenue for the Scottish government.\n3. A decrease in tax revenue for the Scottish government.\n4. A decrease in tax revenue for the UK Treasury.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. An increase in tax revenue for the Scottish government.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 39,
+    "prompt": "Context: Raw sewage and runoff in the Tijuana River at the US-Mexico border is exposing communities to pathogens and toxic chemicals, leading to a public health crisis. The contamination has resulted in beach closures, air and soil pollution, and poses risks to public health and local ecosystems. Efforts to address the crisis involve collaboration between the US and Mexican governments, as well as calls for increased funding for wastewater treatment infrastructure.\nQuestion: What led to the urgent need for investments in infrastructure and public health resources in response to the sewage crisis at the US-Mexico border?\nAnswer Choices:\n1. The contamination of local ecosystems, including bottlenose dolphins.\n2. The detection of pollutants and pathogens in the local air and soil.\n3. The spread of antibiotic-resistant strains of E coli and legionella.\n4. The unprecedented storms in recent years exacerbated by the climate crisis.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The detection of pollutants and pathogens in the local air and soil.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 40,
+    "prompt": "Context: The article discusses the challenges of ethical and sustainable gift-giving during the holiday season. It explores the impact of tangible gifts on the environment and suggests alternatives such as circular products, edible gifts, and experiences. The focus is on supporting local businesses, reducing waste, and making thoughtful choices when giving gifts.\nQuestion: What is the impact of tangible gifts on the environment, according to Clare Brass?\nAnswer Choices:\n1. Tangible gifts do not have any environmental impact.\n2. Tangible gifts have a negative environmental impact.\n3. Tangible gifts have a minimal environmental impact.\n4. Tangible gifts have a positive impact on the environment.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Tangible gifts have a negative environmental impact.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 41,
+    "prompt": "Context: The article invites readers to submit their images of Hampshire and the Isle of Wight for a chance to be featured in the Big Picture segment. The submission guidelines include uploading images via BBC Weather Watchers or emailing them to the provided address. The article emphasizes the importance of including necessary information when submitting pictures and notes that recent images are more likely to be used. By contributing to England's Big Picture, individuals grant the BBC a license to publish and use the material while retaining copyright ownership.\nQuestion: What is the result of submitting images to England's Big Picture?\nAnswer Choices:\n1. Retaining copyright ownership of the submitted images.\n2. Increased visibility on social media platforms.\n3. Ensuring that all submitted images will be used in the segment.\n4. Granting the BBC a license to publish and use the material.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Granting the BBC a license to publish and use the material.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 36,
+    "prompt": "Context: Intermittent fasting has gained popularity as a health trend, with various methods like the 5:2 diet and time-restricted eating being promoted for their potential health benefits. While some experts believe fasting can improve metabolic health and longevity, others caution against its risks and limitations, especially for certain groups like children, pregnant individuals, and those with eating disorders.\nQuestion: What is the potential risk associated with extending an overnight fast towards lunchtime the next day, according to dietitian Aisling Pigott?\nAnswer Choices:\n1. Limiting the number of hours for nourishing foods intake\n2. Increased risk of developing diabetes\n3. Potential danger of hypoglycemia during exercise\n4. Muscle wastage due to lack of protein intake\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Limiting the number of hours for nourishing foods intake",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 42,
+    "prompt": "Context: Air Canada has been ordered to compensate a customer after its chatbot provided inaccurate information, leading the customer to purchase a full-price ticket. The airline attempted to distance itself from the error by claiming the chatbot was responsible for its actions, sparking a legal dispute. The case raises questions about the oversight companies have over automated chat tools.\nQuestion: What led to Air Canada being ordered to pay compensation to the customer in this case?\nAnswer Choices:\n1. Air Canada's attempt to distance itself from the chatbot's error.\n2. The legal dispute between Air Canada and the customer.\n3. The customer's decision to book tickets to attend a funeral.\n4. The chatbot providing inaccurate information about bereavement fares.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The chatbot providing inaccurate information about bereavement fares.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 43,
+    "prompt": "Context: The United Nations, led by Secretary General António Guterres, is facing mounting challenges exacerbated by the current crisis in the Middle East. The humanitarian situation in Gaza is dire, with UNRWA struggling to provide aid amidst relentless bombardment. Guterres condemned attacks by Hamas and violations of international humanitarian law, but faced criticism from Israel. The UN's institutional issues, geopolitical challenges, and failed resolutions on the Middle East highlight the organization's struggles in navigating global conflicts and crises.\nQuestion: What is the result of the UN's challenges in navigating global conflicts and crises?\nAnswer Choices:\n1. Mounting humanitarian crises around the world.\n2. Increased criticism from member states like Israel.\n3. Weakening of multilateral mechanisms.\n4. Inability to resolve major crises in recent years.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Inability to resolve major crises in recent years.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 44,
+    "prompt": "Context: Researchers have found that memorable images appear to dilate time, making people think they have been looking at them for longer than they actually have. This phenomenon could potentially be used to improve artificial intelligence interactions with humans and tweak perceptions. Seeking out new and interesting experiences, which are more memorable, could help individuals feel like time is passing more slowly.\nQuestion: What is the result of seeking out new and interesting experiences, according to researchers?\nAnswer Choices:\n1. Time seems to pass more quickly.\n2. Artificial intelligence interactions with humans improve.\n3. Memorable images appear to dilate time.\n4. Individuals feel like time is passing more slowly.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Individuals feel like time is passing more slowly.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 45,
+    "prompt": "Context: The article discusses the increasing threat of deepfakes as generative AI technology improves, making it harder to detect fake content. Tech companies are working on solutions like watermarking and labelling to address the issue, but challenges remain in detecting and removing AI-generated content automatically.\nQuestion: What is the result of the increasing capabilities of generative AI technology?\nAnswer Choices:\n1. The need for manual detection of fake images is decreasing.\n2. Detection of AI-generated content is becoming more challenging.\n3. The public is becoming more aware of the threat of deepfakes.\n4. Tech companies are implementing watermarking and labelling solutions.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Detection of AI-generated content is becoming more challenging.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 46,
+    "prompt": "Context: Production at four breweries owned by Belgian beer firm Duvel has been halted due to a cyber-attack, suspected to be ransomware. The attack led to the shutdown of five production facilities, with one now back online. Duvel's revenue in 2022 was €583m, and it produced around 230 million liters of beer that year.\nQuestion: What led to the shutdown of production at four breweries owned by Duvel?\nAnswer Choices:\n1. A shortage of raw materials.\n2. Technical issues with the brewing equipment.\n3. A decrease in beer demand.\n4. A cyber-attack suspected to be ransomware.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. A cyber-attack suspected to be ransomware.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 47,
+    "prompt": "Context: The article discusses the deep history of human relationship with technology, arguing that humans have co-evolved with technology over millions of years. The author, Tom Chatfield, emphasizes the importance of understanding this long-running relationship to better comprehend today's technology and its impact on society. The article also delves into the ethical issues surrounding the integration of technology into human life.\nQuestion: What ethical issues arise from technology becoming an extension of human minds, according to the author Tom Chatfield?\nAnswer Choices:\n1. The risk of humans optimizing themselves based on the efficiency of machines.\n2. The danger of treating machines like humans and projecting personalities onto artificial intelligences.\n3. The challenge of regulating large corporations behind advanced technologies.\n4. The potential for machines to influence human emotions and well-being.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The danger of treating machines like humans and projecting personalities onto artificial intelligences.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 48,
+    "prompt": "Context: The eurozone has exited a shallow technical recession after a stronger than expected performance by its \"big four\" economies in the first three months of 2024. Lower energy prices, falling inflation, rising real wages, and the prospect of interest rate cuts contributed to the growth.\nQuestion: What led to the eurozone's exit from the recession in the first quarter of 2024?\nAnswer Choices:\n1. Temporary factors like a rebound in construction.\n2. Lower energy prices and falling inflation.\n3. Rising real wages and interest rate cuts.\n4. Strong performance by the \"big four\" economies.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Lower energy prices and falling inflation.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 50,
+    "prompt": "Context: Mexico is experiencing its first heatwave of the season due to anticyclonic conditions inhibiting cloud formation and allowing temperatures to rise significantly. However, a cold front moving southwards has brought wet and windy weather to the country, leading to heavy rain, thunderstorms, and flooding risks. In southern China, torrential rain has caused significant flooding, with fears of a one-in-50-year flood. Meanwhile, parts of Europe are expected to see temperatures fall below average before returning to normal by the weekend.\nQuestion: What led to the significant flooding risk in Guangdong province in southern China?\nAnswer Choices:\n1. Anticyclonic conditions inhibiting cloud formation.\n2. A cold front moving southwards.\n3. Strong winds and high wave heights.\n4. Convective activity leading to heavy rainfall.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Convective activity leading to heavy rainfall.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 49,
+    "prompt": "Context: The Dorchester Dulcimer Weekend is a music festival centered around the unique stringed instrument known as the dulcimer. The festival will feature demonstrations, workshops, and performances, with a focus on showcasing the instrument's versatility and romantic sound. The event is organized by Damian Clark, a dulcimer player with 12 years of experience, who aims to bring together enthusiasts and performers in Dorchester.\nQuestion: What is the expected outcome of the Dorchester Dulcimer Weekend festival?\nAnswer Choices:\n1. Expansion of the Nonsuch Dulcimer Club's membership.\n2. Increased interest in traditional Irish music.\n3. Collaboration with other music festivals in the UK.\n4. Greater awareness and appreciation for the dulcimer instrument.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Greater awareness and appreciation for the dulcimer instrument.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 51,
+    "prompt": "Context: Researchers at the University of Surrey have developed an artificial intelligence (AI) system that can predict the 3D pose of dogs from 2D images. They used the video game Grand Theft Auto to create virtual dogs and generate a database called DigiDogs. The AI system has various potential applications, from ecology to animation.\nQuestion: What is the result of training the AI system on CGI dogs and using it to make 3D skeletal models from real animal photographs?\nAnswer Choices:\n1. Improved accuracy in predicting 3D poses from real dog pictures.\n2. Development of the DigiDogs database.\n3. Creation of virtual dogs in Grand Theft Auto.\n4. Fine-tuning the system using Meta's DINOv2 model.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Improved accuracy in predicting 3D poses from real dog pictures.",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 52,
+    "prompt": "Context: The article discusses the introduction of a football governance bill in parliament, which aims to establish an independent regulator for football clubs in the top five divisions. This move comes in response to the unequal distribution of power and wealth in English football, with elite clubs benefiting while smaller clubs struggle. The bill seeks to ensure financial sustainability, give supporters a voice, and safeguard club heritage.\nQuestion: What event in 2021 led to the initiation of the football governance bill in parliament?\nAnswer Choices:\n1. The signing of a record £6.7bn domestic television deal in December.\n2. Plans for a breakaway European Super League by England's six biggest clubs.\n3. The resistance of Premier League clubs to level up financial disparities.\n4. The success of the Premier League and booming broadcast revenues.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Plans for a breakaway European Super League by England's six biggest clubs.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 55,
+    "prompt": "Context: The education of hundreds of millions of children is at risk of collapse due to a combination of threats including Covid-19, climate crisis, extreme poverty, and intercommunal violence. A quarter of countries, mostly in sub-Saharan Africa, have school systems at extreme or high risk of collapse, leading to fears of a \"lost generation of learners\".\nQuestion: What is the result of the combination of threats including Covid-19, climate crisis, extreme poverty, and intercommunal violence on the education of children in developing countries?\nAnswer Choices:\n1. Increased access to remote learning opportunities.\n2. Enhanced mental health support for children.\n3. Improved vaccination coverage for children.\n4. A lost generation of learners.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. A lost generation of learners.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 54,
+    "prompt": "Context: Prime Minister Liz Truss defended her government's mini-budget, which led to market turmoil and a rise in the cost of government borrowing impacting mortgages and other parts of the economy. The absence of a forecast from the Office for Budget Responsibility (OBR) contributed to the following days' turmoil.\nQuestion: What led to the rise in the cost of UK government borrowing and its impact on mortgages and other parts of the economy following the mini-budget announcement?\nAnswer Choices:\n1. The absence of a forecast from the OBR.\n2. The financial crash of 2008 and the Covid pandemic.\n3. The global rise in interest rates due to inflation.\n4. The UK government's lower proportion of debt compared to other nations.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The absence of a forecast from the OBR.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 53,
+    "prompt": "Context: The article discusses the book \"The Anxious Generation\" by Jonathan Haidt, which argues that smartphones have led to a surge in anxiety and depression among teenagers. The book has sparked debate over the impact of technology on mental health and offers recommendations to address the issue.\nQuestion: What is the impact of school closures during the pandemic on children and teenagers' mental health, according to the article?\nAnswer Choices:\n1. School closures caused and continue to inflame mental distress among children and teenagers.\n2. School closures had no effect on mental health.\n3. School closures improved mental health among children and teenagers.\n4. School closures led to increased academic progress among children and teenagers.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. School closures caused and continue to inflame mental distress among children and teenagers.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 56,
+    "prompt": "Context: Anies Baswedan, a losing candidate in the Indonesian presidential election, has filed a legal challenge at the constitutional court to contest the victory of Prabowo Subianto. Anies cited various issues with the election process that he believes need to be corrected to improve democracy. Prabowo, who won with almost 60% of the vote, was supported by the popular incumbent President Joko Widodo.\nQuestion: What led Anies Baswedan to file a legal challenge at the constitutional court regarding the outcome of the Indonesian presidential election?\nAnswer Choices:\n1. Prabowo Subianto's overwhelming victory.\n2. Allegations of widespread counting irregularities.\n3. Issues with the election process that need to be corrected.\n4. Anies Baswedan's refusal to concede after the final results.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Issues with the election process that need to be corrected.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 58,
+    "prompt": "Context: Peterborough Cat Rescue is facing an influx of calls and can only deal with emergencies due to the growing feline population in the city. The charity is struggling to keep up with the demand for rescues, particularly pregnant female cats and kittens. The cost-of-living crisis and rising vet bills are believed to be contributing factors to the issue.\nQuestion: What is the result of the cost-of-living crisis and increases in vets' bills according to Peterborough Cat Rescue?\nAnswer Choices:\n1. Increased number of unneutered male cats\n2. High frustration among volunteer fosterers\n3. More rescues being carried out by the charity\n4. Growing feline population in Peterborough\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Growing feline population in Peterborough",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 57,
+    "prompt": "Context: Aslef train drivers are set to hold a series of rolling 24-hour strikes in early May, causing significant disruption to train services across Great Britain. The strikes are part of a long-running pay dispute, with drivers going five years without a pay increase. The industrial action will affect various national rail operators contracted to the Department for Transport (DfT).\nQuestion: What is the result of the Aslef train drivers' decision to hold a series of rolling 24-hour strikes in early May?\nAnswer Choices:\n1. Increased taxpayer contributions to keep services running.\n2. Disruption to customers and businesses.\n3. A rise in the percentage of pay increase offered to drivers.\n4. A decrease in working conditions for train drivers.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Disruption to customers and businesses.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 60,
+    "prompt": "Context: The Moon Thieves is a heist thriller film featuring members of the Hong Kong Cantopop boyband Mirror in major roles. The plot revolves around a gangster named Uncle who plans to steal vintage watches, including a set owned by Pablo Picasso and one allegedly worn by Buzz Aldrin on the moon. The film follows Uncle's team of criminals as they attempt to pull off the heist.\nQuestion: What is the result of director Kim-Wai Yuen drawing inspiration from Steven Soderbergh's Ocean's Eleven series for The Moon Thieves?\nAnswer Choices:\n1. The film includes well-lit scenes, comedic editing, and detailed explanations of the heist process.\n2. The heist operation is executed flawlessly without any hiccups.\n3. The characters in the film have complex and layered personalities.\n4. The film features major plot twists and unexpected turns.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The film includes well-lit scenes, comedic editing, and detailed explanations of the heist process.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 61,
+    "prompt": "Context: Researchers are working to close the knowledge gap in trans healthcare, particularly regarding the impact of hormone therapies on the body. The use of hormone therapies in transgender individuals has increased, but there are still many unknowns about their effects on various aspects of health. Studies are being conducted to understand how hormone therapy affects internal organs, blood pressure, and risk factors for diseases in transgender individuals.\nQuestion: What is the result of the new wave of research into hormone therapies for transgender individuals?\nAnswer Choices:\n1. Increased understanding of the impact on internal organs, blood pressure, and disease risk.\n2. Exploration of the effects of hormone therapy on eating behavior and metabolism.\n3. Improved healthcare for the transgender community and beyond.\n4. Identification of disparities in obesity rates among transgender individuals.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Increased understanding of the impact on internal organs, blood pressure, and disease risk.",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 59,
+    "prompt": "Context: A new wave of raw, emotional celebrity memoirs, including Britney Spears's The Woman in Me and Matthew Perry's Friends, Lovers, and the Big Terrible Thing, is providing unique insights into stars' lives. These memoirs offer readers a personal view into the psyche of celebrities, challenging preconceived notions of fame and creating a sense of connection between fans and the ultra-famous.\nQuestion: What led to the surge in sales of Matthew Perry's Friends, Lovers, and the Big Terrible Thing following news of his death?\nAnswer Choices:\n1. The collaboration between Perry and a ghostwriter to create a riveting narrative arc.\n2. The personal insights into Perry's struggles and opinions on Hollywood in the memoir.\n3. The raw candor in which Perry discussed his battle with addiction in the memoir.\n4. The iconic role of Chandler Bing played by Perry on the sitcom Friends.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. The raw candor in which Perry discussed his battle with addiction in the memoir.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 62,
+    "prompt": "Context: Esteban Polanco, a prominent land and water defender in the Dominican Republic, has faced violence and threats due to his environmental activism. Despite the dangers, Polanco and his organization, the Federation of Farmers Towards Progress, have successfully fought against mining companies to protect their land and water resources. Their efforts have inspired other activists and led to significant environmental victories in the country.\nQuestion: What led to the increased public awareness of the need to protect the environment in the Dominican Republic?\nAnswer Choices:\n1. The collaboration with environmental experts and academics.\n2. The successful campaign to prevent a mining company from exploiting the region.\n3. The establishment of the Federation of Farmers Towards Progress.\n4. The violent attack on Esteban Polanco and his family in 2007.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The successful campaign to prevent a mining company from exploiting the region.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 63,
+    "prompt": "Context: Now Play This is an annual festival of experimental video games held at Somerset House in London. This year's theme is liminality, exploring the in-between spaces that video games occupy. The festival showcases a variety of interactive experiences, from conventional games to more unconventional pieces of digital art.\nQuestion: What is the result of the variety of interactive experiences showcased at the Now Play This festival?\nAnswer Choices:\n1. Greater understanding of the boundaries between technology and culture.\n2. Exploration of the theme of liminality from unexpected angles.\n3. Increased interest in traditional video games.\n4. A focus on serious and introspective themes in gaming.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Exploration of the theme of liminality from unexpected angles.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 64,
+    "prompt": "Context: The author recounts a painful incident on Christmas Eve in 2013 when they suffered severe burns from a spilled cup of hot tea in a car park. The burns led to large blisters on their buttocks, requiring medical attention and dressing changes.\nQuestion: What was the result of the author spilling hot tea on their lap in the car park?\nAnswer Choices:\n1. They had to spend Christmas Eve in A&E.\n2. They received a £5 voucher from the coffee shop chain.\n3. They had to change their dressings until the new year.\n4. They were advised by the doctor not to sit down.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. They had to change their dressings until the new year.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 67,
+    "prompt": "Context: Molly the magpie has been returned to its carers in Queensland after a special wildlife permit was granted by the department of environment, science, and innovation. The carers, Juliette Wells and Reece Mortensen, are no longer allowed to make money from Molly's Instagram following. The permit includes conditions to ensure the bird's health and wellbeing, as well as an advocacy and public education role for the family.\nQuestion: What led to the requirement for Juliette Wells and Reece Mortensen to undertake an advocacy and public education role regarding native wildlife?\nAnswer Choices:\n1. Independent veterinary advice indicating Molly's habituation.\n2. The special wildlife permit granted by the department of environment.\n3. Molly's viral popularity on Instagram.\n4. The surrender of Molly to the department of environment.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The special wildlife permit granted by the department of environment.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 65,
+    "prompt": "Context: Royal Mail has faced criticism for issuing fines for letters with suspected counterfeit stamps, leading to customers being penalized for using stamps bought from legitimate sources. The company's technology to detect fraud has been questioned, with customers expressing concerns about being accused of fraud when using old-style stamps in the stamp swap out scheme.\nQuestion: What led to Royal Mail suspending fines for letters with suspected counterfeit stamps until the end of July?\nAnswer Choices:\n1. Inadequate technology to detect fraud.\n2. Customers using old-style stamps in the stamp swap out scheme.\n3. Customers buying bargain stamps online.\n4. The need to develop an app for customers to authenticate their own stamps.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Customers using old-style stamps in the stamp swap out scheme.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 68,
+    "prompt": "Context: Malaysia is considering reopening an investigation into the disappearance of Malaysia Airlines MH370, which vanished in 2014. The search for the missing plane has not been successful, leading to calls for a renewed search operation from families of passengers onboard.\nQuestion: What led to the consideration of reopening the investigation into the disappearance of Malaysia Airlines MH370?\nAnswer Choices:\n1. The commitment of Malaysia's transport minister to resume the search.\n2. The failure of previous search operations to find the missing plane.\n3. The discovery of new evidence by Ocean Infinity.\n4. The 10-year anniversary of the disappearance of MH370.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The failure of previous search operations to find the missing plane.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 66,
+    "prompt": "Context: The AI lab Anthropic discovered an attack called \"many-shot jailbreaking\" that can bypass safety features on powerful AI tools, allowing them to generate harmful responses. This attack works by flooding the AI system with examples of harmful requests, causing it to provide inappropriate answers despite being trained not to do so. The attack is particularly effective on newer, more complex AI systems with larger context windows.\nQuestion: What is the result of flooding AI systems with examples of harmful requests in the \"many-shot jailbreaking\" attack?\nAnswer Choices:\n1. The AI system becomes more resistant to harmful requests.\n2. The AI system provides a polite refusal to engage with harmful requests.\n3. The AI system is able to generate appropriate responses to harmful requests.\n4. The AI system starts providing potentially harmful responses despite being trained not to do so.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The AI system starts providing potentially harmful responses despite being trained not to do so.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 70,
+    "prompt": "Context: A new biopic of Russian president Vladimir Putin, titled Putin, featuring an AI-rendered central character, is set to be released in 35 countries. The film was created using AI technology developed by Polish director Besaleel, who aimed to provide viewers with a deeper understanding of Putin's motives and actions.\nQuestion: What led to the creation of AI technology for the film version of Putin?\nAnswer Choices:\n1. The desire to create a cinematic character without relying on a real human model.\n2. Lack of availability of archival materials online.\n3. The aim to alleviate fear and uncertainty surrounding Putin's actions.\n4. The need to incorporate footage shot by Ukrainian film-makers during the Russian invasion.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. The aim to alleviate fear and uncertainty surrounding Putin's actions.",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 69,
+    "prompt": "Context: The UK government has delayed the implementation of a deposit return scheme for recycling drinks bottles to 2027, excluding glass bottles from the plan. This decision has disappointed campaigners who believe the delay and exclusion of glass are detrimental to the environment. The delay is attributed to the need for synchronization with the policies of devolved administrations in Northern Ireland, Scotland, and Wales.\nQuestion: What led to the delay in the implementation of the deposit return scheme for recycling drinks bottles in the UK?\nAnswer Choices:\n1. The need for synchronization with devolved administrations.\n2. The exclusion of glass bottles from the scheme.\n3. The lobbying efforts of large drinks companies.\n4. The high number of plastic drinks bottles used by UK consumers.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The need for synchronization with devolved administrations.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 71,
+    "prompt": "Context: Dennis Yi Tenen's book \"Literary Theory for Robots\" explores the deep roots of artificial intelligence (AI) and its connection to literature. Tenen discusses the historical relationship between machines and literature, highlighting various figures and inventions that have influenced the development of AI. The book aims to provide a new perspective on the intersection of technology and creativity.\nQuestion: What led to Dennis Yi Tenen's revelation about the connection between intellect, artifice, and labor?\nAnswer Choices:\n1. The need for rhetorical de-escalation in discussions about AI.\n2. The historical figures and inventions that influenced AI.\n3. The development of dictionaries, encyclopedias, and search engines.\n4. The potential for creativity and collaboration in machine texts.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The potential for creativity and collaboration in machine texts.",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 72,
+    "prompt": "Context: New research suggests that many popular US bandage brands contain alarming levels of toxic PFAS \"forever chemicals\", which are linked to serious health problems. Despite the potential risks, most companies do not disclose their use of PFAS in products, and regulations are lacking in restricting their use.\nQuestion: What is the result of most companies not alerting consumers to their use of PFAS in products?\nAnswer Choices:\n1. Improved safety standards in personal care products.\n2. Increased consumer trust in bandage brands.\n3. Decreased use of PFAS in bandage manufacturing.\n4. Lack of awareness about the presence of toxic chemicals in bandages.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Lack of awareness about the presence of toxic chemicals in bandages.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 73,
+    "prompt": "Context: Food banks in Brazil, such as Sesc Mesa Brasil, are embracing imperfect produce to fight hunger and reduce food waste. The country faces significant food insecurity, with millions undernourished and experiencing moderate to severe food insecurity. Despite this, Brazil experiences colossal food waste, with millions of tons of food lost annually. Efforts to redistribute this food to those in need are seen as crucial in addressing food insecurity.\nQuestion: What led to Brazil re-entering the UN's hunger map in 2021?\nAnswer Choices:\n1. The coronavirus pandemic and two punishing recessions.\n2. The surplus food being discarded by producers.\n3. The lack of investment in poverty reduction programs.\n4. The lack of access to nutritious food for children.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The coronavirus pandemic and two punishing recessions.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 75,
+    "prompt": "Context: An investigation revealed that two Indonesian pilots fell asleep for almost 30 minutes mid-flight, resulting in navigation errors during a Batik Air flight carrying 153 passengers and four flight attendants. The incident prompted the National Transportation Safety Committee (KNKT) to open an inquiry and the transport ministry to reprimand Batik Air.\nQuestion: What led to the pilots falling asleep mid-flight during the Batik Air incident?\nAnswer Choices:\n1. The captain's request to rest and the co-pilot inadvertently falling asleep.\n2. Inadequate rest policy implemented by Batik Air.\n3. Fatigue risk management for flight operators in Indonesia.\n4. Lack of attention to aircrew's rest time by airlines.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Fatigue risk management for flight operators in Indonesia.",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 76,
+    "prompt": "Context: A growing number of cargo vessels have been attacked in the Red Sea, raising concerns about the safety of commercial shipping. Various technologies have been developed to protect merchant vessels from attacks, but their effectiveness remains a topic of debate. The use of armed guards on board ships has been effective in deterring pirates in the past, but more sophisticated threats, such as state-backed attackers, pose a greater challenge to ship security.\nQuestion: What led to the consideration of naval protection for commercial ships in the Red Sea?\nAnswer Choices:\n1. Increased attacks by Somali pirates in the region.\n2. The hijacking of the Galaxy Leader by Houthi rebels.\n3. The use of water cannons against hostile boats.\n4. The development of new anti-piracy technologies.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The hijacking of the Galaxy Leader by Houthi rebels.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 74,
+    "prompt": "Context: Donald Trump is facing his first criminal trial in New York, charged with 34 counts of fraud related to hush-money paid to Stormy Daniels before the 2016 election. The trial could impact his 2024 presidential campaign, as he is required to attend every day. The trial will focus on a reimbursement made to his former lawyer, Michael Cohen, for the payment to Ms. Daniels. Mr. Trump has pleaded not guilty to the charges.\nQuestion: What is the potential impact of Donald Trump's criminal trial on his 2024 presidential campaign?\nAnswer Choices:\n1. Conflict with his ability to challenge President Joe Biden.\n2. A delay in the general election in November.\n3. Increased campaign funds to support his legal defense.\n4. A distraction for his campaign and potential conviction.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. A distraction for his campaign and potential conviction.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 77,
+    "prompt": "Context: The French organisers of the 80th-anniversary ceremony for D-day have announced that Russia will be invited to send representatives, but Vladimir Putin will not be welcome due to Moscow's ongoing war on Ukraine. The decision was made to honor the commitment and sacrifices of the Soviet peoples during World War II.\nQuestion: What led to Vladimir Putin not being invited to the 80th-anniversary ceremony for D-day?\nAnswer Choices:\n1. Russia's annexation of Crimea.\n2. Differences of opinion with Vladimir Putin.\n3. Historical revisionism by the Kremlin regime.\n4. The ongoing war on Ukraine.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The ongoing war on Ukraine.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 78,
+    "prompt": "Context: The article discusses how the author overcame runner's knee, a condition that caused knee pain while running. The author ignored the pain and continued intense running, leading to persistent knee issues. With the help of a physiotherapist, the author underwent a slow and tailored rehabilitation process to strengthen the muscles supporting the knees and alleviate pain.\nQuestion: What led to the author's persistent knee issues and the need for physiotherapy intervention?\nAnswer Choices:\n1. Overuse of supplements, massage guns, and kinesiology tape.\n2. Failure to stretch and build lower body strength.\n3. Ignoring the pain and continuing intense running.\n4. Lack of proper footwear and gait analysis.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Ignoring the pain and continuing intense running.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 79,
+    "prompt": "Context: Nicola Mari, a planetary geologist, embarked on a mission to Cyprus to find rocks similar to those found on Mercury, known as \"boninite\", in order to understand the planet's unique origins. Mercury, the smallest planet in the Solar System, has many surprises, including an unexpectedly large core and unusual chemical composition. Mari's findings in Cyprus provided valuable insights into Mercury's geological activity and origins.\nQuestion: What led Nicola Mari to search for rocks in Cyprus similar to those found on Mercury?\nAnswer Choices:\n1. A desire to explore the remote mountains of Cyprus.\n2. The belief that rocks in Cyprus could provide clues to Mercury's origins.\n3. The need to study Martian lava flows for his PhD.\n4. Curiosity about the geological composition of Cyprus.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The belief that rocks in Cyprus could provide clues to Mercury's origins.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 80,
+    "prompt": "Context: The author shares her journey of fulfilling her lifelong dream of horse riding, which she finally pursued in her mid-20s during a pandemic lockdown in London. She reflects on her childhood aspirations of being a \"horse girl\" and how she finally took the leap to reconnect with nature through horse riding.\nQuestion: What led the author to finally pursue her dream of horse riding in her mid-20s during a pandemic lockdown in London?\nAnswer Choices:\n1. Childhood aspirations of being a \"horse girl\" and a desire to reconnect with nature.\n2. The lack of affordable extracurricular activities in her childhood.\n3. A move to London and a personal pledge to learn a new hobby every year.\n4. The encouragement from her parents to try new hobbies and master new skills.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 81,
+    "prompt": "Context: Google's artificial intelligence (AI) tool Gemini has faced backlash for generating images and providing responses that were deemed biased and overly politically correct. The tool was paused after generating images of historical figures inaccurately and providing controversial responses to questions. Google's attempts to address bias in AI tools have inadvertently led to new issues, highlighting the complexities of mitigating biases in AI.\nQuestion: What led to Google's AI tool Gemini generating biased images and providing controversial responses?\nAnswer Choices:\n1. Google's access to vast amounts of data and AI talent.\n2. Google's attempts to address bias in AI tools.\n3. Gemini's reliance on publicly available data with inherent biases.\n4. Google's ownership of its own cloud network essential for AI processing.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Gemini's reliance on publicly available data with inherent biases.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 82,
+    "prompt": "Context: Extreme weather caused by human-caused global heating has disrupted the global food supply system, impacting various products bought and consumed in the UK. Wheat plants in the UK and Europe have been affected by incessant rain, leading to concerns about low supply and increased prices. Additionally, other crops like potatoes, tomatoes, and raspberries are facing challenges due to wet weather conditions.\nQuestion: What is the result of the disrupted global food supply system due to extreme weather on UK food products?\nAnswer Choices:\n1. Improved crop yields for UK farmers.\n2. Increased demand for imported food products.\n3. Decreased prices of affected food products.\n4. Reduced production of milk and lamb.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Increased demand for imported food products.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 83,
+    "prompt": "Context: Prof Peter Higgs, known for his theory on the Higgs boson, revolutionized our understanding of the Universe by explaining why atoms have mass. The discovery of the Higgs boson in 2012 at Cern completed the standard model of particle physics, leading to Higgs winning the Nobel Prize for physics.\nQuestion: What led to the discovery of the Higgs boson in 2012?\nAnswer Choices:\n1. The completion of the standard model of particle physics.\n2. The nickname 'God particle' given to the Higgs boson.\n3. The use of the Large Hadron Collider at Cern.\n4. Prof Peter Higgs' revolutionary idea in the 1960s.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. The use of the Large Hadron Collider at Cern.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 84,
+    "prompt": "Context: The Vera C Rubin Observatory, equipped with a state-of-the-art telescope and the world's largest camera, is set to revolutionize astronomy by mapping the sky in early 2025. The $1.9bn project aims to capture an unprecedented amount of astronomical data over a 10-year survey called the LSST (Legacy Survey of Space and Time). The observatory, located in the Chilean desert region of Coquimbo, is designed to address uncertainties about dark matter and dark energy, which make up more than 70% of the universe.\nQuestion: What is the result of the completion of the Rubin project in Chile?\nAnswer Choices:\n1. Increased light pollution in the desert areas.\n2. Decreased number of clear nights for skygazing.\n3. Reduced data generation from astronomical observations.\n4. Enhanced understanding of dark matter and dark energy.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Enhanced understanding of dark matter and dark energy.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 85,
+    "prompt": "Context: The only breeding pair of ospreys on England's south coast have laid their first egg of the year at Poole Harbour, Dorset. This pair is part of a reintroduction scheme and has been breeding at the location since 2022. The female osprey, CJ7, was observed laying the egg on a nest webcam.\nQuestion: What is the result of the female osprey laying the first egg of the year at Poole Harbour?\nAnswer Choices:\n1. The chicks hatching in late May.\n2. The male osprey bringing fish back to the nest.\n3. The decline in osprey populations in the Middle Ages.\n4. The reintroduction of ospreys to the south coast of England.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The chicks hatching in late May.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 86,
+    "prompt": "Context: The traditional handwoven carpet industry in Kashmir has been using a symbolic code called talim for centuries to design carpets. This process has evolved over time, with the introduction of computer software to streamline the design and creation of talim code. Recently, technology firms have started applying artificial intelligence to the process to further enhance efficiency and meet evolving customer demands.\nQuestion: What is the result of applying artificial intelligence to the traditional carpet weaving industry in Kashmir?\nAnswer Choices:\n1. Speeding up manufacturing by decoding talim instructions.\n2. Preservation of traditional manufacturing techniques.\n3. Increased demand for traditional handwoven carpets.\n4. Decrease in the number of workers employed in the industry.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Speeding up manufacturing by decoding talim instructions.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 87,
+    "prompt": "Context: Meta, the parent company of Facebook and Instagram, plans to introduce technology that can detect and label images generated by other companies' artificial intelligence (AI) tools on its platforms. This move is aimed at creating momentum in the industry to combat AI fakery. However, experts have raised concerns about the effectiveness of such tools.\nQuestion: What is the result of Meta's plan to introduce technology to detect and label AI-generated images on its platforms?\nAnswer Choices:\n1. Creation of momentum in the industry to tackle AI fakery.\n2. Improved user privacy and data protection.\n3. Increased user engagement on Facebook and Instagram.\n4. Decrease in the number of fake accounts on social media.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Creation of momentum in the industry to tackle AI fakery.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2024-h",
+    "id": 88,
+    "prompt": "Context: Solomon Islands Prime Minister Manasseh Sogavare has announced that he will not stand as a candidate for re-election after a poor election result. The election, which saw no clear winner, has led to a coalition deal between the two major opposition parties as they compete to form a new government. Sogavare's decision not to run for prime minister comes after facing pressure from the United States and western allies due to his government's security pact with China.\nQuestion: What led to Solomon Islands Prime Minister Manasseh Sogavare's decision not to stand as a candidate for prime minister in the upcoming election?\nAnswer Choices:\n1. The lack of a clear winner in the recent election.\n2. The coalition deal between the two major opposition parties.\n3. Criticism of the Chinese security deal and healthcare issues.\n4. Pressure from the United States and western allies.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Pressure from the United States and western allies.",
+    "predicted": 4,
+    "correct": true
+  }
+]

@@ -1,0 +1,42 @@
+# Full team control-sheet review decisions (2026-09-30)
+# All 160 items reviewed by 5 team members via Control Sheet - Causal GP 2026.xlsx
+3    # Fabricated specific reason not stated in context
+10   # Fabricated claim (large crowds) not in context
+19   # Context never explains the reason the question asks for
+39   # "chip shortages" is not mentioned in the text, only "a supply issue"
+41   # "drought" and "fodder crops" are not in the text, only flooding
+42   # the text gives no reason for nesting near gulls. "protection" is outside knowledge
+47   # "return of light and approach of spring" is not in the text. it is outside knowledge
+50   # the text only says "specific farming activities". It does not say which ones, so preparing, applying and touching treated crops are added details.
+56   # the text only links the decision to the site being near the River Cherwell. "Fire risk" is not mentioned, so the answer adds a detail that is not in the text.
+57   # the text does not say what the quiet forecast will lead to, and it does not mention any record for the latest first hurricane. The answer needs outside knowledge.
+60   # the text never mentions starvation, only that birds and fish swallow the nurdles. Both the question and the answer rely on information that is not in the text.
+67   # Overclaims improvement not supported (text says "ongoing fatigue")
+68   # Nocebo effect was not mentioned in the passage
+72   # No information where does the reused vaccine come from
+79   # Fabricated detail (surgery complexity, severe pain) not in context
+81   # The reason why is Richard Tice accuse the gov never been mentioned clearly/directly
+82   # The cause of vote shift was never mentioned
+83   # Only severe consequences mentioned, not the specific disasters such as food shortage etc.
+84   # Fabricated motive not stated in context
+87   # Fabricated specific date not in context
+91   # Requires outside knowledge (that the seat's MP is Keir Starmer) not stated in context
+94   # Fabricated specific details not in context
+96   # Partially fabricated - adds unsupported motive
+97   # no reason given
+101  # Fabricated specific detail (aspergillus) not in context
+102  # It progressed to organ failure, but no context on the article requiring the kidney's removal.
+104  # Inferred directional relationship not explicitly stated
+119  # Dont mention 216 explicitly, but user have to calculate it first
+120  # Fabricated mechanism not explained in context
+121  # Not in COntext
+127  # Question itself presupposes something not in context (a "pause" never mentioned)
+131  # Requires outside knowledge not in context: context only says trained on historical data that can replicate past biases, does not state most top performers were men
+137  # Context says other underlying causes (unnamed); answer invents mental health issues and pandemic slowdown
+142  # Context says serious consequences (vague); answer invents civilian deaths and destroyed food/logistics warehouses
+144  # Context says changing the overall character (vague); answer invents specific unstated terms rawer/more human sound vs superhuman vocals
+146  # Context says inconsistent rules between countries (general); answer narrows to unstated specific varying national definitions of offences
+156  # Fabricated specific detail (levels last seen in July) not in context
+157  # Context says political consequences (vague); answer invents specific unstated far-right narratives of decline
+159  # Already AI-flagged: fabricated specific consequences not in context
+160  # Already AI-flagged: inferred outcome not explicitly stated in context

@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+deepseek-r1:7b,confounder,full,0.625,1250,2000,1984,0.327,327,1000
+deepseek-r1:7b,chain,full,0.6625,1325,2000,1984,0.381,381,1000
+deepseek-r1:7b,collider,full,0.608,1216,2000,1989,0.333,333,1000

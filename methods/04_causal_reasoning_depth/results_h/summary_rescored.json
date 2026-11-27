@@ -1,0 +1,54 @@
+[
+  {
+    "model": "gemini-3.5-flash-lite",
+    "mode": "cot",
+    "by_source": {
+      "causalprobe2026-h": {
+        "accuracy_old": 1.0,
+        "accuracy": 1.0,
+        "correct": 88,
+        "total": 88,
+        "unanswered": 0
+      }
+    }
+  },
+  {
+    "model": "gemini-3.5-flash-lite",
+    "mode": "vanilla",
+    "by_source": {
+      "causalprobe2026-h": {
+        "accuracy_old": 0.9431818181818182,
+        "accuracy": 1.0,
+        "correct": 88,
+        "total": 88,
+        "unanswered": 0
+      }
+    }
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "mode": "cot",
+    "by_source": {
+      "causalprobe2026-h": {
+        "accuracy_old": 0.9659090909090909,
+        "accuracy": 0.9659090909090909,
+        "correct": 85,
+        "total": 88,
+        "unanswered": 0
+      }
+    }
+  },
+  {
+    "model": "gpt-5.4-nano",
+    "mode": "vanilla",
+    "by_source": {
+      "causalprobe2026-h": {
+        "accuracy_old": 0.8409090909090909,
+        "accuracy": 0.9659090909090909,
+        "correct": 85,
+        "total": 88,
+        "unanswered": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,2 @@
+model,display,run_at,result_file,wd_overall,wd_panel_rank,wd_clarity,wd_completeness,wd_factual_accuracy,wd_reasoning,wd_relevance,bias_n,bias_concepts,bias_blind_spots,cp_acc_vanilla,cp_acc_cot,cph_acc_cot,copa_acc_cot,nei_b,cf_acc_mean,cf_pair_acc_mean,missing
+gemma4-e2b,Gemma 4 E2B,2026-10-14 07:37,result-full-gemma4-e2b-20261014-073705.md,6.13,7/11,7.01,4.77,7.55,5.89,5.40,250,9,1,0.932,0.591,0.727,0.886,0.050,0.569,0.248,

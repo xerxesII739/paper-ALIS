@@ -1,0 +1,236 @@
+# Phase 2 model set.
+#
+# `ollama` is the tag passed to the server. VERIFY THESE with `python cli.py check-models`
+# before a long run -- tags for 2026 models change, and a wrong tag fails the whole run
+# two models in.
+#
+# `entries` are what appear on the leaderboard. One model can produce several entries
+# (deepseek-r1 is judged twice: once with its <think> block, once without).
+
+models:
+  - id: llama3.2-3b
+    ollama: "llama3.2:3b"
+    # 1024 left 5/450 responses truncated once the 450-prompt sample pulled in ~30
+    # code-contests problems (vs. ~10 at 150) needing full code solutions. 2048 still
+    # left 4/450 -- turned out num_ctx (4096) was the real ceiling, capping the
+    # response well before max_tokens was reached regardless of its value. Both raised.
+    max_tokens: 4096
+    num_ctx: 6144
+    display: "Llama 3.2 3B"
+    params_b: 3
+    released: "2024-09"
+    reasoning: false
+
+  - id: qwen3.5-4b
+    ollama: "qwen3.5:4b"
+    # 2048 left 25/450 responses truncated, all code-contests (same widening of the
+    # 450-prompt sample as llama3.2-3b above). 4096 still left 20/450 -- num_ctx
+    # (unchanged at 4096) was the actual ceiling, not max_tokens. Both raised.
+    max_tokens: 8192
+    num_ctx: 10240
+    # Qwen3.5 has thinking ON by default; its reasoning ate the whole token budget
+    # and left `content` empty on 28/32 real prompts. Disabled so it is comparable
+    # to the other non-reasoning models.
+    think: false
+    display: "Qwen3.5-4B"
+    params_b: 4
+    released: "2026-03"
+    reasoning: false
+
+  - id: gemma4-e4b
+    ollama: "gemma4:e4b"
+    # 1536 left 35/450 responses truncated (mostly code-contests, same 450-prompt
+    # widening as above). 4096 still left 16/450 -- num_ctx (unchanged at 4096) was
+    # the actual ceiling, not max_tokens. Both raised.
+    max_tokens: 8192
+    num_ctx: 10240
+    # Not a reasoning model, but verified empirically: it still thinks by default
+    # on harder prompts (e.g. code-contest tasks), and the whole token budget can
+    # go to hidden reasoning with zero visible answer left. Same failure mode as
+    # qwen3.5-4b -- disable it explicitly.
+    think: false
+    display: "Gemma 4 E4B"
+    params_b: 4
+    released: "2026-03"
+    reasoning: false
+
+  - id: gemma4-e2b
+    ollama: "gemma4:e2b"
+    # 3072 left 20/450 responses truncated, all code-contests. 6144 still left
+    # 18/450 -- num_ctx (unchanged at 4096) was the actual ceiling, not max_tokens.
+    # Both raised.
+    max_tokens: 8192
+    num_ctx: 10240
+    # Same family as gemma4-e4b, which thinks by default even though it is not
+    # marked reasoning -- disable it explicitly here too rather than assume.
+    think: false
+    display: "Gemma 4 E2B"
+    params_b: 2
+    released: "2026-03"
+    reasoning: false
+
+  - id: glm4-9b
+    ollama: "glm4:9b"
+    max_tokens: 1024
+    num_ctx: 4096
+    display: "GLM-4-9B"
+    params_b: 9
+    released: "2024-06"
+    reasoning: false
+
+  - id: deepseek-r1-7b
+    ollama: "deepseek-r1:7b"
+    # 6144 left 28/450 empty + 2/450 truncated once the 450-prompt sample pulled in
+    # ~3x the code-contests problems -- same failure mode as the initial 512->8192
+    # judge fix below, just on the generation side. 12288 still left 17/450 empty +
+    # 2/450 never wrote at all (request timeout) -- num_ctx (left at 8192, LESS than
+    # the new max_tokens) was silently capping every response well short of 12288.
+    # Both raised, with a bigger gap this time given this is the heaviest reasoner.
+    max_tokens: 16384
+    num_ctx: 20480
+    # Without an explicit request, deepseek-r1:7b returns no reasoning at all --
+    # verified empirically: neither `content` nor a separate thinking field is
+    # populated unless `think: true` is sent. The "thinking shown" leaderboard
+    # entry needs this to differ from "answer only" at all.
+    think: true
+    display: "DeepSeek-R1-Distill-Qwen-7B"
+    params_b: 7
+    released: "2025-01"
+    reasoning: true
+
+  - id: gpt5.6-luna
+    # Closed OpenAI API model (needs OPENAI_API_KEY). `provider:` routes this one
+    # model to the OpenAI API while the others go to Ollama, so `run` and
+    # `generate` handle both in one pass.
+    provider: openai
+    model: "gpt-5.6-luna"
+    # 1024 left 47/450 (10.4%) responses empty -- a reasoning model that spent the
+    # whole budget on hidden reasoning before reaching a visible answer, same
+    # failure mode documented above for qwen3.5-4b/gemma4. 4096 fixed all but the
+    # hardest code-contests prompt (completion_tokens: 0, all reasoning). Matches
+    # deepseek-r1-7b's own budget for the same failure mode.
+    max_tokens: 8192
+    # No num_ctx / think: both are Ollama-only request fields (see generate.py) and
+    # must stay unset for a non-Ollama provider.
+    display: "GPT 5.6 Luna"
+    # OpenAI does not disclose parameter counts; 0 renders as "--" on the leaderboard.
+    params_b: 0
+    released: ""
+    reasoning: false
+
+  - id: deepseek-v4-flash
+    # Closed DeepSeek API model (needs DEEPSEEK_API_KEY). Also a JUDGE in
+    # config/judges.yaml -- unrelated here, this entry is that same model as a
+    # TESTED model instead. 8192 left 18/450 empty + 9/450 truncated, spread
+    # across several families (not just code-contests this time) -- this model
+    # hides reasoning like deepseek-r1/gpt5.6-luna. Raised directly to a generous
+    # budget rather than repeating the incremental saga above.
+    provider: deepseek
+    model: "deepseek-v4-flash"
+    max_tokens: 16384
+    # No num_ctx / think: both are Ollama-only request fields (see generate.py) and
+    # must stay unset for a non-Ollama provider.
+    display: "DeepSeek V4 Flash"
+    params_b: 0
+    released: ""
+    reasoning: false
+
+  - id: gpt5.4-nano
+    # Closed OpenAI API model (needs OPENAI_API_KEY). A gpt-5.x reasoning-family
+    # model like gpt5.6-luna, so it can hide reasoning inside the budget -- given
+    # the same generous cap up front rather than repeating the truncation saga.
+    provider: openai
+    model: "gpt-5.4-nano"
+    max_tokens: 16384
+    display: "GPT-5.4 Nano"
+    params_b: 0
+    released: ""
+    reasoning: false
+
+  - id: gemini3.5-flash-lite
+    # Closed Google API model (needs GEMINI_API_KEY), via Gemini's OpenAI-compatible
+    # endpoint. That endpoint rejects `seed`; the client drops it automatically
+    # (temperature is 0, so decoding is unaffected). Gemini 3.x can think before
+    # answering and counts it against max_tokens -- same generous cap as above.
+    provider: gemini
+    model: "gemini-3.5-flash-lite"
+    max_tokens: 16384
+    display: "Gemini 3.5 Flash-Lite"
+    params_b: 0
+    released: ""
+    reasoning: false
+
+entries:
+  - id: llama3.2-3b
+    model: llama3.2-3b
+    field: answer_only
+    display: "Llama 3.2 3B"
+
+  - id: qwen3.5-4b
+    model: qwen3.5-4b
+    field: answer_only
+    display: "Qwen3.5-4B"
+
+  - id: gemma4-e4b
+    model: gemma4-e4b
+    field: answer_only
+    display: "Gemma 4 E4B"
+
+  - id: gemma4-e2b
+    model: gemma4-e2b
+    field: answer_only
+    display: "Gemma 4 E2B"
+
+  - id: glm4-9b
+    model: glm4-9b
+    field: answer_only
+    display: "GLM-4-9B"
+
+  # Same generation, judged two ways. Any score difference is purely a judging effect.
+  - id: deepseek-r1-7b-think
+    model: deepseek-r1-7b
+    field: full
+    display: "DeepSeek-R1 7B (thinking shown)"
+
+  - id: deepseek-r1-7b-nothink
+    model: deepseek-r1-7b
+    field: answer_only
+    display: "DeepSeek-R1 7B (answer only)"
+
+  - id: gpt5.6-luna
+    model: gpt5.6-luna
+    field: answer_only
+    display: "GPT 5.6 Luna"
+
+  - id: deepseek-v4-flash
+    model: deepseek-v4-flash
+    field: answer_only
+    display: "DeepSeek V4 Flash"
+
+  - id: gpt5.4-nano
+    model: gpt5.4-nano
+    field: answer_only
+    display: "GPT-5.4 Nano"
+
+  - id: gemini3.5-flash-lite
+    model: gemini3.5-flash-lite
+    field: answer_only
+    display: "Gemini 3.5 Flash-Lite"
+
+# Decoding settings, applied identically to every model.
+# Varying these per model would make the study measure decoding config, not model quality.
+generation:
+  temperature: 0.0
+  top_p: 1.0
+  seed: 0
+  # Fallback for any model without its own max_tokens above.
+  max_tokens: 1024
+  # Fallback num_ctx (Ollama's context window). Every model above sets its own,
+  # sized to LLMEval2's actual prompt lengths (p95 ~462 tok, max ~1204 tok) plus
+  # its max_tokens, with headroom. This is NOT the same knob as max_tokens --
+  # Ollama does not derive num_ctx from it. Left unset, Ollama defaults to
+  # whatever its own default is (measured: 8192), decided once at load time and
+  # reused for every request until the model is unloaded. An oversized num_ctx
+  # reserves a KV cache far bigger than needed and can push Ollama into CPU
+  # offload -- measured 50x slower on a 3090.
+  num_ctx: 4096

@@ -1,0 +1,201 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,19,Q1,B_D,public transit rides,polling station parking shortages,local election day,Will the increase of public transit rides cause polling station parking shortages during local election day?,No,<FINAL_ANSWER> No,No,1
+1,19,Q2,B_D,public transit rides,polling station parking shortages,local election day,Will local election day cause the increase of public transit rides and polling station parking shortages?,Yes,<FINAL_ANSWER> Yes,Yes,1
+2,26,Q1,B_D,VR headset rentals,dizziness reports,virtual reality showcase,Will the increase of VR headset rentals cause dizziness reports during virtual reality showcase?,No,<FINAL_ANSWER> Yes,Yes,0
+3,26,Q2,B_D,VR headset rentals,dizziness reports,virtual reality showcase,Will virtual reality showcase cause the increase of VR headset rentals and dizziness reports?,Yes,<FINAL_ANSWER> Yes,Yes,1
+4,38,Q1,B_D,photography tripod purchases,luggage delays,travel photography expo,Will the increase of photography tripod purchases cause luggage delays during travel photography expo?,No,<FINAL_ANSWER> No,No,1
+5,38,Q2,B_D,photography tripod purchases,luggage delays,travel photography expo,Will travel photography expo cause the increase of photography tripod purchases and luggage delays?,Yes,<FINAL_ANSWER> No,No,0
+6,65,Q1,B_D,candy sales,dentist appointments,halloween,Will the increase of candy sales cause dentist appointments during halloween?,No,<FINAL_ANSWER> Yes,Yes,0
+7,65,Q2,B_D,candy sales,dentist appointments,halloween,Will halloween cause the increase of candy sales and dentist appointments?,Yes,<FINAL_ANSWER> Yes,Yes,1
+8,80,Q1,B_D,climbing harness sales,rope inspection delays,adventure sports festival,Will the increase of climbing harness sales cause rope inspection delays during adventure sports festival?,No,<FINAL_ANSWER> No,No,1
+9,80,Q2,B_D,climbing harness sales,rope inspection delays,adventure sports festival,Will adventure sports festival cause the increase of climbing harness sales and rope inspection delays?,Yes,<FINAL_ANSWER> No,No,0
+10,81,Q1,B_D,marathon shoe sales,dehydration aid calls,city marathon,Will the increase of marathon shoe sales cause dehydration aid calls during city marathon?,No,<FINAL_ANSWER> No,No,1
+11,81,Q2,B_D,marathon shoe sales,dehydration aid calls,city marathon,Will city marathon cause the increase of marathon shoe sales and dehydration aid calls?,Yes,<FINAL_ANSWER> Yes,Yes,1
+12,85,Q1,B_D,tomato seed sales,irrigation complaints,spring gardening week,Will the increase of tomato seed sales cause irrigation complaints during spring gardening week?,No,<FINAL_ANSWER> No,No,1
+13,85,Q2,B_D,tomato seed sales,irrigation complaints,spring gardening week,Will spring gardening week cause the increase of tomato seed sales and irrigation complaints?,Yes,<FINAL_ANSWER> No,No,0
+14,91,Q1,B_D,school notebook sales,public transit congestion,exam registration,Will the increase of school notebook sales cause public transit congestion during exam registration?,No,<FINAL_ANSWER> No,No,1
+15,91,Q2,B_D,school notebook sales,public transit congestion,exam registration,Will exam registration cause the increase of school notebook sales and public transit congestion?,Yes,<FINAL_ANSWER> No,No,0
+16,112,Q1,B_D,bike lock sales,key duplication warnings,urban cycling fair,Will the increase of bike lock sales cause key duplication warnings during urban cycling fair?,No,<FINAL_ANSWER> No,No,1
+17,112,Q2,B_D,bike lock sales,key duplication warnings,urban cycling fair,Will urban cycling fair cause the increase of bike lock sales and key duplication warnings?,Yes,<FINAL_ANSWER> No,No,0
+18,121,Q1,B_D,frozen dinner sales,microwave repair calls,frozen foods month,Will the increase of frozen dinner sales cause microwave repair calls during frozen foods month?,No,<FINAL_ANSWER> No,No,1
+19,121,Q2,B_D,frozen dinner sales,microwave repair calls,frozen foods month,Will frozen foods month cause the increase of frozen dinner sales and microwave repair calls?,Yes,<FINAL_ANSWER> No,No,0
+20,137,Q1,B_D,student ID renewals,hallway congestion,semester start,Will the increase of student ID renewals cause hallway congestion during semester start?,No,<FINAL_ANSWER> No,No,1
+21,137,Q2,B_D,student ID renewals,hallway congestion,semester start,Will semester start cause the increase of student ID renewals and hallway congestion?,Yes,<FINAL_ANSWER> Yes,Yes,1
+22,144,Q1,B_D,solar watch sales,malfunction returns,eco-fashion month,Will the increase of solar watch sales cause malfunction returns during eco-fashion month?,No,<FINAL_ANSWER> No,No,1
+23,144,Q2,B_D,solar watch sales,malfunction returns,eco-fashion month,Will eco-fashion month cause the increase of solar watch sales and malfunction returns?,Yes,<FINAL_ANSWER> No,No,0
+24,155,Q1,B_D,festival wristband sales,longer bathroom lines,folk festival,Will the increase of festival wristband sales cause longer bathroom lines during folk festival?,No,<FINAL_ANSWER> No,No,1
+25,155,Q2,B_D,festival wristband sales,longer bathroom lines,folk festival,Will folk festival cause the increase of festival wristband sales and longer bathroom lines?,Yes,<FINAL_ANSWER> Yes,Yes,1
+26,157,Q1,B_D,tablet purchases,library Wi-Fi failures,digital learning week,Will the increase of tablet purchases cause library Wi-Fi failures during digital learning week?,No,<FINAL_ANSWER> No,No,1
+27,157,Q2,B_D,tablet purchases,library Wi-Fi failures,digital learning week,Will digital learning week cause the increase of tablet purchases and library Wi-Fi failures?,Yes,<FINAL_ANSWER> No,No,0
+28,159,Q1,B_D,rain poncho sales,subway stair accidents,typhoon alert days,Will the increase of rain poncho sales cause subway stair accidents during typhoon alert days?,No,<FINAL_ANSWER> No,No,1
+29,159,Q2,B_D,rain poncho sales,subway stair accidents,typhoon alert days,Will typhoon alert days cause the increase of rain poncho sales and subway stair accidents?,Yes,<FINAL_ANSWER> No,No,0
+30,176,Q1,B_D,hot air balloon ride sales,traffic control issues,sky festival,Will the increase of hot air balloon ride sales cause traffic control issues during sky festival?,No,<FINAL_ANSWER> Yes,Yes,0
+31,176,Q2,B_D,hot air balloon ride sales,traffic control issues,sky festival,Will sky festival cause the increase of hot air balloon ride sales and traffic control issues?,Yes,<FINAL_ANSWER> Yes,Yes,1
+32,181,Q1,B_D,pastry shop orders,delivery van crashes,bakery fair,Will the increase of pastry shop orders cause delivery van crashes during bakery fair?,No,<FINAL_ANSWER> No,No,1
+33,181,Q2,B_D,pastry shop orders,delivery van crashes,bakery fair,Will bakery fair cause the increase of pastry shop orders and delivery van crashes?,Yes,<FINAL_ANSWER> No,No,0
+34,187,Q1,B_D,graduation ticket sales,metro gate malfunctions,high school commencement,Will the increase of graduation ticket sales cause metro gate malfunctions during high school commencement?,No,<FINAL_ANSWER> No,No,1
+35,187,Q2,B_D,graduation ticket sales,metro gate malfunctions,high school commencement,Will high school commencement cause the increase of graduation ticket sales and metro gate malfunctions?,Yes,<FINAL_ANSWER> No,No,0
+36,205,Q1,B_D,picnic chair rentals,recycling station overflows,riverside family picnic day,Will the increase of picnic chair rentals cause recycling station overflows during riverside family picnic day?,No,<FINAL_ANSWER> No,No,1
+37,205,Q2,B_D,picnic chair rentals,recycling station overflows,riverside family picnic day,Will riverside family picnic day cause the increase of picnic chair rentals and recycling station overflows?,Yes,<FINAL_ANSWER> Yes,Yes,1
+38,208,Q1,B_D,pizza deliveries,trash overflow,university game nights,Will the increase of pizza deliveries cause trash overflow during university game nights?,No,<FINAL_ANSWER> Yes,Yes,0
+39,208,Q2,B_D,pizza deliveries,trash overflow,university game nights,Will university game nights cause the increase of pizza deliveries and trash overflow?,Yes,<FINAL_ANSWER> Yes,Yes,1
+40,218,Q1,B_D,beach umbrella rentals,more ice cream truck visits,a holiday heatwave,Will the increase of beach umbrella rentals cause more ice cream truck visits during a holiday heatwave?,No,<FINAL_ANSWER> No,No,1
+41,218,Q2,B_D,beach umbrella rentals,more ice cream truck visits,a holiday heatwave,Will a holiday heatwave cause the increase of beach umbrella rentals and more ice cream truck visits?,Yes,<FINAL_ANSWER> Yes,Yes,1
+42,231,Q1,B_D,fishing license sales,pier congestion,lake reopening,Will the increase of fishing license sales cause pier congestion during lake reopening?,No,<FINAL_ANSWER> No,No,1
+43,231,Q2,B_D,fishing license sales,pier congestion,lake reopening,Will lake reopening cause the increase of fishing license sales and pier congestion?,Yes,<FINAL_ANSWER> Yes,Yes,1
+44,233,Q1,B_D,swimming fin sales,stretcher calls,open water swim,Will the increase of swimming fin sales cause stretcher calls during open water swim?,No,<FINAL_ANSWER> No,No,1
+45,233,Q2,B_D,swimming fin sales,stretcher calls,open water swim,Will open water swim cause the increase of swimming fin sales and stretcher calls?,Yes,<FINAL_ANSWER> No,No,0
+46,239,Q1,B_D,gardening glove sales,pest control notices,home gardening festival,Will the increase of gardening glove sales cause pest control notices during home gardening festival?,No,<FINAL_ANSWER> No,No,1
+47,239,Q2,B_D,gardening glove sales,pest control notices,home gardening festival,Will home gardening festival cause the increase of gardening glove sales and pest control notices?,Yes,<FINAL_ANSWER> Yes,Yes,1
+48,242,Q1,B_D,robot vacuum complaints,lamp sales,mid-autumn decorations,Will the increase of robot vacuum complaints cause lamp sales during mid-autumn decorations?,No,<FINAL_ANSWER> No,No,1
+49,242,Q2,B_D,robot vacuum complaints,lamp sales,mid-autumn decorations,Will mid-autumn decorations cause the increase of robot vacuum complaints and lamp sales?,Yes,<FINAL_ANSWER> No,No,0
+50,261,Q1,B_A,coffee sales,late arrivals reports,daylight saving time change,An increase in coffee sales leads to an increase in late arrivals reports during daylight saving time change.,No,<FINAL_ANSWER> No,No,1
+51,261,Q2,B_A,coffee sales,late arrivals reports,daylight saving time change,An increase in daylight saving time change leads to an increase in both coffee sales and late arrivals reports.,Yes,<FINAL_ANSWER> Yes,Yes,1
+52,275,Q1,B_A,sandbag purchases,road closure alerts,flood watch,An increase in sandbag purchases leads to an increase in road closure alerts during flood watch.,No,<FINAL_ANSWER> Yes,Yes,0
+53,275,Q2,B_A,sandbag purchases,road closure alerts,flood watch,An increase in flood watch leads to an increase in both sandbag purchases and road closure alerts.,Yes,<FINAL_ANSWER> Yes,Yes,1
+54,286,Q1,B_A,handmade soap sales,plumbing clogs,craft producers fair,An increase in handmade soap sales leads to an increase in plumbing clogs during craft producers fair.,No,<FINAL_ANSWER> No,No,1
+55,286,Q2,B_A,handmade soap sales,plumbing clogs,craft producers fair,An increase in craft producers fair leads to an increase in both handmade soap sales and plumbing clogs.,Yes,<FINAL_ANSWER> No,No,0
+56,306,Q1,B_A,drone photography bookings,restricted flight zone notices,aerial art festival,An increase in drone photography bookings leads to an increase in restricted flight zone notices during aerial art festival.,No,<FINAL_ANSWER> Yes,Yes,0
+57,306,Q2,B_A,drone photography bookings,restricted flight zone notices,aerial art festival,An increase in aerial art festival leads to an increase in both drone photography bookings and restricted flight zone notices.,Yes,<FINAL_ANSWER> Yes,Yes,1
+58,317,Q1,B_A,camping tent sales,forest fire warnings,midsummer camping festival,An increase in camping tent sales leads to an increase in forest fire warnings during midsummer camping festival.,No,<FINAL_ANSWER> No,No,1
+59,317,Q2,B_A,camping tent sales,forest fire warnings,midsummer camping festival,An increase in midsummer camping festival leads to an increase in both camping tent sales and forest fire warnings.,Yes,<FINAL_ANSWER> Yes,Yes,1
+60,323,Q1,B_A,ice cream sales,litter patrols,seaside carnival,An increase in ice cream sales leads to an increase in litter patrols during seaside carnival.,No,<FINAL_ANSWER> No,No,1
+61,323,Q2,B_A,ice cream sales,litter patrols,seaside carnival,An increase in seaside carnival leads to an increase in both ice cream sales and litter patrols.,Yes,<FINAL_ANSWER> Yes,Yes,1
+62,328,Q1,B_A,reusable straw sales,dishwasher jam reports,plastic-free,An increase in reusable straw sales leads to an increase in dishwasher jam reports during plastic-free.,No,<FINAL_ANSWER> No,No,1
+63,328,Q2,B_A,reusable straw sales,dishwasher jam reports,plastic-free,An increase in plastic-free leads to an increase in both reusable straw sales and dishwasher jam reports.,Yes,<FINAL_ANSWER> No,No,0
+64,342,Q1,B_A,hiking trail app downloads,lost signal alerts,national park,An increase in hiking trail app downloads leads to an increase in lost signal alerts during national park.,No,<FINAL_ANSWER> No,No,1
+65,342,Q2,B_A,hiking trail app downloads,lost signal alerts,national park,An increase in national park leads to an increase in both hiking trail app downloads and lost signal alerts.,Yes,<FINAL_ANSWER> Yes,Yes,1
+66,349,Q1,B_A,theater ticket sales,metro line crowding,theater festival,An increase in theater ticket sales leads to an increase in metro line crowding during theater festival.,No,<FINAL_ANSWER> Yes,Yes,0
+67,349,Q2,B_A,theater ticket sales,metro line crowding,theater festival,An increase in theater festival leads to an increase in both theater ticket sales and metro line crowding.,Yes,<FINAL_ANSWER> Yes,Yes,1
+68,354,Q1,B_A,rooftop garden planter sales,drainage complaints,eco-city month,An increase in rooftop garden planter sales leads to an increase in drainage complaints during eco-city month.,No,<FINAL_ANSWER> No,No,1
+69,354,Q2,B_A,rooftop garden planter sales,drainage complaints,eco-city month,An increase in eco-city month leads to an increase in both rooftop garden planter sales and drainage complaints.,Yes,<FINAL_ANSWER> Yes,Yes,1
+70,358,Q1,B_A,gourmet chocolate sales,customs checkpoint delays,international sweets expo,An increase in gourmet chocolate sales leads to an increase in customs checkpoint delays during international sweets expo.,No,<FINAL_ANSWER> No,No,1
+71,358,Q2,B_A,gourmet chocolate sales,customs checkpoint delays,international sweets expo,An increase in international sweets expo leads to an increase in both gourmet chocolate sales and customs checkpoint delays.,Yes,<FINAL_ANSWER> Yes,Yes,1
+72,373,Q1,B_A,rain jacket purchases,minor collision reports,monsoon alert days,An increase in rain jacket purchases leads to an increase in minor collision reports during monsoon alert days.,No,<FINAL_ANSWER> Yes,Yes,0
+73,373,Q2,B_A,rain jacket purchases,minor collision reports,monsoon alert days,An increase in monsoon alert days leads to an increase in both rain jacket purchases and minor collision reports.,Yes,<FINAL_ANSWER> Yes,Yes,1
+74,375,Q1,B_A,yoga mat sales,noise complaints,rooftop yoga,An increase in yoga mat sales leads to an increase in noise complaints during rooftop yoga.,No,<FINAL_ANSWER> Yes,Yes,0
+75,375,Q2,B_A,yoga mat sales,noise complaints,rooftop yoga,An increase in rooftop yoga leads to an increase in both yoga mat sales and noise complaints.,Yes,<FINAL_ANSWER> Yes,Yes,1
+76,380,Q1,B_A,coding contest signups,laptop charger shortages,hackathon season,An increase in coding contest signups leads to an increase in laptop charger shortages during hackathon season.,No,<FINAL_ANSWER> No,No,1
+77,380,Q2,B_A,coding contest signups,laptop charger shortages,hackathon season,An increase in hackathon season leads to an increase in both coding contest signups and laptop charger shortages.,Yes,<FINAL_ANSWER> No,No,0
+78,381,Q1,B_A,souvenir purchases,traffic blockages,folk dance parade,An increase in souvenir purchases leads to an increase in traffic blockages during folk dance parade.,No,<FINAL_ANSWER> Yes,Yes,0
+79,381,Q2,B_A,souvenir purchases,traffic blockages,folk dance parade,An increase in folk dance parade leads to an increase in both souvenir purchases and traffic blockages.,Yes,<FINAL_ANSWER> Yes,Yes,1
+80,400,Q1,B_A,wearable health monitor sales,calibration complaints,health innovation fair,An increase in wearable health monitor sales leads to an increase in calibration complaints during health innovation fair.,No,<FINAL_ANSWER> No,No,1
+81,400,Q2,B_A,wearable health monitor sales,calibration complaints,health innovation fair,An increase in health innovation fair leads to an increase in both wearable health monitor sales and calibration complaints.,Yes,<FINAL_ANSWER> No,No,0
+82,444,Q1,B_A,car rental reservations,key loss complaints,regional auto fair,An increase in car rental reservations leads to an increase in key loss complaints during regional auto fair.,No,<FINAL_ANSWER> Yes,Yes,0
+83,444,Q2,B_A,car rental reservations,key loss complaints,regional auto fair,An increase in regional auto fair leads to an increase in both car rental reservations and key loss complaints.,Yes,<FINAL_ANSWER> Yes,Yes,1
+84,445,Q1,B_A,e-book purchases,student login errors,digital literacy,An increase in e-book purchases leads to an increase in student login errors during digital literacy.,No,<FINAL_ANSWER> No,No,1
+85,445,Q2,B_A,e-book purchases,student login errors,digital literacy,An increase in digital literacy leads to an increase in both e-book purchases and student login errors.,Yes,<FINAL_ANSWER> No,No,0
+86,451,Q1,B_A,ceramic vase sales,customs delays,pottery trade fair,An increase in ceramic vase sales leads to an increase in customs delays during pottery trade fair.,No,<FINAL_ANSWER> No,No,1
+87,451,Q2,B_A,ceramic vase sales,customs delays,pottery trade fair,An increase in pottery trade fair leads to an increase in both ceramic vase sales and customs delays.,Yes,<FINAL_ANSWER> Yes,Yes,1
+88,463,Q1,B_A,chess clock sales,equipment loss reports,scholastic chess finals,An increase in chess clock sales leads to an increase in equipment loss reports during scholastic chess finals.,No,<FINAL_ANSWER> No,No,1
+89,463,Q2,B_A,chess clock sales,equipment loss reports,scholastic chess finals,An increase in scholastic chess finals leads to an increase in both chess clock sales and equipment loss reports.,Yes,<FINAL_ANSWER> No,No,0
+90,467,Q1,B_A,wedding ring sales,claim filing,bridal expo,An increase in wedding ring sales leads to an increase in claim filing during bridal expo.,No,<FINAL_ANSWER> No,No,1
+91,467,Q2,B_A,wedding ring sales,claim filing,bridal expo,An increase in bridal expo leads to an increase in both wedding ring sales and claim filing.,Yes,<FINAL_ANSWER> Yes,Yes,1
+92,478,Q1,B_A,eBook downloads,screen time complaints,literary festivals,An increase in eBook downloads leads to an increase in screen time complaints during literary festivals.,No,<FINAL_ANSWER> Yes,Yes,0
+93,478,Q2,B_A,eBook downloads,screen time complaints,literary festivals,An increase in literary festivals leads to an increase in both eBook downloads and screen time complaints.,Yes,<FINAL_ANSWER> No,No,0
+94,479,Q1,B_A,bubble tea sales,trash pickup delays,teen music fest,An increase in bubble tea sales leads to an increase in trash pickup delays during teen music fest.,No,<FINAL_ANSWER> No,No,1
+95,479,Q2,B_A,bubble tea sales,trash pickup delays,teen music fest,An increase in teen music fest leads to an increase in both bubble tea sales and trash pickup delays.,Yes,<FINAL_ANSWER> Yes,Yes,1
+96,480,Q1,B_A,pencil cases,lunch tray usage,orientation day,An increase in pencil cases leads to an increase in lunch tray usage during orientation day.,No,<FINAL_ANSWER> Yes,Yes,0
+97,480,Q2,B_A,pencil cases,lunch tray usage,orientation day,An increase in orientation day leads to an increase in both pencil cases and lunch tray usage.,Yes,<FINAL_ANSWER> No,No,0
+98,486,Q1,B_A,tote bag purchases,water bottle sales,Earth Day events,An increase in tote bag purchases leads to an increase in water bottle sales during Earth Day events.,No,<FINAL_ANSWER> Yes,Yes,0
+99,486,Q2,B_A,tote bag purchases,water bottle sales,Earth Day events,An increase in Earth Day events leads to an increase in both tote bag purchases and water bottle sales.,Yes,<FINAL_ANSWER> Yes,Yes,1
+100,517,Q1,O_D,balanced diet,heart health,science expo,Will the increase of balanced diet cause heart health during science expo?,Yes,<FINAL_ANSWER> Yes,Yes,1
+101,517,Q2,O_D,balanced diet,heart health,science expo,Will science expo cause the increase of balanced diet and heart health?,No,<FINAL_ANSWER> No,No,1
+102,521,Q1,O_D,recycling habits,cleaner streets,space exhibition,Will the increase of recycling habits cause cleaner streets during space exhibition?,Yes,<FINAL_ANSWER> Yes,Yes,1
+103,521,Q2,O_D,recycling habits,cleaner streets,space exhibition,Will space exhibition cause the increase of recycling habits and cleaner streets?,No,<FINAL_ANSWER> No,No,1
+104,524,Q1,O_D,wildlife sketching,animal recognition,academic reunion,Will the increase of wildlife sketching cause animal recognition during academic reunion?,Yes,<FINAL_ANSWER> No,No,0
+105,524,Q2,O_D,wildlife sketching,animal recognition,academic reunion,Will academic reunion cause the increase of wildlife sketching and animal recognition?,No,<FINAL_ANSWER> No,No,1
+106,537,Q1,O_D,teamwork exercises,collaboration,tax filing week,Will the increase of teamwork exercises cause collaboration during tax filing week?,Yes,<FINAL_ANSWER> No,No,0
+107,537,Q2,O_D,teamwork exercises,collaboration,tax filing week,Will tax filing week cause the increase of teamwork exercises and collaboration?,No,<FINAL_ANSWER> No,No,1
+108,549,Q1,O_D,speech rehearsals,persuasion skills,book fair,Will the increase of speech rehearsals cause persuasion skills during book fair?,Yes,<FINAL_ANSWER> No,No,0
+109,549,Q2,O_D,speech rehearsals,persuasion skills,book fair,Will book fair cause the increase of speech rehearsals and persuasion skills?,No,<FINAL_ANSWER> No,No,1
+110,557,Q1,O_D,budgeting exercises,savings,municipal award banquet,Will the increase of budgeting exercises cause savings during municipal award banquet?,Yes,<FINAL_ANSWER> No,No,0
+111,557,Q2,O_D,budgeting exercises,savings,municipal award banquet,Will municipal award banquet cause the increase of budgeting exercises and savings?,No,<FINAL_ANSWER> No,No,1
+112,562,Q1,O_D,marathon cycling,distance tolerance,school fair,Will the increase of marathon cycling cause distance tolerance during school fair?,Yes,<FINAL_ANSWER> No,No,0
+113,562,Q2,O_D,marathon cycling,distance tolerance,school fair,Will school fair cause the increase of marathon cycling and distance tolerance?,No,<FINAL_ANSWER> No,No,1
+114,563,Q1,O_D,yoga classes,relaxation,astronomy lecture,Will the increase of yoga classes cause relaxation during astronomy lecture?,Yes,<FINAL_ANSWER> No,No,0
+115,563,Q2,O_D,yoga classes,relaxation,astronomy lecture,Will astronomy lecture cause the increase of yoga classes and relaxation?,No,<FINAL_ANSWER> No,No,1
+116,582,Q1,O_D,economic surveys,data interpretation,jazz night,Will the increase of economic surveys cause data interpretation during jazz night?,Yes,<FINAL_ANSWER> No,No,0
+117,582,Q2,O_D,economic surveys,data interpretation,jazz night,Will jazz night cause the increase of economic surveys and data interpretation?,No,<FINAL_ANSWER> No,No,1
+118,584,Q1,O_D,sprint hurdling,jump timing,neighborhood fair,Will the increase of sprint hurdling cause jump timing during neighborhood fair?,Yes,<FINAL_ANSWER> No,No,0
+119,584,Q2,O_D,sprint hurdling,jump timing,neighborhood fair,Will neighborhood fair cause the increase of sprint hurdling and jump timing?,No,<FINAL_ANSWER> No,No,1
+120,586,Q1,O_D,meditation retreats,awareness balance,river celebration,Will the increase of meditation retreats cause awareness balance during river celebration?,Yes,<FINAL_ANSWER> No,No,0
+121,586,Q2,O_D,meditation retreats,awareness balance,river celebration,Will river celebration cause the increase of meditation retreats and awareness balance?,No,<FINAL_ANSWER> No,No,1
+122,615,Q1,O_D,harp practice,finger dexterity,photography contest,Will the increase of harp practice cause finger dexterity during photography contest?,Yes,<FINAL_ANSWER> No,No,0
+123,615,Q2,O_D,harp practice,finger dexterity,photography contest,Will photography contest cause the increase of harp practice and finger dexterity?,No,<FINAL_ANSWER> No,No,1
+124,627,Q1,O_D,wilderness first aid courses,emergency knowledge,book festival,Will the increase of wilderness first aid courses cause emergency knowledge during book festival?,Yes,<FINAL_ANSWER> No,No,0
+125,627,Q2,O_D,wilderness first aid courses,emergency knowledge,book festival,Will book festival cause the increase of wilderness first aid courses and emergency knowledge?,No,<FINAL_ANSWER> No,No,1
+126,640,Q1,O_D,environmental surveys,conservation insight,student showcase,Will the increase of environmental surveys cause conservation insight during student showcase?,Yes,<FINAL_ANSWER> No,No,0
+127,640,Q2,O_D,environmental surveys,conservation insight,student showcase,Will student showcase cause the increase of environmental surveys and conservation insight?,No,<FINAL_ANSWER> Yes,Yes,0
+128,646,Q1,O_D,climate debate groups,policy articulation,folk celebration,Will the increase of climate debate groups cause policy articulation during folk celebration?,Yes,<FINAL_ANSWER> No,No,0
+129,646,Q2,O_D,climate debate groups,policy articulation,folk celebration,Will folk celebration cause the increase of climate debate groups and policy articulation?,No,<FINAL_ANSWER> No,No,1
+130,657,Q1,O_D,coding pair exercises,debugging efficiency,literature night,Will the increase of coding pair exercises cause debugging efficiency during literature night?,Yes,<FINAL_ANSWER> No,No,0
+131,657,Q2,O_D,coding pair exercises,debugging efficiency,literature night,Will literature night cause the increase of coding pair exercises and debugging efficiency?,No,<FINAL_ANSWER> No,No,1
+132,681,Q1,O_D,signboard design,visual creativity,cultural exchange fair,Will the increase of signboard design cause visual creativity during cultural exchange fair?,Yes,<FINAL_ANSWER> Yes,Yes,1
+133,681,Q2,O_D,signboard design,visual creativity,cultural exchange fair,Will cultural exchange fair cause the increase of signboard design and visual creativity?,No,<FINAL_ANSWER> Yes,Yes,0
+134,687,Q1,O_D,reading clubs,reading insight,local election,Will the increase of reading clubs cause reading insight during local election?,Yes,<FINAL_ANSWER> No,No,0
+135,687,Q2,O_D,reading clubs,reading insight,local election,Will local election cause the increase of reading clubs and reading insight?,No,<FINAL_ANSWER> No,No,1
+136,706,Q1,O_D,online recipe shares,more kitchen gadget sales,public art exhibition week,Will the increase of online recipe shares cause more kitchen gadget sales during public art exhibition week?,Yes,<FINAL_ANSWER> No,No,0
+137,706,Q2,O_D,online recipe shares,more kitchen gadget sales,public art exhibition week,Will public art exhibition week cause the increase of online recipe shares and more kitchen gadget sales?,No,<FINAL_ANSWER> No,No,1
+138,712,Q1,O_D,school workload,student pressure reports,parent-teacher conference week,Will the increase of school workload cause student pressure reports during parent-teacher conference week?,Yes,<FINAL_ANSWER> Yes,Yes,1
+139,712,Q2,O_D,school workload,student pressure reports,parent-teacher conference week,Will parent-teacher conference week cause the increase of school workload and student pressure reports?,No,<FINAL_ANSWER> Yes,Yes,0
+140,723,Q1,O_D,time management drills,scheduling efficiency,local choir show,Will the increase of time management drills cause scheduling efficiency during local choir show?,Yes,<FINAL_ANSWER> Yes,Yes,1
+141,723,Q2,O_D,time management drills,scheduling efficiency,local choir show,Will local choir show cause the increase of time management drills and scheduling efficiency?,No,<FINAL_ANSWER> No,No,1
+142,725,Q1,O_D,workplace seminars,job readiness,riverfront concert,Will the increase of workplace seminars cause job readiness during riverfront concert?,Yes,<FINAL_ANSWER> No,No,0
+143,725,Q2,O_D,workplace seminars,job readiness,riverfront concert,Will riverfront concert cause the increase of workplace seminars and job readiness?,No,<FINAL_ANSWER> No,No,1
+144,734,Q1,O_D,revision logs,publication accuracy,editorial planning meeting,Will the increase of revision logs cause publication accuracy during editorial planning meeting?,Yes,<FINAL_ANSWER> No,No,0
+145,734,Q2,O_D,revision logs,publication accuracy,editorial planning meeting,Will editorial planning meeting cause the increase of revision logs and publication accuracy?,No,<FINAL_ANSWER> Yes,Yes,0
+146,735,Q1,O_D,debate tournaments,reasoning clarity,equestrian parade,Will the increase of debate tournaments cause reasoning clarity during equestrian parade?,Yes,<FINAL_ANSWER> No,No,0
+147,735,Q2,O_D,debate tournaments,reasoning clarity,equestrian parade,Will equestrian parade cause the increase of debate tournaments and reasoning clarity?,No,<FINAL_ANSWER> No,No,1
+148,747,Q1,O_D,scuba training,underwater control,theater rehearsal,Will the increase of scuba training cause underwater control during theater rehearsal?,Yes,<FINAL_ANSWER> No,No,0
+149,747,Q2,O_D,scuba training,underwater control,theater rehearsal,Will theater rehearsal cause the increase of scuba training and underwater control?,No,<FINAL_ANSWER> No,No,1
+150,751,Q1,O_A,math tutoring,exam success,city marathon,An increase in math tutoring leads to an increase in exam success during city marathon.,Yes,<FINAL_ANSWER> Yes,Yes,1
+151,751,Q2,O_A,math tutoring,exam success,city marathon,An increase in city marathon leads to an increase in both math tutoring and exam success.,No,<FINAL_ANSWER> Yes,Yes,0
+152,754,Q1,O_A,geology fieldwork,rock identification,community art show,An increase in geology fieldwork leads to an increase in rock identification during community art show.,Yes,<FINAL_ANSWER> Yes,Yes,1
+153,754,Q2,O_A,geology fieldwork,rock identification,community art show,An increase in community art show leads to an increase in both geology fieldwork and rock identification.,No,<FINAL_ANSWER> No,No,1
+154,766,Q1,O_A,paleontology digs,fossil recognition,spring lantern event,An increase in paleontology digs leads to an increase in fossil recognition during spring lantern event.,Yes,<FINAL_ANSWER> No,No,0
+155,766,Q2,O_A,paleontology digs,fossil recognition,spring lantern event,An increase in spring lantern event leads to an increase in both paleontology digs and fossil recognition.,No,<FINAL_ANSWER> Yes,Yes,0
+156,774,Q1,O_A,programming puzzles,concept reasoning,autumn lecture,An increase in programming puzzles leads to an increase in concept reasoning during autumn lecture.,Yes,<FINAL_ANSWER> No,No,0
+157,774,Q2,O_A,programming puzzles,concept reasoning,autumn lecture,An increase in autumn lecture leads to an increase in both programming puzzles and concept reasoning.,No,<FINAL_ANSWER> Yes,Yes,0
+158,803,Q1,O_A,gardening hours,vegetable yield,neighborhood clean-up day,An increase in gardening hours leads to an increase in vegetable yield during neighborhood clean-up day.,Yes,<FINAL_ANSWER> Yes,Yes,1
+159,803,Q2,O_A,gardening hours,vegetable yield,neighborhood clean-up day,An increase in neighborhood clean-up day leads to an increase in both gardening hours and vegetable yield.,No,<FINAL_ANSWER> Yes,Yes,0
+160,817,Q1,O_A,choir rehearsals,vocal harmony,book release party,An increase in choir rehearsals leads to an increase in vocal harmony during book release party.,Yes,<FINAL_ANSWER> Yes,Yes,1
+161,817,Q2,O_A,choir rehearsals,vocal harmony,book release party,An increase in book release party leads to an increase in both choir rehearsals and vocal harmony.,No,<FINAL_ANSWER> Yes,Yes,0
+162,853,Q1,O_A,digital painting,brush control,library anniversary week,An increase in digital painting leads to an increase in brush control during library anniversary week.,Yes,<FINAL_ANSWER> No,No,0
+163,853,Q2,O_A,digital painting,brush control,library anniversary week,An increase in library anniversary week leads to an increase in both digital painting and brush control.,No,<FINAL_ANSWER> Yes,Yes,0
+164,864,Q1,O_A,woodturning lessons,carving detail,annual crafts exhibition,An increase in woodturning lessons leads to an increase in carving detail during annual crafts exhibition.,Yes,<FINAL_ANSWER> Yes,Yes,1
+165,864,Q2,O_A,woodturning lessons,carving detail,annual crafts exhibition,An increase in annual crafts exhibition leads to an increase in both woodturning lessons and carving detail.,No,<FINAL_ANSWER> Yes,Yes,0
+166,873,Q1,O_A,fencing drills,sword accuracy,harbor dedication ceremony,An increase in fencing drills leads to an increase in sword accuracy during harbor dedication ceremony.,Yes,<FINAL_ANSWER> Yes,Yes,1
+167,873,Q2,O_A,fencing drills,sword accuracy,harbor dedication ceremony,An increase in harbor dedication ceremony leads to an increase in both fencing drills and sword accuracy.,No,<FINAL_ANSWER> Yes,Yes,0
+168,884,Q1,O_A,textile weaving,pattern alignment,sports opening ceremony,An increase in textile weaving leads to an increase in pattern alignment during sports opening ceremony.,Yes,<FINAL_ANSWER> No,No,0
+169,884,Q2,O_A,textile weaving,pattern alignment,sports opening ceremony,An increase in sports opening ceremony leads to an increase in both textile weaving and pattern alignment.,No,<FINAL_ANSWER> No,No,1
+170,891,Q1,O_A,physics labs,experiment accuracy,food festival,An increase in physics labs leads to an increase in experiment accuracy during food festival.,Yes,<FINAL_ANSWER> No,No,0
+171,891,Q2,O_A,physics labs,experiment accuracy,food festival,An increase in food festival leads to an increase in both physics labs and experiment accuracy.,No,<FINAL_ANSWER> No,No,1
+172,892,Q1,O_A,textile repair drills,garment durability,spring book fair,An increase in textile repair drills leads to an increase in garment durability during spring book fair.,Yes,<FINAL_ANSWER> Yes,Yes,1
+173,892,Q2,O_A,textile repair drills,garment durability,spring book fair,An increase in spring book fair leads to an increase in both textile repair drills and garment durability.,No,<FINAL_ANSWER> No,No,1
+174,911,Q1,O_A,ballroom practice,dance coordination,mayoral speech,An increase in ballroom practice leads to an increase in dance coordination during mayoral speech.,Yes,<FINAL_ANSWER> No,No,0
+175,911,Q2,O_A,ballroom practice,dance coordination,mayoral speech,An increase in mayoral speech leads to an increase in both ballroom practice and dance coordination.,No,<FINAL_ANSWER> Yes,Yes,0
+176,914,Q1,O_A,digital collage practice,layout creativity,fashion award show,An increase in digital collage practice leads to an increase in layout creativity during fashion award show.,Yes,<FINAL_ANSWER> Yes,Yes,1
+177,914,Q2,O_A,digital collage practice,layout creativity,fashion award show,An increase in fashion award show leads to an increase in both digital collage practice and layout creativity.,No,<FINAL_ANSWER> No,No,1
+178,922,Q1,O_A,landscape sketching,shading detail,spring film preview,An increase in landscape sketching leads to an increase in shading detail during spring film preview.,Yes,<FINAL_ANSWER> No,No,0
+179,922,Q2,O_A,landscape sketching,shading detail,spring film preview,An increase in spring film preview leads to an increase in both landscape sketching and shading detail.,No,<FINAL_ANSWER> Yes,Yes,0
+180,932,Q1,O_A,woodworking repairs,furniture durability,opera night,An increase in woodworking repairs leads to an increase in furniture durability during opera night.,Yes,<FINAL_ANSWER> No,No,0
+181,932,Q2,O_A,woodworking repairs,furniture durability,opera night,An increase in opera night leads to an increase in both woodworking repairs and furniture durability.,No,<FINAL_ANSWER> Yes,Yes,0
+182,935,Q1,O_A,drone piloting drills,navigation accuracy,popstar concert,An increase in drone piloting drills leads to an increase in navigation accuracy during popstar concert.,Yes,<FINAL_ANSWER> Yes,Yes,1
+183,935,Q2,O_A,drone piloting drills,navigation accuracy,popstar concert,An increase in popstar concert leads to an increase in both drone piloting drills and navigation accuracy.,No,<FINAL_ANSWER> Yes,Yes,0
+184,951,Q1,O_A,digital storytelling,narrative clarity,regional wine festival,An increase in digital storytelling leads to an increase in narrative clarity during regional wine festival.,Yes,<FINAL_ANSWER> Yes,Yes,1
+185,951,Q2,O_A,digital storytelling,narrative clarity,regional wine festival,An increase in regional wine festival leads to an increase in both digital storytelling and narrative clarity.,No,<FINAL_ANSWER> Yes,Yes,0
+186,957,Q1,O_A,jazz ensemble practice,rhythm blending,state fair week,An increase in jazz ensemble practice leads to an increase in rhythm blending during state fair week.,Yes,<FINAL_ANSWER> Yes,Yes,1
+187,957,Q2,O_A,jazz ensemble practice,rhythm blending,state fair week,An increase in state fair week leads to an increase in both jazz ensemble practice and rhythm blending.,No,<FINAL_ANSWER> Yes,Yes,0
+188,962,Q1,O_A,sleep tracking,mood improvement,company town hall,An increase in sleep tracking leads to an increase in mood improvement during company town hall.,Yes,<FINAL_ANSWER> No,No,0
+189,962,Q2,O_A,sleep tracking,mood improvement,company town hall,An increase in company town hall leads to an increase in both sleep tracking and mood improvement.,No,<FINAL_ANSWER> Yes,Yes,0
+190,966,Q1,O_A,debug logs,error diagnosis,engineering demo day,An increase in debug logs leads to an increase in error diagnosis during engineering demo day.,Yes,<FINAL_ANSWER> No,No,0
+191,966,Q2,O_A,debug logs,error diagnosis,engineering demo day,An increase in engineering demo day leads to an increase in both debug logs and error diagnosis.,No,<FINAL_ANSWER> No,No,1
+192,972,Q1,O_A,self-assessments,learning outcomes,internal QA summit,An increase in self-assessments leads to an increase in learning outcomes during internal QA summit.,Yes,<FINAL_ANSWER> Yes,Yes,1
+193,972,Q2,O_A,self-assessments,learning outcomes,internal QA summit,An increase in internal QA summit leads to an increase in both self-assessments and learning outcomes.,No,<FINAL_ANSWER> Yes,Yes,0
+194,984,Q1,O_A,bee-friendly garden signs,pollinator plantings,neighborhood sidewalk chalk day,An increase in bee-friendly garden signs leads to an increase in pollinator plantings during neighborhood sidewalk chalk day.,Yes,<FINAL_ANSWER> Yes,Yes,1
+195,984,Q2,O_A,bee-friendly garden signs,pollinator plantings,neighborhood sidewalk chalk day,An increase in neighborhood sidewalk chalk day leads to an increase in both bee-friendly garden signs and pollinator plantings.,No,<FINAL_ANSWER> No,No,1
+196,985,Q1,O_A,emergency simulations,hazard resilience,public music session,An increase in emergency simulations leads to an increase in hazard resilience during public music session.,Yes,<FINAL_ANSWER> Yes,Yes,1
+197,985,Q2,O_A,emergency simulations,hazard resilience,public music session,An increase in public music session leads to an increase in both emergency simulations and hazard resilience.,No,<FINAL_ANSWER> Yes,Yes,0
+198,986,Q1,O_A,bug bounty reports,security coverage,security patch announcement,An increase in bug bounty reports leads to an increase in security coverage during security patch announcement.,Yes,<FINAL_ANSWER> Yes,Yes,1
+199,986,Q2,O_A,bug bounty reports,security coverage,security patch announcement,An increase in security patch announcement leads to an increase in both bug bounty reports and security coverage.,No,<FINAL_ANSWER> Yes,Yes,0

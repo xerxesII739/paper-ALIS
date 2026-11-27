@@ -1,0 +1,1770 @@
+{
+ "new-E": {
+  "1": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "2": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "3": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "4": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "5": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "6": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "7": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "8": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "9": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "10": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "11": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "12": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "13": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "14": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "15": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "16": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "17": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "18": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "19": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "20": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "21": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "22": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "23": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "24": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "25": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "26": {
+   "gpt41": "stated",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "27": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "28": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "29": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "30": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "31": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "32": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "33": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "34": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "35": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "36": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "37": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "38": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "39": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "40": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "41": {
+   "gpt41": "stated",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "42": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "43": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "44": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "45": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "46": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "47": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "48": {
+   "gpt41": "stated",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "49": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "50": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "51": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "52": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "53": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "54": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "55": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "56": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "57": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "58": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "59": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "60": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "61": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "62": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "63": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "64": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "65": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "66": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "67": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "68": {
+   "gpt41": "stated",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "69": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "70": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "71": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "72": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "73": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "74": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "75": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "76": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "77": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "78": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "79": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "80": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "81": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "82": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "83": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "84": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "85": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "86": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "87": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "88": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  }
+ },
+ "new-H": {
+  "1": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "2": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "3": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "4": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "5": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "6": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "7": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "8": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "9": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "10": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "11": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "12": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "13": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "14": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "15": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "16": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "17": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "18": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "19": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "20": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "21": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "22": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "23": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "24": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "25": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "26": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "27": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "28": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "29": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "30": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "31": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "32": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "33": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "34": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "35": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "36": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "37": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "38": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "39": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "40": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "41": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "42": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "43": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "44": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "45": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "46": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "47": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "48": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "49": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "50": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "51": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "52": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "53": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "54": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "55": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "56": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "57": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "58": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "59": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "60": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "61": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "62": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "63": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "64": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "65": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "66": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "67": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "68": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "69": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "70": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "71": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "72": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "73": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "74": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "75": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "76": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "77": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "78": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "79": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "80": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "81": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "82": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "83": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "84": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "85": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "86": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "87": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "88": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  }
+ },
+ "restoredall-E": {
+  "1": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "2": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "3": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "4": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "5": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "6": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "7": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "8": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "9": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "10": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "11": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "12": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "13": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "14": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "15": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "16": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "17": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "18": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "19": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "20": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "21": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "22": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "23": {
+   "gpt41": "stated",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "24": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "25": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "26": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "27": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "28": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "29": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "30": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "31": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "32": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "33": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "34": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "35": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "36": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "37": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "38": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "39": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "40": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "41": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "42": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "43": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "44": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "45": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "46": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "47": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "48": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "49": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "50": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "51": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "52": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "53": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "54": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "55": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "56": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "57": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "58": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "59": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "60": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "61": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "62": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "63": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "64": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "65": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "66": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "67": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "68": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "69": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "70": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "71": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "72": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "73": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "74": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "75": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "76": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "77": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "78": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "79": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "80": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "81": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "82": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "83": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "84": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "85": {
+   "gpt41": "stated",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "86": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "87": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "88": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  }
+ },
+ "restoredall-H": {
+  "1": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "2": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "3": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "4": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "5": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "6": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "7": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "8": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "9": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "10": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "11": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "12": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "13": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "14": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "15": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "16": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "17": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "18": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "19": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "20": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "21": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "22": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "23": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "24": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "25": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "26": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "27": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "28": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "29": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "30": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "31": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "32": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "33": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "34": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "35": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "36": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "37": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "38": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "39": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "40": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "41": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "42": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "43": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "44": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "45": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "46": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "47": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "48": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "49": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "50": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "51": {
+   "gpt41": "outside",
+   "gemini31pro": "implied",
+   "group": "uncertain"
+  },
+  "52": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "53": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "54": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "55": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "56": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "57": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "58": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "59": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "60": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "61": {
+   "gpt41": "outside",
+   "gemini31pro": "outside",
+   "group": "outside"
+  },
+  "62": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "63": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "64": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "65": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "66": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "67": {
+   "gpt41": "stated",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "68": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "69": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "70": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "71": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "72": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "73": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "74": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "75": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "76": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "77": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "78": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "79": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "80": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "81": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "82": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "83": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  },
+  "84": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "85": {
+   "gpt41": "implied",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "86": {
+   "gpt41": "implied",
+   "gemini31pro": "implied",
+   "group": "in_paragraph"
+  },
+  "87": {
+   "gpt41": "stated",
+   "gemini31pro": "stated",
+   "group": "in_paragraph"
+  },
+  "88": {
+   "gpt41": "implied",
+   "gemini31pro": "outside",
+   "group": "uncertain"
+  }
+ }
+}

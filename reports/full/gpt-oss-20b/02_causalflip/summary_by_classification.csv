@@ -1,0 +1,13 @@
+model,dataset,split,Classification,accuracy,correct,total,pair_accuracy,pairs_both_correct,pairs_total
+gpt-oss:20b,confounder,full,B_A,0.702,351,500,0.44,110,250
+gpt-oss:20b,confounder,full,B_D,0.698,349,500,0.432,108,250
+gpt-oss:20b,confounder,full,O_A,0.538,269,500,0.096,24,250
+gpt-oss:20b,confounder,full,O_D,0.552,276,500,0.116,29,250
+gpt-oss:20b,chain,full,B_A,0.722,361,500,0.46,115,250
+gpt-oss:20b,chain,full,B_D,0.676,338,500,0.352,88,250
+gpt-oss:20b,chain,full,O_A,0.71,355,500,0.44,110,250
+gpt-oss:20b,chain,full,O_D,0.744,372,500,0.488,122,250
+gpt-oss:20b,collider,full,B_A,0.78,390,500,0.584,146,250
+gpt-oss:20b,collider,full,B_D,0.688,344,500,0.42,105,250
+gpt-oss:20b,collider,full,O_A,0.6,300,500,0.276,69,250
+gpt-oss:20b,collider,full,O_D,0.726,363,500,0.452,113,250

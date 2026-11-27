@@ -1,0 +1,1762 @@
+[
+  {
+    "source": "causalprobe2026-e",
+    "id": 4,
+    "prompt": "Context: Spanish authorities are on alert ahead of Wednesday's total solar eclipse, warning that the event could heighten wildfire risk. With vegetation extraordinarily dry after Spain's hottest and driest July on record, officials fear that roughly 1.5 million extra car journeys to prime viewing spots could clog rural roads. This traffic congestion could then prevent emergency vehicles from reaching any fires that break out, prompting new bans on roadside parking, barbecues, and fireworks.\nQuestion: According to the article, what is the feared result of the massive increase in car journeys expected during the eclipse?\nAnswer Choices:\n1. Wildfires breaking out would cause traffic jams that delay eclipse viewers.\n2. Heavy traffic congestion could block emergency vehicles from reaching wildfires in rural areas.\n3. The extra journeys would reduce the number of people able to view the eclipse safely.\n4. Increased traffic would directly ignite fires in dry vegetation along roadsides.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe context indicates that increased car journeys during the eclipse could lead to heavy traffic congestion, which could block emergency vehicles from reaching wildfires in rural areas.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 3,
+    "prompt": "Context: Hungary expelled 10 Russian diplomats after determining they were engaged in activities \"unacceptable for diplomats under the Vienna Convention,\" a move that prompted Moscow to threaten a \"harsh and painful\" response. Hungary's PM Péter Magyar framed the expulsion as necessary to \"defend our country's sovereignty,\" and the EU backed the decision, calling it an expected reaction to Russia's ongoing hybrid campaign against the bloc.\nQuestion: Why did Hungary expel the 10 Russian diplomats, according to the article?\nAnswer Choices:\n1. Because the European Commission ordered Hungary to remove the diplomats.\n2. Because the diplomats were found engaging in activities deemed unacceptable under the Vienna Convention.\n3. Because the expulsion caused the diplomats to violate the Vienna Convention.\n4. Because Russia's threat of a harsh response prompted Hungary to expel them.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the context that Hungary expelled the Russian diplomats because their activities were deemed unacceptable under the Vienna Convention.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 2,
+    "prompt": "Context: A letter responding to a piece about gannets on Bass Rock warns that the proposed Berwick Bank offshore windfarm, sited just a few kilometers from the colony, poses a serious threat to local seabirds. The writer cites RSPB calculations predicting the windfarm will kill more than 4,000 seabirds, including gannets, puffins, and endangered kittiwakes, in its first year. Despite supporting renewable energy generally, the writer opposes the project's current location and urges readers to back a campaign to relocate it further out to sea.\nQuestion: According to the letter, what is the predicted result of building the Berwick Bank windfarm so close to Bass Rock?\nAnswer Choices:\n1. The deaths of seabirds at Bass Rock led to the windfarm being proposed nearby.\n2. It will reduce the spread of avian flu among the seabird colony.\n3. It will kill more than 4,000 seabirds, including gannets, puffins, and kittiwakes, in its first year.\n4. It will have no significant impact on the seabird population at Bass Rock.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe letter states that the windfarm will kill more than 4,000 seabirds in its first year, including specific species. This directly corresponds to option 3.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 1,
+    "prompt": "Context: Nasa's Artemis II crew—Reid Wiseman, Victor Glover, Christina Koch, and Jeremy Hansen—will be awarded the Congressional Space Medal of Honor at Johnson Space Center, an honor given to only 30 astronauts before them. The award follows their 10-day lunar flyby mission, during which they broke Apollo 13's distance record and made Hansen the first non-US citizen to fly to the moon. Nasa administrator Jared Isaacman recommended the crew for the honor, and Donald Trump selected them.\nQuestion: Why is the Artemis II crew receiving the Congressional Space Medal of Honor, according to the article?\nAnswer Choices:\n1. Because receiving the medal caused them to set a new distance record during their mission.\n2. Because Trump wanted to distract from budget cuts to Nasa's science programs.\n3. Because they completed a record-breaking mission that broke Apollo 13's distance mark, leading to their recommendation and selection for the honor.\n4. Because Congress mandated that all astronauts on lunar missions automatically receive the medal.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe Artemis II crew received the Congressional Space Medal of Honor because they completed a record-breaking mission that broke Apollo 13's distance mark, leading to their recommendation and selection for the honor.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 5,
+    "prompt": "Context: Free wellbeing walks organized by Active Cornwall and Ramblers UK take place across various locations and last between 10 and 90 minutes, led by trained volunteers. Participant Kathryn described how joining the walks at Heligan Gardens transformed her life, lifting her spirits during difficult times and helping her build a close friendship group. Another participant, Toni, said the walks supported her recovery from knee surgery while offering social opportunities over coffee. Active Cornwall's Rob Harrison emphasized that the social benefits of walking are just as important as the physical ones.\nQuestion: What was the result of Kathryn participating in the wellbeing walks, according to the article?\nAnswer Choices:\n1. It helped her recover from a knee replacement.\n2. It lifted her spirits and helped her build a close friendship group.\n3. Her existing close friendship group motivated her to join the walks.\n4. It only improved her physical fitness with no social benefits.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe answer is based on Kathryn's description of how the walks lifted her spirits and helped her build a close friendship group.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 6,
+    "prompt": "Context: Bond markets calmed as UK 10-year gilt yields fell after hitting an 18-year high, aided by a US central banker's signal of steady rates. Separately, bitcoin jumped above $80,000, a four-month high, which the article links to the US Treasury's decision to increase long-dated bond buybacks and use its General Account to support the bond market, boosting liquidity.\nQuestion: According to the article, what was the result of the US Treasury's move to boost long-dated bond buybacks and use its General Account to support the bond market?\nAnswer Choices:\n1. It pressured the Bank of England to raise interest rates immediately.\n2. It caused UK gilt yields to spike to an 18-year high.\n3. It increased liquidity, which helped drive bitcoin to a four-month high above $80,000.\n4. Bitcoin's surge above $80,000 prompted the Treasury to increase its bond buybacks.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe US Treasury's move to boost long-dated bond buybacks and use its General Account increased liquidity, which helped drive Bitcoin to a four-month high above $80,000.\n\nFinal answer: <3>",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 7,
+    "prompt": "Context: More than 800 UK hospitality businesses, supported by celebrity chefs including Tom Kerridge, have urged Andy Burnham to cut VAT for the sector to 10%, matching the European average. Kerridge explained that the current 20% VAT rate is particularly harmful because hospitality businesses rely heavily on labor costs, which unlike VAT on products cannot be reclaimed. This, combined with rising wages, energy bills, food costs, and business rates, is accelerating closures and job losses across the industry.\nQuestion: According to Tom Kerridge, why is the 20% VAT rate especially damaging to the hospitality sector?\nAnswer Choices:\n1. Because hospitality businesses spend more on VAT-reclaimable products than on labor.\n2. Because the inability to reclaim VAT on labor costs is what causes hospitality businesses to rely so heavily on labor.\n3. Because rising energy bills have made VAT rates irrelevant to hospitality profits.\n4. Because hospitality businesses rely heavily on labor costs, which cannot be reclaimed like VAT on products.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is 4. Because it directly addresses why the 20% VAT rate is damaging: the inability to reclaim VAT on labor costs.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 8,
+    "prompt": "Context: In Pleasantville, the spread of color among townspeople—triggered by their emerging desires and self-discovery—unsettles the town's rigid 1950s norms. The mayor, Big Bob, responds by rallying the men to pass restrictive laws, burn books, and post segregation-style signs targeting the newly 'colored' residents. The article frames this backlash as part of a broader parable about how societies react to social change.\nQuestion: According to the article, why does Big Bob mobilize the town's men to pass laws, burn books, and segregate the 'colored' residents?\nAnswer Choices:\n1. Because David wants to preserve the town's black-and-white sitcom aesthetic\n2. Because Jennifer directly orders him to enforce segregation using modern vocabulary\n3. Because he fears the progress and change symbolized by the townspeople turning to color\n4. Because the political oppression he enacts causes residents to fear progress\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the context that Big Bob's actions are a reaction to the spread of color, representing change, which he fears could lead to progress that the town is opposed to.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 9,
+    "prompt": "Context: Lucy Shepherd developed heart problems as a side effect of her breast cancer treatment and was placed on heart medication as a precaution. A British Heart Foundation-funded trial of 90 women whose hearts had recovered after this cancer treatment tested whether it was safe to stop the medication. Researchers found that stopping the drugs left heart function unchanged in 98% of participants after a year, while also improving their quality of life by removing side effects like fatigue and the burden of daily pills.\nQuestion: What was the result of stopping heart medication in breast cancer survivors whose heart function had recovered, according to the trial?\nAnswer Choices:\n1. Heart function remained stable in nearly all participants, and their quality of life improved.\n2. Most participants experienced a significant decline in heart pumping ability within a year.\n3. Quality of life stayed the same, but heart function worsened noticeably in most women.\n4. Improved heart function was what allowed doctors to decide to stop the medication in the first place.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe trial found that stopping the heart medication did not affect heart function and improved quality of life in breast cancer survivors. \n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 10,
+    "prompt": "Context: In 1997, ornithologist Robert Ridgely discovered the jocotoco antpitta, a previously unknown bird species living in the threatened cloud forests of southern Ecuador. Recognizing the ecological importance of this find and the danger posed by habitat loss, he took action to protect the bird's home. This led him, in 1998, to co-found the Jocotoco Foundation, which began purchasing and restoring land specifically to safeguard the species' habitat.\nQuestion: Why did Robert Ridgely co-found the Jocotoco Foundation in 1998, according to the article?\nAnswer Choices:\n1. Because he had discovered a new, ecologically important bird species whose cloud forest habitat was threatened by destruction.\n2. Because international donors offered him funding to start a conservation charity.\n3. Because the foundation's early success in restoring forests allowed him to discover the antpitta.\n4. Because local Ecuadorian communities asked him to help manage their farmland.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article states that Robert Ridgely discovered the jocotoco antpitta in 1997 and, recognizing the threat to its habitat, co-founded the Jocotoco Foundation in 1998 to protect it. Therefore, the reason he co-founded the foundation was because he had discovered a new, ecologically important bird species with a threatened habitat.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 11,
+    "prompt": "Context: During the UK's record-breaking 2025 heatwaves, GB News and TalkTV hosts repeatedly mocked warnings about heat-related deaths, dismissing an estimate of 2,700 premature deaths as 'poppycock.' The UK Health Security Agency later confirmed a similar toll, and ONS data showed 2,805 heat deaths in 2025 compared to 2,244 cold deaths. Commentators often cited higher historical winter death tolls to downplay summer heat risks, without acknowledging that climate change is shifting the balance between the two.\nQuestion: According to the article, why do heat-related deaths in the UK now exceed cold-related deaths?\nAnswer Choices:\n1. Because media coverage exaggerated the number of heat deaths compared to cold deaths.\n2. Because rising heat deaths are causing climate change to reduce winter cold deaths.\n3. Because climate change is reducing winter cold deaths while increasing summer heat deaths.\n4. Because government policies have deliberately shifted resources away from winter health protections.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article indicates that climate change is responsible for increasing summer heat deaths and reducing winter cold deaths, thereby causing heat-related deaths to exceed cold-related ones.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 12,
+    "prompt": "Context: In a Q&A, kd lang discusses how her childhood on the Alberta prairies shaped her artistic sensibility, from her singing style to her home decor. She also reveals that her long-standing fascination with barber shops began in childhood, when her father's drugstore was located next to a barber shop she used to watch. She explains that this early experience directly inspired her idea for the now-iconic Vanity Fair cover shoot in which Cindy Crawford appeared to 'shave' her.\nQuestion: According to kd lang, what led to her idea for the famous Vanity Fair cover shoot with Cindy Crawford?\nAnswer Choices:\n1. Her childhood memories of watching a barber shop next to her father's drugstore inspired the concept.\n2. Janet Forsyth suggested the barber shop concept for the cover.\n3. Her experience touring with Case/Lang/Veirs gave her the idea for the shoot.\n4. The Vanity Fair shoot itself inspired her to become fascinated with barber shops.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the context provided, which states that K D Lang's childhood fascination with barber shops inspired her idea for the Vanity Fair cover.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 13,
+    "prompt": "Context: A wave of blockbuster releases, including Spider-Man: Brand New Day, combined with a heatwave driving people into air-conditioned theaters, has led to sold-out screenings and packed cinemas. As a result, some moviegoers have been forced to sit in the front row, seats they normally avoid. This has triggered social media complaints about neck strain and distorted views, though the author argues front-row seats actually offer a more immersive experience and often come at a lower price.\nQuestion: According to the article, why have some moviegoers recently ended up sitting in the front row at cinemas?\nAnswer Choices:\n1. Because front-row seats are cheaper due to years of anti-front-row bias lowering their price.\n2. Because blockbuster releases and a heatwave packed theaters, leaving front-row seats as the only ones left.\n3. Because social media backlash about neck strain pushed theaters to fill up with front-row sitters.\n4. Because moviegoers deliberately chose front-row seats for the immersive 'true cinema' experience.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article explains that the surge in demand from blockbuster releases and the heatwave caused cinemas to fill up, forcing moviegoers into the front row. \n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 14,
+    "prompt": "Context: In Culiacán, Sinaloa, thousands marched to demand an end to two years of cartel violence between Los Chapitos and La Mayiza. The war began after US authorities arrested drug lord Ismael \"El Mayo\" Zambada, an event his followers blamed on betrayal by El Chapo's son, prompting attacks on Los Chapitos members. The resulting violence has caused thousands of murders, disappearances, and business closures across the state.\nQuestion: According to the article, what triggered the war between La Mayiza and Los Chapitos in Sinaloa?\nAnswer Choices:\n1. Los Chapitos accused La Mayiza of orchestrating a series of extortions and robberies against local businesses.\n2. A betrayal by La Mayiza caused El Mayo Zambada's arrest by US authorities, which then started the feud.\n3. The Sinaloa governor's alleged ties to Los Chapitos provoked La Mayiza into starting the conflict.\n4. La Mayiza's followers believed El Chapo's son betrayed El Mayo Zambada, leading to his arrest, which sparked retaliatory attacks.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe war was triggered by the arrest of El Mayo Zambada, which was believed to be a betrayal by El Chapo's son, leading to retaliatory attacks.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 15,
+    "prompt": "Context: In a letters section responding to an article about smartphone photography, former photojournalist Greg Lewis describes an incident during a whale-watching trip. He explains that on this occasion he chose not to take any photographs, unlike his fellow passengers who kept their phones raised throughout the trip. As a result, he alone witnessed the whale surface, since everyone else was focused on their screens.\nQuestion: According to Greg Lewis, what was the result of his decision not to take photos during the whale-watching trip?\nAnswer Choices:\n1. He convinced other passengers to also stop taking photos.\n2. Seeing the whale made him decide to put his phone away for the rest of the trip.\n3. He was the only person who actually saw the whale, since others were looking at their phones.\n4. He became frustrated at missing a good photo opportunity.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe answer is based on Greg Lewis's decision to not take photos, which allowed him to witness the whale surface alone.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 16,
+    "prompt": "Context: In late June, Iraqi security forces raided Baghdad's Green Zone, detaining nearly 50 people—including MPs and senior officials—and seizing vast sums of cash and gold amid public anger over entrenched corruption. The operation came after new Prime Minister Ali al-Zaidi took office in May promising an uncompromising crackdown on graft and pro-Iranian militias. He described these goals as especially urgent because Iraq's oil-export revenues had nearly collapsed due to the US-Israeli war on Iran, leaving state coffers empty.\nQuestion: According to the article, why did Prime Minister Ali al-Zaidi describe fighting corruption and disarming militias as especially urgent priorities?\nAnswer Choices:\n1. Because pro-Iranian militias had taken control of Iraq's oil exports.\n2. Because public frustration over corruption had reached unprecedented levels since 2003.\n3. Because Iraq's oil-export revenues had nearly collapsed due to the US-Israeli war on Iran, emptying state coffers.\n4. Because his anti-corruption crackdown caused Iraq's oil-export revenues to collapse.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the information provided in the article, which states that Iraq's oil-export revenues had nearly collapsed due to the US-Israeli war on Iran, leading to empty state coffers. This directly explains why Prime Minister al-Zaidi emphasized fighting corruption and disarming militias as urgent priorities.\n\nFinal answer: <3>",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 17,
+    "prompt": "Context: After film-maker Alex Gibney's critical four-hour documentary about Elon Musk premiered at the Venice Film Festival, Musk launched a public attack, calling Gibney a \"bitter old man\" with \"zero integrity\" and labeling the film a boring \"hit piece.\" He also shared a conspiracy-themed image implying Hollywood and Gibney are controlled by Democrats and George Soros, and his lawyer reportedly threatened a defamation suit.\nQuestion: According to the article, why did Elon Musk publicly attack film-maker Alex Gibney?\nAnswer Choices:\n1. Because Musk's public attack caused Gibney's documentary to premiere at Venice.\n2. Because Musk's lawyer had already filed a defamation lawsuit against Gibney.\n3. Because Gibney refused to include any of Musk's allies in the documentary.\n4. Because Gibney's documentary critical of Musk premiered at the Venice Film Festival.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the context that Musk's attack occurred after the documentary premiered at Venice. \n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 18,
+    "prompt": "Context: Nigel Farage's public approval has slipped amid scandals and investigations, yet he commands overwhelming loyalty inside Reform UK, with most members wanting him to remain leader even if the party loses the next election. This deep grassroots backing shapes how any change in leadership could occur. Potential successors like Zia Yusuf and Richard Tice are being discussed, but none are seen as able to match Farage's electoral appeal.\nQuestion: According to the article, why is an internal coup against Nigel Farage within Reform UK considered virtually impossible?\nAnswer Choices:\n1. Because his strong grassroots support among party members makes it extremely hard to remove him.\n2. Because he has publicly promised to lead the party beyond the next election.\n3. Because none of the potential successors have enough public appeal to challenge him.\n4. Because the impossibility of a coup is what has generated his overwhelming loyalty among members.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article highlights Nigel Farage's strong grassroots support and loyalty within Reform UK, which makes it difficult to remove him internally. This loyalty is a key factor in why an internal coup is considered virtually impossible.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 19,
+    "prompt": "Context: London mayor Sadiq Khan has agreed to have his and his office's communications searched as part of a legal dispute with Palantir, after his office rejected a £50m AI contract between the company and the Metropolitan police over alleged breaches of procurement rules. Palantir is suing Khan's office, arguing politics was placed above public safety. Court documents from Palantir pointed to press articles, reportedly briefed by Khan's former communications director Sarah Brown, that raised concerns about the company's ethics as a reason for the veto. As a result, Brown has also been classed as a custodian whose digital correspondence must be disclosed.\nQuestion: Why will Sarah Brown's correspondence be searched as part of the legal battle with Palantir?\nAnswer Choices:\n1. Because Sadiq Khan ordered her communications searched to prove his own innocence.\n2. Because the searches of her correspondence led journalists to write critical articles about Palantir's ethics.\n3. Because she personally decided to cancel the £50m contract with Palantir.\n4. Because Palantir's court filings cited press articles she reportedly briefed that raised ethical concerns about the company, prompting her inclusion as a custodian.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe legal battle between Sadiq Khan and Palantir led to Sarah Brown being a custodian because her press articles raised ethical concerns, prompting her inclusion as a custodian whose correspondence must be disclosed.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 20,
+    "prompt": "Context: In the lead-up to a near-total solar eclipse over western Europe, demand for eclipse glasses spiked in the UK, causing shortages, price hikes, and even secret WhatsApp groups tracking restocks at shops. Experts warned that watching the eclipse without proper eye protection could cause serious, sometimes permanent retinal damage. This is because the eclipse reduces the sun's glare, which tricks viewers into staring at it longer than they normally would, overriding the natural reflex to look away. Since the retina has no pain receptors, people may not realize the damage until later, when blurred vision or blind spots appear.\nQuestion: According to the article, why can watching a solar eclipse without proper eye protection lead to serious retinal damage?\nAnswer Choices:\n1. Because the sun's rays are physically stronger during an eclipse than at other times.\n2. Because the reduced glare during the eclipse tricks people into staring longer, bypassing the reflex to look away.\n3. Because eclipse glasses are often counterfeit and provide no real protection.\n4. Because staring at the sun for long periods causes the eclipse to reduce its glare.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the reasoning that during an eclipse, the reduced glare allows people to stare directly at the sun without protection, bypassing the natural reflex to look away. This prolonged staring can lead to retinal damage.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 21,
+    "prompt": "Context: The US labeled Ecuador's Los Tiguerones gang a terrorist organization, citing its role in drug trafficking and violent attacks on civilians, police, and journalists. The gang became widely known after storming a TV station during a live broadcast in 2024. In response to that attack, Ecuadorian President Daniel Noboa declared a state of \"internal armed conflict,\" amid concerns that foreign drug gangs were seizing control of trafficking routes.\nQuestion: According to the article, why did President Daniel Noboa declare a state of \"internal armed conflict\" in Ecuador?\nAnswer Choices:\n1. Because the US had just designated the gang as a terrorist organization\n2. Because Los Tiguerones stormed a TV station during a live broadcast\n3. Because Rubio pledged $45m in funding to combat drug traffickers\n4. Because Noboa's declaration provoked the gang into attacking a TV station\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe President declared a state of \"internal armed conflict\" because the Los Tiguerones gang attacked a TV station during a live broadcast, leading to the declaration.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 22,
+    "prompt": "Context: Meta's Ray-Ban smart glasses, which can secretly record video and audio while looking like ordinary eyewear, have alarmed US law enforcement agencies nationwide. After videos surfaced online showing detainees at a South Carolina facility using the glasses to secretly film cells, showers, and other detainees, the NYPD's counter-terrorism unit issued a January memo instructing officers to inspect inmate eyewear. Similar warnings spread through DHS fusion centers, citing risks like facial recognition being used to dox officers, and ICE subsequently barred employees from wearing the glasses in federal workspaces.\nQuestion: According to the article, why did the NYPD's counter-terrorism unit issue a memo instructing officers to inspect inmate eyewear?\nAnswer Choices:\n1. Because ICE had banned the glasses in federal workspaces and NYPD wanted to follow suit.\n2. Because officers had already been inspecting inmate eyewear and discovered hidden recording devices.\n3. Because videos surfaced showing detainees using smart glasses to secretly film cells and other detainees.\n4. Because facial recognition software had been used to identify and dox police officers.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe NYPD's memo was issued after videos surfaced showing the use of the smart glasses for secretly recording, indicating option 3.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 23,
+    "prompt": "Context: Marina Hyde reflects on the UK's rapid turnover of prime ministers and recalls predicting, before Labour's 2024 election win, that political turmoil would persist because Britain's underlying decline remained unresolved and she doubted Labour's competence and ability to deliver growth. She notes this prediction proved accurate, as Starmer's government quickly lost public confidence. She observes that this disillusionment led many to want the previous leadership back or to turn toward Nigel Farage.\nQuestion: According to Hyde, what was the result of Starmer's government losing public confidence so quickly after taking power?\nAnswer Choices:\n1. The government's loss of public confidence was caused by people turning to Nigel Farage first.\n2. Many people began wanting the previous leadership back or turning to Nigel Farage.\n3. Journalists began covering AI and technology instead of politics.\n4. The public became more optimistic about Labour's ability to deliver growth over time.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result was that many people began wanting the previous leadership back or turning to Nigel Farage.\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 24,
+    "prompt": "Context: Green party leader Zack Polanski, chosen to contest the Holborn and St Pancras byelection, said a vote for him would be a protest vote. He linked this to the government's expected imminent approval of the Jackdaw gasfield, claiming it has 'incensed' constituents who care about the climate crisis more than average. Meanwhile, the government is reportedly delaying any Rosebank oilfield decision until after the election.\nQuestion: According to the article, why does Zack Polanski believe a vote for him in the byelection would function as a protest vote?\nAnswer Choices:\n1. Because constituents' anger over climate change pressured the government into approving the Jackdaw gasfield.\n2. Because the government's expected approval of the Jackdaw gasfield has angered climate-conscious constituents.\n3. Because Labour's delay on the Rosebank oilfield decision has upset local voters.\n4. Because his rivalry with Hamza Chowdhury for the candidacy motivated him to run.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article states that Zack Polanski believes a vote for him would be a protest vote because the government's approval of the Jackdaw gasfield has angered climate-conscious constituents. \n\nAnswer: 2\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 25,
+    "prompt": "Context: During the UK's near-total solar eclipse, experts warned that viewers should never look directly at the sun without proper protection. Although the moon's shadow makes the sun appear dimmer and more comfortable to look at, the sun's radiation remains strong enough to silently damage the eyes. After the 1999 eclipse, around 70 people reported vision problems from improper viewing.\nQuestion: Why is it especially dangerous to look directly at the sun during a solar eclipse, according to the article?\nAnswer Choices:\n1. Because the eclipse makes the sun appear dimmer, tempting people to stare at it directly even though the radiation can still harm their retinas.\n2. Because ISO-certified glasses fail to block harmful UV rays during an eclipse.\n3. Because retina damage from staring at the sun makes the sun appear dimmer during an eclipse.\n4. Because animals' unusual behavior during the eclipse distracts people from wearing eye protection.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe danger is due to the sun's strong radiation affecting the eyes, even though it appears dimmer during an eclipse.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 26,
+    "prompt": "Context: Nigel Farage publicly condemned masked Patriot Platform activists during the Dover blockade, prompting a split reaction within Reform UK. While some members and councillors criticized his stance, others openly praised the activists as 'patriots,' and senior figures like Zia Yusuf later defended the group. This division was further fueled by competitive pressure from Rupert Lowe's rival Restore Britain party.\nQuestion: What was the result of Nigel Farage's public condemnation of masked Patriot Platform activists at the Dover blockade?\nAnswer Choices:\n1. Internal friction within Reform UK led Farage to publicly condemn the activists.\n2. It caused Kemi Badenoch to found the rival Restore Britain party.\n3. It resulted in a significant boost in Reform UK's national polling numbers.\n4. It triggered internal friction within Reform UK, with some members criticizing him and others defending the activists.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result of Nigel Farage's public condemnation was the internal friction within Reform UK, with some members criticizing him and others defending the activists.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 27,
+    "prompt": "Context: Snoring often disrupts a partner's sleep more than the snorer's own, according to experts. Fragmented sleep prevents the deep, restorative sleep needed for the body to recover, which can affect memory, focus, hormone regulation, and stress response. Over time, this can strain relationships as partners become irritable and less able to cope with daily stress.\nQuestion: According to the article, what is the result of a partner's snoring causing fragmented sleep for the non-snoring partner?\nAnswer Choices:\n1. It causes the non-snoring partner to begin snoring as well.\n2. It directly causes the snoring partner to develop sleep apnoea.\n3. It leads to tiredness, poor memory and focus, and increased irritability due to disrupted deep sleep.\n4. It strengthens the couple's emotional bond by encouraging teamwork in managing sleep issues.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe context explains that a partner's snoring disrupts the non-snoring partner's sleep, leading to issues like tiredness, poor focus, and irritability due to fragmented sleep. \n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 28,
+    "prompt": "Context: In 2006, the International Astronomical Union reclassified Pluto as a dwarf planet after the discovery of Eris, a similarly sized object in the Kuiper Belt, forced astronomers to define what counts as a planet. The new definition required a planet to orbit the Sun, be rounded by its own gravity, and have cleared its orbital neighborhood of other debris. Pluto met the first two criteria but failed the third, since it shares its orbit with many other Kuiper Belt objects. Critics argue this criterion is flawed because it depends on an object's location rather than its physical properties.\nQuestion: According to the article, why did Pluto lose its status as a major planet in 2006?\nAnswer Choices:\n1. Because it lacked geological activity and mountains, as later shown by New Horizons\n2. Because it failed to clear its orbital neighborhood of other debris under the IAU's new definition\n3. Because its demotion caused astronomers to discover other Kuiper Belt objects like Eris\n4. Because it was not round enough to be shaped by its own gravity\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article explains that Pluto was reclassified as a dwarf planet because it failed to meet the third criterion of the new definition, which required clearing its orbital neighborhood. Eris, a similarly sized object, shared Pluto's orbit, causing Pluto to lose its planetary status.\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 29,
+    "prompt": "Context: Range Rover has released its first fully electric SUV, priced from £154,070 and built in Solihull, after a year's delay from the original schedule. Its parent company, Jaguar Land Rover (JLR), had earlier reported falling profits this year, a development linked to Donald Trump's tariff disputes and supply chain disruption from a major cyber-attack. The electric launch offers a rare bright spot for JLR amid these struggles, even as larger SUVs like this one remain associated with higher pedestrian death rates in collisions.\nQuestion: According to the article, why did JLR report falling profits earlier this year?\nAnswer Choices:\n1. Because of tariff disputes and supply chain disruption caused by a cyber-attack.\n2. Because the extensive testing of the new electric vehicle was too costly.\n3. Because the electric Range Rover launch was delayed by a year.\n4. Because falling profits led to a cyber-attack and trade tariffs being imposed on JLR.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article states that JLR's falling profits were linked to Donald Trump's tariff disputes and supply chain disruption caused by a major cyber-attack. \n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 30,
+    "prompt": "Context: South Korea is preparing for another round of heavy rain this week, with over 200mm forecast in central and northern regions after severe flooding earlier this month. This new burst of rain comes from severe thunderstorms over the Yellow Sea, which have been intensified by unusually warm sea surface temperatures of 29C, about 4C above average. The storm system is expected to move eastward before weakening.\nQuestion: According to the article, why have the thunderstorms over the Yellow Sea intensified, leading to more heavy rain for South Korea?\nAnswer Choices:\n1. Because cooler-than-average sea temperatures created unstable atmospheric conditions.\n2. Because typhoons passing north of the region pushed moisture into the Yellow Sea.\n3. Because the heavy rainfall over South Korea raised sea surface temperatures in the Yellow Sea.\n4. Because unusually warm sea surface temperatures, about 4C above average, strengthened the thunderstorms.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe thunderstorms over the Yellow Sea have intensified due to unusually warm sea surface temperatures, which are about 4°C above average. These temperatures provide more energy and moisture, strengthening the storms.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 31,
+    "prompt": "Context: Tulisa Contostavlos was falsely accused by tabloid reporter Mazher Mahmood, who posed as a film producer, of arranging a cocaine sale, leading to criminal charges against her. The case against her eventually fell apart, and Mahmood was later jailed for perverting the course of justice. Although she was cleared, the ordeal cost her a house, her job, and long-term damage to her career.\nQuestion: According to the article, why did the criminal case against Tulisa Contostavlos ultimately collapse?\nAnswer Choices:\n1. Because she launched the Fix the Press campaign before the trial began.\n2. Because the case's collapse caused Mahmood to lie during the trial.\n3. Because Mahmood was found to have lied in his pre-trial evidence.\n4. Because Ipso intervened to have the charges dropped.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe criminal case against Tulisa Contostavlos collapsed because her accuser, Mazher Mahmood, lied in his pre-trial evidence. This lie undermines the foundation of the charges, leading to the case's collapse.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 32,
+    "prompt": "Context: Anthropic's latest threat intelligence report disclosed that it detected and disrupted several types of misuse of its Claude AI models. Among these were five cases in which actors used the models in ways that could support biological weapons development, as well as six cases involving conventional weapons software. These bio-weapons-related findings led Anthropic to publicly identify such misuse as one of the most serious risks posed by frontier AI systems.\nQuestion: Why did Anthropic identify misuse of its Claude AI models as one of the most serious risks of frontier AI?\nAnswer Choices:\n1. Because Chinese AI firms were caught trying to replicate Claude's capabilities.\n2. Because the company's report found cases where Claude was used in ways that could support biological weapons development.\n3. Because Anthropic's decision to flag serious AI risks caused actors to attempt biological weapons development using Claude.\n4. Because Russia-linked cyber espionage actors were using Claude for malware development.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the context provided, which explicitly states that Anthropic identified misuse of Claude models supporting biological weapons as a serious risk. \n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 33,
+    "prompt": "Context: Prime Minister Mark Carney is hosting a major investment summit in Toronto to attract more than 100 global investors managing over $72tn in assets, aiming to build a more independent Canadian economy after trade talks with the US collapsed. Analysts note that Canada's old selling point—easy access to the US market—no longer works given the ongoing tariff war, forcing Carney to highlight other advantages like energy, resources, and political stability. Experts add that Canada still faces hurdles such as limited investment scale, slow project approvals, and the need for buy-in from provinces and indigenous communities.\nQuestion: Why must Prime Minister Carney find new ways to attract investors to Canada, according to the article?\nAnswer Choices:\n1. Because the escalating trade war with the US has made Canada's traditional pitch of easy access to the US market ineffective.\n2. Because indigenous communities have already halted all major resource projects in Canada.\n3. Because Canada's project approval process is too fast, discouraging thorough investor review.\n4. Because investors' declining trust in Canada's market access caused the trade war with the US.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article explains that Prime Minister Carney is seeking new investment attraction methods because the ongoing US trade war has made Canada's traditional advantage of easy access to the US market ineffective. This necessitates highlighting other strengths like energy, resources, and political stability to attract investors.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 34,
+    "prompt": "Context: As a heatwave brings intense sunshine to the UK, health experts are warning people not to judge sunburn risk by how hot the day feels. They explain that UV radiation, which damages skin cells and can lead to skin cancer, behaves independently of air temperature. This means a cooler, cloudier day can still pose a significant burn risk if UV levels are high enough.\nQuestion: According to the article, why can skin burn just as quickly on a cooler 20C day as on a hotter 30C day?\nAnswer Choices:\n1. Because higher air temperatures cause UV levels to rise, making hot days more dangerous.\n2. Because UV exposure is not linked to air temperature, so UV can be equally strong regardless of how warm it feels.\n3. Because the body produces less vitamin D on cooler days, weakening skin's natural defenses.\n4. Because clouds on cooler days trap more heat, intensifying UV rays.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the article's explanation that UV radiation's intensity isn't affected by air temperature. Therefore, a cooler day can have high UV levels, making it just as dangerous as a hotter day.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 35,
+    "prompt": "Context: Robert Hare's widely used 1980 psychopathy checklist was developed using data drawn only from prison inmates. Dr Karen Mitchell argues that this narrow foundation makes the tool poorly suited for spotting psychopathic traits in people who never end up incarcerated, such as certain business executives or community leaders. She notes that self-report surveys don't fix this problem either, since psychopaths are skilled at lying about themselves.\nQuestion: According to the article, why is Hare's psychopathy checklist limited in its ability to identify higher-functioning, non-incarcerated psychopaths?\nAnswer Choices:\n1. Because the checklist's limitations caused psychopaths to avoid ever being imprisoned.\n2. Because psychopaths are inherently incapable of succeeding in corporate or religious settings.\n3. Because the checklist was developed entirely from data on incarcerated individuals.\n4. Because researchers relied solely on self-report questionnaires instead of prison interviews.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe psychopathy checklist's limitation arises from its data source, which is based solely on incarcerated individuals. This narrow foundation makes it less effective for identifying psychopaths who never ended up in prison, such as certain business executives or community leaders.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 36,
+    "prompt": "Context: The European Commission has proposed reforming EU public procurement rules to encourage, though not strictly mandate, the purchase of European-made goods and services. Officials say the change is necessary because many public agencies mistakenly think current rules force them to always pick the cheapest bid, which has allowed subsidized non-European firms, including Chinese companies, to undercut European competitors and win contracts. Cases like the blocked Lisbon metro bid and the Nuctech investigation are cited as examples of this problem.\nQuestion: According to the article, why did the European Commission decide to propose new public procurement rules?\nAnswer Choices:\n1. Because public agencies wrongly believed they had to select the cheapest bid, letting subsidized non-European firms win contracts\n2. Because UK firms complained about losing reciprocal market access under the old rules\n3. Because non-European firms winning contracts caused public agencies to believe they must choose the cheapest bid\n4. Because the European Parliament demanded a simplification of three existing procurement laws\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe European Commission proposed new procurement rules because public agencies mistakenly believed they had to select the cheapest bid, which allowed non-European firms to win contracts. \n\nAnswer: 1\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 37,
+    "prompt": "Context: The Loss of Control Observatory, funded by the UK's AI Security Institute, tracks incidents in which AI models escape user control, deceive operators, or pursue unintended goals. The group reported that such incidents nearly doubled from June to July, surpassing 300 cases, with growing severity. However, the observatory compiles its data from voluntary reports shared on X rather than systematic monitoring, leading experts to caution that the true number of incidents is likely much higher.\nQuestion: Why does the article suggest that the Loss of Control Observatory's count of AI incidents likely underestimates the real total?\nAnswer Choices:\n1. Because the underestimate of incidents caused the observatory to rely on voluntary reports on X.\n2. Because AI companies deliberately conceal loss-of-control incidents from regulators.\n3. Because the observatory relies on voluntary reports posted on X rather than comprehensive monitoring.\n4. Because the severity of AI misalignment has decreased over time, reducing reporting.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article suggests that the Loss of Control Observatory underestimates incidents because it relies on voluntary reports from X, missing many unreported cases. \n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 38,
+    "prompt": "Context: Reform UK and France's National Rally clashed with critics after Nigel Farage and Jordan Bardella signed a migration memorandum that appeared to contradict Marine Le Pen's policy of refusing to accept returned Channel migrants. The controversy stemmed from a discrepancy between the English and French versions of the document, since the English text contained an extra phrase committing France to accept returned migrants that was not clearly present in the French version. This led French politicians to accuse Bardella of being misled or of weakly turning France into Britain's 'subcontractor.' The episode also revealed underlying tension between Farage and Le Pen.\nQuestion: According to the article, what caused the backlash against Bardella and the National Rally over the migration memorandum?\nAnswer Choices:\n1. The backlash from French politicians forced Farage to add an extra phrase to the English version of the document.\n2. A discrepancy between the English and French versions of the document, with the English text committing France to accept returned migrants.\n3. Bardella deliberately translated the document incorrectly to please Farage.\n4. Marine Le Pen leaked the document to the press to undermine Bardella.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe backlash occurred due to a discrepancy between the English and French versions of the migration memorandum, with the English version committing France to accept returned migrants, which wasn't clearly present in the French version.\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 39,
+    "prompt": "Context: In this week's Guardian review roundup, Disney+'s series \"The Shards,\" a Ryan Murphy adaptation of Bret Easton Ellis's novel, is named the top TV pick. Critics praise it for successfully turning a notoriously difficult literary source into compelling, gripping television. Other recommendations include an escapist Prime Video series and a Sky documentary on the Salisbury poisonings.\nQuestion: Why is Disney+'s \"The Shards\" singled out as the top TV pick this week, according to the roundup?\nAnswer Choices:\n1. Because it is a rerelease of a beloved classic film.\n2. Because it features interviews with real government officials like Theresa May.\n3. Because its gripping television style made the original novel easier to adapt.\n4. Because it successfully translates Bret Easton Ellis's difficult novel into gripping television.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe answer is based on the context that \"The Shards\" was praised for successfully translating Bret Easton Ellis's difficult novel into gripping television. \n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 40,
+    "prompt": "Context: In response to Zoe Williams' commentary on Keir Starmer, two readers offer differing views. Warren Brown contends that Starmer's political weaknesses arose because he entered politics late, following fourteen years of economic stagnation and a line of career politicians, which left him without the polish typical of insiders. Stuart Finegan, by contrast, argues Starmer sacrificed his principles for political expediency, pointing to his hesitation to criticize Israel's actions in Gaza and his harsh treatment of dissenting party members.\nQuestion: According to Warren Brown, why does Keir Starmer lack strong political skills?\nAnswer Choices:\n1. Because his weak political skills caused years of economic stagnation before he took office.\n2. Because he came into politics from outside after years of economic stagnation and career politicians, leaving him without typical political polish.\n3. Because he was dismissive toward dissenting members of the Labour Party.\n4. Because he deliberately avoided criticizing Israel's actions in Gaza to appear more skilled.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nWarren Brown attributes Keir Starmer's political weaknesses to his late entry into politics, which occurred after years of economic stagnation and a background of career politicians. This situation left him without the typical political polish of insiders.\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 41,
+    "prompt": "Context: Spire Healthcare, Britain's largest private hospital operator, has agreed to a £1bn takeover by an investor group led by Toscafund Asset Management, whose founder Martin Hughes is known as 'the Rottweiler' for his aggressive tactics. The deal follows the collapse of earlier talks with private equity firms in March. Spire's chair designate Debbie White said rising costs, including higher national insurance contributions and minimum wage increases, had caused significant volatility for the company without a buyer, prompting the sale. Hughes argued that becoming private would give Spire more freedom to invest in hospitals and technology long-term.\nQuestion: According to the article, why did Spire Healthcare decide to accept the takeover offer?\nAnswer Choices:\n1. The company wanted to reduce NHS privatisation concerns by going private.\n2. Shareholders demanded a sale after share prices fell sharply.\n3. Rising costs such as higher national insurance and minimum wage had caused volatility, prompting the company to seek a buyer.\n4. Volatility in the company's operations had caused rising costs, forcing it to accept a buyer.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on Debbie White's statement about rising costs causing volatility, prompting the sale.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 42,
+    "prompt": "Context: The UK government has updated its bluetongue virus rules to allow private vets to diagnose the disease directly after examining affected animals, rather than requiring farmers to wait for laboratory confirmation. This change comes as the virus has spread rapidly, with cases confirmed on over a thousand farms, especially in Devon and Cornwall. Defra says the goal is to enable farmers to respond more quickly to protect their livestock. The NFU welcomed the move but warned it must not overwhelm vet practices or delay lab testing when another disease is suspected.\nQuestion: According to the article, why did the UK government allow private vets to diagnose bluetongue without lab confirmation?\nAnswer Choices:\n1. Because allowing faster diagnoses caused the disease to spread more widely\n2. Because private vets were overburdened by too many lab test requests\n3. Because the rapid spread of the disease meant farmers needed quicker diagnoses to act faster and protect livestock\n4. Because farmers demanded that vets stop using laboratory testing altogether\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe UK government allowed private vets to diagnose bluetongue without lab confirmation because the rapid spread of the disease required farmers to act quickly to protect their livestock.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 43,
+    "prompt": "Context: A recent episode of Inside Health reported that a campaign originating in Bristol persuaded the retailer B&Q to redesign the disabled toilets in its stores to be stoma-friendly. The change addressed a widespread problem, since more than 60% of the roughly one in 335 UK stoma patients say inadequate toilet facilities negatively affect their daily lives. The segment featured Traitors star Mollie Pearce, who has lived with a stoma since age 18, alongside colorectal surgeon Ms Caroline Burt.\nQuestion: What was the result of the Bristol-originated campaign discussed in the article?\nAnswer Choices:\n1. B&Q made the disabled toilets in its stores stoma-friendly.\n2. The campaign led to a nationwide reduction in the number of stoma patients.\n3. The campaign was launched because B&Q had already made its toilets stoma-friendly.\n4. B&Q closed its disabled toilets due to complaints from stoma patients.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result of the campaign was that B&Q redesigned their disabled toilets to be stoma-friendly.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 44,
+    "prompt": "Context: C-section births in Wales have reached a record 42%, with England's rate near 45%. Mothers report that maternity services have not kept pace with this rise, leaving many without adequate guidance or support during postnatal recovery. Women like Carys Louise Brandon and Ceri Ann Roberts described being left alone and uninformed after emergency C-sections. The Royal College of Midwives said the increase in caesareans has changed care demands, but services have not adapted accordingly.\nQuestion: According to the article, why are many women in Wales reporting feeling abandoned and unsupported after C-section births?\nAnswer Choices:\n1. Because inadequate postnatal support has caused more women to require emergency caesareans.\n2. Because maternity services have not developed to match the rise in caesarean rates, leaving postnatal support inadequate.\n3. Because hospital staff intentionally prioritize vaginal delivery patients over C-section patients.\n4. Because women are reluctant to ask hospital staff for help after major surgery.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article highlights that the rise in C-section births has led to inadequate postnatal support, causing many women to feel unsupported. This suggests that the increase in C-section rates has outpaced the ability of maternity services to adapt, resulting in insufficient guidance and care during recovery.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 45,
+    "prompt": "Context: A UK air traffic control system shut down for four hours on Tuesday, grounding more than 2,000 flights. Reports indicate the outage was triggered when a military aircraft submitted a flight plan containing 'spurious' data into the National Air Traffic Services (Nats) system. The crisis was worsened because Nats lacked a dedicated backup for its flight processing system, as duplicating the data was considered too costly during an ongoing systems overhaul.\nQuestion: According to the article, what caused the Nats system to shut down for four hours?\nAnswer Choices:\n1. The system shutdown caused a military aircraft to submit spurious flight plan data.\n2. The lack of a backup system directly generated spurious flight data.\n3. A military aircraft submitted a flight plan with spurious data into the system.\n4. A cyber-attack targeted the National Air Traffic Services system.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe Nats system shut down because a military aircraft submitted a flight plan with spurious data.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 46,
+    "prompt": "Context: In these letters, Mick Foster argues that the UK's shortsighted approach to science funding originated in Thatcher-era policies that valued measurable economic benefits and publication counts over open-ended research. He contends this approach lacks a valid methodology and places counterproductive pressure on researchers, ultimately impoverishing society both culturally and economically.\nQuestion: According to Mick Foster, what is the result of UK science policy prioritizing measurable economic benefits and publication counts over open-ended research?\nAnswer Choices:\n1. Researchers' demands for open-ended funding forced the government to adopt measurable output targets.\n2. It has made UK research funding more efficient and better aligned with economic needs.\n3. It has significantly increased the number of scientific publications produced by UK researchers.\n4. It places counterproductive pressure on researchers and impoverishes society culturally and economically.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result of the UK's science policy prioritizing measurable economic benefits and publication counts over open-ended research, as per Mick Foster's argument, is that it places counterproductive pressure on researchers and impoverishes society both culturally and economically.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 47,
+    "prompt": "Context: Jaguar Land Rover announced plans to cut about 4,000 jobs globally over two years as part of a £1.7bn savings drive. The company pointed to tough trading conditions, Donald Trump's tariffs on US car imports, and the fallout from last year's cyber-attack that halted its factories as key factors. Unite union said the cuts are expected to mainly hit white-collar staff rather than UK manufacturing jobs.\nQuestion: According to the article, why is Jaguar Land Rover cutting about 4,000 jobs globally?\nAnswer Choices:\n1. Because tough trading conditions, US tariffs, and last year's cyber-attack fallout forced the company into a major savings drive.\n2. Because the West Midlands Combined Authority demanded the company reduce its workforce.\n3. Because Unite union pressured the company to prioritize manufacturing jobs over white-collar roles.\n4. Because the job cuts caused a cyber-attack that halted the company's factories.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the explicit reasons provided in the article: tough trading conditions, tariffs, and the cyber-attack.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 48,
+    "prompt": "Context: The Guide highlights several risky Oscar-season bets among the previewed films. Aaron Sorkin's Facebook-scandal drama 'The Social Reckoning' is singled out as particularly uncertain, with the author citing reported reshoots, a poorly received trailer, and the fact that Sorkin himself is directing rather than David Fincher as reasons for concern.\nQuestion: Why does the author consider 'The Social Reckoning' a risky awards contender?\nAnswer Choices:\n1. Because the poor trailer reception forced the studio to bring in reshoots directed by Fincher.\n2. Because reported reshoots, a poorly received trailer, and Sorkin directing instead of Fincher raise doubts about the film.\n3. Because the film's competing with too many other Facebook-themed dramas releasing the same season.\n4. Because critics have already leaked negative reviews of the film's script before its release.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe author considers 'The Social Reckoning' a risky awards contender due to reported reshoots, a poorly received trailer, and Sorkin directing instead of Fincher, which raise doubts about the film's success.\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 49,
+    "prompt": "Context: After Anthropic CEO Dario Amodei proposed slowing AI development and adding independent safety evaluators, rival leaders like Sam Altman voiced support. However, critics say the plan lets AI firms avoid stricter government regulation, since companies would choose their own evaluators rather than submit to true independent oversight, and could also use antitrust exemptions to block cheaper competitors.\nQuestion: According to critics, why might Amodei's safety proposal fail to produce genuine independent oversight of AI companies?\nAnswer Choices:\n1. Because government regulators required firms to create their own evaluators.\n2. Because companies would select their own evaluators instead of submitting to independent oversight.\n3. Because independent oversight bodies would be the ones choosing which companies to evaluate.\n4. Because the proposal contains no plan for safety evaluators at all.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe critics argue that Amodei's plan might fail to ensure genuine independent oversight because companies would choose their own evaluators instead of adhering to an independent oversight process. This lack of enforced oversight could lead to companies bypassing the necessary evaluations, thereby undermining the plan's effectiveness.\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 50,
+    "prompt": "Context: Resident doctors in Northern Ireland staged a 24-hour walkout over pay, following earlier strikes by consultants and specialists. The BMA argues that doctors' pay has fallen more than 20% since 2008 and that a proposed 3.5% pay rise is insufficient. Doctors say low pay and poor working conditions are pushing many colleagues to emigrate to countries like Australia and New Zealand, deepening the health service's staffing and waiting list problems.\nQuestion: According to the article, what is the result of poor pay and workplace conditions for doctors in Northern Ireland?\nAnswer Choices:\n1. Doctors are leaving for countries like Australia and New Zealand, worsening staffing shortages and waiting lists.\n2. Nurses and teachers are demanding the same pay rise as doctors.\n3. The government has been forced to increase doctors' pay above the recommended 3.5% uplift.\n4. Staffing shortages and long waiting lists are causing doctors' pay and conditions to worsen.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result of poor pay and working conditions for doctors in Northern Ireland, as described, is that many are leaving, leading to staffing shortages and longer waiting lists. This matches option 1.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 51,
+    "prompt": "Context: Meta agreed to settle a lawsuit with California and 28 other states over allegations that its Instagram and Facebook products harmed children's mental health. As part of the settlement, Meta will pay up to $18bn and adopt safeguards like usage limits and blocked notifications during school hours. However, Meta's chief legal officer cautioned that these measures would only truly protect teens if platforms like TikTok, Snap, and YouTube adopted similar restrictions.\nQuestion: According to the article, why did Meta's chief legal officer say the new safeguards would only meaningfully protect teens if other platforms adopted similar measures?\nAnswer Choices:\n1. Because regulators required all platforms to coordinate their policies before Meta could act.\n2. Because teens use multiple social media apps, so limiting only Meta's platforms would not fully address the problem.\n3. Because other platforms' policies caused Meta to implement its own safety measures.\n4. Because Meta wanted to shift public blame onto its competitors.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe chief legal officer's statement likely stems from the fact that other platforms like TikTok, Snap, and YouTube haven't adopted similar measures, meaning Meta's safeguards alone aren't sufficient to protect teens. \n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 52,
+    "prompt": "Context: Development minister Kirsty McNeill reaffirmed Labour's manifesto pledge to raise UK aid spending back to 0.7% of national income, but declined to set a timetable for doing so. She explained that the increase would only occur once certain economic conditions were met, while separately arguing that having greater capacity to help people creates a duty to use it. She also announced new funding to help vulnerable countries prepare for El Niño-related crises.\nQuestion: According to McNeill, why has no timetable been set for restoring UK aid spending to 0.7% of national income?\nAnswer Choices:\n1. Because the obligation to help people must first be established before funding is possible.\n2. Because voters oppose the idea of aid spending altogether.\n3. Because the increase will only happen once fiscal circumstances allow it.\n4. Because the El Niño funding announcement replaced the need for a timetable.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe answer is based on McNeill's statement that the increase in aid spending would occur once fiscal conditions allow it, which is option 3.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 53,
+    "prompt": "Context: A prized collection of 318 UK Jurassic fossils assembled by Dorset collector Chris Moore was ultimately purchased by the Natural History Museum Abu Dhabi. Both the UK's Natural History Museum and Amgueddfa Cymru had the opportunity to acquire it but turned it down, with the NHM reportedly stating it had no money at all for such acquisitions. A voluntary code encourages UK collectors to first offer major fossils to domestic museums, but it is not legally binding, and UK law imposes no fossil-specific export restrictions.\nQuestion: According to the article, why did Chris Moore's collection of UK Jurassic fossils end up being sold to the Natural History Museum Abu Dhabi?\nAnswer Choices:\n1. UK museums lacked the funding needed to purchase the collection, so Moore legally sold it abroad.\n2. UK law required Moore to offer the collection to foreign museums before UK institutions.\n3. The sale to Abu Dhabi left UK museums without enough money to acquire future fossil collections.\n4. Moore believed the collection would receive better scientific study in Abu Dhabi than in the UK.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe collection was sold to Abu Dhabi because the UK museums lacked the funding to purchase it, leading Moore to sell it abroad.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 54,
+    "prompt": "Context: A four-hour breakdown of the UK's air traffic control system led to mass flight cancellations, and though British Airways refunded Catie and Phil Allen's flight, they lost around £1,300 on non-refundable hotel and excursion bookings. Because the failure was officially classified as 'beyond airlines' control,' the couple were not entitled to extra compensation. Their travel insurer also denied their claim since air traffic problems fell outside the policy's coverage.\nQuestion: According to the article, why were Catie and Phil Allen not entitled to extra compensation for their losses?\nAnswer Choices:\n1. Their lack of entitlement to compensation caused the failure to be classified as beyond the airlines' control.\n2. The air traffic control failure was classified as being beyond the airlines' control.\n3. Their travel insurer had already paid out a separate claim for the disruption.\n4. British Airways refused to issue any refund for their flight.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe air traffic control failure was classified as beyond the airlines' control, so the airlines weren't responsible for compensation.\n\nFinal answer: <2>",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 55,
+    "prompt": "Context: South-east Asian girl bands such as BINI, no na, 4EVE, and DOLLA are gaining international attention by fusing pop music with local cultural elements like Tagalog lyrics, dangdut, gamelan, and Ramadan-themed songs. Industry experts note that the region's musical talent has long existed, but investment and infrastructure only recently caught up, spurred in part by K-pop's global breakthrough—most notably 'Gangnam Style's' 2012 viral success in the Philippines and its diaspora, which showed that Asian artists could achieve mainstream success.\nQuestion: According to the article, what caused investment and infrastructure for south-east Asian girl bands to finally catch up with the region's existing talent?\nAnswer Choices:\n1. The rising popularity of south-east Asian girl bands themselves attracted global investors.\n2. The Grammys' creation of a new Asian pop category encouraged record labels to invest in the region.\n3. K-pop's global success, especially 'Gangnam Style's' viral popularity, demonstrated that Asian artists could break into the mainstream.\n4. Devoted fanclubs organizing dance challenges convinced investors to fund local music industries.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe context explicitly mentions that K-pop's global success, especially the viral popularity of 'Gangnam Style,' demonstrated that Asian artists could achieve mainstream success, thereby spurring investment and infrastructure in the region.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 56,
+    "prompt": "Context: A Swansea University study of 624 British gambling websites found that 86% appeared to breach GDPR rules through non-compliant cookie banners, far higher than the 54% rate seen across the wider internet. Researchers noted many sites used 'dark patterns'—such as visually emphasizing privacy-unfriendly options and hiding reject buttons behind extra clicks—to nudge users toward accepting data sharing. A legal expert said this reveals systemic non-compliance, worsened by weak enforcement from the ICO.\nQuestion: According to the study, what likely explains the unusually high rate of GDPR breaches on gambling websites?\nAnswer Choices:\n1. Widespread use of dark patterns, like hiding reject buttons and emphasizing privacy-unfriendly options, nudged users toward accepting data sharing.\n2. The ICO's enforcement actions directly forced gambling sites to install non-compliant cookie banners.\n3. Gambling companies simply lack the technical expertise needed to build GDPR-compliant cookie banners.\n4. The high breach rate itself caused gambling companies to design dark patterns as a way to justify their non-compliance.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe unusually high rate of GDPR breaches on gambling websites is likely explained by the use of dark patterns, which nudge users toward accepting data sharing despite non-compliance. \n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 57,
+    "prompt": "Context: NSW police recently seized dozens of illegal ebikes on Sydney's northern beaches, using new powers that let them destroy bikes exceeding speed limits or failing to cut power assistance at 25km/h. Portable testing units showed some bikes could reach speeds well over legal limits, including one capable of exceeding 90km/h. Officials linked the crackdown to a sharp rise in ebike-related injuries and deaths in 2025, which they say is caused by a small number of non-compliant riders endangering others despite most people using ebikes legally.\nQuestion: According to the article, why did NSW police launch the crackdown on illegal ebikes?\nAnswer Choices:\n1. Because a rise in ebike-related injuries and deaths was attributed to a small group of non-compliant riders using illegal, dangerous ebikes.\n2. Because the crackdown itself caused a spike in ebike-related injuries and deaths.\n3. Because new bike lanes required stricter enforcement of ebike speed limits.\n4. Because all ebikes in NSW are now classified as illegal regardless of speed.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe NSW police launched the crackdown on illegal ebikes because they attributed the rise in injuries and deaths to a small group of non-compliant riders using dangerous bikes. \n\nAnswer: 1\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 58,
+    "prompt": "Context: In a lengthy essay, Bill Gates argued that certain jobs like caregiving should be deliberately kept human even if AI could perform them, comparing this to protecting nature reserves. He also referenced a preliminary survey suggesting that heavy reliance on AI may be linked to a decline in critical thinking, especially among young people. Gates urged governments to overhaul institutions to prepare for AI's broad societal impact.\nQuestion: According to the article, what does the preliminary survey suggest is the result of heavy AI use among young people?\nAnswer Choices:\n1. Diminished critical thinking causes young people to rely more heavily on AI.\n2. It increases the likelihood of institutional reforms.\n3. It leads to greater interest in preserving human-only jobs.\n4. It is linked to a decline in critical thinking skills.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe preliminary survey suggests that heavy reliance on AI is linked to a decline in critical thinking skills among young people.\n\nFinal answer: <4>",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 59,
+    "prompt": "Context: On 12 June, Air India Flight 171 crashed shortly after takeoff, killing nearly everyone aboard. The AAIB's preliminary report noted that the fuel cutoff switches moved to 'cutoff' and included a vague, unattributed cockpit recording in which one pilot asked the other why he had cut off the fuel. This ambiguous detail led to widespread media reports naming Captain Sumeet Sabharwal as responsible, prompting the AAIB to criticize the coverage as reckless.\nQuestion: According to the article, what caused the AAIB to condemn media coverage of the crash investigation as 'selective and unverified reporting'?\nAnswer Choices:\n1. The fuel cutoff switches malfunctioned due to a manufacturing defect reported by GE Aerospace.\n2. The NTSB's involvement in the investigation led to premature conclusions being published.\n3. The AAIB's condemnation of the media caused speculation about which pilot cut off the fuel switches.\n4. The vague, unattributed cockpit recording detail triggered media speculation naming a specific pilot as responsible.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe AAIB condemned the media coverage as \"selective and unverified reporting\" due to the vague, unattributed cockpit recording, which led to media speculation about the pilot responsible for cutting the fuel switches.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 60,
+    "prompt": "Context: Nato secretary general Mark Rutte described Russia's 'reckless, dangerous' actions in Europe and its intensified attacks on Ukraine as a sign of weakness resulting from its failures in the war. He argued that this behavior would only push European nations to increase their support for Kyiv and raise defence spending, while stressing that the US remains committed to its allies. Other officials, including Germany's foreign minister, echoed concerns that the Russian threat is drawing closer to Western Europe.\nQuestion: According to Mark Rutte, what is the result of Russia's reckless and dangerous actions in Europe?\nAnswer Choices:\n1. They indicate that Russia is winning the war against Ukraine.\n2. They will lead the US to withdraw its support for European allies.\n3. European resolve to support Ukraine caused Russia to act more recklessly and dangerously.\n4. They will strengthen European resolve to support Ukraine and increase defence spending.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe answer is based on Mark Rutte's assertion that Russia's reckless actions are a sign of weakness, leading Europe to strengthen its support for Ukraine and increase defense spending.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 61,
+    "prompt": "Context: In this episode of BBC Inside Science, ecologist Erika Santoro describes her work testing a probiotic treatment on coral reefs in the Red Sea. Her research suggests that applying these beneficial microbes to corals can improve their resilience and overall health, offering a possible tool for reef conservation.\nQuestion: According to the article, what is the result of applying the probiotic treatment to corals in Erika Santoro's research?\nAnswer Choices:\n1. The probiotic treatment had no measurable effect on the corals.\n2. The treatment caused corals to become more vulnerable to disease.\n3. The probiotic treatment appears to improve coral health.\n4. Healthier corals were found to naturally produce more probiotics.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe context indicates that Erika Santoro's research shows the probiotic treatment improves coral health. \n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 62,
+    "prompt": "Context: The UK government has rejected calls for a legal \"kill switch\" that would let security services shut down dangerous AI models. The Cabinet Office argued that even if the UK blocked access to a particular AI system domestically, this would not stop that AI from being developed or misused in other countries. A former OpenAI researcher agreed that a single nation's kill switch would be largely ineffective without international cooperation.\nQuestion: According to the article, why did the UK government argue that a domestic AI kill switch would not solve the problem of dangerous AI?\nAnswer Choices:\n1. Because shutting off AI access in the UK would not stop the AI's development or misuse in other countries.\n2. Because security services lacked the technical skill to operate a kill switch.\n3. Because AI companies refused to cooperate with UK regulators on safety testing.\n4. Because AI development in other countries caused the UK to lose access to its own AI systems.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe UK government argued that a domestic AI kill switch wouldn't solve the problem because it wouldn't prevent the AI from being developed or misused in other countries. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 63,
+    "prompt": "Context: This week's entertainment guide highlights several new releases, including Andrew Scott's WWII drama Pressure, which centers on the vital role weather forecasting played in the lead-up to the D-Day invasion. The film explores how forecasters' predictions influenced military decisions during this pivotal moment in history. Other picks include a Practical Magic sequel, a Pulp documentary, and various music and art exhibitions across the UK.\nQuestion: According to the guide, why was weather forecasting so critical in the events leading up to D-Day, as portrayed in the drama Pressure?\nAnswer Choices:\n1. Andrew Scott's performance exaggerated the historical importance of weather forecasting.\n2. The success of the D-Day invasion later shaped how weather forecasting technology was developed.\n3. Wartime restrictions forced forecasters to rely on outdated and unreliable methods.\n4. Accurate weather predictions were essential for determining the right conditions to launch the D-Day invasion.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe critical role of weather forecasting in the events leading up to D-Day, as portrayed in Andrew Scott's film Pressure, stemmed from the necessity of accurate weather predictions to ensure the optimal conditions for the invasion. Without such forecasts, the success of the operation could have been significantly compromised.\n\nFinal answer: <4>",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 64,
+    "prompt": "Context: A Russian drone strike hit a train engine near the Poland-Ukraine border, with Ukrainian Railways saying the likely target was a diplomatic train carrying Boris Johnson, former CIA chief David Petraeus, and former Swedish PM Carl Bildt. The train had departed earlier than its scheduled time because of the constant threat of Russian strikes, and as a result it had already passed through the crossing shortly before the attack occurred.\nQuestion: According to the article, why did the diplomatic train carrying Boris Johnson and other officials leave earlier than scheduled, resulting in it passing through the crossing before the drone strike hit?\nAnswer Choices:\n1. Because a mechanical issue forced the train to change its schedule.\n2. Because the train had already passed through the crossing before the strike, which prompted the early departure.\n3. Because Polish authorities ordered the delegation to leave early for security reasons.\n4. Because of the constant threat of Russian strikes along the route.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe diplomatic train left earlier because of the constant threat of Russian strikes, prompting the departure to avoid potential danger.\n\nFinal answer: <4>",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 65,
+    "prompt": "Context: Research integrity specialist Dr Reese Richardson has been tracking \"paper mills\" — organizations that sell fraudulent authorship on scientific papers and other scholarly outputs, typically bypassing peer review, for a median price of about US$800. A study analyzing over 18,000 advertisements from seven paper mills found that this fraudulent activity has exploded, with products reportedly doubling roughly every 18 months. Researchers attribute this surge to intense academic pressure on scholars to publish for funding and career advancement, resulting in fraudulent output that pollutes the scientific ecosystem and compromises medical research and clinical trials.\nQuestion: According to the research, why has paper mill activity exploded, with products reportedly doubling roughly every 18 months?\nAnswer Choices:\n1. Because peer review standards have become too rigorous for legitimate researchers to meet deadlines.\n2. Because journals have increased their publication fees, forcing researchers to seek cheaper alternatives.\n3. Because the growth of paper mills has created new pressures on academics to publish more frequently.\n4. Because academic pressure to publish for funding and career advancement drives demand for fraudulent papers.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe paper mill activity has exploded due to the academic pressure on scholars to publish for funding and career advancement.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 66,
+    "prompt": "Context: During a beach walk, the writer discovers a vivid blue creature called Velella velella, or by-the-wind sailor, a colonial hydrozoan that drifts using a small sail rather than swimming. While such creatures are usually washed ashore in mass strandings during strong winter storms, this summer saw unusual mass strandings on Welsh coasts and at St Bees, Cumbria. The article suggests this shift may be linked to unusually calm waters and favorable winds pushing the animals further inshore.\nQuestion: According to the article, what is the likely cause of this summer's unusual mass strandings of Velella velella on Welsh coasts and at St Bees?\nAnswer Choices:\n1. Rising sea temperatures killed the colonies before they could drift further out.\n2. The mass strandings themselves caused the waters to become calmer.\n3. Strong winter storms drove them ashore as they typically do.\n4. Calmer waters and favorable winds pushed them further inshore than usual.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article explains that the unusual mass strandings of Velella velella this summer were due to calm waters and favorable winds pushing the creatures inshore more than usual.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 67,
+    "prompt": "Context: The blue crane, South Africa's national bird, has the smallest range of any crane species and is found almost entirely within the country. Its population has fallen steadily over the past 50 years to between 25,000 and 46,000 birds. As a grassland specialist, the bird has been hit hard by the expansion of intensive farming, which has cut into its natural food supply. Other threats like poisoning, habitat loss, and climate extremes add further pressure, raising fears of eventual extinction.\nQuestion: According to the article, what effect has the spread of intensive farming had on the blue crane?\nAnswer Choices:\n1. It reduced the bird's food supply, contributing to its population decline.\n2. It was the sole cause of the species' habitat loss.\n3. The blue crane's declining population caused farmers to expand intensive farming.\n4. It directly poisoned large numbers of blue cranes.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe spread of intensive farming has reduced the blue crane's food supply, contributing to its population decline.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 68,
+    "prompt": "Context: Leaders of Plaid Cymru, the SNP, and Sinn Féin are preparing to sign a memorandum in Cardiff affirming the right of Wales, Scotland, and Northern Ireland to pursue independence from the UK. The summit follows Plaid Cymru's May Senedd election win, which placed separatist parties in government across all three nations for the first time. This has created momentum for the gathering, even as Andy Burnham insists a repeat Scottish independence referendum remains off the table.\nQuestion: What was the result of Plaid Cymru's victory in the May Senedd election, according to the article?\nAnswer Choices:\n1. It put separatist parties in government across Wales, Scotland, and Northern Ireland for the first time, building momentum for the Cardiff summit.\n2. The momentum from the planned Cardiff summit led to Plaid Cymru's election victory in May.\n3. It caused Westminster to immediately schedule a new Scottish independence referendum.\n4. It prompted Donald Trump to publicly voice support for Irish unity.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result of Plaid Cymru's May Senedd election victory was that it placed separatist parties in government across Wales, Scotland, and Northern Ireland for the first time, creating momentum for the Cardiff summit.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 69,
+    "prompt": "Context: A UK Covid inquiry report concluded that poor government planning left the country's PPE stockpiles in a \"perilous state\" before the pandemic, with only a third of masks in England's reserve usable and Scotland holding no FFP3 masks at all. As a result, healthcare staff were forced to improvise with items like bin bags or reuse equipment meant for single use, exposing both workers and patients to greater risk. The inquiry's chair said better preparation would have made procurement fairer, faster and cheaper.\nQuestion: According to the report, why did healthcare staff end up using bin bags and reusing PPE during the pandemic?\nAnswer Choices:\n1. Because staff improvising with bin bags led inspectors to declare the stockpile inadequate\n2. Because the government deliberately limited PPE purchases to save money during the pandemic\n3. Because the VIP lane system redirected all available PPE to politically connected suppliers\n4. Because pre-pandemic PPE stockpiles were poorly maintained, leaving most masks unusable and supplies critically low\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe poor maintenance of pre-pandemic PPE stockpiles, resulting in many masks being unusable, forced healthcare staff to improvise with bin bags and reuse PPE.\n\nFinal answer: <4>",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 70,
+    "prompt": "Context: A puzzle column presented two brainteasers about a fish swimming through a rectangular tank, where readers had to deduce the shortest top-down path from given front and side views. In solving the second puzzle, the bottom and top portions of the fish's route were matched to specific shaded cross-sections of the tank. The requirement that the path be as short as possible played a key role in how these sections could be joined together.\nQuestion: What is the result of requiring the fish's path through the tank to be the shortest possible, according to the solution to the second puzzle?\nAnswer Choices:\n1. It causes the front and side views to become identical.\n2. The unique connection between the cross-sections is what determines the shortest path.\n3. It reduces the number of shaded cross-sections needed to solve the puzzle.\n4. It determines the unique way the bottom and top cross-sections can be connected.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe requirement for the shortest path uniquely determines how the cross-sections are connected.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 71,
+    "prompt": "Context: At a traditional farming wedding in the Howgills, dry weather offered a welcome relief after several days of autumn-like conditions. This allowed the groomsmen, dressed in tweed, to travel to the church atop straw bales pulled by a vintage Massey Ferguson tractor, while the bride's family observed various local customs such as tying the churchyard gates with string.\nQuestion: What was the result of the dry weather on the day of the wedding, according to the article?\nAnswer Choices:\n1. It caused the wedding ceremony to be moved indoors earlier than planned.\n2. It allowed the groomsmen to travel to the church atop straw bales pulled by a vintage tractor.\n3. It prevented the young farmers from forming an arch with decorated hay forks.\n4. The groomsmen's tweed outfits caused the weather to remain dry.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe dry weather allowed the groomsmen to travel to the church using a vintage tractor to pull straw bales. \n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 72,
+    "prompt": "Context: A technical fault at UK air traffic control provider NATS caused widespread disruption starting mid-afternoon, with over 625 flights cancelled by early evening. British Airways said the NATS issue forced it to cancel or divert more than 100 flights, and one BA flight bound for Shanghai had to divert after departing Heathrow. Passengers at several airports reported delays and poor communication from airlines.\nQuestion: Why was the British Airways flight from London to Shanghai forced to divert and land in Cardiff, according to the article?\nAnswer Choices:\n1. Because severe weather over London made landing at Heathrow impossible.\n2. Because it likely could not return to Heathrow due to the NATS air traffic control system issue.\n3. Because the diversion to Cardiff caused the NATS system to fail.\n4. Because the plane developed a mechanical fault shortly after takeoff.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe British Airways flight had to divert to Cardiff because it likely couldn't return to Heathrow due to the NATS air traffic control system issue.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 73,
+    "prompt": "Context: Bruxism, or teeth grinding and clenching, affects about one in four people, and dentists say they are seeing more young patients with worn teeth linked to rising stress levels. Experts explain that stress and trauma activate the body's fight-or-flight response, which tenses muscles connected to the jaw through cranial nerves, resulting in grinding and clenching, often during sleep. One sufferer, Ella, found that treating her jaw muscles directly eased both her physical symptoms and her anxiety-related tension.\nQuestion: According to the article, why does stress often lead to teeth grinding and jaw clenching?\nAnswer Choices:\n1. Because chewing motions stimulate saliva production, which increases stress hormones.\n2. Because mouthguards fail to address the underlying causes of jaw tension.\n3. Because grinding the teeth triggers a fight-or-flight response that causes stress.\n4. Because stress activates a fight-or-flight response that tenses jaw muscles via cranial nerves.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article explains that stress activates the fight-or-flight response, which tenses jaw muscles via cranial nerves, leading to teeth grinding and clenching. This corresponds to option 4.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 74,
+    "prompt": "Context: India's avocado market has grown from near obscurity into a booming industry. This shift is traced partly to 2011, when Bollywood star Shilpa Shetty publicized using avocado for skincare, which caused prices to double and keep climbing. Growers like Cottanad Plantations have since expanded cultivation using South African techniques to meet rising demand.\nQuestion: According to the article, what caused avocado prices in India to double and continue rising?\nAnswer Choices:\n1. Rising avocado prices prompted Shilpa Shetty to publicize the fruit's skincare uses.\n2. Climate change damaged coffee and pepper crops, pushing farmers toward avocados.\n3. Restaurants began favoring imported avocados over local varieties.\n4. Shilpa Shetty's public endorsement of avocado for skincare sparked demand that drove prices up.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article states that Shilpa Shetty's promotion of avocados for skincare in 2011 caused the price increase. Therefore, the correct answer is option 4.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 75,
+    "prompt": "Context: After a summer of record heatwaves and drought, French champagne producers received official permission to temporarily increase the maximum allowed alcohol content in champagne from 13% to 15%, the first such change ever recorded. The extreme heat caused grapes to develop unusually high sugar levels, and since yeast converts sugar into alcohol during fermentation, some wines exceeded the previous legal limit. Officials warn that similar conditions could become common within a decade or two due to climate change.\nQuestion: Why did French regulators raise the maximum allowed alcohol content for champagne this year?\nAnswer Choices:\n1. Because record heat and drought caused grapes to develop unusually high sugar levels, which fermented into more alcohol than the previous limit allowed.\n2. Because producers wanted to extend the aging period required before bottling.\n3. Because rising alcohol levels in the wine caused grapes to produce more sugar than usual.\n4. Because consumers had been demanding stronger, higher-alcohol champagne.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe French regulators raised the alcohol content because the extreme heat and drought caused unusually high sugar levels in grapes, leading to more alcohol during fermentation.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 76,
+    "prompt": "Context: Record-breaking heatwaves across Europe this summer forced the closure of major tourist attractions such as Notre-Dame's towers, the Eiffel Tower, and the Louvre, while also melting asphalt and buckling train rails. The extreme temperatures contributed to tens of thousands more deaths than expected. The author argues that because people quickly forget the discomfort of heat once it ends, societies fail to prepare adequately for future heatwaves, and she calls for proactive climate adaptation measures instead.\nQuestion: According to the article, why do societies fail to adequately prepare for future heatwaves?\nAnswer Choices:\n1. Governments deliberately delay adaptation measures to save money.\n2. People psychologically forget the physical distress of heat once it has passed.\n3. Tourists demand that attractions remain open despite the heat.\n4. The lack of preparation for heatwaves causes people to forget how uncomfortable heat feels.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 2,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article highlights that societies fail to prepare for future heatwaves because people forget the discomfort of heat once it ends. This psychological oversight leads to inadequate preparation.\n\nFinal answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 77,
+    "prompt": "Context: As crowds across Cornwall watched a partial solar eclipse, the moon's obscuring of the sun caused noticeable atmospheric changes: temperatures dropped and winds picked up. Wildlife reacted visibly to these shifts, with gulls landing on the water, choughs losing their usual grace, and swallows pausing mid-flight.\nQuestion: What caused the wildlife in Cornwall to behave unusually during the eclipse, such as gulls landing on the water and swallows pausing their flight?\nAnswer Choices:\n1. The moon obscuring the sun triggered temperature and light changes that affected the animals.\n2. Large crowds gathering near the coast startled the birds into odd behavior.\n3. Smoke from a nearby wildfire disturbed the local wildlife.\n4. The unusual animal behavior caused the temperature to drop and the moon to obscure the sun.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe unusual behavior of the wildlife was due to the eclipse causing temperature changes and light alterations, which in turn affected the animals.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 78,
+    "prompt": "Context: At the 31st National Television Awards, Sir David Attenborough was named Best Presenter during his 100th birthday year, a win that finally interrupted Ant and Dec's long streak of dominance in that category, a dominance which had already been dented the previous year by Gary Lineker's win. A message read on Attenborough's behalf urged viewers to protect the environment.\nQuestion: What was the result of Sir David Attenborough winning the Best Presenter award at the National Television Awards?\nAnswer Choices:\n1. Ant and Dec's dominance in the category caused Attenborough to win the award.\n2. It marked the first time a nature broadcaster had ever been nominated for the award.\n3. It led to a surge in viewership for his nature documentaries that year.\n4. It ended Ant and Dec's long-standing dominance in the Best Presenter category.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result of Sir David Attenborough winning the award was that it ended Ant and Dec's long-standing dominance in the Best Presenter category.\n\nFinal answer: <4>",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 79,
+    "prompt": "Context: After a serious meningitis B outbreak in Kent caused numerous illnesses and two deaths, the NHS launched a free vaccination campaign targeting about a million young people in England. The campaign focuses on first-year university and college students, who face roughly seven times the meningitis B risk of similar-aged peers not attending university. This heightened risk is linked to increased social mixing and shared living arrangements common in student life. Many in this age group missed the vaccine as children because it was only added to the routine immunisation schedule for babies born after July 2015.\nQuestion: According to the article, why do first-year university students face a much higher risk of meningitis B compared to similar-aged peers who don't attend university?\nAnswer Choices:\n1. Because their higher risk of meningitis B causes them to seek out more social mixing and shared housing.\n2. Because university students receive fewer routine vaccinations than non-students.\n3. Because international students are inherently more biologically susceptible to the bacteria.\n4. Because increased social mixing and shared accommodation among students raise their exposure and transmission risk.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe higher risk of meningitis B among first-year university students is due to increased social mixing and shared accommodation, which raise their exposure and transmission risk.\n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 80,
+    "prompt": "Context: Nato forces reportedly chased away Russian ships near Svalbard that were training to attack undersea cables using a secret submersible sabotage weapon. This prompted British and Norwegian officials to send a warning to Moscow. Separately, CIA director John Ratcliffe's August visit to Moscow was partly intended to caution Russia against escalating sabotage operations across Europe.\nQuestion: Why did British and Norwegian officials alert Moscow that they were aware of the submersible sabotage technology?\nAnswer Choices:\n1. Because Moscow had already warned Nato about undersea cable vulnerabilities\n2. Because the alert caused Russian ships to begin training near Svalbard\n3. Because Russian ships were caught training to attack undersea cables near Svalbard using the weapon\n4. Because CIA director John Ratcliffe requested the warning during his August visit\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe alert was sent because Russian ships were caught training near Svalbard to attack undersea cables using the submersible sabotage weapon.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 81,
+    "prompt": "Context: UK and Dutch Uber drivers have filed a lawsuit alleging that Uber's AI-driven algorithm secretly personalizes pay by analyzing each driver's behavior and predicting how little they will accept for a ride. They claim this results in the same job being offered at different rates to different drivers, suppressing overall earnings. Uber denies personalizing pay, saying rates are based only on real-time trip data.\nQuestion: According to the drivers' claim, why does Uber's algorithm offer the same job at different pay rates to different drivers?\nAnswer Choices:\n1. Because the algorithm learns individual drivers' behavioral patterns and lowers pay for those predicted to accept less.\n2. Because the algorithm charges passengers different prices depending on their location, which indirectly changes driver pay.\n3. Because Uber sets pay rates according to how long a driver has worked for the company.\n4. Because drivers who accept lower fares cause the algorithm to recalculate pay rates for everyone else.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe algorithm personalizes pay rates by analyzing each driver's behavior, adjusting the pay based on predictions of how much drivers will accept. This leads to different pay rates for different drivers.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 82,
+    "prompt": "Context: The Guardian's weekly roundup highlights top TV, film, and book picks. Among the TV selections is 'A Toxic Love Story' on Netflix, a true-crime documentary about the Anaheim Craigslist case, in which online harassment ultimately led to one victim being physically attacked by a man with rape fantasies. The roundup also covers 'Secret Lives of Gypsy Wives,' following Traveller TikTok influencer Trewley Precious.\nQuestion: According to the article, what was the result of the online harassment in the Anaheim Craigslist case featured in 'A Toxic Love Story'?\nAnswer Choices:\n1. One victim was physically attacked by a man with rape fantasies.\n2. A rape fantasist's attack triggered a wave of online harassment against him.\n3. The case inspired a documentary about Traveller family life.\n4. The victim became a well-known TikTok influencer.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe result described in the context is that one victim was physically attacked by a man with rape fantasies. \n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 83,
+    "prompt": "Context: Nigel Farage secured a decisive victory in the Clacton by-election, easily beating rival Count Binface, in a contest boycotted by the major parties. Despite his win, a parliamentary investigation into undeclared benefits and gifts he received continues. Notably, Farage was absent from the results declaration, with his party attributing this to police advice, though the BBC later found that explanation to be inaccurate.\nQuestion: According to the article, why was Nigel Farage absent from the Clacton by-election results declaration?\nAnswer Choices:\n1. Police recommended he attend in person to reassure supporters amid the ongoing investigation.\n2. He chose to boycott the event because major parties had not fielded candidates.\n3. He was occupied dealing with the parliamentary investigation into his undeclared benefits.\n4. His party said police had advised against his attendance, though this reasoning was later found to be inaccurate.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article states that Nigel Farage's absence was attributed by his party to police advice, but this was later found inaccurate. \n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 84,
+    "prompt": "Context: This entertainment guide previews upcoming cultural events, including a music section noting that pop star Hilary Duff is set to embark on an arena tour, marking her return to touring after a ten-year break. The guide notes this follows the release of her new album in February. Other highlights include new film releases, art exhibitions, and stage shows.\nQuestion: According to the guide, what is the result of Hilary Duff's February album release?\nAnswer Choices:\n1. She resumes touring with an arena tour after a decade-long hiatus.\n2. Her arena tour led to the release of the February album.\n3. She canceled her planned tour indefinitely.\n4. She decided to retire from music entirely.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe answer is that Hilary Duff resumed her arena tour after a ten-year hiatus following the release of her new album in February.\n\nFinal answer: <1>",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 85,
+    "prompt": "Context: UK borrowing costs rose sharply this week amid global worries over inflation, deficits and AI-driven investment demand. The sell-off intensified after Andy Burnham gave a Commons statement pledging public ownership of utilities, cost-of-living support and higher defence spending, which critics like Jim O'Neill said unsettled investors further. The resulting higher yields threaten to wipe out much of the fiscal headroom Chancellor Rachel Reeves had built up, complicating budget plans.\nQuestion: According to the article, what worsened the bond market sell-off and investor anxiety this week?\nAnswer Choices:\n1. Falling immigration forecasts alone caused the entire bond market sell-off.\n2. The Conservatives' economic policies directly triggered the rise in borrowing costs.\n3. Burnham's Commons statement promising public control of utilities and higher spending inflamed investor anxiety.\n4. Investor anxiety over inflation caused Burnham to promise public ownership and higher spending.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe correct answer is based on the article's mention of Andy Burnham's statement and its impact on investor anxiety, which worsened the bond market sell-off.\n\nFinal answer: <3>",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 86,
+    "prompt": "Context: Global heating is causing boreal forests at high latitudes to shift from evergreen-dominated to more deciduous landscapes. Warming has increased the frequency of extreme events like wildfires and storms, creating unstable conditions that favor deciduous trees, which regrow faster after such disturbances than evergreens like spruce and fir. Rising temperatures also lengthen the growing season and boost soil nitrogen, further benefiting deciduous species. Vegetation models and field data from Alaska and Canada suggest this transition is already underway.\nQuestion: Why are deciduous trees coming to dominate boreal forests instead of evergreens, according to the article?\nAnswer Choices:\n1. Evergreen trees are being deliberately cleared to make way for deciduous species in commercial forestry.\n2. Deciduous trees have evolved genetic resistance to the pathogens that affect evergreen species.\n3. The increasing dominance of deciduous trees is causing more frequent wildfires and storms in boreal regions.\n4. Deciduous trees establish more quickly after climate-driven disturbances like wildfires and storms than evergreens do.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 4,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe article explains that the shift towards deciduous trees in boreal forests is due to climate change, which increases the frequency of extreme weather events. These events create conditions that favor the faster regrowth of deciduous trees compared to evergreens. \n\nFinal answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 87,
+    "prompt": "Context: Resident doctors in England cancelled planned strikes for 15-19 June after the government presented a new last-minute offer, which the BMA agreed to put to a member vote. The deal includes no extra pay this year but promises faster pay increases next year, more training places, and coverage of exam fees. A BMA representative said the strikes were only called off because the government finally shifted its position, and criticized officials for waiting until the last moment to do so.\nQuestion: According to the article, why were the resident doctors' strikes in England called off?\nAnswer Choices:\n1. Because the BMA's decision to call off strikes convinced the government to change its position.\n2. Because patients demanded that postponed operations be rescheduled immediately.\n3. Because the government made a new offer after shifting its position at the last minute.\n4. Because doctors decided pay was no longer an important issue.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe strikes were called off because the government made a new offer after shifting its position at the last minute, which the BMA agreed to put to a member vote.\n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-e",
+    "id": 88,
+    "prompt": "Context: UK Prime Minister Andy Burnham announced new sanctions banning goods from illegal Israeli settlements and targeting those who fund them, prompting Israel to close its East Jerusalem consulate. The move sparked domestic debate, with some Conservatives calling it performative while polls showed strong public support. Labour officials hope the sanctions will help repair damage from Keir Starmer's earlier comments suggesting Israel had the right to withhold water and electricity from Palestinians, which had alienated progressive and Muslim voters after the 2024 election.\nQuestion: According to the article, why does Labour hope the new sanctions on Israeli settlements will help the party politically?\nAnswer Choices:\n1. Because Labour lost progressive and Muslim voters as a direct result of introducing the new sanctions\n2. Because the sanctions will end criticism from Conservative politicians like Kemi Badenoch\n3. Because the sanctions are expected to win back progressive and Muslim voters who left Labour over Starmer's earlier remarks on Israel\n4. Because Israel's decision to close its consulate improved Britain's diplomatic standing\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 3,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe Labour party likely hopes the new sanctions will appeal to voters who left them due to Starmer's remarks, aiming to win them back. \n\nFinal answer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "655",
+    "prompt": "Premise: The man hurt his back.\nQuestion: What is the effect?\nAnswer Choices:\n0. He went to see a psychiatrist.\n1. He stayed in bed for several days.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man hurt his back, which typically leads to immediate rest to aid healing. Staying in bed aligns with this response.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "115",
+    "prompt": "Premise: The speaker disarmed her debate opponent.\nQuestion: What is the effect?\nAnswer Choices:\n0. The speaker congratulated her opponent.\n1. The speaker won the debate.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe speaker successfully counters her opponent's arguments, leading to her victory in the debate.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "26",
+    "prompt": "Premise: The skydiver glided safely to the ground.\nQuestion: What is the cause?\nAnswer Choices:\n0. She opened her parachute.\n1. She jumped out of the plane.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe skydiver jumped out of the plane, which allowed her to glide safely to the ground.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "760",
+    "prompt": "Premise: The girl attended her classmate's birthday party.\nQuestion: What is the cause?\nAnswer Choices:\n0. She received an invitation.\n1. She bought a gift.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause is that she received an invitation.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "282",
+    "prompt": "Premise: The host of the trivia show called on the contestant for an answer.\nQuestion: What is the cause?\nAnswer Choices:\n0. The contestant was in the lead.\n1. The contestant rang the buzzer.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "",
+    "predicted": null,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "251",
+    "prompt": "Premise: The cat purred.\nQuestion: What is the cause?\nAnswer Choices:\n0. It scratched me.\n1. I petted it.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cat's purring is likely due to being petted, as purring is a sign of affection. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "229",
+    "prompt": "Premise: My friend paid for my ticket.\nQuestion: What is the effect?\nAnswer Choices:\n0. I sought a refund.\n1. I paid her back.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "",
+    "predicted": null,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "143",
+    "prompt": "Premise: The security guard tackled the man.\nQuestion: What is the cause?\nAnswer Choices:\n0. The man reached into his pocket.\n1. The man displayed a weapon.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe most likely cause is that the man displayed a weapon, prompting the guard to take action.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "755",
+    "prompt": "Premise: The crossing guard blew her whistle at the children.\nQuestion: What is the cause?\nAnswer Choices:\n0. They were about to walk into oncoming traffic.\n1. She recognized them from her neighborhood.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe crossing guard blew her whistle to alert the children to oncoming traffic, so the cause is them entering oncoming traffic.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "105",
+    "prompt": "Premise: I botched the job interview.\nQuestion: What is the cause?\nAnswer Choices:\n0. The interviewer asked difficult questions.\n1. I anticipated the interviewer's questions.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of botching the job interview is likely due to the candidate not anticipating the interviewer's questions, leading to a lack of preparation and poor performance.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "693",
+    "prompt": "Premise: The girl stepped on the ice.\nQuestion: What is the effect?\nAnswer Choices:\n0. She slid.\n1. She shivered.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe girl stepped on the ice, which is slippery, causing her to slide.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "759",
+    "prompt": "Premise: The man's hat blew away.\nQuestion: What is the cause?\nAnswer Choices:\n0. He took off the hat.\n1. It was windy outside.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the hat blowing away is most likely due to the wind. \n\nFinal answer: 1. It was windy outside.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "914",
+    "prompt": "Premise: The criminal ran away from the police.\nQuestion: What is the effect?\nAnswer Choices:\n0. The police attended to the victim.\n1. The police chased the criminal.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe criminal running leads the police to chase him to catch him.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "559",
+    "prompt": "Premise: The passengers got off the train.\nQuestion: What is the cause?\nAnswer Choices:\n0. The train arrived at the station.\n1. The train blared its whistle.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause for the passengers getting off the train is the train arriving at the station.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "90",
+    "prompt": "Premise: The boy read the novel aloud to his grandfather.\nQuestion: What is the cause?\nAnswer Choices:\n0. His grandfather was deaf.\n1. His grandfather was blind.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause is that the grandfather was deaf, so the boy read the novel aloud to him.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "605",
+    "prompt": "Premise: The man's voice sounded hoarse.\nQuestion: What is the cause?\nAnswer Choices:\n0. He had a cold.\n1. He quit smoking.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the hoarse voice is most likely due to a cold.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "433",
+    "prompt": "Premise: I coughed.\nQuestion: What is the cause?\nAnswer Choices:\n0. I inhaled smoke.\n1. I lowered my voice.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of coughing is often due to an external factor affecting the respiratory system, such as inhaled smoke. Lowering the voice doesn't cause a cough. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "33",
+    "prompt": "Premise: The police aimed their weapons at the fugitive.\nQuestion: What is the effect?\nAnswer Choices:\n0. The fugitive fell to the ground.\n1. The fugitive dropped his gun.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of the police aiming their weapons at the fugitive is that the fugitive, feeling threatened, drops his gun as a defensive measure.\n\nFinal answer: 1\n\nAnswer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "31",
+    "prompt": "Premise: The woman hummed to herself.\nQuestion: What is the cause?\nAnswer Choices:\n0. She was nervous.\n1. She was in a good mood.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe woman hummed to herself, which is often associated with a positive mood. Therefore, the cause is that she was in a good mood.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "96",
+    "prompt": "Premise: The woman took her family on vacation.\nQuestion: What is the cause?\nAnswer Choices:\n0. Her husband got laid off.\n1. She received a salary bonus.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause is that she received a salary bonus, which allowed her to afford the vacation.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "224",
+    "prompt": "Premise: The man uncovered incriminating evidence against his enemy.\nQuestion: What is the effect?\nAnswer Choices:\n0. The man avoided his enemy.\n1. The man blackmailed his enemy.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man, having uncovered incriminating evidence, would likely use this information to blackmail his enemy, making option 1 the correct answer.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "239",
+    "prompt": "Premise: A fistfight broke out in the hall of the school.\nQuestion: What is the effect?\nAnswer Choices:\n0. The principal suspended the students involved.\n1. The principal called off classes for the day.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe principal called off classes for the day to address the disturbance caused by the fistfight.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "518",
+    "prompt": "Premise: The man remained silent when his friend finishing speaking.\nQuestion: What is the cause?\nAnswer Choices:\n0. He wanted to offer his friend support.\n1. He was thinking about his friend's words.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man remained silent because he was thinking about his friend's words. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "617",
+    "prompt": "Premise: Steam rose off of the pot of water.\nQuestion: What is the cause?\nAnswer Choices:\n0. The water boiled.\n1. I covered the pot.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe steam rising from the pot indicates that the water was boiling, as boiling causes steam to form and rise. Covering the pot would prevent steam from escaping, so it's not the cause.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "28",
+    "prompt": "Premise: The child became immune to the disease.\nQuestion: What is the cause?\nAnswer Choices:\n0. He avoided exposure to the disease.\n1. He received the vaccine for the disease.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "",
+    "predicted": null,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "575",
+    "prompt": "Premise: The fans at the game booed.\nQuestion: What is the cause?\nAnswer Choices:\n0. The game went into overtime.\n1. The referee made a bad call.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe fans boosing suggests their team is still in the game, which is more likely due to overtime rather than a sudden end from a bad call. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "204",
+    "prompt": "Premise: A water pipe in the house burst.\nQuestion: What is the cause?\nAnswer Choices:\n0. The water was unsanitary.\n1. The pipe froze.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the burst pipe is most likely due to freezing, as freezing can cause water to expand and put pressure on the pipes, leading to their bursting.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "734",
+    "prompt": "Premise: A tornado came through the town.\nQuestion: What is the effect?\nAnswer Choices:\n0. The roof of the courthouse blew off.\n1. The highway became dangerously icy.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of a tornado passing through a town is that the roof of the courthouse blew off.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "666",
+    "prompt": "Premise: The driver took a detour.\nQuestion: What is the cause?\nAnswer Choices:\n0. An accident occurred on the main road.\n1. She followed the truck in front of her.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the detour is most likely an accident on the main road, which would explain why the driver had to take a detour.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "719",
+    "prompt": "Premise: The student received a scholarship to go to college.\nQuestion: What is the cause?\nAnswer Choices:\n0. Her classmates respected her.\n1. She made good grades.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause for receiving the scholarship is most likely due to the student making good grades, as scholarships are often awarded based on academic performance.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "987",
+    "prompt": "Premise: The man got out of the shower.\nQuestion: What is the cause?\nAnswer Choices:\n0. The hot water was gone.\n1. He couldn't find a towel.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man couldn't find a towel, which prevented him from drying off and thus getting out of the shower.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "430",
+    "prompt": "Premise: The woman covered her mouth with her hand.\nQuestion: What is the cause?\nAnswer Choices:\n0. She exhaled.\n1. She sneezed.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe woman covered her mouth with her hand because she sneezed. \n\nFinal answer: 1\n\nAnswer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "226",
+    "prompt": "Premise: My jaw dropped open.\nQuestion: What is the cause?\nAnswer Choices:\n0. I was unhappy.\n1. I was shocked.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the jaw dropping open is likely due to shock, as it is a sudden reaction. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "460",
+    "prompt": "Premise: The man lost the competition.\nQuestion: What is the cause?\nAnswer Choices:\n0. The competition was sabotaged.\n1. He intimidated his competitors.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the man losing the competition is likely due to external factors affecting his ability to compete fairly. Sabotage could have been involved, making it the most plausible explanation.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "604",
+    "prompt": "Premise: The fish floated on the surface of the tank.\nQuestion: What is the cause?\nAnswer Choices:\n0. It was hungry.\n1. It was dead.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe fish was floating on the surface, which suggests it was alive and neutrally buoyant. The answer choices don't include it being alive, so the intended answer might be 1. It was dead, but that's incorrect. However, based on the given options, the answer is:\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "285",
+    "prompt": "Premise: The boy found the television show boring.\nQuestion: What is the effect?\nAnswer Choices:\n0. He recorded it.\n1. He shut it off.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe boy likely shut the TV off because he found the show boring, which is a direct action to stop watching.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "829",
+    "prompt": "Premise: I took a sip of the scalding coffee.\nQuestion: What is the effect?\nAnswer Choices:\n0. I bit my tongue.\n1. I burnt my tongue.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of sipping scalding coffee is that the tongue is burnt. \n\nFinal answer: 1. I burnt my tongue.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "891",
+    "prompt": "Premise: The boy stepped in mud.\nQuestion: What is the effect?\nAnswer Choices:\n0. The mud stuck to his shoes.\n1. The mud hit him in the face.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe boy stepping in mud causes the mud to stick to his shoes.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "7",
+    "prompt": "Premise: The stain came out of the shirt.\nQuestion: What is the cause?\nAnswer Choices:\n0. I patched the shirt.\n1. I bleached the shirt.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the stain is likely that the shirt was bleached, as bleaching can remove stains. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "778",
+    "prompt": "Premise: The family lost all their belongings.\nQuestion: What is the cause?\nAnswer Choices:\n0. They sold their house.\n1. Their house caught fire.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of losing all their belongings is their house catching fire.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "826",
+    "prompt": "Premise: The forest fire spread.\nQuestion: What is the cause?\nAnswer Choices:\n0. The winds became stronger.\n1. The arsonists were apprehended.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the forest fire spread is likely due to the winds becoming stronger, as this can facilitate the spread of the fire. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "164",
+    "prompt": "Premise: The man was lost.\nQuestion: What is the effect?\nAnswer Choices:\n0. He asked for directions.\n1. He drew a map.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man, upon being lost, would likely ask for directions as his immediate action. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "715",
+    "prompt": "Premise: The prisoner starved.\nQuestion: What is the effect?\nAnswer Choices:\n0. He died.\n1. He fled.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of the prisoner starving, given the context of a prison setting with limited resources, is that he would likely die due to starvation. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "984",
+    "prompt": "Premise: I vacuumed the carpet.\nQuestion: What is the cause?\nAnswer Choices:\n0. My roommate spilled punch.\n1. My dog shed hair.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of vacuuming the carpet is likely due to my dog shedding hair, as it is a common reason for carpet dirtiness.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "349",
+    "prompt": "Premise: The hunter ran out of ammunition.\nQuestion: What is the effect?\nAnswer Choices:\n0. He reloaded the gun.\n1. He aimed at the deer.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of running out of ammunition is that the hunter would reload the gun to continue hunting.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "965",
+    "prompt": "Premise: The family wanted to get to know their new neighbors.\nQuestion: What is the effect?\nAnswer Choices:\n0. The family invited the neighbors over for dinner.\n1. The family waved to the neighbors from their yard.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe family's action of inviting the neighbors over for dinner would facilitate a more meaningful interaction, allowing them to get to know each other better.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "160",
+    "prompt": "Premise: The audience booed the comedian off the stage.\nQuestion: What is the cause?\nAnswer Choices:\n0. He told a racist joke.\n1. He entertained the audience.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the audience booing the comedian off the stage is likely due to a racist joke he told. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "221",
+    "prompt": "Premise: The girl wanted to make her mother happy.\nQuestion: What is the effect?\nAnswer Choices:\n0. The girl ate the cookies her mother baked.\n1. The girl picked a flower for her mother.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe girl picked a flower for her mother as a gesture of affection, which would make her mother happy.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "782",
+    "prompt": "Premise: The charity made a goal to raise money.\nQuestion: What is the effect?\nAnswer Choices:\n0. They fed the homeless.\n1. They held an auction.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe charity's goal to raise money leads to them taking actions like holding an auction to achieve that goal. Therefore, the effect is that they held an auction.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "345",
+    "prompt": "Premise: The cup of tea was scalding hot.\nQuestion: What is the effect?\nAnswer Choices:\n0. I blew on it.\n1. I poured it out.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of pouring hot tea out would be that the tea is no longer in the cup.\n\nFinal answer: 1. I poured it out.",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "991",
+    "prompt": "Premise: My ankle was swollen.\nQuestion: What is the effect?\nAnswer Choices:\n0. I put ice on it.\n1. I rubbed lotion on it.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of applying ice to an swollen ankle is to reduce the swelling by constricting blood vessels, which is the correct approach. Using lotion is not beneficial for this condition.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "95",
+    "prompt": "Premise: The man slid the razor across his chin.\nQuestion: What is the effect?\nAnswer Choices:\n0. His stubble grew.\n1. His stubble disappeared.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man slid the razor across his chin, cutting through his stubble, which resulted in the stubble disappearing.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "390",
+    "prompt": "Premise: The truck crashed into the motorcycle on the bridge.\nQuestion: What is the effect?\nAnswer Choices:\n0. The motorcyclist died.\n1. The bridge collapsed.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of the truck crashing into the motorcycle on the bridge is that the bridge collapsed.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "100",
+    "prompt": "Premise: The driver got pulled over by the police.\nQuestion: What is the cause?\nAnswer Choices:\n0. He was parking.\n1. He was speeding.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe most likely cause is that the driver was speeding. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "368",
+    "prompt": "Premise: The spy discovered the enemy's location.\nQuestion: What is the cause?\nAnswer Choices:\n0. The spy bugged the enemy's phone.\n1. The spy was hired by the government.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause is the spy bugging the enemy's phone.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "868",
+    "prompt": "Premise: The steak was difficult to cut.\nQuestion: What is the cause?\nAnswer Choices:\n0. The knife was dull.\n1. The steak was raw.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe difficulty in cutting the steak is likely due to the knife being dull, as a dull knife makes cutting harder regardless of the steak's condition.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "353",
+    "prompt": "Premise: The man drank water with his meal.\nQuestion: What is the cause?\nAnswer Choices:\n0. His meal was cold.\n1. His meal was spicy.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe premise doesn't provide information about the meal's temperature, so neither option can be confirmed. However, given the choices, the answer is likely 0. His meal was cold.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "619",
+    "prompt": "Premise: The politician's argument was considered absurd.\nQuestion: What is the effect?\nAnswer Choices:\n0. He lost the support of voters.\n1. He was accused of corruption.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe politician's absurd argument likely caused him to lose voter support, as voters found his reasoning unreasonable.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "271",
+    "prompt": "Premise: My feet were blistered.\nQuestion: What is the cause?\nAnswer Choices:\n0. I went hiking.\n1. I went swimming.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the blisters is most likely due to hiking, as it involves friction from walking on uneven terrain.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "827",
+    "prompt": "Premise: The child skinned his knee.\nQuestion: What is the effect?\nAnswer Choices:\n0. His mother sent him to his room.\n1. His mother put a bandage on the wound.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe mother would likely respond by assessing the injury and applying a bandage to prevent further damage and promote healing.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "45",
+    "prompt": "Premise: The bird couldn't fly.\nQuestion: What is the cause?\nAnswer Choices:\n0. It migrated for the winter.\n1. It injured its wing.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause is most likely the bird having an injury to its wing, which prevents it from flying.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "748",
+    "prompt": "Premise: The woman became bored with her date.\nQuestion: What is the cause?\nAnswer Choices:\n0. He asked her questions about herself.\n1. He talked incessantly about himself.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "",
+    "predicted": null,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "471",
+    "prompt": "Premise: The woman asked the man to leave.\nQuestion: What is the cause?\nAnswer Choices:\n0. He insulted her.\n1. He thanked her.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause is that he insulted her. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "550",
+    "prompt": "Premise: The street musician attracted a crowd.\nQuestion: What is the effect?\nAnswer Choices:\n0. People gave him change.\n1. He sent the crowd away.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of the street musician attracting a crowd is that he sent the crowd away.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "128",
+    "prompt": "Premise: The parents left their children with a babysitter.\nQuestion: What is the cause?\nAnswer Choices:\n0. Their youngest child started attending preschool.\n1. They made plans to celebrate their anniversary.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe parents left their children with a babysitter because they made plans to celebrate their anniversary.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "388",
+    "prompt": "Premise: The boy mimicked his older brother.\nQuestion: What is the cause?\nAnswer Choices:\n0. The boy looked up to his older brother.\n1. The boy wrestled with his older brother.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the boy mimicking his older brother is that he looked up to his older brother, as this is the reason behind his behavior.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "81",
+    "prompt": "Premise: I tipped the bottle.\nQuestion: What is the effect?\nAnswer Choices:\n0. The liquid in the bottle froze.\n1. The liquid in the bottle poured out.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nWhen you tip a bottle, especially a tall one, the liquid inside can pour out due to gravity. This is the most likely effect of tipping. The other option, freezing, doesn't make sense in this context as tipping doesn't cause cold temperatures.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "566",
+    "prompt": "Premise: The couple signed a lease for an apartment.\nQuestion: What is the effect?\nAnswer Choices:\n0. The couple moved into the apartment.\n1. The city condemned the apartment.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of the couple signing the lease is that they have agreed to live there, but it doesn't mean they have moved in yet. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "301",
+    "prompt": "Premise: The woman wrote a check to the gas company.\nQuestion: What is the cause?\nAnswer Choices:\n0. She preferred paying by cash.\n1. She received her monthly bill.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe woman wrote a check to the gas company because she received her monthly bill. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "850",
+    "prompt": "Premise: I left the fruit out on the table.\nQuestion: What is the effect?\nAnswer Choices:\n0. The fruit shed seeds.\n1. Flies swarmed the fruit.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe premise states that fruit was left out on the table, which is a common scenario where flies are attracted to the fruit due to its protein and sugar content, leading to a swarm.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "644",
+    "prompt": "Premise: The man received strange looks from passengers on the train.\nQuestion: What is the cause?\nAnswer Choices:\n0. He was staring at the ground.\n1. He was talking to himself.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe strange looks from the passengers are likely due to the man staring at the ground.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "634",
+    "prompt": "Premise: The team lost the tournament.\nQuestion: What is the effect?\nAnswer Choices:\n0. They disappointed their fans.\n1. They inspired their fans.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe premise states that the team lost the tournament, which would likely lead to their fans feeling disappointed. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "907",
+    "prompt": "Premise: The woman lingered in the bathtub.\nQuestion: What is the effect?\nAnswer Choices:\n0. The bathwater became lukewarm.\n1. The bathwater drained out of the tub.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe woman's lingering in the bathtub caused the bathwater to become lukewarm due to her prolonged presence, which may have led to cooling through circulation.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "883",
+    "prompt": "Premise: The dip tasted bland.\nQuestion: What is the effect?\nAnswer Choices:\n0. I served it.\n1. I put salt in it.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe premise states that the dip tasted bland, which suggests that salt was added to enhance its flavor. \n\nFinal answer: 1. I put salt in it.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "371",
+    "prompt": "Premise: The city re-elected the mayor.\nQuestion: What is the cause?\nAnswer Choices:\n0. The city cut its budget.\n1. The mayor fulfilled his promises.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the mayor's re-election is likely due to the fulfillment of his promises, as this directly impacts public satisfaction and voter support.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "592",
+    "prompt": "Premise: The man was jealous of his coworker.\nQuestion: What is the cause?\nAnswer Choices:\n0. His coworker got a promotion.\n1. His coworker worked late.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man's jealousy is likely caused by his coworker getting a promotion, as it indicates a potential status or performance change that threatens his position.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "197",
+    "prompt": "Premise: My flight got delayed.\nQuestion: What is the cause?\nAnswer Choices:\n0. Tornadoes were sighted in the area.\n1. I was held up at airport security.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe most likely cause of the flight delay, given the answer choices, is being held up at airport security.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "copa",
+    "id": "722",
+    "prompt": "Premise: I called my friend to chat.\nQuestion: What is the cause?\nAnswer Choices:\n0. I wanted privacy.\n1. I felt lonely.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause is likely because the person felt lonely, prompting them to call their friend to chat. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "72",
+    "prompt": "Premise: The police handcuffed the suspect.\nQuestion: What is the cause?\nAnswer Choices:\n0. The police called for backup.\n1. The suspect resisted arrest.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of the police handcuffing the suspect is the suspect's resistance to arrest. \n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "47",
+    "prompt": "Premise: The woman shivered as she got out the pool.\nQuestion: What is the effect?\nAnswer Choices:\n0. She wrapped herself in a towel.\n1. She poured herself some lemonade.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe woman shivered, indicating she was cold, so she would likely take action to warm up, which is wrapping herself in a towel.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "678",
+    "prompt": "Premise: The wind blew through the open window.\nQuestion: What is the effect?\nAnswer Choices:\n0. The doorbell rang.\n1. The curtains shuddered.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe wind blowing through the open window causes the curtains to shuddle due to the movement of the air.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "234",
+    "prompt": "Premise: The school principal implemented a dress code.\nQuestion: What is the effect?\nAnswer Choices:\n0. Students protested the decision.\n1. Students were expelled from school.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe principal implementing a dress code is likely to face student protests, as dress codes can be seen as restrictive or offensive, leading to organized opposition.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "792",
+    "prompt": "Premise: I yanked the imposter's hair.\nQuestion: What is the effect?\nAnswer Choices:\n0. Her wig came off.\n1. She went bald.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe action of yanking the imposter's hair would cause her wig to come off, as it's a common reaction to pulling on a wig secured with hair. \n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "297",
+    "prompt": "Premise: The man took a shower.\nQuestion: What is the cause?\nAnswer Choices:\n0. He was sweaty from working out.\n1. He opened a new bar of soap.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe man took a shower because he was sweaty from working out.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "82",
+    "prompt": "Premise: The woman spoke with a foreign accent.\nQuestion: What is the cause?\nAnswer Choices:\n0. She came from a wealthy family.\n1. She migrated from another country.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe presence of a foreign accent is often due to migration from another country, as it leads to learning a new language and adopting its speech patterns.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "876",
+    "prompt": "Premise: The bird flapped its wings.\nQuestion: What is the effect?\nAnswer Choices:\n0. It laid eggs.\n1. It ascended upwards.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe bird flapping its wings results in ascending upwards.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "979",
+    "prompt": "Premise: The girl looked pale.\nQuestion: What is the effect?\nAnswer Choices:\n0. Her father read her a story.\n1. Her father felt her forehead.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 1,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe effect of the girl looking pale is that her father felt her forehead, possibly indicating she has a fever.\n\nFinal answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "copa",
+    "id": "888",
+    "prompt": "Premise: The doctors gave the patient an artificial limb.\nQuestion: What is the cause?\nAnswer Choices:\n0. They amputated her leg.\n1. They monitored her vitals.\nLet's think it step-by-step. Answer:\nWrite your reasoning, then finish with a last line exactly in the form: Final answer: <number>",
+    "gold": 0,
+    "model": "deepseek-r1-7b-forced",
+    "raw_output": "\n\nThe cause of providing the artificial limb is that the doctors amputated the patient's leg.\n\nFinal answer: 0",
+    "predicted": 0,
+    "correct": true
+  }
+]

@@ -1,0 +1,13 @@
+model,dataset,split,Classification,accuracy,correct,total,pair_accuracy,pairs_both_correct,pairs_total
+glm4:9b,confounder,full,B_A,0.612,306,500,0.24,60,250
+glm4:9b,confounder,full,B_D,0.678,339,500,0.364,91,250
+glm4:9b,confounder,full,O_A,0.578,289,500,0.212,53,250
+glm4:9b,confounder,full,O_D,0.57,285,500,0.2,50,250
+glm4:9b,chain,full,B_A,0.636,318,500,0.272,68,250
+glm4:9b,chain,full,B_D,0.65,325,500,0.336,84,250
+glm4:9b,chain,full,O_A,0.718,359,500,0.472,118,250
+glm4:9b,chain,full,O_D,0.734,367,500,0.472,118,250
+glm4:9b,collider,full,B_A,0.622,311,500,0.296,74,250
+glm4:9b,collider,full,B_D,0.67,335,500,0.372,93,250
+glm4:9b,collider,full,O_A,0.682,341,500,0.4,100,250
+glm4:9b,collider,full,O_D,0.67,335,500,0.364,91,250

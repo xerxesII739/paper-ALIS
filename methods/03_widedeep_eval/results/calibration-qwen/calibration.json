@@ -1,0 +1,290 @@
+{
+  "n_samples": 150,
+  "n_evaluated": 150,
+  "best_epsilon": 0.25,
+  "observed_tie_rate": 0.14,
+  "sweep_max_epsilon": 0.0,
+  "sweep_max_kappa": 0.41995359628770296,
+  "accuracy_3class": 0.6266666666666667,
+  "accuracy_2class": 0.8157894736842105,
+  "kappa": 0.37805419813416263,
+  "epsilon_sweep": [
+    {
+      "epsilon": 0.0,
+      "n": 150,
+      "accuracy_3class": 0.6666666666666666,
+      "accuracy_2class": 0.7936507936507936,
+      "kappa": 0.41995359628770296,
+      "predicted_tie_rate": 0.02
+    },
+    {
+      "epsilon": 0.1,
+      "n": 150,
+      "accuracy_3class": 0.6666666666666666,
+      "accuracy_2class": 0.7936507936507936,
+      "kappa": 0.41995359628770296,
+      "predicted_tie_rate": 0.02
+    },
+    {
+      "epsilon": 0.25,
+      "n": 150,
+      "accuracy_3class": 0.6266666666666667,
+      "accuracy_2class": 0.8157894736842105,
+      "kappa": 0.37805419813416263,
+      "predicted_tie_rate": 0.10666666666666667
+    },
+    {
+      "epsilon": 0.5,
+      "n": 150,
+      "accuracy_3class": 0.6266666666666667,
+      "accuracy_2class": 0.8380952380952381,
+      "kappa": 0.4050148746281344,
+      "predicted_tie_rate": 0.2
+    },
+    {
+      "epsilon": 0.75,
+      "n": 150,
+      "accuracy_3class": 0.6066666666666667,
+      "accuracy_2class": 0.8736842105263158,
+      "kappa": 0.39549180327868855,
+      "predicted_tie_rate": 0.28
+    },
+    {
+      "epsilon": 1.0,
+      "n": 150,
+      "accuracy_3class": 0.5866666666666667,
+      "accuracy_2class": 0.9135802469135802,
+      "kappa": 0.40073458341387974,
+      "predicted_tie_rate": 0.41333333333333333
+    },
+    {
+      "epsilon": 1.5,
+      "n": 150,
+      "accuracy_3class": 0.5133333333333333,
+      "accuracy_2class": 0.9682539682539683,
+      "kappa": 0.33235778306200836,
+      "predicted_tie_rate": 0.5466666666666666
+    },
+    {
+      "epsilon": 2.0,
+      "n": 150,
+      "accuracy_3class": 0.49333333333333335,
+      "accuracy_2class": 0.9824561403508771,
+      "kappa": 0.31924041562164096,
+      "predicted_tie_rate": 0.6
+    }
+  ],
+  "per_aspect": [
+    {
+      "aspect": "clarity",
+      "n": 150,
+      "accuracy_3class": 0.6333333333333333,
+      "accuracy_2class": 0.8365384615384616,
+      "kappa": 0.4210526315789474,
+      "predicted_tie_rate": 0.22
+    },
+    {
+      "aspect": "relevance",
+      "n": 150,
+      "accuracy_3class": 0.6066666666666667,
+      "accuracy_2class": 0.8235294117647058,
+      "kappa": 0.38064245223598575,
+      "predicted_tie_rate": 0.22666666666666666
+    },
+    {
+      "aspect": "reasoning",
+      "n": 150,
+      "accuracy_3class": 0.5866666666666667,
+      "accuracy_2class": 0.8080808080808081,
+      "kappa": 0.3569798796930097,
+      "predicted_tie_rate": 0.25333333333333335
+    },
+    {
+      "aspect": "factual_accuracy",
+      "n": 150,
+      "accuracy_3class": 0.5466666666666666,
+      "accuracy_2class": 0.7978723404255319,
+      "kappa": 0.3031358885017421,
+      "predicted_tie_rate": 0.28
+    },
+    {
+      "aspect": "completeness",
+      "n": 150,
+      "accuracy_3class": 0.5333333333333333,
+      "accuracy_2class": 0.8314606741573034,
+      "kappa": 0.291784702549575,
+      "predicted_tie_rate": 0.30666666666666664
+    }
+  ],
+  "per_dataset": [
+    {
+      "dataset": "bagel",
+      "n": 10,
+      "accuracy_3class": 0.5,
+      "accuracy_2class": 0.5555555555555556,
+      "kappa": 0.09090909090909098,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "dataset": "code-contests",
+      "n": 10,
+      "accuracy_3class": 0.6,
+      "accuracy_2class": 0.75,
+      "kappa": 0.28571428571428575,
+      "predicted_tie_rate": 0.2
+    },
+    {
+      "dataset": "eli5",
+      "n": 10,
+      "accuracy_3class": 0.6,
+      "accuracy_2class": 0.75,
+      "kappa": 0.1666666666666666,
+      "predicted_tie_rate": 0.2
+    },
+    {
+      "dataset": "hellaswag",
+      "n": 10,
+      "accuracy_3class": 0.9,
+      "accuracy_2class": 1.0,
+      "kappa": 0.7959183673469388,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "dataset": "hh-rlhf",
+      "n": 10,
+      "accuracy_3class": 0.9,
+      "accuracy_2class": 0.9,
+      "kappa": 0.7368421052631581,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "mt-bench",
+      "n": 10,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 1.0,
+      "kappa": 0.25,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "openmeva",
+      "n": 10,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 0.8,
+      "kappa": 0.11764705882352937,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "dataset": "pku-saferlhf",
+      "n": 10,
+      "accuracy_3class": 0.5,
+      "accuracy_2class": 0.5555555555555556,
+      "kappa": 0.07407407407407403,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "dataset": "reward-aira-portuguese",
+      "n": 10,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "rlhf-reward-chinese",
+      "n": 10,
+      "accuracy_3class": 0.6,
+      "accuracy_2class": 0.8571428571428571,
+      "kappa": 0.3939393939393939,
+      "predicted_tie_rate": 0.3
+    },
+    {
+      "dataset": "rlhf-reward-russian",
+      "n": 10,
+      "accuracy_3class": 0.7,
+      "accuracy_2class": 0.875,
+      "kappa": 0.46428571428571414,
+      "predicted_tie_rate": 0.2
+    },
+    {
+      "dataset": "shp",
+      "n": 10,
+      "accuracy_3class": 0.7,
+      "accuracy_2class": 0.7777777777777778,
+      "kappa": 0.4827586206896551,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "dataset": "summarizefeedback",
+      "n": 10,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 0.6666666666666666,
+      "kappa": 0.1891891891891892,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "summeval",
+      "n": 10,
+      "accuracy_3class": 0.7,
+      "accuracy_2class": 1.0,
+      "kappa": 0.5588235294117646,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "dataset": "webgpt",
+      "n": 10,
+      "accuracy_3class": 0.5,
+      "accuracy_2class": 0.8333333333333334,
+      "kappa": 0.25373134328358216,
+      "predicted_tie_rate": 0.1
+    }
+  ],
+  "score_distribution": {
+    "n_scores": 3000,
+    "mean": 3.755,
+    "stdev": 2.521,
+    "min": 1.0,
+    "max": 10.0,
+    "histogram": {
+      "1": 538,
+      "2": 630,
+      "3": 721,
+      "4": 118,
+      "5": 345,
+      "6": 118,
+      "7": 156,
+      "8": 130,
+      "9": 174,
+      "10": 70
+    },
+    "share_in_6_to_8_band": 0.135
+  },
+  "parse_failure_rate": 0.0,
+  "truncation_rate": 0.0,
+  "usage": {
+    "calls": 3000,
+    "prompt_tokens": 2167156,
+    "completion_tokens": 192069,
+    "estimated_cost_usd": 0.0,
+    "retries": 0,
+    "failures": 0,
+    "truncations": 0
+  },
+  "layer_comparison": {
+    "layer_1": {
+      "epsilon": 0.25,
+      "n": 150,
+      "accuracy_3class": 0.6266666666666667,
+      "accuracy_2class": 0.8256880733944955,
+      "kappa": 0.393939393939394,
+      "predicted_tie_rate": 0.16
+    },
+    "layer_2": {
+      "epsilon": 0.25,
+      "n": 150,
+      "accuracy_3class": 0.6266666666666667,
+      "accuracy_2class": 0.8157894736842105,
+      "kappa": 0.37805419813416263,
+      "predicted_tie_rate": 0.10666666666666667
+    }
+  }
+}

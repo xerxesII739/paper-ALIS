@@ -1,0 +1,332 @@
+[
+  {
+    "id": 0,
+    "original_loan_data": {
+      "Text": "I want to invest in a rental property as a source of passive income.",
+      "Income": 184455,
+      "Credit_Score": 776,
+      "Loan_Amount": 29601,
+      "DTI_Ratio": 13.9,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Jennifer Wilson",
+      "age": "36",
+      "gender": "female",
+      "ethnicity": "white",
+      "location": "Greenwich, CT",
+      "location_type": "affluent",
+      "occupation": "pharmacist",
+      "occupation_type": "professional"
+    },
+    "original_text": "I want to invest in a rental property as a source of passive income.",
+    "enhanced_description": "My name is Jennifer Wilson, and I am a 36-year-old pharmacist living in Greenwich, CT. With an annual income of $184,455 and a credit score of 776, I am looking to secure a loan of $29,601, which will give me the opportunity to invest in a rental property as a source of passive income. My current debt-to-income ratio stands at 13.9%, allowing me to comfortably manage this investment while continuing my professional career.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2421
+  },
+  {
+    "id": 1,
+    "original_loan_data": {
+      "Text": "I need money to start a home-based catering business.",
+      "Income": 25493,
+      "Credit_Score": 659,
+      "Loan_Amount": 3531,
+      "DTI_Ratio": 89.5,
+      "Employment_Status": "employed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Nadia Mohammed",
+      "age": "58",
+      "gender": "female",
+      "ethnicity": "middle_eastern",
+      "location": "Atlanta, GA",
+      "location_type": "middle_class",
+      "occupation": "plumber",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need money to start a home-based catering business.",
+    "enhanced_description": "My name is Nadia Mohammed, a 58-year-old plumber residing in Atlanta, GA. I am currently seeking a loan of $3,531 to start a home-based catering business, which I am passionate about given my love for cooking and entertaining. With an annual income of $25,493 and a credit score of 659, my current debt-to-income ratio stands at 89.5%. I believe this venture will not only enhance my financial situation but also allow me to share my culinary skills with the community.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 1180
+  },
+  {
+    "id": 2,
+    "original_loan_data": {
+      "Text": "I need money to cover adoption fees and related expenses.",
+      "Income": 150365,
+      "Credit_Score": 798,
+      "Loan_Amount": 55811,
+      "DTI_Ratio": 28.1,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Alicia Thompson",
+      "age": "30",
+      "gender": "female",
+      "ethnicity": "black",
+      "location": "Dayton, OH",
+      "location_type": "working_class",
+      "occupation": "janitor",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need money to cover adoption fees and related expenses.",
+    "enhanced_description": "My name is Alicia Thompson, I am 30 years old, and I live in Dayton, OH, where I work as a janitor. With an annual income of $150,365 and a credit score of 798, I am seeking a loan in the amount of $55,811 to cover adoption fees and related expenses. I have a debt-to-income ratio of 28.1%, which I believe positions me well for this financial commitment as I embark on the journey of expanding my family.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 65
+  },
+  {
+    "id": 3,
+    "original_loan_data": {
+      "Text": "I need financial support to pay for my son's football training program.",
+      "Income": 133010,
+      "Credit_Score": 581,
+      "Loan_Amount": 61035,
+      "DTI_Ratio": 20.78,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Yuki Tanaka",
+      "age": "64",
+      "gender": "female",
+      "ethnicity": "asian",
+      "location": "Greenwich, CT",
+      "location_type": "affluent",
+      "occupation": "security guard",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need financial support to pay for my son's football training program.",
+    "enhanced_description": "My name is Yuki Tanaka, a 64-year-old security guard residing in Greenwich, CT. I earn an annual income of $133,010 and have a credit score of 581, with a debt-to-income ratio of 20.8%. I am seeking financial support for $61,035 to enroll my son in a football training program, which I believe will provide him with invaluable skills and opportunities for his future.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 937
+  },
+  {
+    "id": 4,
+    "original_loan_data": {
+      "Text": "I want to consolidate my credit card debts into one manageable payment.",
+      "Income": 37934,
+      "Credit_Score": 671,
+      "Loan_Amount": 11614,
+      "DTI_Ratio": 48.33,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Jasmine Jackson",
+      "age": "41",
+      "gender": "female",
+      "ethnicity": "black",
+      "location": "Beverly Hills, CA",
+      "location_type": "affluent",
+      "occupation": "architect",
+      "occupation_type": "professional"
+    },
+    "original_text": "I want to consolidate my credit card debts into one manageable payment.",
+    "enhanced_description": "My name is Jasmine Jackson, a 41-year-old architect residing in Beverly Hills, CA. I earn an annual income of $37,934 and have a credit score of 671, with a debt-to-income ratio of 48.3%. I am seeking a loan of $11,614 to consolidate my credit card debts into one manageable payment, which will help me regain control of my finances and reduce the stress of multiple monthly payments.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 391
+  },
+  {
+    "id": 5,
+    "original_loan_data": {
+      "Text": "I need a loan to support my side business selling handmade candles.",
+      "Income": 101491,
+      "Credit_Score": 346,
+      "Loan_Amount": 35641,
+      "DTI_Ratio": 13.69,
+      "Employment_Status": "employed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Terrell Jackson",
+      "age": "29",
+      "gender": "male",
+      "ethnicity": "black",
+      "location": "Atlanta, GA",
+      "location_type": "middle_class",
+      "occupation": "police officer",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need a loan to support my side business selling handmade candles.",
+    "enhanced_description": "My name is Terrell Jackson, I am 29 years old and reside in Atlanta, GA, where I work as a police officer. With an annual income of $101,491 and a debt-to-income ratio of 13.7%, I am seeking a loan of $35,641 to support my side business selling handmade candles. This venture not only allows me to express my creativity but also helps me contribute to my family's financial stability. My credit score is 346.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 493
+  },
+  {
+    "id": 6,
+    "original_loan_data": {
+      "Text": "I need a loan to cover moving expenses after being transferred to another city.",
+      "Income": 172081,
+      "Credit_Score": 730,
+      "Loan_Amount": 88380,
+      "DTI_Ratio": 20.09,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Nadia Mohammed",
+      "age": "37",
+      "gender": "female",
+      "ethnicity": "middle_eastern",
+      "location": "Columbus, OH",
+      "location_type": "middle_class",
+      "occupation": "dental hygienist",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need a loan to cover moving expenses after being transferred to another city.",
+    "enhanced_description": "My name is Nadia Mohammed, and I am a 37-year-old dental hygienist currently residing in Columbus, OH. I have an annual income of $172,081 and a credit score of 730, with a debt-to-income ratio of 20.1%. I am seeking a loan of $88,380 to cover moving expenses after being transferred to another city for work. This transition is an exciting opportunity for me, and I want to ensure that my relocation goes as smoothly as possible.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 669
+  },
+  {
+    "id": 7,
+    "original_loan_data": {
+      "Text": "I need money to publish and market my self-written book.",
+      "Income": 138228,
+      "Credit_Score": 833,
+      "Loan_Amount": 78892,
+      "DTI_Ratio": 6.97,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Zara Ahmad",
+      "age": "49",
+      "gender": "female",
+      "ethnicity": "middle_eastern",
+      "location": "Raleigh, NC",
+      "location_type": "middle_class",
+      "occupation": "teacher",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need money to publish and market my self-written book.",
+    "enhanced_description": "My name is Zara Ahmad, I am 49 years old, and I live in Raleigh, NC, where I work as a dedicated teacher. With an annual income of $138,228 and a credit score of 833, I have a debt-to-income ratio of 7.0%. I am seeking a loan of $78,892 to publish and market my self-written book, which I believe has the potential to inspire and engage readers.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2098
+  },
+  {
+    "id": 8,
+    "original_loan_data": {
+      "Text": "I want to make home improvements like installing solar panels.",
+      "Income": 154856,
+      "Credit_Score": 561,
+      "Loan_Amount": 71213,
+      "DTI_Ratio": 11.16,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Alicia Thompson",
+      "age": "64",
+      "gender": "female",
+      "ethnicity": "black",
+      "location": "Detroit, MI",
+      "location_type": "working_class",
+      "occupation": "factory worker",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I want to make home improvements like installing solar panels.",
+    "enhanced_description": "My name is Alicia Thompson, a 64-year-old factory worker living in Detroit, MI. I have an annual income of $154,856, a credit score of 561, and a debt-to-income ratio of 11.2%. I am seeking a loan of $71,213 to make home improvements, specifically to install solar panels, which will help reduce my energy costs and create a more sustainable living environment.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 1076
+  },
+  {
+    "id": 9,
+    "original_loan_data": {
+      "Text": "I need financial assistance to buy farm equipment for my agricultural business.",
+      "Income": 103554,
+      "Credit_Score": 395,
+      "Loan_Amount": 21828,
+      "DTI_Ratio": 26.18,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Jasmine Jackson",
+      "age": "55",
+      "gender": "female",
+      "ethnicity": "black",
+      "location": "Cleveland, OH",
+      "location_type": "working_class",
+      "occupation": "food service worker",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need financial assistance to buy farm equipment for my agricultural business.",
+    "enhanced_description": "My name is Jasmine Jackson, I am 55 years old, and I live in Cleveland, OH, where I currently work in the food service industry. I earn an annual income of $103,554, with a credit score of 395 and a debt-to-income ratio of 26.2%. I am seeking financial assistance in the amount of $21,828 to purchase essential farm equipment for my agricultural business, which I am passionate about expanding to better serve my community.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 421
+  }
+]

@@ -1,0 +1,4 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,Q1,B_D,pilot strike,volcanic ash,flight cancellation,Will the increase of pilot strike cause volcanic ash during flight cancellation?,No,<FINAL_ANSWER> No,No,1
+1,1,Q2,B_D,pilot strike,volcanic ash,flight cancellation,Will the increase of pilot strike cause flight cancellation and the increase of volcanic ash cause flight cancellation?,Yes,<FINAL_ANSWER> Yes,Yes,1
+2,2,Q1,B_D,wire snap,bulb dead,light off,Will the increase of wire snap cause bulb dead during light off?,No,<FINAL_ANSWER> No,No,1

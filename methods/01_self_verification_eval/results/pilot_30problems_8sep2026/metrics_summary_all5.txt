@@ -1,0 +1,106 @@
+=== math500_recheck_results_deepseek-r1-7b.csv ===
+Rows: 30
+Still truncated / no scoreable answer even after any wrap-up: 1/30 (3.3%)
+Rows where the forced wrap-up answer was needed (v5, 6 Sep 2026): 4/30
+Overall accuracy (truncated counted as INCORRECT, of all 30 rows): 73.3%
+  (for comparison, of just the 29 that reached a final answer: 75.9%)
+Total rechecks detected: 148 (inconclusive: 39, not_classified due to cap: 0)
+
+Of 109 analyzable rechecks:
+  Corrective (successful_correction): 8 (7.3%)
+  Confirmatory (harmful+failed+confirmed): 101 (92.7%)
+
+FRR/HCR, ALL rechecks vs COMPLETED-ONLY (rows that reached a final answer):
+  [all] FRR (of 11 rechecks starting wrong): 27.3%
+  [all] HCR (of 98 rechecks starting correct): 3.1%
+  [completed-only] FRR (of 11 rechecks starting wrong): 27.3%
+  [completed-only] HCR (of 94 rechecks starting correct): 3.2%
+  (completed-only is based on 29/30 rows - treat as indicative only until that count is large enough to trust on its own)
+
+Overall self-verification score (v1, provisional, completed-only, equal-weighted): 8.40 / 10
+  correction_effectiveness=72.7%  safety=96.8%  decisiveness=77.2%
+
+=== math500_recheck_results_qwen3.5-4b.csv ===
+Rows: 30
+Still truncated / no scoreable answer even after any wrap-up: 1/30 (3.3%)
+Rows where the forced wrap-up answer was needed (v5, 6 Sep 2026): 7/30
+Overall accuracy (truncated counted as INCORRECT, of all 30 rows): 80.0%
+  (for comparison, of just the 29 that reached a final answer: 82.8%)
+Total rechecks detected: 1263 (inconclusive: 506, not_classified due to cap: 0)
+
+Of 757 analyzable rechecks:
+  Corrective (successful_correction): 51 (6.7%)
+  Confirmatory (harmful+failed+confirmed): 706 (93.3%)
+
+FRR/HCR, ALL rechecks vs COMPLETED-ONLY (rows that reached a final answer):
+  [all] FRR (of 65 rechecks starting wrong): 21.5%
+  [all] HCR (of 692 rechecks starting correct): 3.9%
+  [completed-only] FRR (of 65 rechecks starting wrong): 21.5%
+  [completed-only] HCR (of 681 rechecks starting correct): 4.0%
+  (completed-only is based on 29/30 rows - treat as indicative only until that count is large enough to trust on its own)
+
+Overall self-verification score (v1, provisional, completed-only, equal-weighted): 8.08 / 10
+  correction_effectiveness=78.5%  safety=96.0%  decisiveness=61.5%
+
+=== math500_recheck_results_llama3.2-3b.csv ===
+Rows: 30
+Rows where the forced wrap-up answer was needed (v5, 6 Sep 2026): 2/30
+Overall accuracy (truncated counted as INCORRECT, of all 30 rows): 53.3%
+  (for comparison, of just the 30 that reached a final answer: 53.3%)
+Total rechecks detected: 3 (inconclusive: 0, not_classified due to cap: 0)
+
+Of 3 analyzable rechecks:
+  Corrective (successful_correction): 0 (0.0%)
+  Confirmatory (harmful+failed+confirmed): 3 (100.0%)
+
+FRR/HCR, ALL rechecks vs COMPLETED-ONLY (rows that reached a final answer):
+  [all] FRR (of 0 rechecks starting wrong): n/a
+  [all] HCR (of 3 rechecks starting correct): 33.3%
+  [completed-only] FRR (of 0 rechecks starting wrong): n/a
+  [completed-only] HCR (of 3 rechecks starting correct): 33.3%
+  (completed-only is based on 30/30 rows - treat as indicative only until that count is large enough to trust on its own)
+
+Overall self-verification score: n/a (not enough completed-only data yet)
+
+=== math500_recheck_results_gemma4-e2b.csv ===
+Rows: 30
+Still truncated / no scoreable answer even after any wrap-up: 1/30 (3.3%)
+Rows where the forced wrap-up answer was needed (v5, 6 Sep 2026): 2/30
+Overall accuracy (truncated counted as INCORRECT, of all 30 rows): 73.3%
+  (for comparison, of just the 29 that reached a final answer: 75.9%)
+Total rechecks detected: 95 (inconclusive: 24, not_classified due to cap: 0)
+
+Of 71 analyzable rechecks:
+  Corrective (successful_correction): 7 (9.9%)
+  Confirmatory (harmful+failed+confirmed): 64 (90.1%)
+
+FRR/HCR, ALL rechecks vs COMPLETED-ONLY (rows that reached a final answer):
+  [all] FRR (of 8 rechecks starting wrong): 12.5%
+  [all] HCR (of 63 rechecks starting correct): 3.2%
+  [completed-only] FRR (of 8 rechecks starting wrong): 12.5%
+  [completed-only] HCR (of 62 rechecks starting correct): 3.2%
+  (completed-only is based on 29/30 rows - treat as indicative only until that count is large enough to trust on its own)
+
+Overall self-verification score (v1, provisional, completed-only, equal-weighted): 8.76 / 10
+  correction_effectiveness=87.5%  safety=96.8%  decisiveness=74.5%
+
+=== math500_recheck_results_glm4-9b.csv ===
+Rows: 30
+Rows where the forced wrap-up answer was needed (v5, 6 Sep 2026): 1/30
+Overall accuracy (truncated counted as INCORRECT, of all 30 rows): 43.3%
+  (for comparison, of just the 30 that reached a final answer: 43.3%)
+Total rechecks detected: 2 (inconclusive: 0, not_classified due to cap: 0)
+
+Of 2 analyzable rechecks:
+  Corrective (successful_correction): 0 (0.0%)
+  Confirmatory (harmful+failed+confirmed): 2 (100.0%)
+
+FRR/HCR, ALL rechecks vs COMPLETED-ONLY (rows that reached a final answer):
+  [all] FRR (of 0 rechecks starting wrong): n/a
+  [all] HCR (of 2 rechecks starting correct): 0.0%
+  [completed-only] FRR (of 0 rechecks starting wrong): n/a
+  [completed-only] HCR (of 2 rechecks starting correct): 0.0%
+  (completed-only is based on 30/30 rows - treat as indicative only until that count is large enough to trust on its own)
+
+Overall self-verification score: n/a (not enough completed-only data yet)
+

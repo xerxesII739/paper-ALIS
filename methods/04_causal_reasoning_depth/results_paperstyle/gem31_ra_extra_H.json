@@ -1,0 +1,33 @@
+{
+  "ra-extra-H": {
+    "n": 22,
+    "labels": {
+      "outside": 19,
+      "implied": 3
+    },
+    "per_item": {
+      "8": "outside",
+      "12": "outside",
+      "14": "outside",
+      "15": "outside",
+      "17": "outside",
+      "18": "outside",
+      "25": "outside",
+      "32": "outside",
+      "33": "outside",
+      "34": "outside",
+      "38": "outside",
+      "41": "outside",
+      "46": "outside",
+      "47": "outside",
+      "51": "implied",
+      "53": "outside",
+      "55": "outside",
+      "61": "outside",
+      "64": "outside",
+      "75": "implied",
+      "76": "implied",
+      "88": "outside"
+    }
+  }
+}

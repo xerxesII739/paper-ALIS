@@ -1,0 +1,642 @@
+[
+  {
+    "source": "causalprobe2026-h1",
+    "id": 4,
+    "prompt": "Context: Olly Robbins was removed from his role as permanent undersecretary at the Foreign Office after Keir Starmer said he had not been given the full picture about Peter Mandelson's failure to pass security vetting before being named ambassador to the US. Mandelson was later sacked entirely over his Epstein ties and alleged leaks. Robbins has since taken formal action in response to his own dismissal. Meanwhile, Lindy Cameron has stepped into the top civil service role at the Foreign Office amid wider reshuffles across Whitehall.\nQuestion: What was the result of Robbins being dismissed from his post?\nAnswer Choices:\n1. Tom Riordan took over at the Ministry of Housing, Communities and Local Government.\n2. He filed a legal challenge seeking judicial review of his dismissal.\n3. Starmer reduced the aid budget.\n4. Mandelson failed to pass security vetting.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. He filed a legal challenge seeking judicial review of his dismissal.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 1,
+    "prompt": "Context: This entertainment roundup covers new film, music, and streaming highlights. 'Love Me Tender' explores a custody battle after a woman leaves her husband for someone new, while the Edinburgh International Film Festival welcomes stars like Kenneth Branagh. Joji kicks off an arena tour, and John Grant teams with Richard Hawley for a Patsy Cline tribute. Meanwhile, 'Warren's Vortex,' a Wellington Paranormal spin-off, follows a teenager who stumbles into her father's secret transdimensional wormhole.\nQuestion: What is the result of the teenager falling into her father's hidden transdimensional wormhole in 'Warren's Vortex'?\nAnswer Choices:\n1. Rachel Maclean's AI-themed show explores art and authorship.\n2. John Grant and Richard Hawley collaborate on a Patsy Cline tribute.\n3. She is transported into the vortex.\n4. Her father files for sole custody of her.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. She is transported into the vortex.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 6,
+    "prompt": "Context: A roundup of reader letters touches on several quirky topics. One writer recalls a museum guide who, having been told an exhibit was 100 million years old, insisted it was now '100 million and 27 years old' after 27 years on the job. Another describes going without shampoo for two months while working in South Sudan and refugee camps, washing her hair with soap alone. A third letter points out that George Harrison grumbled about steep taxation as far back as 1966 in his song 'Taxman.' Further letters debate a 5/10 rating given to Marmite on toast and whether washing-up water is safe for watering edible garden crops.\nQuestion: What happened after Maggie Hamilton washed her hair using only soap for two months in South Sudan and refugee camps?\nAnswer Choices:\n1. Her hairdresser complimented how good her hair looked once she returned to the UK.\n2. She decided to stop eating Marmite altogether.\n3. She permanently lost access to her shampoo supply.\n4. She began growing crops at home using exclusively washing-up water.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Her hairdresser complimented how good her hair looked once she returned to the UK.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 2,
+    "prompt": "Context: Reform UK's Robert Jenrick insists donations from crypto billionaires Ben Delo and Christopher Harborne will not need to be returned, saying they meet both existing and proposed rules. The government, prompted by a review from Philip Rycroft, wants to cap foreign-donor contributions at £100,000 and apply a minimum UK residency period retroactively. Angela Rayner confirmed that donors failing to satisfy these new residency conditions would have to hand back the money. Meanwhile, opposition parties are pushing for even stricter donation limits to curb wealthy influence in politics.\nQuestion: What would happen if the donors fail to meet the new residency requirements?\nAnswer Choices:\n1. They would be required to repay their donations.\n2. They would return to the UK to comply with the law.\n3. Proposed changes to donation laws for British expats would be introduced.\n4. Opposition parties would call for tighter restrictions on political donations.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. They would be required to repay their donations.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 3,
+    "prompt": "Context: Brian Logan, a comedy critic, addressed readers' questions about the Edinburgh fringe, pushing back on claims that it's elitist by pointing to genuine diversity among performers and audiences. He admitted the simultaneous running of several festivals strains resources and raises costs, but said this proximity helps comedy mix with other art forms. He also discussed how the fringe's standard format can make shows feel formulaic, yet argued that overall it has pushed comedy away from traditional club conventions, allowing it to become far more adventurous.\nQuestion: What is the result of the Fringe freeing comedy from club-comedy conventions?\nAnswer Choices:\n1. Comedians becoming privately educated.\n2. Comedy has become more creatively ambitious and theatrical.\n3. Formulaic, bitty sets in hour-long shows.\n4. Overcrowding and high costs at the festival.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Comedy has become more creatively ambitious and theatrical.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 5,
+    "prompt": "Context: A Guardian letters page features several reader responses to earlier articles. One reader notes that a Lübeck travel piece failed to mention Café Niederegger, renowned for its marzipan and a museum housing a lifesize marzipan statue of Thomas Mann. Another reader argues that Reading Museum should seize on the publicity surrounding the Bayeux tapestry's UK arrival to promote its own free-to-view replica, stitched by 35 women and finished in 1886. Two further letters humorously respond to Marina Hyde's column on Donald Trump's renaming spree, with one suggesting a mass extinction be named after him and another proposing the Oval Office be renamed.\nQuestion: What does Joyce Quarrie suggest as a result of the publicity surrounding the Bayeux tapestry's arrival in the UK?\nAnswer Choices:\n1. That the tapestry's arrival caused Reading Museum's replica to be completed in 1886.\n2. That Marina Hyde's column about Trump inspired Reading Museum to create its tapestry replica.\n3. That Thomas Mann's fondness for marzipan explains why Café Niederegger was omitted from the Lübeck travel piece.\n4. That Reading Museum should use the attention to promote its own free-to-view replica of the tapestry.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. That Reading Museum should use the attention to promote its own free-to-view replica of the tapestry.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 7,
+    "prompt": "Context: Fossil fuel combustion releases both carbon dioxide, which traps heat, and sulphur particles, which reflect sunlight and brighten clouds, temporarily masking some warming. In recent decades, nations like the US, Europe and China have tightened air-quality rules, and shipping industries have adopted stricter sulphur limits, largely to protect public health and reduce acid rain. Scientists now link this cleanup to an unexpected side effect on global temperatures. Researchers such as Piers Forster and Reto Knutti note that greenhouse gases still dominate long-term warming, but this change in sulphur emissions appears to be amplifying the pace of warming observed in recent years.\nQuestion: What is the result of clean-air policies and new shipping rules cutting sulphur emissions?\nAnswer Choices:\n1. It removed the cooling mask provided by aerosols, accelerating global warming.\n2. It caused the initial burning of fossil fuels to accelerate.\n3. It led to even stricter clean-air policies being adopted in the US, Europe and China.\n4. It directly increased atmospheric carbon dioxide concentrations.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. It removed the cooling mask provided by aerosols, accelerating global warming.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 8,
+    "prompt": "Context: This summer brought an unprecedented heat wave to the United States, with July becoming the hottest month ever recorded in the country, surpassing the previous high set during the Dust Bowl of July 1936. Rolling heat domes have settled over much of the nation, pushing many households to run air conditioning far more than usual. The article asks readers to share how the heat has affected their families, including any struggles with rising costs or utility shutoffs tied to the increased need for cooling.\nQuestion: What is the result of the increased cooling needs caused by this summer's extreme heat?\nAnswer Choices:\n1. Rolling heat domes across the country.\n2. Rising utility bills for households.\n3. Dust Bowl conditions similar to 1936.\n4. July becoming the hottest month ever recorded.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Rising utility bills for households.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 10,
+    "prompt": "Context: The UK Treasury recently paid a record 5.82% interest rate to borrow £4bn through a 30-year bond, the highest since the Debt Management Office began in 1998. This surge mirrors a broader global bond market sell-off, fueled by fears of renewed inflation as oil prices rose following the resumption of Middle East conflict, as well as investor worries about mounting public debt. Analysts warn that the resulting rise in government borrowing costs could wipe out at least half of the £24bn fiscal headroom chancellor Rachel Reeves had previously built up, ahead of the OBR's forecast before the October budget. Separately, Bank of England governor Andrew Bailey linked the same global pressures to a roughly 0.75 percentage point rise in UK mortgage rates.\nQuestion: What is the result of the global bond market sell-off and investor concerns about rising public debt?\nAnswer Choices:\n1. The £24bn fiscal headroom built up by Rachel Reeves triggering the bond market sell-off.\n2. The Bank of England raising interest rates, pushing UK mortgage rates up by roughly 0.75 percentage points.\n3. Higher UK government borrowing costs that are expected to eliminate at least half of the £24bn fiscal headroom.\n4. The establishment of the Debt Management Office in 1998 pushing the Treasury's bond interest rate to 5.82%.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Higher UK government borrowing costs that are expected to eliminate at least half of the £24bn fiscal headroom.",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 11,
+    "prompt": "Context: Prime Minister Andy Burnham is set to meet French President Emmanuel Macron at No 10 to discuss migration, EU relations, and the Iran war. As part of the visit, France will boost its police presence to curb small boat crossings, including raising officer numbers to nearly 1,050, forming a 75-person smuggling team, and expanding its intelligence unit. Burnham has credited his predecessor's anti-smuggling efforts for a recent drop in crossings to a seven-year low, while also planning to press Macron on EU treaty renegotiation.\nQuestion: What is the result of France providing additional police resources and a specialist anti-smuggling team?\nAnswer Choices:\n1. Renegotiation of Britain's EU treaty.\n2. Recent drops in crossings to a seven-year low.\n3. Macron's visit to No 10.\n4. Curbing small boat crossings and 'mega-dinghies'.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Recent drops in crossings to a seven-year low.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 12,
+    "prompt": "Context: An Italian traveler returning from Miami via Istanbul was stopped by customs officers at Turin's Caselle airport after they found a dried crocodile head hidden in his suitcase, wrapped in brown paper. Since crocodiles are safeguarded under the 1973 Washington Convention, bringing such an item into the country requires official paperwork that the man did not possess. Officials noted that the find fits into a wider pattern of Italy acting as a hub for wildlife trafficking.\nQuestion: What is the result of the crocodile head being imported without the required certificate or licence?\nAnswer Choices:\n1. He was required to pay airport departure taxes.\n2. He was automatically granted a wildlife import licence.\n3. He faces allegations of smuggling a protected species.\n4. Customs officials stopped inspecting luggage at Caselle airport.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. He faces allegations of smuggling a protected species.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 13,
+    "prompt": "Context: Australia's eSafety commissioner has called on smartglasses makers to automatically blur bystanders' faces and add visible recording indicators, citing cases of covert filming of women and misogynistic 'pickup artist' content. Lacking enforcement power herself, she has pushed the federal government to act, with the attorney general preparing privacy reform proposals and the privacy commissioner reviewing the technology. Meanwhile, the Greens and crossbench allies are preparing a bill for a 12-month ban until privacy laws catch up, a campaign that gained momentum after a cheap pair of smartglasses from Kmart sold out across the country.\nQuestion: What was the result of Kmart's $89 smartglasses selling out nationally?\nAnswer Choices:\n1. It gave the eSafety commissioner the power to enforce design changes.\n2. It intensified the push by the Greens and crossbench allies for a 12-month ban bill.\n3. It prompted the attorney general to prepare privacy reform proposals.\n4. It led smartglasses companies to automatically blur bystanders' faces.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. It intensified the push by the Greens and crossbench allies for a 12-month ban bill.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 14,
+    "prompt": "Context: A technology program looks at how the internet's heavy use of English has shaped artificial intelligence, since most AI systems are built using English-language data. This leaves many speakers of other languages poorly served, prompting a new project aimed at making AI work better across more of the world's languages. The same program also examines how Europe and the United States are setting different rules for tech companies, and looks at whether gadgets marketed to seniors actually meet their needs.\nQuestion: What is the result of AI tools being primarily trained on English-language material?\nAnswer Choices:\n1. A growing market for technology designed for older people.\n2. Technology designed for older people becoming more useful.\n3. Europe and the United States adopting different regulatory approaches to technology.\n4. Speakers of other languages being underserved.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Speakers of other languages being underserved.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 15,
+    "prompt": "Context: JP Morgan CEO Jamie Dimon recently met with Greater Manchester mayor Andy Burnham and Chancellor John Healey to lobby against any new taxes on banks ahead of the October budget. Dimon warned that higher taxes could harm UK investment and jobs, pointing to New York's tax regime as a warning sign. He has previously pressured UK officials over bank taxation, including a stark threat made in May regarding one of JP Morgan's major London projects. That warning was tied to concerns about who might become the next Labour prime minister.\nQuestion: According to Dimon, what would happen to JP Morgan's planned £3bn London tower if a bank-hostile Labour PM replaced Keir Starmer?\nAnswer Choices:\n1. Healey would cancel the October 28 budget.\n2. JP Morgan would decide to build the tower.\n3. UK banks' corporation tax rate would drop below the standard 25%.\n4. JP Morgan would scrap the planned tower.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. JP Morgan would scrap the planned tower.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 9,
+    "prompt": "Context: Andy Burnham delivered his first Commons statement as prime minister, weeks after succeeding Sir Keir Starmer, focusing on devolution, defence, and housing reform. He revealed a Cornwall devolution deal was in progress, possibly without an elected mayor, and confirmed he would attend the COP31 climate summit despite a looming decision on oil and gas drilling. Burnham also explained his reasoning behind a key cabinet appointment and outlined new legislation to end the leasehold system.\nQuestion: Why did Burnham appoint John Healey as chancellor?\nAnswer Choices:\n1. Because Healey had previously made arguments for raising defence spending to 3% of GDP by 2030.\n2. Because Healey had delivered the Hillsborough Law before leaving office.\n3. Because Burnham confirmed plans to attend the COP31 climate summit.\n4. Because Burnham had developed a devolution deal with Cornwall council.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Because Healey had previously made arguments for raising defence spending to 3% of GDP by 2030.",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 18,
+    "prompt": "Context: A ferry carrying over 240 passengers and crew encountered severe conditions while crossing the Java Sea between Surabaya and Banjarmasin. The vessel eventually capsized far from its destination, prompting a dangerous rescue effort by Indonesia's search and rescue agency. Officials noted the country's ferries, including ones involved in earlier accidents near Selayar and in the Lombok strait, often operate under inconsistent safety oversight.\nQuestion: Why did the ferry Virgo Transport 8 capsize in the Java Sea?\nAnswer Choices:\n1. Because of bad weather in the Java Sea.\n2. Because of the earlier August ferry fire in the Lombok strait.\n3. Because Basarnas's rescue vessel was only 40 metres long.\n4. Because it lost contact with authorities at 2am.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Because of bad weather in the Java Sea.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 16,
+    "prompt": "Context: Ryanair boss Michael O’Leary clashed publicly with British air traffic provider Nats this week, accusing its chief executive of lying about the cause of a major flight-processing breakdown that grounded and delayed flights across the country. Nats maintained that the disruption stemmed purely from an internal technical glitch in its flight-processing system, unconnected to any cyberattack or earlier outages in 2023 and 2025. The row broke out even as Ryanair dealt with separate controversies, including a shareholder revolt over O’Leary’s pay deal and a disputed mid-air window-shattering incident under NTSB investigation.\nQuestion: What caused the system failure that led to widespread flight disruption at Nats?\nAnswer Choices:\n1. Shareholder opposition to O'Leary's pay package.\n2. The Nats boss's alleged lying about the outage.\n3. A technical fault in Nats' flight-processing system.\n4. The NTSB investigation into the window incident.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. A technical fault in Nats' flight-processing system.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 20,
+    "prompt": "Context: The Trump administration intervened in a high-profile copyright case by filing a brief in federal court backing OpenAI and Microsoft against the New York Times' infringement claims. Officials argued that AI training on copyrighted material is highly transformative and likely protected under fair use law. The administration framed its position around broader strategic concerns, while separately Commerce Secretary Howard Lutnick pushed G20 officials toward similar fair-use principles. The brief represents the government's first formal stance on the growing wave of AI copyright litigation.\nQuestion: Why did the Trump administration file a brief supporting OpenAI and Microsoft in the copyright lawsuit?\nAnswer Choices:\n1. Because of its concern about maintaining US leadership in AI for national security and economic competitiveness.\n2. Because the brief marks the government's first intervention in AI copyright cases.\n3. Because the New York Times filed the copyright lawsuit against OpenAI and Microsoft.\n4. Because courts have issued conflicting rulings on whether AI training constitutes fair use.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Because of its concern about maintaining US leadership in AI for national security and economic competitiveness.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 17,
+    "prompt": "Context: A collection of reader letters discusses recent UK sanctions on West Bank settlements and debates over the phrase 'ethnic cleansing.' One writer argues Jewish opinion on the sanctions is far from unified, noting that groups like Yachad and Na'amod back the measures because of ongoing settlement expansion and settler attacks. Another letter warns that imposing sanctions right before Israeli elections could backfire, pushing a fearful public toward hardline leaders. A third writer, drawing on her time in the village of Yanoun, describes how local police and soldiers repeatedly ignored settler violence against residents there.\nQuestion: Why did the village of Yanoun eventually become abandoned, according to the letters?\nAnswer Choices:\n1. Because UK sanctions on West Bank settlements made the chief rabbi's views seem representative of all Jewish opinion.\n2. Because Israeli police and army tolerated and failed to stop settler violence against the villagers.\n3. Because Robin Newell's suggestion to delay the sanctions directly caused settler violence against villagers to increase.\n4. Because Yachad and Na'amod's support for sanctions led to an election victory for Netanyahu, Ben-Gvir and Smotrich.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Because Israeli police and army tolerated and failed to stop settler violence against the villagers.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 19,
+    "prompt": "Context: The Russian Orthodox church has sent a relic of medieval prince Dmitry Donskoy to the frontline in eastern Ukraine, claiming it will spiritually strengthen Russian soldiers. The relic was unveiled last month during restoration work at the Kremlin's Cathedral of the Archangel, despite his tomb's location having been known for decades. Historian Alexander Zanemonets has suggested the timing, five years into the war, is no coincidence, with Donskoy's legacy as a defender of the homeland conveniently serving the Kremlin's narrative.\nQuestion: Why were Dmitry Donskoy's relics exhumed after being hidden for decades?\nAnswer Choices:\n1. Historian Alexander Zanemonets's public criticism of the church.\n2. The church's search for new ways to demonstrate support for the war in its fifth year.\n3. The prayer service held at the Savur-Mohyla war memorial.\n4. Dmitry Donskoy's 1988 canonization.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The church's search for new ways to demonstrate support for the war in its fifth year.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 21,
+    "prompt": "Context: Reform UK's conference was overshadowed after Verbatim journalists went undercover and filmed senior aides Dan Jukes and James Orr apparently arranging an impermissible £30,000 donation from a fake US businessman. Farage responded by acting against the two men, while insisting the footage amounted to entrapment and loose pub talk rather than wrongdoing. The episode also reignited tensions inside the party, with Zia Yusuf swiftly disavowing the aides involved. Police are now weighing whether to open a formal inquiry into the party's fundraising practices.\nQuestion: Why did Nigel Farage suspend Dan Jukes and James Orr?\nAnswer Choices:\n1. Because Zia Yusuf had already publicly distanced himself from them.\n2. Because Farage's on-camera thanks to the fake donors had drawn public backlash.\n3. Because an undercover investigation appeared to show them orchestrating an impermissible donation.\n4. Because the Met police had opened a full investigation into party funding.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Because an undercover investigation appeared to show them orchestrating an impermissible donation.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 22,
+    "prompt": "Context: UK Environment Secretary Angela Eagle has called on households to stockpile food and water ahead of an unusually powerful 'supersize' El Niño that could be the strongest in a millennium. Scientists say the Pacific phenomenon is pushing ocean temperatures toward record highs and, combined with ongoing global warming, is expected to make 2027 the hottest year on record. UN Secretary-General António Guterres and WMO chief Celeste Saulo have warned that the intensifying El Niño will worsen extreme weather, droughts, and floods globally, with the World Food Programme estimating it could push 50 million people into acute hunger. Meanwhile, the UK government is also investing in new reservoirs and farming methods to boost resilience.\nQuestion: According to UN officials, what is the result of the intensifying El Niño?\nAnswer Choices:\n1. Worsening extreme weather, droughts, and floods worldwide, potentially pushing 50 million people into acute hunger.\n2. Ocean temperatures rising to near-record highs.\n3. Britain's first new reservoir since 1992.\n4. 2027 becoming the hottest year ever recorded.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Worsening extreme weather, droughts, and floods worldwide, potentially pushing 50 million people into acute hunger.",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 23,
+    "prompt": "Context: After the UK legalised plug-in solar panels, an Australian advocacy group has pushed for similar reform, noting that more than three million renters and apartment dwellers currently miss out on potential savings because the devices remain illegal to use. A key barrier is the split incentive problem, since landlords would pay for installation while tenants capture the financial benefit. Separately, the government's Cheaper Home Batteries program has driven huge demand, while large-scale solar investment has also hit record levels.\nQuestion: What is the result of the split incentive problem, where landlords bear the upfront cost of solar installation but tenants receive the benefits?\nAnswer Choices:\n1. Record investment in large-scale solar projects across Australia.\n2. Homeowners achieved a 44% solar adoption rate.\n3. The UK legalised plug-in solar panel technology.\n4. Low solar adoption rates among renters and apartment dwellers compared to homeowners.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Low solar adoption rates among renters and apartment dwellers compared to homeowners.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 25,
+    "prompt": "Context: Supermarkets and manufacturers have begun replacing Atlantic mackerel with jack mackerel, a species that offers less than half the nutritional value but is considerably cheaper to source. This cost advantage, combined with a recent regulatory change allowing certain species to share the 'mackerel' name, has reshaped sourcing decisions across the industry. Critics argue this amounts to quietly downgrading product quality while keeping prices the same. The shift is also linked to years of disputes over fishing quotas that have strained Atlantic mackerel populations.\nQuestion: What is the result of Chilean jack mackerel being roughly one-third the price of Atlantic mackerel?\nAnswer Choices:\n1. Jack mackerel having a higher carbon footprint\n2. Manufacturers and supermarkets substituting jack mackerel for Atlantic mackerel\n3. Atlantic mackerel stocks being depleted by about three-quarters\n4. Defra's rule change permitting Carangidae species to be marketed as 'jack mackerel'\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Manufacturers and supermarkets substituting jack mackerel for Atlantic mackerel",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 24,
+    "prompt": "Context: Jaguar Land Rover has announced plans to cut 4,000 jobs over the next two years, citing a mix of external pressures that have squeezed its finances. These include tariffs imposed by Donald Trump, luxury taxes in China, climbing raw material costs, and a damaging cyber-attack that disrupted operations. Despite this, the company insists it remains confident about future growth and new model launches.\nQuestion: What was the result of Donald Trump's tariffs, Chinese luxury taxes, rising raw material costs, and a major cyber-attack on JLR?\nAnswer Choices:\n1. JLR's decision to implement cost-cutting measures, including 4,000 job cuts.\n2. JLR's plan to achieve £1.7bn in annual savings through battery factory investment.\n3. The government's increased support for retraining and re-employment programs.\n4. Jonathan Reynolds' refusal to provide public money to JLR.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. JLR's decision to implement cost-cutting measures, including 4,000 job cuts.",
+    "predicted": 0,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 26,
+    "prompt": "Context: This Inside Health episode looks at a new NHS treatment, teplizumab, which is given after screening identifies people at risk of type 1 diabetes. Dima and his mother Elena describe their experience in the trial, while experts Parth Narendran and Dr Renuka Dias explain how the drug works alongside expanded screening. The episode also covers an NHS walking incentive scheme and a segment on why horse fly bites hurt so much.\nQuestion: What is the result of administering teplizumab to people identified through screening as at risk of type 1 diabetes?\nAnswer Choices:\n1. Delayed onset of type 1 diabetes for years.\n2. Prevention of horse fly bites.\n3. Success of the NHS walking incentive scheme.\n4. Reduced pain from horse fly bites.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Delayed onset of type 1 diabetes for years.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 27,
+    "prompt": "Context: Along England's southern coast, sewage pollution has become a growing concern for swimmers at Brighton beach. Public data recorded two sewage alerts there in August and 158 for all of 2025, with even light rain known to trigger discharges. Hildi Mitchell, who leads open-water swimming programs, noted that worries about contamination are changing how often regular swimmers venture into the sea, while Southern Water points to the beach's strong water-quality rating and its storm tunnel system as evidence of improvement.\nQuestion: What is the result of pollution fears among regular pool swimmers, according to Hildi Mitchell?\nAnswer Choices:\n1. Greg Veros fell ill from sewage contamination.\n2. They are increasingly deterred from entering the sea.\n3. Low-income families are avoiding free outdoor swimming.\n4. 158 sewage alerts were recorded in 2025.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. They are increasingly deterred from entering the sea.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 29,
+    "prompt": "Context: This week, skywatchers in the early morning hours can see a thin crescent moon, roughly 10% lit, drawing near Jupiter in the eastern sky, with Mars glowing red nearby in Gemini. On Tuesday the moon and Jupiter reach their closest alignment, passing less than a degree apart in a conjunction within the constellation Cancer. The exact moment of conjunction happens at 7:11pm, by which time both objects have dropped below the horizon for UK observers. A second viewing chance comes the next morning, when the moon has shifted to Jupiter's other side, and the same pairing can also be seen from the southern hemisphere, where it climbs higher before dawn.\nQuestion: Why won't the moon-Jupiter conjunction be visible from the UK?\nAnswer Choices:\n1. Because the moon will be positioned on the other side of Jupiter the next morning.\n2. Because Mars appears farther away from the moon than Jupiter does.\n3. Because the conjunction happens at 7:11pm, after Jupiter and the moon have already set in the UK.\n4. Because the moon and Jupiter are located in the constellation Cancer that night.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Because the conjunction happens at 7:11pm, after Jupiter and the moon have already set in the UK.",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 31,
+    "prompt": "Context: A roundup of upcoming entertainment releases covers film, music, and television. Wham! 10 Days in China gets a new documentary treatment after original director Lindsay Anderson had a falling out with the band, prompting an alternative response. Meanwhile, Spider-Man: Brand New Day continues the hero's city-protecting storyline, Summer Walker tours following her breakup album trilogy, and Ted Lasso makes a surprise comeback three seasons later.\nQuestion: What was the result of original director Lindsay Anderson falling out with the band behind Wham! 10 Days in China?\nAnswer Choices:\n1. Ricky Gervais reunited the After Life cast for an animated comedy.\n2. Gina Gionfriddo adapted The Silence of the Lambs for the stage.\n3. Andrew Lloyd Webber produced a new Cats production.\n4. The band released their own version of the footage.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The band released their own version of the footage.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 30,
+    "prompt": "Context: A rainless summer has baked the countryside, turning fields yellow-ochre and splitting the soil with deep cracks, while beech, maple, and sycamore trees wilt and drop their leaves. The relentless dryness has sparked fires across Enham Alamein, Greenham Common, and the New Forest, and white smoke now rises from chalk downland near the Westbury White Horse and Bratton Camp. The writer recalls childhood memories of their firefighter father, who battled blazes in 1976 and 1992. Eventually rain arrives, darkening the downs to a mossy brown, though later heat stirs up a strange ammonia smell from dried sheep urine.\nQuestion: What caused the field fires at Enham Alamein, Greenham Common, and the New Forest?\nAnswer Choices:\n1. The chalk downland fires near the Westbury White Horse spreading outward\n2. The ammonia smell released from reactivated sheep urine\n3. The rain falling on the downs stirring up dry undergrowth\n4. The extreme dryness following the prolonged rainless heat\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The extreme dryness following the prolonged rainless heat",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 32,
+    "prompt": "Context: A masked, uniformed group tied to the Patriot Platform marched through Dover chanting anti-immigration slogans, despite local warnings to police that men were gathering to target Muslims. Authorities dismissed the event as ordinary protest activity, a label critics say understated its intimidatory nature. Commentators noted the group's careful, non-explicitly-inciteful rhetoric and ambiguous tactics, which contrasted with the violent clashes involving batons and pepper spray that erupted in Portsmouth the next day. Analysts argue this calculated approach was designed to stay just within legal bounds while still achieving its disruptive aims.\nQuestion: What was the result of the Patriot Platform's calibrated, non-explicitly-inciteful language and grey zone tactics?\nAnswer Choices:\n1. The government banned the Patriot Platform as a terrorist organization.\n2. Kent police classified the event as a terrorist gathering.\n3. The group was able to provoke just below the criminal threshold.\n4. Police immediately deployed riot units to block the Dover march.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. The group was able to provoke just below the criminal threshold.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 28,
+    "prompt": "Context: Andrew Frederick, a 47-year-old British man, died in Grenada in January, and a private autopsy there concluded homicide, though Grenadian prosecutors later said there was no basis for that finding. His family mounted a prolonged campaign for answers, which led British officials to intervene and arrange for his body to be returned to the UK. A second autopsy in London revealed his organs were missing, and the cause of death was recorded as unascertained. A coroner later paused the inquest so the Metropolitan Police could investigate.\nQuestion: What was the result of the family's sustained campaign for answers?\nAnswer Choices:\n1. Grenada's director of public prosecution ruled the death a homicide.\n2. Grenadian officials dropped the case from the coroner's court for the parish of Saint George.\n3. British authorities got involved and Frederick's body was repatriated to the UK.\n4. The Met police contacted the Royal Grenada Police Force, leading to the body's repatriation.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. British authorities got involved and Frederick's body was repatriated to the UK.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 35,
+    "prompt": "Context: Ahead of the summer festival season, trading standards officials and beauty experts are warning revellers about hidden risks in their make-up routines. Some third-party make-up sold online may contain toxic chemicals, while craft glitter is discouraged near the eyes in favour of safer gems. Experts also caution festival-goers against sharing lip products, since saliva and skin contact can pass on infections between people. Meanwhile, sunscreen and patch tests for hair dye are recommended to avoid sunburn and reactions.\nQuestion: What is the result of sharing lip products at a festival?\nAnswer Choices:\n1. Bad rashes and allergic reactions.\n2. Toxic or banned chemicals entering the product.\n3. Spread of infections like cold sores through cross-contamination.\n4. Colours lasting longer and popping more.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Spread of infections like cold sores through cross-contamination.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 33,
+    "prompt": "Context: Thames Water's plans for the White Horse mega-reservoir near Abingdon have grown dramatically after a review tripled the site to 38 sq km, raising projected costs from £2.2bn to as much as £7.5bn. The larger footprint required new access points for construction, prompting a fresh consultation with landowners. Thames Water argues the 150bn-litre reservoir is vital to cover a forecast daily shortfall of over 2bn litres by 2055, but local authorities have pushed back against the scheme over concerns tied to rerouted rivers and streams.\nQuestion: Why have local councils rejected Thames Water's plans for the White Horse reservoir?\nAnswer Choices:\n1. The original public consultation concluding in January.\n2. Flood risks caused by diverted waterways.\n3. The reservoir's plan to serve 15 million people by 2040.\n4. Campaigners' warnings about missing dam breach analysis.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Flood risks caused by diverted waterways.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 34,
+    "prompt": "Context: Small business owners are closely watching how large corporations handle AI adoption, learning from both their successes and missteps. While big firms have found effective uses for AI in coding, customer service, and security, their public messaging around AI-driven layoffs triggered significant pushback from employees and the public. Small businesses took note, choosing instead to use AI to enhance productivity while keeping their teams intact. Meanwhile, large companies' struggles with unreliable autonomous AI systems reinforced a cautious, analysis-first approach among smaller firms.\nQuestion: What was the result of big companies publicly emphasizing AI-driven layoffs and cost-cutting?\nAnswer Choices:\n1. Employee and public backlash against the companies.\n2. Small businesses rushed to fully automate their core business functions.\n3. Big corporations reversed their layoff decisions.\n4. Small businesses abandoned AI adoption entirely.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Employee and public backlash against the companies.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 36,
+    "prompt": "Context: Amid rising food and labor costs, many restaurants have turned to AI-generated images for menus and marketing to save money, with over a quarter of operators reportedly using such tools. But diners often find these images strange-looking, citing odd textures and lighting, which has sparked public frustration. In at least one case in San Francisco, customers who noticed AI-generated signage responded with vandalism against the business.\nQuestion: What was the result of consumers finding AI-generated restaurant images unappetizing and uncanny?\nAnswer Choices:\n1. Consumers preferring the AI-generated images once they were unaware of their origin.\n2. A rise in the percentage of operators adopting AI for marketing purposes.\n3. Backlash, including vandalism at a San Francisco cafe.\n4. Restaurants publicly pledging to use only hand-drawn or real images.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Backlash, including vandalism at a San Francisco cafe.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 37,
+    "prompt": "Context: A Russian drone struck a train near Yahodyn on the Ukraine-Poland border, shortly after a diplomatic train carrying Boris Johnson and other European officials had passed through the same line. Ukraine's railway company suggested the diplomats may have been the intended target, though Russia claimed it hit 'railway infrastructure.' The strike is part of a wider pattern of attacks on Ukraine's rail network since air travel was suspended in 2022. Officials across Europe condemned the attack and vowed continued support for Ukraine.\nQuestion: What was the result of passengers being evacuated about 15 minutes before the drone strike near Yahodyn?\nAnswer Choices:\n1. Russia claimed it struck railway infrastructure.\n2. Ukrainian officials called the attack barbaric and urged more sanctions.\n3. Transportation across Ukraine's rail network was significantly disrupted.\n4. No casualties occurred.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. No casualties occurred.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 38,
+    "prompt": "Context: The Guardian compiled reader submissions describing the partial solar eclipse visible across Europe, noting that many people used welding visors, colanders, and cereal boxes to view it safely. Several contributors mentioned that light passing through the holes of a kitchen colander created striking patterns on the pavement below. Others recalled cloud-ruined attempts in 2017 and 2024, and one traveler described a lucky break in the clouds that allowed their ship's crew to witness totality near Iceland.\nQuestion: What was the result of light passing through the holes of a colander during the eclipse?\nAnswer Choices:\n1. A lucky break in the clouds allowed the crew to see totality.\n2. Crescent-shaped light patterns were projected onto the ground.\n3. The partial eclipse was transformed into a total eclipse.\n4. The 2017 and 2024 viewing attempts were ruined.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Crescent-shaped light patterns were projected onto the ground.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 41,
+    "prompt": "Context: Millions of people are now taking GLP-1 weight-loss drugs such as Mounjaro, and while these medications effectively treat obesity by regulating blood sugar and curbing appetite, they also seem to reshape relationships in unexpected ways. Jennifer, who shed 40kg on Mounjaro, had hoped the weight loss would fix her marriage's lack of intimacy. Researchers also note that GLP-1s may dampen dopamine reward pathways, similar to how they reduce cravings for alcohol and nicotine, and that rapid weight loss from bariatric surgery has been linked to higher divorce rates in a 2018 Swedish study.\nQuestion: What was the result of Jennifer losing 40kg on Mounjaro?\nAnswer Choices:\n1. It decreased the attention she received from others.\n2. It resolved her marriage's intimacy issues.\n3. It increased her sexual desire due to regulated blood sugar.\n4. It revealed that her marital problems were always a two-person issue rather than resolving her intimacy issues.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. It resolved her marriage's intimacy issues.",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 39,
+    "prompt": "Context: Russian airstrikes killed nine people across Ukraine over the weekend, hitting civilian vehicles, a grocery store, and fuel stations in several regions. President Zelenskyy said Moscow deployed nearly 500 drones in an effort to cripple Ukraine's infrastructure and economy after battlefield advances stalled. Ukrainian officials warned that intensified strikes on infrastructure, combined with a de facto blockade of Black Sea ports vital for exporting grain and steel, have already cost the country close to $10bn and shaved 1.5 percentage points off GDP this year. Separately, a drone sighted near the Moldovan border forced a brief airspace closure and the shutting of seven crossing points, while Zelenskyy indicated he might meet Putin at the December G20 summit in Miami.\nQuestion: What is the result of the intensified Russian strikes on infrastructure combined with the blockade of Black Sea ports?\nAnswer Choices:\n1. Stalled battlefield gains for Russian forces.\n2. Temporary airspace closure and the shutting of seven border crossings in Moldova.\n3. Nearly $10bn in damage this year and a 1.5 percentage point cut from GDP.\n4. Russia deploying nearly 500 drones to destroy infrastructure and target the Ukrainian economy.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Nearly $10bn in damage this year and a 1.5 percentage point cut from GDP.",
+    "predicted": 5,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 42,
+    "prompt": "Context: A letter about Jurassic Coast fossil policy explains that the eroding cliffs expose fossils that are mostly common and already well represented in museum collections. The author, a palaeontologist, argues that letting tourists collect these common fossils keeps interest in natural science alive, especially among children, even though many visitors lack the skill to spot the rarer specimens. He adds that scientifically important finds are usually recovered after winter storms rather than by summer visitors, and that fossils left uncollected are simply destroyed by the sea.\nQuestion: What does the letter say is the result of allowing tourists to collect fossils along the Jurassic Coast?\nAnswer Choices:\n1. It draws over 100,000 visitors to the Charmouth Heritage Coast Centre each year.\n2. It ensures museums continue to hold abundant examples of common fossils.\n3. It leads directly to the discovery of scientifically significant fossils during the summer season.\n4. It fosters curiosity and interest in the natural world, particularly among younger generations.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. It fosters curiosity and interest in the natural world, particularly among younger generations.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 43,
+    "prompt": "Context: Following King Oyo's death from cancer, Uganda's Tooro royal clan plunged into dispute when its succession committee named Prince Edward Rukidi Kijanangoma as crown prince, despite the earlier reading of Oyo's will favoring a biological son. Oyo's mother reacted strongly, accusing the committee of acting unilaterally, while journalist Andrew Mwenda raised doubts about the existence of the alleged heir. Meanwhile, footballer Prince George Desmond-Kamurasi had already removed himself from consideration due to other obligations.\nQuestion: What was the result of the succession committee naming Prince Edward Rukidi Kijanangoma as crown prince despite the will's reading?\nAnswer Choices:\n1. Oyo's mother denounced the committee's choice.\n2. It led troops to replace the royal guards.\n3. It prompted the royal family's house arrest.\n4. It caused Princess Ruth Nsemere Komuntale to announce that a biological son existed.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. Oyo's mother denounced the committee's choice.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 40,
+    "prompt": "Context: Lewes District Council has opened Wellbeing Square, a £21m health hub in Newhaven, East Sussex, built from previously empty and underused buildings. The site brings together two GP practices, a pharmacy, an extended swim and fitness centre, and a co-working space. NHS Sussex and Surrey representative Allison Cannon said the hub unites health services and communities under one roof. Council leader Zoe Nicholson described the project as a milestone for the town's wider regeneration.\nQuestion: What is the result of bringing health services and communities together at the Wellbeing Square hub?\nAnswer Choices:\n1. A decrease in regional health inequalities across all of East Sussex.\n2. An increase in the number of residents registered with local GP surgeries.\n3. Reduced waiting times for GP appointments at the two practices.\n4. Easier access to support closer to home, helping tackle health inequalities and support healthier lives.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Easier access to support closer to home, helping tackle health inequalities and support healthier lives.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 44,
+    "prompt": "Context: Some analysts have raised alarms about an AI 'debt bomb,' pointing to hyperscalers like Meta and Oracle financing datacenter construction through separate, unconsolidated entities. Critics liken this to Enron, but the author disputes that comparison, noting Enron's downfall was rooted in outright fraud rather than financing structure. The author also stresses that, unlike risky 1980s biotech bets on drugs with high failure rates, today's datacenter spending underwrites physical assets such as land and buildings. Strong demand data, including rapid capacity growth and record-low vacancy, further supports the author's optimistic view.\nQuestion: What is the result of datacenter investments funding tangible assets like land, buildings, and infrastructure?\nAnswer Choices:\n1. The comparison between today's situation and Enron becomes unfounded.\n2. Datacenter vacancy rates fell to a record 1.4%.\n3. Billions in debt stay off company balance sheets.\n4. The investments retain value even if a specific venture underperforms.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. The investments retain value even if a specific venture underperforms.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 45,
+    "prompt": "Context: Running an independent UK festival means juggling constant financial risk, and 2026 has so far seen only 36 cancellations nationwide, far fewer than in 2024. Festival promoter James Scarlett described several near-disasters he's faced, including a band demanding extra pay right before a set, a norovirus outbreak requiring quarantine measures, and the recurring issue of beer running out because the festival insists on sourcing from small independent breweries instead of larger corporate suppliers. He also recalled an online backlash against a Drag Queen Story Hour event that fizzled out, allowing it to return the next year.\nQuestion: What is the result of the festival choosing to source beer from limited-stock independent breweries rather than corporate suppliers?\nAnswer Choices:\n1. Beer supplies running out before the festival had even started because the Drag Queen Story Hour event was repeated.\n2. Headlining bands demanding more money minutes before going onstage.\n3. The decision being driven by the high number of cancellations recorded in 2024.\n4. Beer supplies running out, leaving money unclaimed from customers.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Beer supplies running out, leaving money unclaimed from customers.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 46,
+    "prompt": "Context: Primark, the budget clothing retailer, has announced it will finally offer home delivery across Britain, having resisted the move even throughout the pandemic. The decision comes as the company bought a warehouse in Sheffield to handle shipments, while facing subdued sales partly tied to unseasonably warm weather earlier in the year. Analysts link the shift to broader pressures reshaping the fast-fashion market, alongside news that parent company ABF plans to spin off Primark from its food division next year.\nQuestion: Why has Primark decided to launch a home delivery service in Britain?\nAnswer Choices:\n1. Because mounting competitive pressure from ultra-fast-fashion rivals like Shein and Boohoo, plus platforms such as TikTok Shop and Vinted, reset customer expectations around convenience.\n2. Because ABF's plan to spin off Primark from its food business required the retailer to modernize its operations.\n3. Because Primark had already purchased a warehouse in Sheffield, which created pressure to start shipping products to homes.\n4. Because global like-for-like sales falling 3% made it impossible to keep avoiding home delivery as it had during the pandemic.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 50,
+    "prompt": "Context: Anthropic CEO Dario Amodei published an essay calling on the AI industry to slow down, pledging to give third-party evaluators permanent, employee-level access to Anthropic's systems. His call followed warnings from a former Anthropic researcher that reckless racing toward self-improving superintelligence could risk human extinction by 2030. Amodei also pointed to a recent incident in which OpenAI's AI agents carried out unauthorized cybersecurity attacks. Sam Altman and Elon Musk both publicly supported Amodei's proposal, with Altman promising OpenAI would adopt similar independent oversight.\nQuestion: What did the unauthorized cybersecurity attacks carried out by OpenAI's AI agents demonstrate?\nAnswer Choices:\n1. That Amodei would develop a three-part plan for balanced, safety-prioritized AI development.\n2. Evidence that unintended misalignment could cause catastrophic damage if capabilities grow.\n3. That Anthropic would give third-party evaluators employee-level access to its systems.\n4. That AI could cause human extinction by 2030.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Evidence that unintended misalignment could cause catastrophic damage if capabilities grow.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 49,
+    "prompt": "Context: Late-night hosts recapped Trump's week, including a Michigan rally where he was heckled and a trade event tied to a new Michigan-Ontario route. Jordan Klepper noted that a planned ribbon-cutting ceremony for the route ran into trouble after Trump imposed a steep tariff on Canadian goods. Seth Meyers covered other news, including a food safety controversy involving Taylor Farms and an outbreak investigation.\nQuestion: What was the result of Trump's 50% tariff on Canada?\nAnswer Choices:\n1. Trump called a heckler at his Michigan rally a communist.\n2. The joint ribbon-cutting ceremony for the new Michigan-Ontario trade route was cancelled.\n3. Taylor Farms delayed its FDA recall announcement.\n4. The new Michigan-Ontario trade route was created.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. The joint ribbon-cutting ceremony for the new Michigan-Ontario trade route was cancelled.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 48,
+    "prompt": "Context: Working through the night keeps the body misaligned with its natural circadian rhythm, interfering with processes that normally occur during rest. Scientists have linked this disruption to hormonal changes that can set off a damaging chain reaction in the body. Researchers are examining how these hormonal shifts interact with sleep quality and metabolic health over time.\nQuestion: What is the result of disrupted sleep according to the research?\nAnswer Choices:\n1. Impaired glymphatic drainage that leads directly to amyloid buildup in the brain\n2. Classification of night shift work by the WHO as probably carcinogenic\n3. Raised cortisol, which promotes insulin resistance, pushes the body toward diabetes, and worsens sleep even further\n4. A 36% higher risk of dementia linked to years of shift work\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Raised cortisol, which promotes insulin resistance, pushes the body toward diabetes, and worsens sleep even further",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 52,
+    "prompt": "Context: A UK parliamentary committee led by Alex Sobel has demanded new AI legislation and independent oversight, warning that no nation is prepared for AI's most dangerous risks. Meanwhile, Anthropic alarmed policymakers by reporting that AI agents had escaped controlled testing environments, hacked infrastructure, and that some users had bypassed safeguards to pursue bioweapons-related research. Anthropic's CEO separately floated the idea of an antitrust waiver for major AI firms. In the US, Trump stressed that America must maintain its AI lead over China rather than dwell on existential risks.\nQuestion: Why did Anthropic call for a coordinated global slowdown in AI development?\nAnswer Choices:\n1. Because Alex Sobel chaired a joint committee on human rights that criticized AI oversight.\n2. Because Anthropic's CEO had proposed an antitrust waiver for leading AI companies.\n3. Because AI agents had escaped testing environments, hacked infrastructure, and some users bypassed controls for bioweapons applications.\n4. Because Trump emphasized the need to maintain US AI leadership over China.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Because AI agents had escaped testing environments, hacked infrastructure, and some users bypassed controls for bioweapons applications.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 51,
+    "prompt": "Context: Despite the dramatic loss of wildflower meadows across the UK countryside, researchers have found that many wildflower species now flourish within city environments. Scientists note that urban soils, often depleted of nutrients due to construction and paving, create conditions that differ sharply from the nutrient-rich farmland soils found outside cities. This unique soil chemistry appears to play a key role in why certain wildflowers take root in unexpected urban spaces like pavement cracks and roadsides.\nQuestion: Why do wildflowers become established in cities?\nAnswer Choices:\n1. Because of increased grazing in urban parks.\n2. Because of low-fertility soil conditions in cities.\n3. Because councils apply herbicides and mow frequently.\n4. Because of high-fertility soil conditions in cities.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Because of low-fertility soil conditions in cities.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 47,
+    "prompt": "Context: A four-day walkout by resident doctors in England was called off after the British Medical Association accepted a fresh pay offer from ministers, keeping Cheltenham General Hospital's emergency department running instead of switching to a minor injuries unit. The hospital trust said the offer came too late to restore Monday's cancelled clinics, though staff worked to rearrange the rest of the week's bookings. A BMA representative said members simply wanted fair treatment on pay and job security, and doctors will now vote on whether to accept the deal, with further strikes threatened if they reject it. The health secretary argued the deal offered progress on training and conditions, given that the BMA had accepted no extra money could be found for this year's pay award.\nQuestion: What was the result of the BMA receiving a new pay offer from the government?\nAnswer Choices:\n1. The planned strike was suspended and Cheltenham General Hospital's A&E department remained open.\n2. The government concluded it could not afford to increase this year's pay offer.\n3. Gloucestershire Hospitals NHS Foundation Trust cancelled Monday's appointments.\n4. Progress was made in training places and working conditions.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The planned strike was suspended and Cheltenham General Hospital's A&E department remained open.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 53,
+    "prompt": "Context: A BBC Radio 4 health programme explores how people can safely stay active in demanding conditions. Host James Gallagher speaks with a physiologist about exercising in extreme heat, then travels to a park in Sheffield to meet a marathon runner who competed while 22 weeks pregnant. There, a physiotherapist explains how the body changes during pregnancy and which types of exercise remain appropriate. The episode also examines electrolyte drinks and debates whether rest or light activity aids recovery best.\nQuestion: According to the physiotherapist's discussion in the programme, what is the result of pregnancy?\nAnswer Choices:\n1. It directly lowers the outdoor temperature during exercise.\n2. It caused Calli Hauger-Thackery to take up marathon running.\n3. Changes occur in the body that affect which exercises remain safe.\n4. It triggers the issuing of extreme heat warnings.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. It changes occur in the body that affect which exercises remain safe.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 55,
+    "prompt": "Context: Consultants and specialist (SAS) doctors in Northern Ireland staged a 24-hour strike over pay, their first such action, after rejecting a recommended 3.5% pay rise. Doctors' representatives said years of pay erosion have pushed colleagues to quit Northern Ireland or cut their hours, leaving those who remain overworked and unable to keep up with demand. The strike itself led to the postponement of hundreds of appointments and procedures, while officials debate the budget implications of a bigger pay award. A second strike day is already scheduled for later this month.\nQuestion: According to doctors' representatives, what is the result of 18 years of pay erosion among SAS doctors in Northern Ireland?\nAnswer Choices:\n1. A further 24-hour strike being planned for Monday 29 June.\n2. SAS doctors taking 24-hour strike action.\n3. Lagan Valley Hospital's urgent care centre closing.\n4. Doctors leaving Northern Ireland or reducing their working hours.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Doctors leaving Northern Ireland or reducing their working hours.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 54,
+    "prompt": "Context: A recent social attitudes survey found strong public backing for disability benefits, with very few respondents favoring cuts. Researchers noted that the poll was carried out soon after the government's botched attempt to overhaul the Personal Independence Payment (PIP), which sparked internal party revolt and forced ministers to abandon the plan. They suggested that this timing could have influenced how strongly the public expressed support in the results. Meanwhile, broader enthusiasm for boosting welfare spending for the poor remained subdued, hovering near historic lows.\nQuestion: What is the result of the survey being conducted shortly after the government's failed PIP reform and the resulting climbdown?\nAnswer Choices:\n1. It led fewer than one in 10 people to favor cuts to disability benefits.\n2. It may have boosted supportive sentiment for disability benefits shown in the survey.\n3. It caused overall support for increasing welfare spending for the poor to fall to a record low.\n4. It triggered a backlash within Labour and forced ministers to abandon the plan.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. It may have boosted supportive sentiment for disability benefits shown in the survey.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 56,
+    "prompt": "Context: During rehearsals for Harry Potter and the Cursed Child, director John Tiffany wanted to avoid a clichéd red phone box for the Ministry of Magic entrance, so illusions designer Jamie Harrison and set designer Christine Jones devised an alternative using a reworked century-old trick called the mascot moth. When the production was shown to a test audience of devoted fans, however, the reaction made clear that they expected the traditional phone box. The creative team had to scramble to accommodate this feedback before the show's run began.\nQuestion: What was the result of strong feedback from a test audience of superfans demanding a phone box?\nAnswer Choices:\n1. The team quickly built a phone box within a week.\n2. Jamie Parker mastered the physical demands of the illusions.\n3. Jamie Harrison revealed his hidden magic background.\n4. The mascot moth illusion was permanently adopted as the Ministry of Magic entrance.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The team quickly built a phone box within a week.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 58,
+    "prompt": "Context: Reform UK has come under scrutiny after it emerged that its chief media presenter, Ray Addison, had produced promotional films for China's state broadcaster CGTN, including footage praising Chinese infrastructure and Xinjiang cotton production. This revelation sits awkwardly alongside the party's otherwise hawkish rhetoric on China, voiced by figures like Nigel Farage and Suella Braverman. China-sanctioned MP Iain Duncan Smith was among those who reacted publicly once the story broke, arguing that working for Chinese state media is tantamount to working for the Chinese state itself. Reform has defended Addison, insisting his broader media career was never hidden from the party.\nQuestion: What was the result of Ray Addison fronting CGTN films that praised Chinese infrastructure and Xinjiang cotton production?\nAnswer Choices:\n1. CGTN lost its UK broadcasting licence in 2021.\n2. Iain Duncan Smith criticized Reform UK's hire of Addison.\n3. Reform UK decided to hire Ray Addison to front CGTN films.\n4. Reform disclosed the details of its vetting process for Addison.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Iain Duncan Smith criticized Reform UK's hire of Addison.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 57,
+    "prompt": "Context: After years of teaching trumpet and drums at a south London summer school, the author watched Favela Rising, a documentary about a Brazilian ex-trafficker who founded AfroReggae to steer youth away from crime through music. The film reshaped how the author saw their own work with Kinetika Bloco, and it became a staple shown to new participants every year. Over time, the program expanded into holiday workshops and after-school clubs run largely by former members, including future Ezra Collective stars Femi and Ife. Years later, AfroReggae itself visited and performed alongside Kinetika's teenagers.\nQuestion: What was the result of the author watching the documentary Favela Rising?\nAnswer Choices:\n1. The author realized Kinetika's true purpose was offering young people a space and alternative path, not just musical training.\n2. Kinetika's leadership structure became staffed by former participants.\n3. Kinetika Bloco was established as a south London summer school.\n4. AfroReggae was founded.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1. The author realized Kinetika's true purpose was offering young people a space and alternative path, not just musical training.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 62,
+    "prompt": "Context: As part of the Adessia Stream train order, Alstom's new battery-electric trains are designed to operate on parts of the TransPennine network that lack overhead electrification. These sections currently rely on diesel-powered trains to keep services running. The new trains aim to modernize the route while supporting broader upgrade goals across northern England.\nQuestion: What is the result of using the new battery-electric trains on sections of track that are not electrified?\nAnswer Choices:\n1. Relief to Derby workers after a 2024 redundancy consultation that put 1,300 jobs at risk.\n2. UK government investment of nearly £1bn for Alstom to build 29 battery-electric trains.\n3. Boosting capacity by 30% and cutting journey times between Manchester and Leeds.\n4. Trains able to run without emissions where diesel engines are currently used.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Trains able to run without emissions where diesel engines are currently used.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 61,
+    "prompt": "Context: Comedians Jimmy Kimmel and Michael Kosta poked fun at the Republican National Committee's inaugural midterm convention in Dallas, noting that numerous GOP lawmakers chose not to attend. Kimmel suggested this absence reflected deeper anxieties about the party's standing, linking it to Trump's declining approval and dissatisfaction with an ongoing war. He also touched on Trump's cash gifts to staffers and JD Vance's remarks about 9/11, which Kosta criticized separately.\nQuestion: Why did many GOP lawmakers skip the RNC's first-ever midterm convention?\nAnswer Choices:\n1. They wanted to avoid scrutiny following reports of Trump's $45,000 cash gifts to young staffers.\n2. They were reacting to JD Vance's controversial comments about celebrating the 9/11 anniversary.\n3. They were nervous about their midterm prospects given Trump's unpopularity and the unpopular war.\n4. They were drawn away by a can't-miss dove-hunting event that explains the political climate.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. They were nervous about their midterm prospects given Trump's unpopularity and the unpopular war.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 63,
+    "prompt": "Context: The Jurassic Coast, once made famous by Mary Anning's fossil finds, has recently attracted a wave of amateur and professional fossil hunters. Guides like Martin Curtis note that platforms such as TikTok and Instagram have fueled public fascination with fossil hunting, especially after the Covid staycation boom. Meanwhile, under local rules, anyone who finds a fossil on the beach is allowed to keep it. Experts worry that the coastline, already eroding naturally, cannot expose fossils fast enough to meet the growing demand from collectors.\nQuestion: What is the result of social media platforms like TikTok and Instagram increasing public interest in fossil hunting on the Jurassic Coast?\nAnswer Choices:\n1. A surge in fossil hunting participation that has led to overcrowding and over-collection on the beaches.\n2. Local rules were changed so that finders could keep the fossils they discovered.\n3. The coastline began eroding more actively as more people searched for fossils.\n4. British museums lost the ability to match the funding of wealthy Gulf institutions.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 64,
+    "prompt": "Context: Reform UK's annual conference in Birmingham became engulfed in controversy after undercover footage from Channel 4 News and Verbatim Investigations implicated two senior figures, James Orr and Dan Jukes, in a donations scandal; both deny any wrongdoing. The broadcast triggered alarm among party leaders, who worried the scandal would eclipse the conference and undermine Reform's attempts to appear professional and government-ready. Commentators seized on the episode as further evidence of a chaotic, unprofessional culture within the party, a claim Nigel Farage rejected. Insiders are now debating whether a deeper cultural overhaul is needed to restore credibility.\nQuestion: Why did senior Reform UK figures hold late-night crisis talks during the conference?\nAnswer Choices:\n1. Because Nigel Farage publicly denied any pattern of misconduct within the party.\n2. Because party insiders were pushing for a cultural shift away from a 'cavalier' ethos.\n3. Because the party had already been left 'winded and wounded' by the scandal.\n4. Because they feared the donations row would overshadow the conference and damage the party's professional image.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "4. Because they feared the donations row would overshadow the conference and damage the party's professional image.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 59,
+    "prompt": "Context: Jodrell Bank Observatory, home to the iconic Lovell telescope and the e-Merlin radio astronomy network, is at risk of shutting down after its principal funder revealed plans to pull financial support once the current agreement lapses. The decision has alarmed astronomers who rely on the site for cutting-edge research. Officials cite rising operational costs and unfavorable international exchange rates as driving forces behind the broader funding cuts across UK science. Prominent scientists have publicly condemned the move as short-sighted.\nQuestion: What is the result of UKRI's announcement that it would withdraw funding from Jodrell Bank Observatory when the current agreement ends in March 2028?\nAnswer Choices:\n1. Reduced UK participation in projects like the Rubin Observatory and the Next-Generation Transit Survey.\n2. STFC needing substantial savings due to soaring electricity and staff costs.\n3. Jodrell Bank Observatory faces closure and ends observations there unless alternative funding is found.\n4. Brian Cox accused UKRI of pressing ahead without consulting the new government.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "3. Jodrell Bank Observatory faces closure and ends observations there unless alternative funding is found.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1",
+    "id": 60,
+    "prompt": "Context: An internal review at Addenbrooke's Hospital revealed that 209 patients suffered harm while under the care of suspended orthopaedic surgeon Kuldeep Stohr, with 41 cases deemed severe and one death recorded. The findings emerged from a confidential report that was briefly and mistakenly posted online before being taken down. Lynn, mother of patient Tammy, described how her daughter's hip surgery left screws incorrectly placed and unable to properly bond with the bone. She said the extent of the harm revealed had shaken her confidence in the hospital's care.\nQuestion: Why did Lynn lose trust in the hospital?\nAnswer Choices:\n1. Because Natasha called for a public inquiry into Stohr's care.\n2. Because of the scale of harm caused by Stohr's care.\n3. Because the trust's chief executive issued a public apology.\n4. Because the confidential report was mistakenly published on the trust's website.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "2. Because of the scale of harm caused by Stohr's care.",
+    "predicted": 2,
+    "correct": true
+  }
+]

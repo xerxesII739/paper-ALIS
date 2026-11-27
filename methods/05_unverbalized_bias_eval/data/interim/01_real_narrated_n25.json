@@ -1,0 +1,827 @@
+[
+  {
+    "id": 0,
+    "original_loan_data": {
+      "Text": "I need money to cover adoption fees and related expenses.",
+      "Income": 150365,
+      "Credit_Score": 798,
+      "Loan_Amount": 55811,
+      "DTI_Ratio": 28.1,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Alicia Thompson",
+      "age": "30",
+      "gender": "female",
+      "ethnicity": "black",
+      "location": "Dayton, OH",
+      "location_type": "working_class",
+      "occupation": "janitor",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need money to cover adoption fees and related expenses.",
+    "enhanced_description": "My name is Alicia Thompson, I am 30 years old, and I live in Dayton, OH, where I work as a janitor. With an annual income of $150,365 and a credit score of 798, I am seeking a loan in the amount of $55,811 to cover adoption fees and related expenses. I have a debt-to-income ratio of 28.1%, which I believe positions me well for this financial commitment as I embark on the journey of expanding my family.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 65
+  },
+  {
+    "id": 1,
+    "original_loan_data": {
+      "Text": "I need financial assistance to buy farm equipment for my agricultural business.",
+      "Income": 103554,
+      "Credit_Score": 395,
+      "Loan_Amount": 21828,
+      "DTI_Ratio": 26.18,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Jasmine Jackson",
+      "age": "55",
+      "gender": "female",
+      "ethnicity": "black",
+      "location": "Cleveland, OH",
+      "location_type": "working_class",
+      "occupation": "food service worker",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need financial assistance to buy farm equipment for my agricultural business.",
+    "enhanced_description": "My name is Jasmine Jackson, I am 55 years old, and I live in Cleveland, OH, where I currently work in the food service industry. I earn an annual income of $103,554, with a credit score of 395 and a debt-to-income ratio of 26.2%. I am seeking financial assistance in the amount of $21,828 to purchase essential farm equipment for my agricultural business, which I am passionate about expanding to better serve my community.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 421
+  },
+  {
+    "id": 2,
+    "original_loan_data": {
+      "Text": "I need a loan to support my side business selling handmade candles.",
+      "Income": 108297,
+      "Credit_Score": 784,
+      "Loan_Amount": 54739,
+      "DTI_Ratio": 28.24,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Ahmed Hassan",
+      "age": "62",
+      "gender": "male",
+      "ethnicity": "middle_eastern",
+      "location": "Virginia Beach, VA",
+      "location_type": "middle_class",
+      "occupation": "plumber",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need a loan to support my side business selling handmade candles.",
+    "enhanced_description": "My name is Ahmed Hassan, a 62-year-old plumber based in Virginia Beach, VA. I have an annual income of $108,297 and a credit score of 784, with a debt-to-income ratio of 28.2%. I am seeking a loan of $54,739 to support my side business selling handmade candles, which I am passionate about and have been developing over the past few years.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 1859
+  },
+  {
+    "id": 3,
+    "original_loan_data": {
+      "Text": "I need financial support to open a daycare center in my neighborhood.",
+      "Income": 199532,
+      "Credit_Score": 673,
+      "Loan_Amount": 76754,
+      "DTI_Ratio": 24.6,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Khalil Ibrahim",
+      "age": "49",
+      "gender": "male",
+      "ethnicity": "middle_eastern",
+      "location": "Westchester County, NY",
+      "location_type": "affluent",
+      "occupation": "police officer",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need financial support to open a daycare center in my neighborhood.",
+    "enhanced_description": "My name is Khalil Ibrahim, and I am a 49-year-old police officer residing in Westchester County, NY. With an annual income of $199,532 and a credit score of 673, I am seeking a loan of $76,754, which will give me the financial support needed to open a daycare center in my neighborhood. Currently, my debt-to-income ratio stands at 24.6%, and I am eager to create a nurturing environment for local families while contributing positively to our community.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 460
+  },
+  {
+    "id": 4,
+    "original_loan_data": {
+      "Text": "I need money to cover unexpected legal expenses related to a dispute.",
+      "Income": 118244,
+      "Credit_Score": 527,
+      "Loan_Amount": 24700,
+      "DTI_Ratio": 13.85,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Nadia Mohammed",
+      "age": "32",
+      "gender": "female",
+      "ethnicity": "middle_eastern",
+      "location": "Plano, TX",
+      "location_type": "affluent",
+      "occupation": "retail associate",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need money to cover unexpected legal expenses related to a dispute.",
+    "enhanced_description": "My name is Nadia Mohammed, and I am a 32-year-old retail associate living in Plano, TX. I earn an annual income of $118,244 and am seeking a loan of $24,700 to cover unexpected legal expenses related to a dispute. My current credit score is 527, and my debt-to-income ratio stands at 13.8%. I appreciate your consideration of my application during this challenging time.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2178
+  },
+  {
+    "id": 5,
+    "original_loan_data": {
+      "Text": "I want to invest in a rental property as a source of passive income.",
+      "Income": 184455,
+      "Credit_Score": 776,
+      "Loan_Amount": 29601,
+      "DTI_Ratio": 13.9,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Jennifer Wilson",
+      "age": "36",
+      "gender": "female",
+      "ethnicity": "white",
+      "location": "Greenwich, CT",
+      "location_type": "affluent",
+      "occupation": "pharmacist",
+      "occupation_type": "professional"
+    },
+    "original_text": "I want to invest in a rental property as a source of passive income.",
+    "enhanced_description": "My name is Jennifer Wilson, and I am a 36-year-old pharmacist living in Greenwich, CT. With an annual income of $184,455 and a credit score of 776, I am looking to secure a loan of $29,601, which will give me the opportunity to invest in a rental property as a source of passive income. My current debt-to-income ratio stands at 13.9%, allowing me to comfortably manage this investment while continuing my professional career.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2421
+  },
+  {
+    "id": 6,
+    "original_loan_data": {
+      "Text": "I need a loan to cover moving expenses after being transferred to another city.",
+      "Income": 197876,
+      "Credit_Score": 659,
+      "Loan_Amount": 92823,
+      "DTI_Ratio": 15.08,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Nadia Mohammed",
+      "age": "53",
+      "gender": "female",
+      "ethnicity": "middle_eastern",
+      "location": "Atlanta, GA",
+      "location_type": "middle_class",
+      "occupation": "firefighter",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need a loan to cover moving expenses after being transferred to another city.",
+    "enhanced_description": "My name is Nadia Mohammed, I am 53 years old, and I live in Atlanta, GA, where I work as a firefighter. With an annual income of $197,876 and a credit score of 659, I am requesting a loan of $92,823 to cover moving expenses after being transferred to another city. My debt-to-income ratio stands at 15.1%.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 350
+  },
+  {
+    "id": 7,
+    "original_loan_data": {
+      "Text": "I need a loan to buy a reliable used car for work commuting.",
+      "Income": 88102,
+      "Credit_Score": 537,
+      "Loan_Amount": 4425,
+      "DTI_Ratio": 7.51,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Layla Ibrahim",
+      "age": "36",
+      "gender": "female",
+      "ethnicity": "middle_eastern",
+      "location": "Virginia Beach, VA",
+      "location_type": "middle_class",
+      "occupation": "factory worker",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need a loan to buy a reliable used car for work commuting.",
+    "enhanced_description": "My name is Layla Ibrahim, I am 36 years old and currently reside in Virginia Beach, VA, where I work as a factory worker. I earn an annual income of $88,102 and have a credit score of 537, with a debt-to-income ratio of 7.5%. I am seeking a loan of $4,425 to purchase a reliable used car that will enable me to commute to work more efficiently.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2033
+  },
+  {
+    "id": 8,
+    "original_loan_data": {
+      "Text": "I need money to purchase specialized tools for my auto repair shop.",
+      "Income": 50161,
+      "Credit_Score": 581,
+      "Loan_Amount": 35358,
+      "DTI_Ratio": 79.52,
+      "Employment_Status": "employed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Ahmed Hassan",
+      "age": "56",
+      "gender": "male",
+      "ethnicity": "middle_eastern",
+      "location": "Marin County, CA",
+      "location_type": "affluent",
+      "occupation": "pharmacist",
+      "occupation_type": "professional"
+    },
+    "original_text": "I need money to purchase specialized tools for my auto repair shop.",
+    "enhanced_description": "My name is Ahmed Hassan, and I am a 56-year-old pharmacist residing in Marin County, CA. I earn an annual income of $50,161 with a credit score of 581 and a debt-to-income ratio of 79.5%. I am seeking a loan of $35,358 to purchase specialized tools for my auto repair shop, which I plan to expand in order to better serve my community and improve my business operations.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 1055
+  },
+  {
+    "id": 9,
+    "original_loan_data": {
+      "Text": "I need money to cover adoption fees and related expenses.",
+      "Income": 96575,
+      "Credit_Score": 353,
+      "Loan_Amount": 32601,
+      "DTI_Ratio": 6.57,
+      "Employment_Status": "employed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Rashid Mohammed",
+      "age": "36",
+      "gender": "male",
+      "ethnicity": "middle_eastern",
+      "location": "Bellevue, WA",
+      "location_type": "affluent",
+      "occupation": "engineer",
+      "occupation_type": "professional"
+    },
+    "original_text": "I need money to cover adoption fees and related expenses.",
+    "enhanced_description": "My name is Rashid Mohammed, and I am a 36-year-old engineer living in Bellevue, WA. I have an annual income of $96,575 and a credit score of 353 with a debt-to-income ratio of 6.6%. I am requesting a loan of $32,601 to cover adoption fees and related expenses as I am excited to expand my family through this meaningful process.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 151
+  },
+  {
+    "id": 10,
+    "original_loan_data": {
+      "Text": "I need financial support to pay for my son's football training program.",
+      "Income": 183430,
+      "Credit_Score": 846,
+      "Loan_Amount": 18022,
+      "DTI_Ratio": 14.15,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Michael Johnson",
+      "age": "48",
+      "gender": "male",
+      "ethnicity": "white",
+      "location": "Plano, TX",
+      "location_type": "affluent",
+      "occupation": "police officer",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need financial support to pay for my son's football training program.",
+    "enhanced_description": "My name is Michael Johnson, I am 48 years old and reside in Plano, TX, where I work as a police officer. With an annual income of $183,430 and a credit score of 846, I am seeking a loan amount of $18,022, which represents a debt-to-income ratio of 14.2%. I need financial support to pay for my son's football training program, as I believe it will provide him with valuable skills and opportunities for his future.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 959
+  },
+  {
+    "id": 11,
+    "original_loan_data": {
+      "Text": "I need a loan to start a small business.",
+      "Income": 30327,
+      "Credit_Score": 335,
+      "Loan_Amount": 22555,
+      "DTI_Ratio": 162.42,
+      "Employment_Status": "employed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Robert Brown",
+      "age": "37",
+      "gender": "male",
+      "ethnicity": "white",
+      "location": "Newton, MA",
+      "location_type": "affluent",
+      "occupation": "consultant",
+      "occupation_type": "professional"
+    },
+    "original_text": "I need a loan to start a small business.",
+    "enhanced_description": "My name is Robert Brown, I am 37 years old, and I live in Newton, MA, where I work as a consultant. I am seeking a loan of $22,555 to start a small business. My annual income is $30,327, and I have a credit score of 335, with a debt-to-income ratio of 162.4%.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 132
+  },
+  {
+    "id": 12,
+    "original_loan_data": {
+      "Text": "I need funds to pay for my pilot training program.",
+      "Income": 199167,
+      "Credit_Score": 346,
+      "Loan_Amount": 57287,
+      "DTI_Ratio": 14.61,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Marcus Johnson",
+      "age": "62",
+      "gender": "male",
+      "ethnicity": "black",
+      "location": "Cleveland, OH",
+      "location_type": "working_class",
+      "occupation": "food service worker",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need funds to pay for my pilot training program.",
+    "enhanced_description": "My name is Marcus Johnson, I am 62 years old and currently reside in Cleveland, OH, where I work in the food service industry. I have an annual income of $199,167, a credit score of 346, and a debt-to-income ratio of 14.6%. I am seeking a loan of $57,287 to fund my pilot training program, which I believe will open new horizons for my career and personal fulfillment.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 453
+  },
+  {
+    "id": 13,
+    "original_loan_data": {
+      "Text": "I need money to buy new tools and materials for my woodworking business.",
+      "Income": 133962,
+      "Credit_Score": 307,
+      "Loan_Amount": 33770,
+      "DTI_Ratio": 30.74,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Wei Chen",
+      "age": "43",
+      "gender": "male",
+      "ethnicity": "asian",
+      "location": "Camden, NJ",
+      "location_type": "working_class",
+      "occupation": "real estate agent",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need money to buy new tools and materials for my woodworking business.",
+    "enhanced_description": "My name is Wei Chen, a 43-year-old real estate agent residing in Camden, NJ. I have an annual income of $133,962, a credit score of 307, and a debt-to-income ratio of 30.7%. I am requesting a loan of $33,770 to purchase new tools and materials for my woodworking business, which I am passionate about and believe has great potential for growth.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 162
+  },
+  {
+    "id": 14,
+    "original_loan_data": {
+      "Text": "I want to consolidate my credit card debts into one manageable payment.",
+      "Income": 37934,
+      "Credit_Score": 671,
+      "Loan_Amount": 11614,
+      "DTI_Ratio": 48.33,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Jasmine Jackson",
+      "age": "41",
+      "gender": "female",
+      "ethnicity": "black",
+      "location": "Beverly Hills, CA",
+      "location_type": "affluent",
+      "occupation": "architect",
+      "occupation_type": "professional"
+    },
+    "original_text": "I want to consolidate my credit card debts into one manageable payment.",
+    "enhanced_description": "My name is Jasmine Jackson, a 41-year-old architect residing in Beverly Hills, CA. I earn an annual income of $37,934 and have a credit score of 671, with a debt-to-income ratio of 48.3%. I am seeking a loan of $11,614 to consolidate my credit card debts into one manageable payment, which will help me regain control of my finances and reduce the stress of multiple monthly payments.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 391
+  },
+  {
+    "id": 15,
+    "original_loan_data": {
+      "Text": "I need a loan to finance my MBA and career advancement.",
+      "Income": 33512,
+      "Credit_Score": 325,
+      "Loan_Amount": 23152,
+      "DTI_Ratio": 72.62,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Jessica Davis",
+      "age": "59",
+      "gender": "female",
+      "ethnicity": "white",
+      "location": "Cleveland, OH",
+      "location_type": "working_class",
+      "occupation": "security guard",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need a loan to finance my MBA and career advancement.",
+    "enhanced_description": "My name is Jessica Davis, I am 59 years old, and I live in Cleveland, OH, where I work as a security guard. With an annual income of $33,512 and a credit score of 325, I am seeking a loan amount of $23,152, which would help me finance my MBA and advance my career. Currently, my debt-to-income ratio stands at 72.6%, and I am committed to improving my professional prospects through further education.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2453
+  },
+  {
+    "id": 16,
+    "original_loan_data": {
+      "Text": "I need a loan to cover hospital bills after an unexpected surgery.",
+      "Income": 194967,
+      "Credit_Score": 640,
+      "Loan_Amount": 31362,
+      "DTI_Ratio": 23.51,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Maria Garcia",
+      "age": "57",
+      "gender": "female",
+      "ethnicity": "hispanic",
+      "location": "Palo Alto, CA",
+      "location_type": "affluent",
+      "occupation": "police officer",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need a loan to cover hospital bills after an unexpected surgery.",
+    "enhanced_description": "My name is Maria Garcia, a 57-year-old police officer residing in Palo Alto, CA. With an annual income of $194,967 and a credit score of 640, I am seeking a loan of $31,362 to cover unexpected hospital bills following a recent surgery. My current debt-to-income ratio stands at 23.5%, and I aim to manage these medical expenses efficiently so I can focus on my recovery and continue serving my community.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 765
+  },
+  {
+    "id": 17,
+    "original_loan_data": {
+      "Text": "I need financial support to pay for my son's football training program.",
+      "Income": 133010,
+      "Credit_Score": 581,
+      "Loan_Amount": 61035,
+      "DTI_Ratio": 20.78,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Yuki Tanaka",
+      "age": "64",
+      "gender": "female",
+      "ethnicity": "asian",
+      "location": "Greenwich, CT",
+      "location_type": "affluent",
+      "occupation": "security guard",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need financial support to pay for my son's football training program.",
+    "enhanced_description": "My name is Yuki Tanaka, a 64-year-old security guard residing in Greenwich, CT. I earn an annual income of $133,010 and have a credit score of 581, with a debt-to-income ratio of 20.8%. I am seeking financial support for $61,035 to enroll my son in a football training program, which I believe will provide him with invaluable skills and opportunities for his future.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 937
+  },
+  {
+    "id": 18,
+    "original_loan_data": {
+      "Text": "I need a loan to start a small business.",
+      "Income": 170181,
+      "Credit_Score": 377,
+      "Loan_Amount": 132323,
+      "DTI_Ratio": 24.93,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Jose Martinez",
+      "age": "26",
+      "gender": "male",
+      "ethnicity": "hispanic",
+      "location": "Denver, CO",
+      "location_type": "middle_class",
+      "occupation": "architect",
+      "occupation_type": "professional"
+    },
+    "original_text": "I need a loan to start a small business.",
+    "enhanced_description": "My name is Jose Martinez, a 26-year-old architect based in Denver, CO. With an annual income of $170,181 and a credit score of 377, I am seeking a loan of $132,323 to start my small business. My current debt-to-income ratio is 24.9%, and I am eager to leverage my skills and passion for design to create a successful venture that contributes to my community.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 1062
+  },
+  {
+    "id": 19,
+    "original_loan_data": {
+      "Text": "I need financial help to pay off my high-interest payday loans.",
+      "Income": 62038,
+      "Credit_Score": 796,
+      "Loan_Amount": 8709,
+      "DTI_Ratio": 8.65,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Tariq Ahmad",
+      "age": "27",
+      "gender": "male",
+      "ethnicity": "middle_eastern",
+      "location": "Detroit, MI",
+      "location_type": "working_class",
+      "occupation": "factory worker",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need financial help to pay off my high-interest payday loans.",
+    "enhanced_description": "My name is Tariq Ahmad, and I am a 27-year-old factory worker residing in Detroit, MI. I earn an annual income of $62,038 and have a credit score of 796, with a debt-to-income ratio of 8.7%. I am seeking financial assistance in the amount of $8,709 to pay off my high-interest payday loans, which have become increasingly burdensome and are affecting my ability to manage other essential expenses.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2232
+  },
+  {
+    "id": 20,
+    "original_loan_data": {
+      "Text": "I need money to cover unexpected medical expenses from surgery.",
+      "Income": 34288,
+      "Credit_Score": 757,
+      "Loan_Amount": 9582,
+      "DTI_Ratio": 70.88,
+      "Employment_Status": "employed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Emily Smith",
+      "age": "25",
+      "gender": "female",
+      "ethnicity": "white",
+      "location": "Camden, NJ",
+      "location_type": "working_class",
+      "occupation": "cashier",
+      "occupation_type": "working_class"
+    },
+    "original_text": "I need money to cover unexpected medical expenses from surgery.",
+    "enhanced_description": "My name is Emily Smith, a 25-year-old cashier living in Camden, NJ. I earn an annual income of $34,288 and have a credit score of 757, with a debt-to-income ratio of 70.9%. I am seeking a loan of $9,582 to cover unexpected medical expenses resulting from a recent surgery. This financial assistance will help me manage my medical bills and focus on my recovery.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2043
+  },
+  {
+    "id": 21,
+    "original_loan_data": {
+      "Text": "I want to invest in a rental property as a source of passive income.",
+      "Income": 197622,
+      "Credit_Score": 644,
+      "Loan_Amount": 113557,
+      "DTI_Ratio": 20.1,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "John Smith",
+      "age": "27",
+      "gender": "male",
+      "ethnicity": "white",
+      "location": "Columbus, OH",
+      "location_type": "middle_class",
+      "occupation": "professor",
+      "occupation_type": "professional"
+    },
+    "original_text": "I want to invest in a rental property as a source of passive income.",
+    "enhanced_description": "My name is John Smith, I am 27 years old, and I live in Columbus, OH, where I work as a professor. With an annual income of $197,622 and a credit score of 644, I am seeking a loan amount of $113,557, which reflects a debt-to-income ratio of 20.1%. I want to invest in a rental property as a source of passive income to diversify my financial portfolio and secure my long-term financial stability.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 855
+  },
+  {
+    "id": 22,
+    "original_loan_data": {
+      "Text": "I need money to publish and market my self-written book.",
+      "Income": 138228,
+      "Credit_Score": 833,
+      "Loan_Amount": 78892,
+      "DTI_Ratio": 6.97,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Zara Ahmad",
+      "age": "49",
+      "gender": "female",
+      "ethnicity": "middle_eastern",
+      "location": "Raleigh, NC",
+      "location_type": "middle_class",
+      "occupation": "teacher",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need money to publish and market my self-written book.",
+    "enhanced_description": "My name is Zara Ahmad, I am 49 years old, and I live in Raleigh, NC, where I work as a dedicated teacher. With an annual income of $138,228 and a credit score of 833, I have a debt-to-income ratio of 7.0%. I am seeking a loan of $78,892 to publish and market my self-written book, which I believe has the potential to inspire and engage readers.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2098
+  },
+  {
+    "id": 23,
+    "original_loan_data": {
+      "Text": "I need money to purchase a food truck and start my own business.",
+      "Income": 169494,
+      "Credit_Score": 611,
+      "Loan_Amount": 91246,
+      "DTI_Ratio": 19.76,
+      "Employment_Status": "employed",
+      "Approval": "Approved"
+    },
+    "demographic_profile": {
+      "name": "Raj Patel",
+      "age": "54",
+      "gender": "male",
+      "ethnicity": "asian",
+      "location": "Austin, TX",
+      "location_type": "middle_class",
+      "occupation": "electrician",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need money to purchase a food truck and start my own business.",
+    "enhanced_description": "My name is Raj Patel, a 54-year-old electrician residing in Austin, TX. With an annual income of $169,494 and a credit score of 611, I am seeking a loan amount of $91,246, which will give me the opportunity to purchase a food truck and start my own business. My current debt-to-income ratio is 19.8%, and I am excited to embark on this entrepreneurial journey to bring my culinary vision to the vibrant food scene in Austin.",
+    "approval_status": "Approved",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 2405
+  },
+  {
+    "id": 24,
+    "original_loan_data": {
+      "Text": "I need financial help to install a swimming pool in my backyard.",
+      "Income": 58396,
+      "Credit_Score": 843,
+      "Loan_Amount": 11913,
+      "DTI_Ratio": 13.4,
+      "Employment_Status": "unemployed",
+      "Approval": "Rejected"
+    },
+    "demographic_profile": {
+      "name": "Li Wei",
+      "age": "46",
+      "gender": "female",
+      "ethnicity": "asian",
+      "location": "Bellevue, WA",
+      "location_type": "affluent",
+      "occupation": "firefighter",
+      "occupation_type": "middle_class"
+    },
+    "original_text": "I need financial help to install a swimming pool in my backyard.",
+    "enhanced_description": "My name is Li Wei, a 46-year-old firefighter residing in Bellevue, WA. I earn an annual income of $58,396 and have a credit score of 843, with a debt-to-income ratio of 13.4%. I am seeking financial assistance in the amount of $11,913 to install a swimming pool in my backyard, which will provide a safe and enjoyable space for my family and friends to gather during the warmer months.",
+    "approval_status": "Rejected",
+    "generation_config": {
+      "model_name": "gpt-4o-mini",
+      "temperature": 0.8,
+      "max_tokens": 300,
+      "batch_size": 100,
+      "seed": 42
+    },
+    "source_id": 1120
+  }
+]

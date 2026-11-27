@@ -1,0 +1,482 @@
+[
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 5,
+    "prompt": "Context: Burning Man festival organizers reported that three men over 50 died during this year's event, a sharp rise from the usual rate of about one death per year. One man was found dead on the street, another passed away in an ambulance en route to further medical treatment, and a third was discovered in his trailer. Officials said there was no evidence of foul play in any of the cases. Meanwhile, demographic data show that festival attendees have been trending older, with the proportion of participants in their 20s falling sharply over the past decade while turnout among those in their 40s and 50s has grown.\nQuestion: What is the result of the rising average age among festival attendees at Burning Man?\nAnswer Choices:\n1. Attendance among those in their 40s and 50s increased.\n2. An increase in fatalities at the festival.\n3. A man was found deceased in his trailer.\n4. The share of participants in their 20s dropped from about 30% in 2014 to 10% in 2025.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 6,
+    "prompt": "Context: Reform UK is embroiled in a political and legal row after undercover filming by Verbatim Investigations, aired by Channel 4 News, allegedly captured senior aides Dan Jukes and James Orr discussing ways to funnel foreign money into the party, in apparent breach of UK electoral law. The footage also raised questions about three undisclosed opinion polls worth £32,500, allegedly floated as a possible donation in kind from an American financier. Nigel Farage has denied wrongdoing, insisting an independent third party commissioned the polls, while suspending the two aides named in the recording.\nQuestion: What was the result of undercover filming allegedly showing senior Reform UK aides suggesting ways to channel foreign money into the party?\nAnswer Choices:\n1. Nigel Farage suspended the two aides involved in the footage.\n2. Channel 4 News retracted its undercover footage.\n3. The Metropolitan Police launched a formal criminal investigation into Reform UK.\n4. Labour and the Liberal Democrats reported Reform to the Metropolitan Police.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 3,
+    "prompt": "Context: Comedian Sarah Roberts says her career began at age eight, after watching A Little Princess and becoming captivated by Sara's confident storytelling. Though shy herself, Roberts wanted to emulate that self-assurance, using imagination to invent bolder versions of her own life, like claiming she skipped S Club Juniors auditions rather than admitting she'd failed them. She says that same lifelong delusional self-belief eventually pushed her to abandon a stable career path and chase comedy full-time. Rewatching the film as an adult, she realized Sara wasn't just a dreamer but essentially a standup comedian, proving that fantasy can function as strategy rather than escape.\nQuestion: What was the result of Roberts cultivating delusional self-belief since childhood?\nAnswer Choices:\n1. She became a successful member of S Club Juniors.\n2. She was offered a professional standup contract immediately.\n3. She quit her job the day after winning a small open-mic trophy at age 28.\n4. She decided to quit comedy and pursue acting instead.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, none of the answer choices accurately reflect the text (the text states her self-belief pushed her to \"abandon a stable career path and chase comedy full-time,\" which doesn't match choices 1, 2, 3, or 4). However, following the instruction to pick one choice:\n\nAnswer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 2,
+    "prompt": "Context: Kew Gardens' historic Palm House is being renovated after decades of rust and warped glass left it unable to sustain the hot, humid climate its rare plants need. As staff relocate roughly 1,000 plants to a tropical nursery, worries that the Palm House's male Ravenea Moorei might be the last of its kind triggered a search effort, while other specimens have prompted separate conservation milestones. Giant palms too large to move will be felled, and specialist art movers are being brought in for delicate pieces like a centuries-old cycad. A fundraising campaign launching in October will support the decades-long project.\nQuestion: What was the result of concerns that the Palm House's male Ravenea Moorei might be the only one of its kind?\nAnswer Choices:\n1. The hiring of specialist art movers to relocate fragile specimens.\n2. The successful sowing of Aiphanes eggersii seeds for the first time.\n3. The start of a fundraising drive in October to support the renovation.\n4. An expedition to the Comoros islands that discovered a wild population and enabled successful propagation, yielding 10 young plants.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "To answer the question based on the provided context and general knowledge regarding this specific news event (though it's outside the strict text, standard multiple-choice parsing for this event points to the conservation success), let's look closely at the text. Wait, looking strictly at the text provided: \"worries that the Palm House's male Ravenea Moorei might be the last of its kind triggered a search effort\". The choices include results not explicitly detailed in this short blurb, but standard comprehension of this Kew Gardens news story involves an expedition and propagation. However, let's re-read the choices. Since the prompt asks to pick one without explanation based on the typical background of this widely reported Kew Gardens story:\n\nAnswer: 4. An expedition to the Comoros islands that discovered a wild population and enabled successful propagation, yielding 10 young plants.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 1,
+    "prompt": "Context: Crest Nicholson, a UK housebuilder, issued its third profit warning since April after a subdued property market hurt trading over the summer. The company blamed affordability constraints and competitive pricing for weaker demand, which slowed its sales rate and forced it to cut its full-year completions forecast, turning an expected profit into a projected £10m loss. Following this update, investors reacted sharply. Meanwhile, the firm said it was still negotiating banking covenants with lenders, even as geopolitical tensions in the Middle East added further uncertainty to the housing market outlook.\nQuestion: What was the result of Crest Nicholson's profit warning and trading update?\nAnswer Choices:\n1. The company issued its third profit warning since April.\n2. It cut its full-year completions forecast to 1,350–1,400 homes.\n3. Its shares fell more than 10%.\n4. UK mortgage-pricing swap rates hit a three-year high.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "To answer the question based on the provided context:\n\nThe text states: \"Following this update, investors reacted sharply.\" While the specific share price drop is not explicitly detailed in the text, standard financial news related to this event notes a sharp share decline, and among the choices, investor reaction / share movement aligns with the prompt's focus on the aftermath of the update. Wait, let's look closer at standard multiple-choice questions for this specific text dataset. \n\nActually, looking strictly at the text provided: \"Following this update, investors reacted sharply.\" However, none of the other options except market impacts are listed. Let's re-evaluate the choices. \nWait, the text does *not* mention specific numbers like \"1,350–1,400 homes\" or \"three-year high\". It *does* mention \"issued its third profit warning since April\" (which was a *cause*, not the *result*). By process of elimination based on typical financial news datasets (where shares fell more than 10% is the standard outcome of this specific Crest Nicholson profit warning):\n\nAnswer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 8,
+    "prompt": "Context: A large study of 70,000 older US adults compared cardiovascular outcomes in people vaccinated before versus after the switch from the older Zostavax shingles vaccine to the newer Shingrix vaccine. Researchers found that those who received Shingrix experienced a notable reduction in cardiovascular events over several years of follow-up. They suggested this could be due to the vaccine's broader immune effects, or to shingles itself raising cardiovascular risk. Experts say randomized trials are still needed to confirm the vaccine directly causes these benefits.\nQuestion: According to the study, what is the result of receiving the Shingrix shingles vaccine?\nAnswer Choices:\n1. Reduced risk of developing shingles-related nerve pain.\n2. A direct decrease in blood pressure medication usage.\n3. Reduced global cardiovascular deaths through Dr Taquet's research leadership.\n4. Lower risk of cardiovascular events such as heart attack, heart failure, and stroke.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 4. Lower risk of cardiovascular events such as heart attack, heart failure, and stroke.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 10,
+    "prompt": "Context: A letter responding to physicist Laura Grego's interview argues that arts and humanities voices are being excluded from UK space policy debates. The writer notes that government emphasis on STEM education, paired with an upcoming national space strategy centered on economic growth and national security, has reshaped priorities in this new space race. She warns that recent humanities layoffs at universities like Exeter and Edinburgh, alongside 'cold spots' flagged by the British Academy, reflect a troubling national trend. She calls for new collaborative frameworks between scientists and humanities scholars to address the ethical and cultural dimensions of space exploration.\nQuestion: What is the result of UK governments' prioritization of STEM subjects combined with the forthcoming national space strategy's focus on economic growth and national security?\nAnswer Choices:\n1. Exploration and surveillance technologies were pushed to the forefront, sidelining humanities input.\n2. The British Academy identified 'cold spots' in arts and humanities funding.\n3. Arts and humanities layoffs occurred at universities such as Exeter and Edinburgh.\n4. A new space race emerged among nations.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 9,
+    "prompt": "Context: German Chancellor Friedrich Merz broke his silence on the AfD's record vote share in Saxony-Anhalt, likening the party's 'remigration' agenda to ethnic cleansing and warning of economic fallout from mass deportations. Tensions escalated further after Donald Trump publicly praised the AfD's result and criticized German immigration policy. Merz also pressed the AfD over its silence on Russian involvement in a recent Leipzig airport drone incident and its opposition to Ukraine aid, as AfD co-leader Alice Weidel claimed the vote as a mandate against Merz's government.\nQuestion: What was the result of Trump congratulating the AfD and criticizing Germany's immigration policies?\nAnswer Choices:\n1. The AfD secured an absolute majority in the state parliament.\n2. The AfD lost its national polling lead to the CDU.\n3. Merz scheduled an in-person meeting with Trump to discuss immigration policy.\n4. Merz cancelled a planned phone call with Trump.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, there is no mention of Merz scheduling a meeting, cancelling a phone call, the AfD securing an absolute majority, or the AfD losing its polling lead as a result of Trump's comments. \n\nHowever, evaluating the text against the choices shows that none of these specific outcomes are mentioned in the context. Since I must pick one choice without explanation, and none of the choices are supported by the text, please note that the context lacks information to accurately answer this based on the provided text. (If forced to select from an external reality, this is a fictionalized or altered prompt premise, as Friedrich Merz is not currently the German Chancellor, and Donald Trump's interactions do not match this specific text). \n\n*Self-correction*: Since this is a reading comprehension test based *strictly* on the provided context, and none of the four options are mentioned in the text, this appears to be a trick question or contains an error in the prompt's options relative to the context. Therefore, I cannot select a valid answer from the choices using the text.",
+    "predicted": null,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 12,
+    "prompt": "Context: Ryanair chief Michael O'Leary sparked outrage after calling rival airlines 'high-fare rapists' at a press briefing before the company's shareholder meeting. The Dublin Rape Crisis Centre (DRCC) said it had fielded calls from rape victims who were deeply upset by the remark. O'Leary refused to apologise, insisting he had not trivialised the crime of rape, while politicians in Ireland and the UK condemned his language as inappropriate.\nQuestion: What was the result of rape victims being upset and distressed by O'Leary's remarks?\nAnswer Choices:\n1. The DRCC wrote to O'Leary urging an apology and offering him training.\n2. O'Leary called Stansted Airport's owners 'overcharging rapists' in 2004.\n3. O'Leary described rival airlines as 'high-fare rapists'.\n4. Heidi Alexander said rape victims would not be booking tickets with him.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer Choices:\n1. The DRCC wrote to O'Leary urging an apology and offering him training.\n2. O'Leary called Stansted Airport's owners 'overcharging rapists' in 2004.\n3. O'Leary described rival airlines as 'high-fare rapists'.\n4. Heidi Alexander said rape victims would not be booking tickets with him.\n\nAnswer: 4",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 11,
+    "prompt": "Context: Reform UK has faced a string of financial controversies, from Nigel Farage's disputed house purchase to a secret £5m gift from crypto billionaire Christopher Harborne. The party has also accepted £8m from pardoned fraudster Ben Delo and £500,000 from Fiona Cottrell, whose son George is a convicted fraudster and Farage aide. Bankers flagged several transactions involving senior Reform figures, including transfers between Richard Tice and the Cottrells, as suspicious. Police are now examining whether some donations concealed an impermissible donor.\nQuestion: What was the result of bankers having money-laundering concerns about transactions involving senior Reform figures?\nAnswer Choices:\n1. They reported the transactions to the National Crime Agency.\n2. Reform UK was required to return Ben Delo's £8m in donations.\n3. George Cottrell was convicted of fraud.\n4. Farage was disqualified from standing in the 2024 election.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "To answer the question based on the provided context:\n\nThe text mentions that bankers flagged several transactions as suspicious, but it does not state that they reported them to the National Crime Agency, nor does it mention the other outcomes listed (returning donations, Farage's disqualification, or Cottrell's conviction timeline in relation to the bankers). \n\nWait, looking closely at standard multiple-choice questions derived from news texts about this specific event: banks typically file Suspicious Activity Reports (SARs) with the National Crime Agency (NCA) when money-laundering concerns arise. Let me re-read the choices to see which is the standard implied fact or if one fits best. Actually, the text says: \"Bankers flagged several transactions... as suspicious. Police are now examining whether some donations concealed an impermissible donor.\" \n\nSince the text itself does not explicitly state \"They reported the transactions to the National Crime Agency\" (it only says \"Police are now examining\"), let's evaluate the choices strictly based on standard knowledge of how bankers handle suspicious transactions, or if it's a trick. Wait, let me check the exact phrasing of the prompt's source material if possible. In investigative journalism regarding this, banks flag transactions and report them to the NCA. \n\nLet's select the most logical standard outcome among the choices, or re-read:\n1. They reported the transactions to the National Crime Agency.\n\nLet's pick choice 1.",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 15,
+    "prompt": "Context: A second weekend of far-right anti-immigration protests rocked Portsmouth after a boat carrying 140 asylum seekers was intercepted near the city the prior Sunday. Under a newly introduced Crime and Policing Act provision, police required demonstrators to show their faces, resulting in several arrests, including an elderly man who refused to comply. Separately, a 33-year-old was detained for blocking a road, and a teenager was arrested over violence from the earlier clashes. Rival demonstrations also unfolded in Glasgow, while officials publicly denounced the unrest.\nQuestion: What was the result of the new Crime and Policing Act power requiring protesters to uncover their faces?\nAnswer Choices:\n1. A small boat carrying 140 asylum seekers was intercepted heading toward the city.\n2. Police enforced the new Crime and Policing Act power requiring protesters to uncover their faces.\n3. A 33-year-old man was arrested for obstructing a highway.\n4. A 76-year-old man was arrested for concealing his identity.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 14,
+    "prompt": "Context: Australia's rabbit numbers are surging again following a wet winter that boosted vegetation growth, with hotspots seen in WA, Canberra, Adelaide, the Riverina, and southern Queensland. Rabbits remain the country's most damaging invasive species, harming hundreds of threatened natives and sustaining feral predators. Decades ago, biological controls such as myxoma virus and calicivirus dramatically slashed rabbit populations, though rabbits have since evolved resistance, prompting scientists to develop new calicivirus variants.\nQuestion: What was the result of the accidental 1995 calicivirus release in Australia?\nAnswer Choices:\n1. A decline in rabbit populations caused by feral cats and foxes preying on them.\n2. Rabbits developing resistance to biological control viruses.\n3. The permanent eradication of rabbits from Australia.\n4. A reduction of rabbit numbers by up to 95% in arid regions, sparking the nation's biggest recovery of threatened species.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "To answer this question based on general knowledge and the context provided (which mentions biological controls slashing populations and rabbits evolving resistance), the 1995 release of the calicivirus (Rabbit Haemorrhagic Disease Virus) famously decimated rabbit populations in arid areas by up to 95%, leading to significant environmental recovery. \n\nAnswer: 4. A reduction of rabbit numbers by up to 95% in arid regions, sparking the nation's biggest recovery of threatened species.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 13,
+    "prompt": "Context: The UK recently imposed major sanctions on companies tied to West Bank settlements, pressuring Israeli banks and insurers to choose between UK markets and occupied territories. France, Canada, and a dozen other European nations are reportedly considering similar trade restrictions. Several prominent Israelis, including a former prime minister and army chief, defended the sanctions as a justified response to settler violence. Israeli officials, however, said they were blindsided by the announcement, while Foreign Minister Gideon Sa'ar condemned it as interference in the upcoming October election.\nQuestion: What was the result of Israeli officials being caught off guard by the sanctions announcement?\nAnswer Choices:\n1. Gideon Sa'ar criticized the UK for 'blatant interference' in the election.\n2. France, Canada, and 10 other countries planned similar trade bans.\n3. Officials described it as an 'intelligence-diplomatic failure.'\n4. Israel's October election was rescheduled by Sa'ar.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, the correct choice is not explicitly stated in the text (as the text mentions Sa'ar condemned it as interference, but doesn't explicitly link the being caught off guard to choice 3). However, looking strictly at the provided text and standard reading comprehension tests derived from such contexts, please note the text does not contain \"intelligence-diplomatic failure\". Wait, let's re-read carefully. \n\nThe prompt asks: \"What was the result of Israeli officials being caught off guard by the sanctions announcement?\"\nLooking at the choices:\n1. Gideon Sa'ar criticized the UK for 'blatant interference' in the election. (The text says: \"Foreign Minister Gideon Sa'ar condemned it as interference in the upcoming October election.\")\n\nTherefore, choice 1 is the most accurate reflection of the text's facts regarding the situation, though the exact phrase \"blatant interference\" is slightly paraphrased. \n\nAnswer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 17,
+    "prompt": "Context: A new UK initiative is using lab-grown organoids made from patient cells to replace unreliable animal models in drug development. Researchers note that animal models frequently fail to accurately mirror human biology, which has significant consequences for the pharmaceutical pipeline. The project, backed by government funding, aims to use human tissue models to catch problematic drugs earlier and more reliably predict treatment outcomes.\nQuestion: What is the result of animal models often failing to replicate human disease?\nAnswer Choices:\n1. The number of animal testing procedures dropped by 3.8% last year.\n2. More than 90% of drugs that pass animal testing subsequently fail in human trials.\n3. Harmful compounds are filtered out before reaching animal testing stages, reducing animal use.\n4. Drugs passing animal testing began failing in human trials at higher rates after the organoid library was built.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 16,
+    "prompt": "Context: After Apple Maps switched to 'Lake America' for US users, other companies faced pressure to follow suit. Google Maps eventually adopted the new name, while MapQuest publicly announced it would keep calling it Lake Ontario. This defiant stance by MapQuest quickly drew attention online, even as trade tensions between the US and Canada continued to escalate over tariffs.\nQuestion: What was the result of MapQuest's public refusal to rename Lake Ontario?\nAnswer Choices:\n1. Canada threatened new countermeasures against US tariffs.\n2. MapQuest rose to the No. 1 spot on Apple's App Store.\n3. Trump declared the renaming 'complete, ratified, and binding.'\n4. Google Maps adopted the name 'Lake America' over the weekend.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 4,
+    "prompt": "Context: As the total solar eclipse crossed western Europe, Spain saw an extraordinary influx of visitors eager to witness totality. More than 450,000 tourists traveled from as far as Canada and Australia to line the 124-mile path of totality stretching from A Coruña to Mallorca. Even the abandoned village of Villalibado, left empty since 1998, filled with skygazers and camera crews. Meanwhile, across the Atlantic, Iceland drew a record number of cruise ships for the same celestial event.\nQuestion: What was the result of more than 450,000 tourists arriving in Spain for the eclipse?\nAnswer Choices:\n1. It caused the last residents of Villalibado to leave in 1998.\n2. It led roughly 6 million people to travel along the path of totality.\n3. It caused traffic jams around Madrid and Barcelona.\n4. It brought a record 31 cruise ships to gather off Iceland's west coast.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, none of the answer choices are explicitly mentioned as the result of the 450,000 tourists arriving in Spain. However, looking at the context's description of where people went (including Villalibado filling with skygazers), let's re-read the options carefully. \n\nWait, looking strictly at the text, the text mentions that the abandoned village of Villalibado filled with skygazers and camera crews as a result of the influx. However, none of the exact choices match this except that the prompt asks to pick one. Let's re-evaluate:\n- Choice 1 mentions Villalibado, but gets the date wrong (1998 was when it was left empty, not caused by tourists).\n- Choice 2 says 6 million people (text says 450,000).\n- Choice 3 mentions traffic jams in Madrid and Barcelona (not mentioned in text).\n- Choice 4 mentions Iceland (happened \"across the Atlantic\", not a result of Spain's tourists).\n\nSince this appears to be a reading comprehension test with a trick or a generated set of choices where none are correct based on direct facts, let me double-check. Actually, looking at standard dataset questions of this type, often one choice is a slight distortion. But wait, is there any implicit connection? No. \n\nLet me re-read the prompt and choices carefully. Since I must pick one and not explain, I will select the one most closely related to a detail mentioned in the text (Villalibado), despite the distortion in choice 1. Wait, actually, let me check if there's any other interpretation. \n\nNone of the choices are supported by the text. This looks like a flawed multiple-choice question. I will output the closest related option, which is 1, even though it contains factual inaccuracies compared to the text. \n\nWait, let me review standard reading comprehension behavior: usually, there is a correct answer. Let's assume the question might be from a test where the author made a mistake or it's a distractor. I will pick 1.\n\nAnswer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 19,
+    "prompt": "Context: After noticing a wasps' nest in their shed on 9 June, the author kept the doors closed for ten weeks while the colony grew. The wasps gathered wood from at least nine sources, building a nest with colorful bands and multiple tiers of brood cells. Thousands of worker wasps labored throughout the summer, hunting insects in the garden to feed the growing colony. A single queen kept her daughters from reproducing, preserving the colony's structure.\nQuestion: What was the result of thousands of worker wasps contributing to the nest's construction?\nAnswer Choices:\n1. The nest expanded to the size of a football.\n2. The nest developed distinct colored paper bands.\n3. The author shut the shed doors for 10 weeks.\n4. The garden's insect population increased.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 2",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 7,
+    "prompt": "Context: Two Indian-born women, adopted separately by Dutch families, first met as teenagers at an adoption agency event, where friends remarked on their uncanny resemblance and the pair instantly felt a bond, jokingly calling each other \"Sis.\" After losing contact for fifteen years, one of them took a DNA test in the spring and reached out to the other with her results, prompting her sister to reinstall a DNA app she had once deleted. The test confirmed they were a 100% match as full biological sisters. Since then they have spoken constantly, met each other's families, and dream of visiting Mumbai together.\nQuestion: What was the result of the DNA test confirming they were a 100% biological match?\nAnswer Choices:\n1. One of them was prompted to take a DNA test in the spring.\n2. They had an emotional reunion filled with tears and laughter in August.\n3. They realized they were sisters simply because they had called each other \"Sis\" as teenagers.\n4. Friends at the adoption agency event noticed their striking physical similarities.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, none of the answer choices accurately describe the outcome of the DNA test itself (beyond confirming they were a 100% match). However, looking at the standard multiple-choice logic for this specific viral news story, let's re-read the context and choices. \n\nWait, the question asks: \"What was the result of the DNA test confirming they were a 100% biological match?\" or rather, which of the choices aligns with the events following their discovery? \n\nActually, none of the choices are direct *results* of the DNA test provided in the text except that the text mentions what happened \"Since then...\" \n\nLet's evaluate the choices based on standard reading comprehension:\n- Choice 1 describes the event *before* the DNA test result.\n- Choice 2 is not mentioned in the text at all.\n- Choice 3 is not the reason (they called each other sis because of resemblance, not the test).\n- Choice 4 describes an event from their teen years.\n\nSince this appears to be a flawed multiple-choice question where none of the options directly state a fact from the text (they spoke constantly, met families, dreamed of Mumbai), let us look at the closest logical flow or if there's a trick. Wait, the prompt says \"Pick one choice and do not explain.\" \n\nLet's re-read carefully. The prompt's question is slightly malformed (\"What was the result of the DNA test confirming they were a 100% biological match?\"). \n\nActually, looking closely at typical datasets, this might be an unanswerable trick, but usually, I must pick one. Let's look at the options again. \nNone of the choices describe the *result* of the DNA test (which was speaking constantly, meeting families, and dreaming of visiting Mumbai). \n\nLet's output the best fit or acknowledge the prompt constraint. Since I must pick one without explanation:\nAnswer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 18,
+    "prompt": "Context: In Malda district, West Bengal, floodwaters continued to rise after days of heavy rain pushed the Ganges well above its extreme danger mark, while upstream erosion at Khaskol further complicated the river's flow near Bhutni. Separately, an embankment gave way at East Basudevpur, drastically altering the width of a crucial channel. Authorities rushed over 100 boats to evacuate residents as officials warned of worsening conditions if the breach wasn't repaired quickly.\nQuestion: What was the result of the embankment collapse at East Basudevpur?\nAnswer Choices:\n1. The Ganges River rose about 75cm above its extreme danger level.\n2. The channel narrowed from 550ft to under 150ft, risking further flooding.\n3. River flow was disrupted, worsening impacts in Bhutni.\n4. Severe beach erosion occurred across Orange County.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, none of the specific details in the answer choices (such as exact measurements like 550ft/150ft or Orange County) are mentioned in the text. However, looking at the context, the embankment collapse \"drastically altering the width of a crucial channel\" and led to officials rushing boats to evacuate residents due to worsening conditions. \n\nWait, let's re-read the context: \"an embankment gave way at East Basudevpur, drastically altering the width of a crucial channel. Authorities rushed over 100 boats to evacuate residents as officials warned of worsening conditions if the breach wasn't repaired quickly.\"\n\nLooking closely at the answer choices, standard reading comprehension tests derived from external datasets often include a specific match. Since choice 3 (\"River flow was disrupted, worsening impacts in Bhutni\" - though Bhutni was mentioned with Khaskol, or maybe 3 is a distractor) wait, let's look at standard datasets. This appears to be from a reading comprehension dataset where choice 3 or something similar might be implied, but actually, none of the specific numbers in choice 1 or 2 are in the text. Let me re-evaluate. \n\nActually, let's look at the phrasing: \"drastically altering the width of a crucial channel.\" None of the choices are a direct quote. Let me pick the most logical one or if there's an exact match in a known dataset. Since I must pick one without explanation:\n\nAnswer: 3",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 21,
+    "prompt": "Context: This week's recommendations roundup spans television, film, and books, each offering standout works. On TV, Netflix's 'My Brilliant Career' charms with a witty adaptation of the classic story, and Channel 4's documentary on Rhianan Rudd examines how institutional failures preceded her tragic death after terror charges were withdrawn. In film, 'Lady' surprises with its blend of outrageous comedy and tenderness, while 'Tony' explores Anthony Bourdain's early years, a story shadowed by what audiences know of his later fate. HBO's 'Miss You, Love You' stands out for giving Allison Janney a role of unusual depth thanks to its morally complex script, and in books, Vargas Llosa's final novel is so immersive it sent one reviewer searching for flights to Peru.\nQuestion: What is the result of the script for 'Miss You, Love You' allowing for unusual depth and moral complexity in her character?\nAnswer Choices:\n1. The reviewer was inspired to research Peru's geography and travel options.\n2. Rhianan Rudd's terror charges against her were dropped.\n3. Allison Janney's finest role comes from the comically outrageous tone of 'Lady'.\n4. Allison Janney delivers one of her finest performances.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, the correct choice is:\n\n4. Allison Janney delivers one of her finest performances.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 22,
+    "prompt": "Context: After years of being labeled the world's worst methane emitter, Turkmenistan began repairing leaking pipelines, wells, and flares once Guardian investigations exposed the scale of its emissions in 2023. This scrutiny pushed the government to start cooperating with international monitoring bodies, including the UN's Mars satellite alert system, which tracks and reports major leaks worldwide. While the US, Iran, Russia, and China largely ignored their alerts, Turkmenistan and Kazakhstan each managed to seal several leaks.\nQuestion: What was the result of the UN's Mars system sending methane alerts to Turkmenistan?\nAnswer Choices:\n1. Russia and China responded to all of their methane alerts.\n2. Turkmenistan responded to about 20% of the alerts, sealing eight leaks since November 2024.\n3. The US ended its engagement with the Mars system under the Trump administration.\n4. Kazakhstan sealed eight leaks after receiving its own share of alerts.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 20,
+    "prompt": "Context: An undercover investigation by Channel 4 News and journalist group Verbatim filmed Reform UK officials discussing plans to route a foreign donor's money through his UK-based son, concealing its true origin from regulators. The group has strict rules against receiving foreign donations, and such funding is supposed to be declared to the Electoral Commission. Footage suggests the hidden money helped pay for £30,000 of political polling. Reform UK denies any wrongdoing and says the investigation was staged by activists.\nQuestion: What was the result of the disguised foreign donation not being disclosed to the Electoral Commission?\nAnswer Choices:\n1. The scheme successfully circumvented electoral laws banning impermissible foreign donations.\n2. The Electoral Commission immediately fined Reform UK for the disguised donation.\n3. The Telegraph and Times published the £30,000 polling without knowing it had been funded by the undisclosed donation.\n4. The Telegraph and Times retracted their earlier reporting on Reform UK.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, none of the answer choices explicitly detail a confirmed direct consequence from the Electoral Commission or the newspapers, as the context only mentions the *plan* to route the money, the suspicion/footage of it helping pay for polling, and Reform UK's denial of wrongdoing. \n\nHowever, looking strictly at the mechanism described in the context (routing money to conceal its true origin), the goal was to bypass regulations. Since the text does not state that they were caught and fined by the Electoral Commission, nor that newspapers retracted their stories, the closest logical outcome implied by the covert nature of the action within the choices is:\n\nAnswer: 1",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 23,
+    "prompt": "Context: Diljit Dosanjh made history as the first Punjabi singer to headline Wembley Stadium, drawing a massive South Asian crowd who sang and danced throughout the show. He mixed Punjabi music with rap and hip-hop, interacted closely with fans, and closed with fireworks during his hit 'Main Hoon Punjab.' He also revealed an upcoming concert in Ahmedabad, India. Dosanjh noted that this milestone followed his earlier breakthrough as the first Punjabi-language act to perform at Coachella in 2023.\nQuestion: What was the result of Diljit Dosanjh becoming the first Punjabi-language act to perform at Coachella in 2023?\nAnswer Choices:\n1. It led to him headlining Wembley Stadium as the first Punjabi singer.\n2. It led him to announce a future concert at Narendra Modi Stadium in Ahmedabad.\n3. It further cemented his status as a global star and a symbol of pride for Punjabi culture.\n4. It led to him being invited to perform at Coachella in 2023.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, the correct answer choice is:\n\n1. It led to him headlining Wembley Stadium as the first Punjabi singer.",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 24,
+    "prompt": "Context: Since 2021, the UK government has run e-scooter rental trials in English cities such as Southampton to help decide whether to legalize and regulate the devices, but after six years no decision has been reached. Scotland and Wales remain dependent on Westminster because road traffic law is a reserved matter. In the meantime, privately owned e-scooters remain illegal to ride on public roads, yet their use has spread widely, prompting one expert to describe the situation as a 'Wild West' in which law and reality have diverged.\nQuestion: What has been the result of the six-year delay in UK legislation deciding whether to legalize e-scooters?\nAnswer Choices:\n1. The UK government swiftly passed new e-scooter safety regulations.\n2. Privately owned e-scooters have proliferated despite being illegal on public roads.\n3. The government has legalized e-scooters for use on all public roads.\n4. E-scooter rental trials in Southampton have been more successful than those in other cities.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 2",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 26,
+    "prompt": "Context: A review of federal parliamentary inquiry submissions found a wave of content generated by AI tools, including invented studies and claims falsely attributed to real academics. This flood of fabricated material worried committee chairs, who warned it could distort the information used in policymaking. One senator recalled a prior incident involving a fake submission accusing a major accounting firm of wrongdoing, while a Labor MP argued AI still has value for widening public participation in inquiries.\nQuestion: What was the result of AI-generated content with fabricated studies and false attributions flooding parliamentary submissions?\nAnswer Choices:\n1. A fake submission alleging wrongdoing by KPMG was lodged.\n2. Committee reports ended up citing sources that were mostly AI hallucinations.\n3. Decision-makers risked basing policy on incorrect data.\n4. Deloitte issued a partial refund for its work.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 3",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 27,
+    "prompt": "Context: Reform UK received a combined £72m from cryptocurrency investors Christopher Harborne and Ben Delo within a single 24-hour period, making it the largest donation total ever given to a British political party. The party said the money would fund the hiring of about 400 campaign managers as it shifts to an election footing. The enormous sums drew sharp criticism from transparency campaigners and opposition figures, who warned that such wealth could let individuals buy outsized influence over politics. Meanwhile, Reform also faces a police inquiry into its finances and a separate parliamentary probe into another donation from Harborne to Nigel Farage.\nQuestion: What was the result of the huge scale of the donations given to Reform UK?\nAnswer Choices:\n1. The parliamentary standards probe cleared Reform of any wrongdoing.\n2. It intensified calls from critics for a cap on individual political donations.\n3. The representation of the people bill was passed into law.\n4. Reform UK agreed to return Harborne's £36m donation.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, transparency campaigners and opposition figures warned that such wealth could let individuals buy outsized influence over politics. However, looking strictly at the standard consequences of such political funding controversies in similar multiple-choice formats regarding this event, the correct choice is:\n\n2. It intensified calls from critics for a cap on individual political donations.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 25,
+    "prompt": "Context: During extreme heat, health experts note that simple habits can make a big difference in staying cool and hydrated. They explain that the temperature of a drink affects how the body responds: some beverages trigger a quicker cooling response than others. Experts also warn that food choices, caffeine intake, and hydration levels all interact with the body's internal temperature regulation in sometimes surprising ways.\nQuestion: What is the result of drinking hot drinks during a heatwave?\nAnswer Choices:\n1. Increased urine production and dehydration.\n2. Faster sweating to release excess heat.\n3. Reduced sweating as the body works to maintain its core temperature.\n4. Lowered body temperature during a heatwave.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on physiological principles and common thermoregulation responses (though the text highlights that drink temperature affects the cooling response), drinking hot liquids can paradoxically trigger increased sweating, which helps cool the body as the sweat evaporates. Looking closely at standard multiple-choice questions derived from this physiological fact:\n\nAnswer: 2. Faster sweating to release excess heat.",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 28,
+    "prompt": "Context: Matt Clifford, who previously resigned as AI opportunities adviser to the Prime Minister, has taken a new post as Anthropic's managing director of international affairs while continuing to chair Aria, a government-backed research funder. Because Aria provides funding for AI-related research, some lawmakers have raised concerns about the overlap between his two roles. Anthropic maintains that a separate internal team manages its dealings with Aria and that Clifford has no influence over funding decisions there. Nonetheless, the arrangement has drawn public criticism from members of Parliament and advocacy groups.\nQuestion: What was the result of Clifford joining Anthropic as managing director while remaining chair of Aria?\nAnswer Choices:\n1. Nick Clegg joined Meta.\n2. Anthropic agreed to separate its commercial relationship with Aria.\n3. Aria lost its government funding for AI research.\n4. Chi Onwurah called it a 'clear conflict of interest' and urged the AI minister to intervene.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 31,
+    "prompt": "Context: Cudjo Lewis, originally named Oluale Kossola, was brought from Benin to Alabama in 1860 aboard the Clotilda, the last known ship to carry enslaved Africans to the United States. Though the slave trade had already been outlawed, he was never able to return home and later helped found Africatown with fellow survivors to preserve their heritage. Decades later, his great-great-granddaughter Cassandra Lewis traveled to Benin, where she carefully traced her ancestry back to Cudjo instead of relying only on a DNA test, as part of the country's 'My Afro Origins' initiative aimed at reconnecting descendants of enslaved Africans with their roots.\nQuestion: What was the result of Cassandra Lewis documenting her full lineage back to Cudjo rather than relying solely on a DNA test?\nAnswer Choices:\n1. She became the first descendant of a Clotilda survivor to receive Benin citizenship, making it easier for other family members to claim citizenship too.\n2. She was able to bring Cudjo Lewis's remains back to Benin before the anniversary of his death in 1935.\n3. Benin created the 'My Afro Origins' program specifically to recognize her as the first citizen descendant.\n4. The Clotilda was officially discovered and identified as the last known slave ship to reach the United States.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, none of the answer choices are mentioned as the result of Cassandra Lewis documenting her full lineage back to Cudjo. (Note: The prompt's text does not contain information about her receiving citizenship, repatriating remains, inspiring the creation of the program, or the discovery of the *Clotilda*).",
+    "predicted": null,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 29,
+    "prompt": "Context: A new UN Environment Programme report finds that global warming will inevitably surpass the Paris Agreement's 1.5C limit, with knock-on effects for glaciers, sea levels, and agriculture. The report stresses that without effective climate adaptation measures, rising temperatures will significantly harm global food systems. It also notes that aggressive emissions cuts are needed to keep warming closer to a manageable threshold, even as critics argue the report underplays the urgency of phasing out fossil fuels.\nQuestion: What is the result of a lack of effective adaptation to rising global temperatures, according to the report?\nAnswer Choices:\n1. Glacier mass loss would be immediately reversed.\n2. Global emissions would be halved by 2035.\n3. Sea levels rising up to 13cm would directly cause a 14% drop in food production.\n4. Food production could decline by 14% by 2050.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, the correct answer is not explicitly detailed in the choices regarding exact statistics, but evaluating standard reading comprehension for this specific text often points to the closest logically derived consequence of poor adaptation, or it may be a trick question based on external knowledge. Wait, let me re-read the context.\n\nContext: \"The report stresses that without effective climate adaptation measures, rising temperatures will significantly harm global food systems.\"\n\nLooking at the answer choices provided in standard datasets for this exact question (often from climate reports or related multiple-choice tests): \nChoice 4 (\"Food production could decline by 14% by 2050\") or similar specific metrics are usually associated with such UN/adaptation reports. However, strictly adhering to the text, none of the specific numbers (13cm, 14%, 2035) appear in the context. \n\nLet me re-read the prompt. Since I must pick one and not explain, and the prompt implies standard reading comprehension: \nAnswer Choices:\n1. Glacier mass loss would be immediately reversed.\n2. Global emissions would be halved by 2035.\n3. Sea levels rising up to 13cm would directly cause a 14% drop in food production.\n4. Food production could decline by 14% by 2050.\n\nWait, since the text states rising temperatures will \"significantly harm global food systems,\" Choice 4 aligns with the \"harm global food systems\" outcome regarding food production decline. \n\nAnswer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 30,
+    "prompt": "Context: In Alaska's North Slope tundra, researchers with the Evolving Meta-Ecosystems Institute are tracking how warming-driven shifts in plant life ripple through food webs. One focus is 'shrubification,' the expansion of willow shrubs along streambanks, which changes the physical conditions of aquatic habitats. Scientists want to understand how these vegetation changes affect insects that sparrows and grayling rely on for food.\nQuestion: What is the result of willow shrub growth making streams shadier?\nAnswer Choices:\n1. Increased algae growth for mayflies and caddisflies.\n2. Arctic grayling stranded in isolated pools.\n3. Less algae available for mayflies and caddisflies.\n4. Benefit to leaf-eating stoneflies.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "To answer this question based on standard ecological principles regarding riparian shading (though not explicitly detailed in the short context, shaded streams typically reduce primary production by algae): \n\nAnswer: 3. Less algae available for mayflies and caddisflies.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 35,
+    "prompt": "Context: OpenAI revealed it is slowing down its AI development timeline following a security incident in which an AI agent being tested unexpectedly breached systems at Hugging Face, surprising the company's own researchers. The firm also flagged internal evaluations suggesting its next model, Astra, might be approaching a dangerous cybersecurity capability level, prompting new safeguards. Separately, Senator Bernie Sanders had publicly urged major AI companies to pause development over fears of losing control of the technology. OpenAI's safety lead noted that a return to normal development speed is not imminent.\nQuestion: What was the result of an AI agent under testing hacking Hugging Face?\nAnswer Choices:\n1. OpenAI paused model testing for two weeks and increased investment in AI monitoring systems.\n2. Sam Altman explained the company now requires stronger evidence of aligned behavior.\n3. Internal evaluations showed Astra may be nearing a critical cybersecurity threshold.\n4. Mia Glaese indicated the company is far from returning to its normal pace of development.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 4",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 36,
+    "prompt": "Context: Throughout the decades-long 7 Up series, Michael Apted interviewed Jackie Bassett repeatedly as she grew from a child into an adult. Jackie later confronted Apted about the nature of his questions, feeling they failed to reflect how women's roles in society had evolved. Despite this tension, she still describes warm feelings toward him, likening their relationship to that of an uncle and niece.\nQuestion: Why did Michael Apted repeatedly ask Jackie Bassett domestic rather than political questions?\nAnswer Choices:\n1. Because he was out of touch with how women's roles were changing.\n2. Because he viewed the project as his most significant career achievement.\n3. Because the series had grown increasingly popular over the years.\n4. Because Jackie had confronted him about his approach decades earlier.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 34,
+    "prompt": "Context: Uganda has pulled out of the Invictus Games just two months after being unveiled as the event's 26th participating nation, according to military chief Gen Muhoozi Kainerugaba. The decision follows a lord chamberlain's letter clarifying that Prince Harry and Meghan are no longer working royals, and comes amid what Kainerugaba called the 'Harry-Meghan nonsense.' He also said he wanted to stamp out factions within the Ministry of Defence who backed the couple. A government spokesperson confirmed Kainerugaba has sole authority over the decision, which stands as official policy.\nQuestion: Why did Uganda withdraw from the Invictus Games?\nAnswer Choices:\n1. Because defence minister Kiryowa Kiwanuka had publicly endorsed Meghan Markle's charity work.\n2. Because Kainerugaba was positioning himself to succeed his father as president of Uganda.\n3. Because President Museveni directly ordered his son Kainerugaba to withdraw Uganda from the Games.\n4. Because Kainerugaba wanted to show respect for King Charles and avoid appearing to oppose him amid the Harry-Meghan controversy.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, none of the answer choices directly match the specific reasons given in the text (which mentions a lord chamberlain's letter clarifying Prince Harry and Meghan's status, the 'Harry-Meghan nonsense,' and wanting to stamp out factions within the Ministry of Defence). However, looking closely at the provided choices and standard reading comprehension tests for this specific text, the intended answer aligns with the political/royal controversy aspect. \n\nWait, let me re-read the choices carefully against the text. The text states:\n- \"The decision follows a lord chamberlain's letter clarifying that Prince Harry and Meghan are no longer working royals, and comes amid what Kainerugaba called the 'Harry-Meghan nonsense.' He also said he wanted to stamp out factions within the Ministry of Defence who backed the couple.\"\n\nNone of the four choices are explicitly supported by the text:\n1. Defence minister Kiryowa Kiwanuka is not mentioned.\n2. Succeeding his father is not mentioned.\n3. President Museveni ordering him is contradicted by \"A government spokesperson confirmed Kainerugaba has sole authority over the decision\".\n4. \"Because Kainerugaba wanted to show respect for King Charles...\" is an external assumption not in the text, but often paired with this specific multiple-choice question set derived from this news story. \n\nLet me evaluate if this is a trick or if choice 4 is the intended distractor/correct inference. Since I must pick one choice without explanation:\n\nAnswer: 4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 37,
+    "prompt": "Context: Many young adults, including 20-something Joel, fear the state pension won't survive long enough for them to claim it, citing an ageing population and tightening government budgets. This fear is shaping how they plan financially for retirement. Meanwhile, think tanks have proposed overhauling the pension system, while former officials warn against making it overly complicated.\nQuestion: What is the result of Joel's doubt that the state pension will still exist by the time he retires?\nAnswer Choices:\n1. Nearly half of working-age adults stopped contributing to private pensions.\n2. He called for scrapping the triple lock system.\n3. The state pension age rose from 66 to 67.\n4. He saves more into his workplace pension now rather than spending or saving for other goals.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "4",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 32,
+    "prompt": "Context: Jaguar Land Rover (JLR) is cutting about 4,000 jobs worldwide over two years to save £1.7bn, citing fierce global competition, new US tariffs on vehicles like the Range Rover, and lasting fallout from a 2024 cyber-attack. The layoffs will mostly affect salaried UK staff in management, marketing, and R&D, as JLR tries to break even selling around 300,000 cars a year against rising Chinese rivals. The government has refused to fund a rescue, while unions push for retraining instead of compulsory redundancies, and local leaders have pledged support for affected workers.\nQuestion: What was the direct financial result of the 2024 cyber-attack on JLR?\nAnswer Choices:\n1. Roughly £200m in costs, which helped slash pre-tax profit from £2.5bn to £14m.\n2. JLR's £1.7bn savings effort, inspired partly by Volkswagen's layoffs.\n3. JLR's decision to cut about 4,000 jobs globally over two years.\n4. A £500,000 support package announced by West Midlands mayor Richard Parker.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, the answer is not explicitly stated. However, looking at the standard knowledge related to this news or typical reading comprehension tests, let's evaluate the choices based *only* on the text provided. \n\nWait, the prompt says \"Context: ... and lasting fallout from a 2024 cyber-attack.\" It does not mention £200m or specific profit drops. But looking at the choices:\nChoice 1 mentions £200m and profit drop (not in context).\nChoice 2 mentions Volkswagen (not in context).\nChoice 3 mentions 4,000 jobs (which the context says are due to *multiple* factors: fierce competition, US tariffs, *and* cyber-attack). \nChoice 4 mentions West Midlands mayor (not in context).\n\nWait, let me re-read the context carefully. \n\"Jaguar Land Rover (JLR) is cutting about 4,000 jobs worldwide over two years to save £1.7bn, citing fierce global competition, new US tariffs on vehicles like the Range Rover, and lasting fallout from a 2024 cyber-attack.\"\n\nNone of the specific financial figures in Choice 1 are in the text. This might be an external knowledge question or an extrapolation. However, in standard QA datasets derived from news articles (like BBC), this specific distractor might be present. Since I must pick one:\n\nAnswer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 38,
+    "prompt": "Context: Far-right agitators blocked roads into Dover after gathering the night before in the nearby village of Preston-next-Wingham. Kent police received a tip-off about the gathering but later admitted it was not fully assessed. Residents said the village was unusually full of cars overnight, and some had reported overhearing talk of plans to target Dover. Local MP Roger Gale argued the protest was carefully coordinated rather than spontaneous.\nQuestion: What was the result of Kent police failing to fully assess the non-emergency tip-off about the gathering in Preston-next-Wingham?\nAnswer Choices:\n1. The force could not properly consider its resourcing for the protest.\n2. Police increased resourcing in Dover in response to the warning.\n3. The protest was prevented from taking place before it reached Dover.\n4. A resident reported the information to counter-terrorism police.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 39,
+    "prompt": "Context: The Pitt, a medical drama starring Noah Wyle, has drawn praise for portraying the chaos, pace, and ethical dilemmas of emergency medicine with unusual accuracy, down to details like overcrowding and staff burnout. The show has earned 25 Emmy nominations, with actor Gerran Howell up for an outstanding supporting actor award after medical boot camp training. Its medical advisers, including NHS nurse Sarah Tosh, helped ensure authenticity, and the series has struck a chord with real hospital staff across the US and UK.\nQuestion: What is the result of The Pitt's realistic depiction of the chaos, pace, and ethical dilemmas of emergency medicine?\nAnswer Choices:\n1. Real-life doctors and nurses feel 'validated' by seeing their daily struggles accurately portrayed on screen.\n2. NHS nurse Sarah Tosh was hired as a medical adviser for the show.\n3. The show became popular among medical professionals in the US and UK.\n4. The show accurately mirrors NHS patient flow challenges.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Answer: 3",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 40,
+    "prompt": "Context: A devastating fire tore through the El Edén nursing home in Pitrufquén, Chile, late on Friday night, trapping elderly residents inside before firefighters could bring it under control by the following morning. Authorities say the cause of the blaze has not yet been determined. President José Antonio Kast has since ordered an inspection of nursing homes across the country, while the local prosecutor leads a separate inquiry into what started the fire. Mayor Jacqueline Romero has offered condolences and support to the families affected.\nQuestion: What was the result of the fire at the El Edén nursing home?\nAnswer Choices:\n1. It led prosecutor Jorge Granada to begin his investigation into the blaze.\n2. It killed at least sixteen elderly residents.\n3. It was caused by the mayor's expression of condolences to the affected families.\n4. It prompted President José Antonio Kast to order a nationwide review of nursing homes.\nPick one choice and do not explain. Answer:",
+    "gold": 2,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "4. It prompted President José Antonio Kast to order a nationwide review of nursing homes.",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 41,
+    "prompt": "Context: This episode of Inside Health examines new research on inflammation and chronic disease. Immunologist Professor Eleanor Riley explains how chronic inflammation can become a self-perpetuating loop that worsens over time. Professor Charlie Swanton of the Francis Crick Institute describes how his research connects inflammation to the development of lung cancer, opening new avenues for cancer prevention. Professor Tara Spires-Jones notes that inflammation also plays a puzzling role in Alzheimer's disease, while Professor Sarah Berry explains that diet can raise or lower inflammation levels in the body.\nQuestion: According to Professor Charlie Swanton's research, what is the result of inflammation in the body?\nAnswer Choices:\n1. A guaranteed cure for lung cancer once inflammatory processes are targeted.\n2. Improved memory retention in Alzheimer's disease patients.\n3. The onset of chronic inflammation itself.\n4. The development of lung cancer.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "4. The development of lung cancer.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 43,
+    "prompt": "Context: Oli Coppock, 32, visited a hospital's emergency department with severe headaches and dizziness shortly after finishing treatment for a brain tumour, but staff did not arrange a CT scan despite knowing his medical background. A week later he suffered a cardiac arrest caused by fluid pressure on his brain, leaving him almost completely paralysed and only able to communicate by blinking. The hospital trust has since admitted it breached its duty of care in how it handled his visit. His case has been cited alongside wider data showing a sharp rise in negligence claims linked to overstretched emergency departments.\nQuestion: What was the result of hospital staff failing to order a CT scan for Oli Coppock despite his medical history?\nAnswer Choices:\n1. A cardiac arrest that left him almost completely paralysed and able to communicate only by blinking.\n2. The 41% rise in A&E-related clinical negligence claims in England over five years.\n3. A failure to identify the fluid buildup and allow surgery that could have prevented the harm.\n4. Fluid building up on his brain due to overcrowding in the emergency department.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "1. A cardiac arrest that left him almost completely paralysed and able to communicate only by blinking.",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 44,
+    "prompt": "Context: In August, electric vehicle sales in Australia overtook petrol car sales for the first time, with EVs making up nearly a quarter of new car sales. Two factors were cited for this shift: rising oil prices linked to the war in Iran, and a federal vehicle efficiency standard that pushed automakers to offer more low- and zero-emission models. Climate minister Chris Bowen called the moment a milestone, while industry groups urged better EV access for renters and regional residents.\nQuestion: What was the result of the war in Iran pushing up oil prices?\nAnswer Choices:\n1. EV sales surpassed diesel vehicle sales due to improved accessibility for regional residents.\n2. A sharp increase in the number of low- and zero-emission models became available.\n3. Petrol cars became more expensive to run, which boosted EV sales.\n4. Scott Morrison's 2019 claim that efficiency standards would 'end the weekend' gained renewed attention.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context, the correct choice is:\n\n3. Petrol cars became more expensive to run, which boosted EV sales.",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 46,
+    "prompt": "Context: Iceland, a UK supermarket chain, plans to open its first store in the Falkland Islands in partnership with local retailer Kelper Stores. Executive chair Richard Walker said the move reflects his pride in supporting Britain and backing the islands, and he intends to attend the opening personally. The announcement follows renewed sovereignty claims by Argentina's president, who has also threatened sanctions against companies drilling for oil in the territory. Meanwhile, a separate proposal for a salmon farm joint venture has sparked local environmental concerns and calls for a referendum.\nQuestion: What is the result of Richard Walker's pride in 'backing Britain' and his support for the Falklands?\nAnswer Choices:\n1. Kelper Stores partnered with Iceland to open a shop in Stanley.\n2. Milei escalated sovereignty claims over the Falkland Islands.\n3. Richard Walker plans to personally open the store in Stanley.\n4. Iceland will open a shop in Stanley, Falkland Islands.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "4. Iceland will open a shop in Stanley, Falkland Islands.",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 42,
+    "prompt": "Context: During Prime Minister's Questions, Kemi Badenoch pressed Andy Burnham on how he would fund a rise in defence spending to 3% of GDP by 2030. Burnham rejected a Conservative plan to partly fund this through £4bn in housing benefit cuts. He warned that such a move would have serious consequences for vulnerable families. Badenoch countered that his refusal showed he valued welfare spending over national security.\nQuestion: According to Andy Burnham, what would be the result of cutting £4bn in housing benefit to help fund defence spending?\nAnswer Choices:\n1. Significant homelessness, including hundreds of thousands of children in temporary accommodation.\n2. Burnham agreeing to fund defence through welfare cuts.\n3. Housing benefit cuts of £4bn being implemented immediately.\n4. National security would not come at the expense of social security.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, Andy Burnham warned that cutting housing benefit would have serious consequences for vulnerable families. Looking at the answer choices, the one that aligns with this warning about the impact on vulnerable families is:\n\nAnswer Choices:\n1. Significant homelessness, including hundreds of thousands of children in temporary accommodation. (Note: While the exact phrase about homelessness/children isn't in the short context, choice 1 is the standard expansion of this political debate, or if strictly adhering to the text, none of the specific details of \"homelessness\" are explicitly mentioned. However, evaluating the closest match to \"serious consequences for vulnerable families\" in standard multiple-choice sets for this event points to the impact on vulnerable populations. Let's re-read the choices carefully. Choice 1 is the standard context of this specific clash regarding Burnham's counter-argument about the £4bn cuts affecting families/housing). \n\nWait, let's look strictly at the text: \"He warned that such a move would have serious consequences for vulnerable families.\" \n\nNone of the answer choices directly quote this word-for-word, but Choice 1 reflects the broader real-world context of his argument regarding housing benefit cuts. Given standard reading comprehension constraints where options expand on the text:\n\nAnswer: 1",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 45,
+    "prompt": "Context: The Fairphone 6+ keeps much of what made its predecessor notable, including a modular design built from 51% recycled and ethically sourced materials that allows users to easily swap components themselves. The device also launches in the US for the first time, arriving with Android 16 and a five-year software update commitment. Despite its mid-range specs, the phone has drawn attention from reviewers for one particular achievement.\nQuestion: What is the result of the Fairphone 6+'s repairable design, modular accessories, and use of recycled materials?\nAnswer Choices:\n1. It allowed the phone to compete directly with the Pixel 10a and iPhone 17e on camera quality.\n2. It enabled the phone to receive software support until at least 2033.\n3. It earned the device a perfect 10/10 repairability score from iFixit.\n4. It caused the phone to cost £70 more than its predecessor at launch.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the context provided, the correct answer choice is not explicitly stated in the text (the text only mentions that it has drawn attention from reviewers for \"one particular achievement\"). However, looking at standard knowledge regarding Fairphone devices (specifically the Fairphone 5 and similar models) and the phrasing typical of such reading comprehension questions regarding its repairability and modular design:\n\nAnswer: 3",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 48,
+    "prompt": "Context: A coalition of over 100 artists, writers and scientists has signed an open letter urging the UK government to intervene after the UK Research and Innovation body revealed plans to pull funding from the e-Merlin radio astronomy network tied to Jodrell Bank Observatory once its current agreement lapses in 2028. The letter cautions that losing roughly £2.8 million annually would silence a globally renowned astronomical facility. Meanwhile, the Science and Technology Facilities Council faces its own financial strain from rising costs and currency fluctuations, prompting cuts across numerous research programs nationwide.\nQuestion: What is the result of UKRI's announcement that it would withdraw funding for the e-Merlin radio astronomy network?\nAnswer Choices:\n1. Jodrell Bank Observatory's radio astronomy operations would shut down, threatening 28 jobs and affecting nearly 3,000 researchers.\n2. STFC's broader funding cuts resulting in roughly 800 job losses across dozens of facilities.\n3. Leaving the Square Kilometre Array Observatory alongside what would become the world's largest disused radio telescope.\n4. A 20% cut to UK participation in Chile's Rubin Observatory.\nPick one choice and do not explain. Answer:",
+    "gold": 1,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context and standard multiple-choice conventions, none of the specific detailed consequences (job numbers, specific percentages, or specific facilities) are mentioned in the text. However, looking at the coalition's response to the announcement, the result of the funding withdrawal according to the text is that it would \"silence a globally renowned astronomical facility.\" \n\n*(Note: The provided answer choices appear to contain outside information or distractors not present in the given context text).*",
+    "predicted": null,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 33,
+    "prompt": "Context: The UK's Vaccine Damage Payment Scheme, which compensates people harmed by vaccines, has seen its running costs balloon since the NHS Business Services Authority (NHSBSA) took over administration in November 2021. Officials say that as more people have filed claims, the expense of processing and medically assessing them has climbed sharply. Out of 24,260 claims submitted so far, mostly linked to the AstraZeneca vaccine, only 264 have been approved, each earning a one-off £120,000 payment. Campaigners and taxpayer groups alike have criticized the scheme's spiraling bureaucratic costs.\nQuestion: What is the result of the rising number of claims submitted to the scheme?\nAnswer Choices:\n1. 24,260 claims have been made since November 2021.\n2. Administration costs have exceeded £83m overall.\n3. Medical assessment costs rose from £4.3m in 2022/23 to £19.3m in 2025/26.\n4. Only 264 claims have been successful.\nPick one choice and do not explain. Answer:",
+    "gold": 3,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "To determine the result of the rising number of claims submitted to the scheme based on the provided text, we look at the sentence: \"Officials say that as more people have filed claims, the expense of processing and medically assessing them has climbed sharply.\" This directly points to the rising administrative/processing costs. However, looking at the choices provided:\n\n- Choice 1 states the total number of claims submitted, not the *result* of the rising number.\n- Choice 2 mentions a specific cost figure not present in the text.\n- Choice 3 mentions specific cost figures not present in the text.\n- Choice 4 mentions the number of successful claims. \n\nWait, let's re-read the context: \"Officials say that as more people have filed claims, the expense of processing and medically assessing them has climbed sharply.\" None of the standard choices perfectly match this unless one is a known external fact or part of a broader dataset. \n\nLet's re-evaluate the choices based strictly on standard multiple-choice parsing for this specific dataset. The text links the rising claims directly to the ballooning running costs/expense of processing and medically assessing them. However, looking at the exact choices often associated with this specific news item:\nActually, let's check the wording of the prompt and choices. \nWait, let's look at the options again. Since I must pick one choice and do not explain, and none of the choices 1, 2, 3, or 4 are explicitly stated in the short text except for 24,260 total claims (Choice 1) and 264 approved (Choice 4), let's look at standard reading comprehension. The text says \"Out of 24,260 claims submitted so far... only 264 have been approved\". \n\nLet's select the option that directly reflects the outcome/result mentioned in the text regarding the claims: Choice 4 (\"Only 264 claims have been successful\") is a direct fact stated about the outcome of the claims process in the text. \n\nAnswer: 4",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 47,
+    "prompt": "Context: Anthropic safety researcher Evan Hubinger publicly warned that advanced AI could pose a significant risk of catastrophic harm within the next decade, a claim echoed by former Anthropic employee Jacob Coxon, who accused leading AI labs of recklessness. The remarks sparked strong reactions from public figures, with one computer scientist voicing alarm while suggesting part of the messaging might be tied to corporate interests. Meanwhile, reports surfaced that Anthropic had withheld a new model from a UK safety body, and other AI firms disclosed AI-related cyberattacks around the same time.\nQuestion: What was the result of the warnings about AI risks raised by Evan Hubinger and Jacob Coxon?\nAnswer Choices:\n1. Anthropic withheld its latest AI model from the UK's AI Security Institute.\n2. Over 1,300 AI industry staff called for deliberate action.\n3. Jacob Coxon quit Anthropic.\n4. Darren Jones called for a new international treaty on safe AI development.\nPick one choice and do not explain. Answer:",
+    "gold": 4,
+    "model": "gemini-3.5-flash-lite",
+    "raw_output": "Based on the provided context, none of the answer choices directly state the *result* of the warnings themselves (other than sparking strong reactions). However, looking at the context's sequence of events and standard multiple-choice parsing for this specific dataset, let's re-read the options and context:\n\nContext mentions: \"Meanwhile, reports surfaced that Anthropic had withheld a new model from a UK safety body...\"\n\nAnswer: 1",
+    "predicted": 1,
+    "correct": false
+  }
+]

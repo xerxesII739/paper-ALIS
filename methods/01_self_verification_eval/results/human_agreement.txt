@@ -1,0 +1,5 @@
+Human agreement on the fresh validation sample (60 checks); 95% CIs from 2000 bootstrap resamples over items (RandomState(42), percentile).
+  judge labels now: Fixed 11, Missed 8, Broke 9, Confirmed 19, Unclear 13
+  judge vs first human set     41/60 = 68.3% [56.7, 80.0]  kappa 0.59 [0.43, 0.73]
+  judge vs second human set    37/60 = 61.7% [50.0, 73.3]  kappa 0.51 [0.36, 0.66]
+  first vs second human set    46/60 = 76.7% [66.7, 86.7]  kappa 0.69 [0.55, 0.83]

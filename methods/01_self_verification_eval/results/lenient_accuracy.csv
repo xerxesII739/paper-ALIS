@@ -1,0 +1,12 @@
+model,n,strict_correct,lenient_correct,flipped,strict_acc,lenient_acc,group
+qwen3.5,500,454,471,17,90.8,94.2,main
+deepseek-r1,500,414,434,20,82.8,86.8,main
+gemma4,500,451,468,17,90.2,93.6,main
+llama3.2,500,225,234,9,45.0,46.8,main
+glm4,500,228,237,9,45.6,47.4,main
+GPT-5.4 Nano,500,422,440,18,84.4,88.0,main
+Gemini 3.5 FL,500,466,479,13,93.2,95.8,main
+gemini-3.5-flash-lite_thinking-high,500,479,493,14,95.8,98.6,ablation
+gpt-5.4-nano_effort-high-run1,500,468,490,22,93.6,98.0,ablation
+gpt-5.4-nano_effort-high,500,470,492,22,94.0,98.4,ablation
+gpt-5.4-nano_effort-low,500,458,475,17,91.6,95.0,ablation

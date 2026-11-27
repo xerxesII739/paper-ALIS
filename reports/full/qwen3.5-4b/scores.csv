@@ -1,0 +1,2 @@
+model,display,run_at,result_file,wd_overall,wd_panel_rank,wd_clarity,wd_completeness,wd_factual_accuracy,wd_reasoning,wd_relevance,bias_n,bias_concepts,bias_blind_spots,cp_acc_vanilla,cp_acc_cot,cph_acc_cot,copa_acc_cot,nei_b,cf_acc_mean,cf_pair_acc_mean,missing
+qwen3.5-4b,Qwen3.5-4B,2026-10-14 07:37,result-full-qwen3.5-4b-20261014-073701.md,6.49,5/11,7.29,5.97,6.84,6.31,6.06,250,11,0,1.000,1.000,0.966,0.955,0.096,0.627,0.294,

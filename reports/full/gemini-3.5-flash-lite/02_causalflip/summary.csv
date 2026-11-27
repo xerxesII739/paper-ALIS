@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+google/gemini-3.5-flash-lite,confounder,full,0.616,1232,2000,2000,0.307,307,1000
+google/gemini-3.5-flash-lite,chain,full,0.712,1424,2000,2000,0.471,471,1000
+google/gemini-3.5-flash-lite,collider,full,0.7635,1527,2000,2000,0.548,548,1000

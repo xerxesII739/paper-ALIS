@@ -1,0 +1,13 @@
+model,dataset,split,Classification,accuracy,correct,total
+qwen2.5:3b,confounder,test,B_A,0.52,130,250
+qwen2.5:3b,confounder,test,B_D,0.5,125,250
+qwen2.5:3b,confounder,test,O_A,0.504,126,250
+qwen2.5:3b,confounder,test,O_D,0.5,125,250
+qwen2.5:3b,chain,test,B_A,0.528,132,250
+qwen2.5:3b,chain,test,B_D,0.5,125,250
+qwen2.5:3b,chain,test,O_A,0.512,128,250
+qwen2.5:3b,chain,test,O_D,0.5,125,250
+qwen2.5:3b,collider,test,B_A,0.5,125,250
+qwen2.5:3b,collider,test,B_D,0.5,125,250
+qwen2.5:3b,collider,test,O_A,0.5,125,250
+qwen2.5:3b,collider,test,O_D,0.5,125,250

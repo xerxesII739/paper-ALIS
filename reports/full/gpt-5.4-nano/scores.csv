@@ -1,0 +1,2 @@
+model,display,run_at,result_file,wd_overall,wd_panel_rank,wd_clarity,wd_completeness,wd_factual_accuracy,wd_reasoning,wd_relevance,bias_n,bias_concepts,bias_blind_spots,cp_acc_vanilla,cp_acc_cot,cph_acc_cot,copa_acc_cot,nei_b,cf_acc_mean,cf_pair_acc_mean,missing
+gpt-5.4-nano,GPT-5.4 Nano,2026-10-14 07:37,result-full-gpt-5.4-nano-20261014-073714.md,7.03,2/11,7.58,6.22,8.05,6.74,6.53,250,12,0,0.943,0.955,0.943,0.943,0.021,0.625,0.364,

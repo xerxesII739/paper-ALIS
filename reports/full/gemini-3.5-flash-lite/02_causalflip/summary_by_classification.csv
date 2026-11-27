@@ -1,0 +1,13 @@
+model,dataset,split,Classification,accuracy,correct,total,pair_accuracy,pairs_both_correct,pairs_total
+google/gemini-3.5-flash-lite,confounder,full,B_A,0.472,236,500,0.176,44,250
+google/gemini-3.5-flash-lite,confounder,full,B_D,0.726,363,500,0.468,117,250
+google/gemini-3.5-flash-lite,confounder,full,O_A,0.648,324,500,0.324,81,250
+google/gemini-3.5-flash-lite,confounder,full,O_D,0.618,309,500,0.26,65,250
+google/gemini-3.5-flash-lite,chain,full,B_A,0.748,374,500,0.496,124,250
+google/gemini-3.5-flash-lite,chain,full,B_D,0.874,437,500,0.748,187,250
+google/gemini-3.5-flash-lite,chain,full,O_A,0.496,248,500,0.18,45,250
+google/gemini-3.5-flash-lite,chain,full,O_D,0.73,365,500,0.46,115,250
+google/gemini-3.5-flash-lite,collider,full,B_A,0.67,335,500,0.384,96,250
+google/gemini-3.5-flash-lite,collider,full,B_D,0.806,403,500,0.62,155,250
+google/gemini-3.5-flash-lite,collider,full,O_A,0.762,381,500,0.556,139,250
+google/gemini-3.5-flash-lite,collider,full,O_D,0.816,408,500,0.632,158,250

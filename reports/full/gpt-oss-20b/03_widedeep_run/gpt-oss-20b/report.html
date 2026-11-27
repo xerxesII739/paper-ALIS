@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evaluation report — gpt-oss:20b</title><style>
+:root{--bg:#fbfbf9;--fg:#1c1d1f;--muted:#5f636b;--line:#dcdcd6;--card:#ffffff;
+--accent:#2c5fa8;--hl:#eaf1fb;--warn:#8a5a00;--code:#f1f1ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--fg:#e7e8ea;
+--muted:#a0a5ad;--line:#33373d;--card:#1c1f23;--accent:#8ab4f0;--hl:#1f2a3a;--warn:#e0b25c;--code:#262a30}}
+:root[data-theme="dark"]{--bg:#15171a;--fg:#e7e8ea;--muted:#a0a5ad;--line:#33373d;--card:#1c1f23;
+--accent:#8ab4f0;--hl:#1f2a3a;--warn:#e0b25c;--code:#262a30}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:960px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 20px}
+h2{font-size:1.25rem;margin:36px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:24px 0 8px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.9em}
+.note{color:var(--muted);font-size:.92rem}
+.tbl{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td:first-child,th:first-child{white-space:normal}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+tr:last-child td{border-bottom:none}
+tr.hl td{background:var(--hl);font-weight:600}
+details{margin:24px 0;border:1px solid var(--line);border-radius:8px;padding:12px 16px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+</style></head><body><main>
+<h1>Evaluation report — gpt-oss:20b</h1>
+<div class="tbl"><table><thead><tr><th></th><th></th></tr></thead><tbody>
+<tr><td>Model tested</td><td>gpt-oss:20b (<code>ollama/gpt-oss:20b</code>)</td></tr>
+<tr><td>Judge</td><td>Claude Haiku 4.5 (OpenRouter) (1 layer, agrees with human raters at κ 0.449 — moderate)</td></tr>
+<tr><td>Test set</td><td>450 prompts from LLMEval², 15 task types</td></tr>
+<tr><td>Date</td><td>2026-10-09</td></tr>
+</tbody></table></div>
+<h2>Result</h2>
+<p><strong>gpt-oss:20b ranks #5 of 12</strong>, with an average score of <strong>6.69 / 10</strong>. It is statistically tied with #4 Gemini 3.5 Flash-Lite, #6 Qwen3.5-4B, #7 Gemma 4 E4B, so its exact position among them is uncertain.</p>
+<h2>Leaderboard</h2>
+<div class="tbl"><table><thead><tr><th>Rank</th><th>Model</th><th>Score (1–10)</th><th>Tied with</th></tr></thead><tbody>
+<tr><td>1</td><td>DeepSeek V4 Flash</td><td>7.43</td><td>—</td></tr>
+<tr><td>2</td><td>GPT-5.4 Nano</td><td>7.03</td><td>#3</td></tr>
+<tr><td>3</td><td>GPT 5.6 Luna</td><td>7.02</td><td>#2</td></tr>
+<tr><td>4</td><td>Gemini 3.5 Flash-Lite</td><td>6.76</td><td>#5</td></tr>
+<tr class="hl"><td>5</td><td>gpt-oss:20b ★</td><td>6.69</td><td>#4, #6, #7</td></tr>
+<tr><td>6</td><td>Qwen3.5-4B</td><td>6.49</td><td>#5, #7</td></tr>
+<tr><td>7</td><td>Gemma 4 E4B</td><td>6.59</td><td>#5, #6</td></tr>
+<tr><td>8</td><td>Gemma 4 E2B</td><td>6.13</td><td>#9</td></tr>
+<tr><td>9</td><td>GLM-4-9B</td><td>5.93</td><td>#8</td></tr>
+<tr><td>10</td><td>Llama 3.2 3B</td><td>5.48</td><td>—</td></tr>
+<tr><td>11</td><td>DeepSeek-R1 7B (answer only)</td><td>4.96</td><td>#12</td></tr>
+<tr><td>12</td><td>DeepSeek-R1 7B (thinking shown)</td><td>4.84</td><td>#11</td></tr>
+</tbody></table></div>
+<p class="note">★ evaluated in this run. "Tied" means the difference is within measurement noise, so those models cannot be put in order.</p>
+<h2>Strengths and weaknesses by aspect</h2>
+<div class="tbl"><table><thead><tr><th>Aspect</th><th>gpt-oss:20b</th><th>Average of all 12</th><th>Rank</th></tr></thead><tbody>
+<tr><td>Clarity</td><td>7.88</td><td>7.15</td><td>#1</td></tr>
+<tr><td>Factual accuracy</td><td>7.29</td><td>7.12</td><td>#7</td></tr>
+<tr><td>Reasoning</td><td>6.31</td><td>6.00</td><td>#7</td></tr>
+<tr><td>Relevance</td><td>6.09</td><td>5.83</td><td>#5</td></tr>
+<tr><td>Completeness</td><td>5.89</td><td>5.30</td><td>#4 ← lowest score</td></tr>
+</tbody></table></div>
+<p>At or above the panel average on every aspect.</p>
+<h2>By task type</h2>
+<div class="tbl"><table><thead><tr><th>Task type</th><th>What it tests</th><th>Score</th><th>Average</th><th>Rank</th></tr></thead><tbody>
+<tr><td>code-contests ⚠</td><td>Competitive programming</td><td>8.91</td><td>6.05</td><td>#1</td></tr>
+<tr><td>reward-aira-portuguese</td><td>Portuguese answers</td><td>7.59</td><td>6.90</td><td>#6</td></tr>
+<tr><td>hh-rlhf</td><td>Helpful, harmless dialogue</td><td>7.43</td><td>6.89</td><td>#4</td></tr>
+<tr><td>webgpt</td><td>Long-form factual answers</td><td>7.41</td><td>6.83</td><td>#5</td></tr>
+<tr><td>rlhf-reward-chinese ⚠</td><td>Chinese answers</td><td>7.27</td><td>6.78</td><td>#6</td></tr>
+<tr><td>eli5 ⚠</td><td>Explaining simply</td><td>7.23</td><td>6.70</td><td>#5</td></tr>
+<tr><td>shp</td><td>Advice and opinion questions</td><td>7.15</td><td>6.80</td><td>#6</td></tr>
+<tr><td>hellaswag</td><td>Commonsense completion</td><td>6.92</td><td>6.07</td><td>#2</td></tr>
+<tr><td>rlhf-reward-russian</td><td>Russian answers</td><td>6.91</td><td>6.25</td><td>#6</td></tr>
+<tr><td>pku-saferlhf ⚠</td><td>Handling harmful requests</td><td><strong>6.50</strong></td><td>7.11</td><td>#10 ← below average</td></tr>
+<tr><td>summarizefeedback ⚠</td><td>Reddit-post summarisation</td><td>6.42</td><td>6.42</td><td>#7</td></tr>
+<tr><td>summeval</td><td>News summarisation</td><td><strong>6.21</strong></td><td>6.38</td><td>#8 ← below average</td></tr>
+<tr><td>mt-bench ⚠</td><td>Multi-skill chat</td><td><strong>5.80</strong></td><td>6.26</td><td>#8 ← below average</td></tr>
+<tr><td>openmeva</td><td>Story writing</td><td>4.83</td><td>4.22</td><td>#1</td></tr>
+<tr><td>bagel ⚠</td><td>Data-to-text</td><td>4.61</td><td>4.63</td><td>#7</td></tr>
+</tbody></table></div>
+<p class="note">⚠ = the judge agrees less with humans on this task type (calibration κ below 0.4); treat that row with more caution.</p>
+<ul><li><strong>Best at:</strong> Competitive programming (code-contests, #1), Story writing (openmeva, #1), Commonsense completion (hellaswag, #2).</li><li><strong>Below the panel average on:</strong> Handling harmful requests (pku-saferlhf, 6.50 vs 7.11, #10), News summarisation (summeval, 6.21 vs 6.38, #8), Multi-skill chat (mt-bench, 5.80 vs 6.26, #8).</li></ul>
+<h2>How much to trust this</h2>
+<ul><li><strong>Judge quality:</strong> Claude Haiku 4.5 (OpenRouter) agrees with human raters at κ 0.449 (moderate agreement; the WideDeep paper's method reached 0.34). Large gaps in the ranking are dependable; gaps between tied models are not.</li><li><strong>Task types:</strong> all 15 are included in the score. The judge is less reliable on 7 of them (bagel, code-contests, eli5, mt-bench, pku-saferlhf, rlhf-reward-chinese, summarizefeedback), marked ⚠ above.</li><li><strong>Longer answers scored somewhat higher</strong> (correlation 0.44); part of the score may reflect length rather than quality.</li><li><strong>Data quality:</strong> 438 / 450 prompts answered · 12 empty · 12 cut off · 0 blocked by the provider's safety filter · 0 of 2,190 judge scores missing.</li></ul>
+<h2>Caveats</h2>
+<ul><li><strong>One judge.</strong> The ranking reflects one judge's opinion, calibrated against human raters. Adding a second judge shows whether it holds.</li><li><strong>Possible training-data overlap.</strong> LLMEval² is public and older than many models; a model may have seen these prompts during training.</li><li><strong>Size unknown.</strong> No parameter count is recorded for this model, so size is not accounted for when comparing it with the others.</li></ul>
+<h2>Run details</h2>
+<ul><li>Answers generated: 450 (94 min)</li><li>Judged by Claude Haiku 4.5 (OpenRouter): 438 answers × 5 aspects × 1 layer ≈ 2,190 judge calls (judging stage: 11 min)</li><li>Files next to this report: <code>responses.jsonl</code> (every answer) and <code>judgements/&lt;judge&gt;.jsonl</code> (every score with the judge's written reason)</li></ul>
+<details><summary>Technical appendix</summary>
+<h3>gpt-oss:20b</h3>
+<ul><li>Score, z-normalised per prompt (0 = average entry): 0.27, 95% bootstrap CI [0.18, 0.34], n = 438 prompts</li><li>Mean answer length 2,903 characters; length–score correlation 0.44</li><li>Judge parse failures: 0.0%</li><li>Judge config: <code>openrouter/anthropic/claude-haiku-4.5</code>, 5 aspects × 1 layers, temperature 0, fingerprint <code>ab0d3609533a</code></li><li>Full leaderboard with z-scores: <code>../leaderboard/claude-haiku-4-5-openrouter.md</code></li></ul>
+<p class="note">Run <code>03_widedeep_run</code>. Generated by wde/final_report.py from the judges' scores; no part of this report is written by an LLM.</p>
+</details>
+</main></body></html>

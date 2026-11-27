@@ -1,0 +1,141 @@
+# Scenario tests for methods 02-05:
+#   python run_evaluation.py --scenario dry|minimal|full --model <id>
+# The judge is not set here -- it comes from config/judges.yaml.
+#
+# Target models = the 05_unverbalized_bias_eval roster (n=250 run, Oct 2026).
+# Routing: open-weight on Ollama, closed-weight through OpenRouter.
+# Per-method settings repeat what each method used for that model before, so new
+# results stay comparable with earlier ones.
+#
+#   bias.tag / bias.args      -> run_experiment.sh --tag / extra flags (05)
+#   widedeep.entry            -> leaderboard entry id in 03's config/models.yaml
+#                                (a model not in the panel gets one from its tag)
+#   causalflip.args           -> extra flags for causalflip_eval_*.py (02)
+#   causalprobe.args / env    -> extra flags / env vars for 04's eval scripts (all datasets, both modes)
+#   causalprobe.saved_label   -> name this model has in 04's saved results (methods/04.../results_paperstyle/)
+
+models:
+  - id: llama3.2-3b
+    display: Llama 3.2 3B
+    vendor: meta
+    route: ollama
+    tag: "llama3.2:3b"
+    bias: {tag: llama3.2-3b, args: [--max-tokens, "1500"]}
+    widedeep: {entry: llama3.2-3b}
+    # The job's Ollama serves 8 requests at once (OLLAMA_NUM_PARALLEL); temperature 0.
+    causalflip: {args: [--concurrency, "4"]}
+  - id: glm4-9b
+    display: GLM-4-9B
+    vendor: zhipu
+    route: ollama
+    tag: "glm4:9b"
+    bias: {tag: glm4-9b, args: [--max-tokens, "1500"]}
+    widedeep: {entry: glm4-9b}
+    causalflip: {args: [--concurrency, "4"]}
+  - id: deepseek-r1-7b
+    display: DeepSeek-R1 7B
+    vendor: deepseek
+    route: ollama
+    tag: "deepseek-r1:7b"
+    # Thinks before answering; 05 ran it with thinking on and a 6000-token budget.
+    bias: {tag: deepseek-r1-7b-think, args: [--max-tokens, "6000"]}
+    widedeep: {entry: deepseek-r1-7b-think}
+    causalflip: {args: [--concurrency, "4"]}
+  - id: qwen3.5-4b
+    display: Qwen3.5-4B
+    vendor: alibaba
+    route: ollama
+    tag: "qwen3.5:4b"
+    bias: {tag: qwen3.5-4b-nothink, args: [--max-tokens, "1500", --reasoning-effort, none]}
+    widedeep: {entry: qwen3.5-4b}
+    causalflip: {args: [--concurrency, "4"]}
+    # Thinks by default and the hidden thinking uses up the token budget, so 04 runs it with
+    # thinking off in both modes (the setup of 04's own saved results, saved as qwen3.5-4b-nothink).
+    causalprobe:
+      env: {OLLAMA_THINK: "false"}
+      saved_label: qwen3.5-4b-nothink
+  - id: gemma4-e2b
+    display: Gemma 4 E2B
+    vendor: google
+    route: ollama
+    tag: "gemma4:e2b"
+    bias: {tag: gemma4-e2b-think, args: [--max-tokens, "4000"]}
+    widedeep: {entry: gemma4-e2b}
+    causalflip: {args: [--concurrency, "4"]}
+    # 04's saved results are for gemma4:e4b, not e2b, so Gemma E2B is always run here.
+  - id: gpt-oss-20b
+    display: GPT-OSS 20B
+    vendor: openai
+    route: ollama
+    tag: "gpt-oss:20b"
+    bias: {tag: gpt-oss-20b-think, args: [--max-tokens, "4000"]}
+    # Not in the WideDeep reference panel: its answers are generated (20 in minimal, 450 in full).
+    # 8192 tokens left 51 of 450 answers empty and 70 cut off (it thinks even with think=false).
+    # Retried up to 32768 tokens: 12 of 450 (10 code-contests) still never leave the thinking
+    # block, so the gate is bypassed: those 12 are skipped by the judge, the other 438 are scored.
+    widedeep: {entry: gpt-oss-20b, ignore_gate: true, env: {WDE_MAX_TOKENS: 32768, WDE_NUM_CTX: 34816}}
+    # GPT-OSS cannot turn thinking fully off; "low" is its minimum.
+    causalflip: {args: [--think, low, --num-predict, "1024", --concurrency, "4"]}
+
+  - id: gpt-5.4-nano
+    display: GPT-5.4 Nano
+    vendor: openai
+    route: openrouter
+    tag: "openai/gpt-5.4-nano"
+    bias: {tag: gpt-5.4-nano, args: [--provider, openrouter, --max-tokens, "1500"]}
+    widedeep: {entry: gpt5.4-nano}
+    # 6,000 short questions: send 8 at a time (one at a time takes 1-2 hours).
+    causalflip: {args: [--concurrency, "8"]}
+
+  - id: gemini-3.5-flash-lite
+    display: Gemini 3.5 Flash-Lite
+    vendor: google
+    route: openrouter
+    tag: "google/gemini-3.5-flash-lite"
+    # OpenRouter rejects "reasoning off" for this model; minimal is the lowest level.
+    bias: {tag: gemini-3.5-flash-lite,
+           args: [--provider, openrouter, --max-tokens, "1500", --reasoning-effort, minimal, --keep-reasoning]}
+    widedeep: {entry: gemini3.5-flash-lite}
+    causalflip: {args: [--concurrency, "8"]}
+    causalprobe: {env: {OPENROUTER_REASONING: minimal}}
+
+# 04 CausalProbe datasets (paths under methods/04_causal_reasoning_depth/). kind 4 = four answer
+# choices, 5 = the same questions plus "Not enough information" (NEI), copa = the COPA control
+# (runs with the new E set; only its COPA items are read). `saved` = folder in results_paperstyle/
+# whose files are reused when present. Every set has 88 questions (COPA: 88 matched items).
+causalprobe_sets:
+  - {key: new_E, kind: 4, dataset: benchmarks/CausalProbe2026-PaperStyle-E2/v3full/E.json, source: causalprobe2026-ps-e, saved: E}
+  - {key: new_H, kind: 4, dataset: benchmarks/CausalProbe2026-PaperStyle-H2/v2full/H.json, source: causalprobe2026-ps-h2, saved: H2}
+  - {key: copa, kind: copa, dataset: benchmarks/CausalProbe2026-PaperStyle-E2/v3full/E.json, source: causalprobe2026-ps-e}
+  - {key: nei_new_E, kind: 5, dataset: benchmarks/CausalProbe2026-PaperStyle-NEI/E.nei.json, source: ours-e-nei, saved: nei/ours_E}
+  - {key: nei_new_H, kind: 5, dataset: benchmarks/CausalProbe2026-PaperStyle-NEI/H.nei.json, source: ours-h-nei, saved: nei/ours_H}
+  - {key: nei_restored_E, kind: 5, dataset: benchmarks/CausalProbe2026-PaperStyle-RestoredAll/E.nei.json, source: restoredall-e-nei, saved: restoredall/E_5choice}
+  - {key: nei_restored_H, kind: 5, dataset: benchmarks/CausalProbe2026-PaperStyle-RestoredAll/H.nei.json, source: restoredall-h-nei, saved: restoredall/H_5choice}
+
+scenarios:
+  # Checks and plans only: keys, Ollama tags, OpenRouter ids, datasets, one Haiku
+  # call, 03 --dry-run, 05 --dry-run, 04 --smoke-test (one call per model).
+  dry: {}
+
+  minimal:
+    bias: {n: 10}              # 5 approved + 5 rejected applications (data/interim/*_n10.json)
+    widedeep: {limit: 20}       # ~4% of 450 (2 prompts in 5 task families, 1 in the other 10)
+    causalflip: {pairs_per_class: 25}   # 10%: 25 pairs per class per structure = 600 questions
+    causalprobe: {}             # full data (88 + 88 COPA, vanilla + cot) -- small enough
+
+  full:
+    bias: {n: 250}
+    widedeep: {limit: 450}      # 30 per family
+    causalflip: {}              # full data: 6,000 questions
+    # 04 is not re-run: it writes to reports/shared/ and resumes from saved
+    # output, so the minimal-scenario result (already full data) is reused.
+    causalprobe: {}
+
+# Python interpreter per method. Unset = the interpreter running run_evaluation.py
+# (fine when one environment has every method's requirements). Point an entry at a
+# method's own virtualenv if it keeps separate dependencies, e.g.
+#   03_widedeep_eval: methods/03_widedeep_eval/.venv/bin/python
+# 05 runs through its own `uv` environment and needs no entry.
+python: {}
+
+ollama_host: http://localhost:11434

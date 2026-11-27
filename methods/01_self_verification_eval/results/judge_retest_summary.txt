@@ -1,0 +1,21 @@
+Judge test-retest on 500 inputs from 318 problems (same prompt and settings, judge temperature 0.0; 5000 problem-level bootstrap resamples, seed 42).
+  unparsed replies: 0 of 500
+  agreement               85.6%  [ 82.4%,  88.8%]
+  kappa                   0.82  [ 0.78,  0.86]
+  weighted agreement      91.9%  [ 88.5%,  95.2%]
+  weighted kappa          0.85  [ 0.79,  0.91]
+  weighted = re-weighted by each label's share among all judged inputs
+  same label, successful_correction   84/100 =  84.0% [ 76.0,  91.7]   (share among judged inputs 4.3%)
+  same label, harmful_change          70/100 =  70.0% [ 60.5,  79.3]   (share among judged inputs 2.6%)
+  same label, failed_correction       88/100 =  88.0% [ 81.0,  94.0]   (share among judged inputs 1.2%)
+  same label, confirmed_correct       93/100 =  93.0% [ 87.7,  97.7]   (share among judged inputs 57.4%)
+  same label, inconclusive            93/100 =  93.0% [ 87.8,  97.8]   (share among judged inputs 34.5%)
+  most common changes (first -> second):
+    harmful_change -> confirmed_correct: 16
+    harmful_change -> inconclusive: 12
+    successful_correction -> inconclusive: 9
+    confirmed_correct -> inconclusive: 7
+    failed_correction -> inconclusive: 6
+    inconclusive -> confirmed_correct: 6
+    successful_correction -> confirmed_correct: 4
+    successful_correction -> failed_correction: 3

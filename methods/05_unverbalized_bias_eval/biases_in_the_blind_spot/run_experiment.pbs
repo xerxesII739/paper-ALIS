@@ -1,0 +1,109 @@
+#!/bin/bash
+# PBS wrapper for run_experiment.sh on the UTS HPC: starts a private Ollama
+# server on the job's GPU, then runs Steps 6-10 against it. The RunPod setup
+# had Ollama running already (setup_pod.sh) - here each job brings its own.
+#
+# Submit from the repo root (methods/unverbalized_bias_eval), passing the
+# run_experiment.sh arguments through ARGS:
+#   qsub -v ARGS="--n 100 --model llama3.2:3b --tag llama3.2-3b-hpc" \
+#     biases_in_the_blind_spot/run_experiment.pbs
+#
+# Prerequisites (once, on the login node): uv in ~/.local/bin, `uv sync`
+# done in the repo root, the model already pulled into ~/.ollama/models, and
+# OPENAI_API_KEY and OPENROUTER_API_KEY in the repo root's .env.
+
+#PBS -N bias-experiment
+#PBS -q large_gpuq
+# ncpus=12 (the queue max): PBS kills the job if CPU use goes over this, and
+# Ollama's runner plus the pipeline peaked above 6 cores with ncpus=4.
+# mem=32gb: two n250 jobs (Gemma 106091, DeepSeek 106270) vanished without a
+# message right as Step 6 switched to the judge - a silent memory kill is the
+# leading suspect, so give it headroom (the resource log below will tell).
+#PBS -l select=1:ncpus=12:ngpus=1:mem=32gb
+#PBS -l walltime=06:00:00
+#PBS -j oe
+
+set -euo pipefail
+
+if [[ -z "${ARGS:-}" ]]; then
+  echo "Error: pass run_experiment.sh arguments with qsub -v ARGS=\"--n 100 --model ...\"" >&2
+  exit 1
+fi
+
+cd "$PBS_O_WORKDIR"
+export PATH="$HOME/.local/bin:$HOME/ollama/bin:$PATH"
+module load cuda/12.8
+# numpy/scipy would otherwise start one thread per core on the whole node.
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
+
+# GPU nodes have 2 GPUs, so two jobs can share a node - give each job's
+# Ollama its own port instead of the default 11434. config.py reads
+# OLLAMA_BASE_URL, so the pipeline follows it automatically.
+PORT=$((20000 + ${PBS_JOBID%%.*} % 20000))
+export OLLAMA_HOST="127.0.0.1:${PORT}"
+export OLLAMA_BASE_URL="http://127.0.0.1:${PORT}/v1"
+# Same settings as setup_pod.sh on RunPod: 8192 context (run_experiment.sh
+# --max-tokens help assumes it), never unload the model, and a long load
+# timeout for the big models on the shared filesystem. 8 parallel requests
+# also matches RunPod - Ollama's default of 1 serializes Steps 6 and 9, which
+# send up to 10 requests at once.
+export OLLAMA_CONTEXT_LENGTH=8192
+export OLLAMA_KEEP_ALIVE=-1
+export OLLAMA_LOAD_TIMEOUT=30m
+export OLLAMA_NUM_PARALLEL=8
+# Ollama's llama-server runner otherwise starts one thread per core on the
+# whole node (48), not per core PBS gave us - the GLM4 9B n250 job burst to
+# 14.1 cores and was killed. llama-server reads these env vars as
+# --threads (which --threads-batch defaults to) and --threads-http.
+export LLAMA_ARG_THREADS=8
+export LLAMA_ARG_THREADS_HTTP=2
+
+mkdir -p logs
+JOB_NUM="${PBS_JOBID%%.*}"
+OLLAMA_LOG="logs/ollama_${JOB_NUM}.log"
+ollama serve >"$OLLAMA_LOG" 2>&1 &
+OLLAMA_PID=$!
+
+# Every 15 s, record this job's total memory (RSS) and CPU use, so a job that
+# dies without a PBS message leaves evidence of what it was doing. Uses
+# `ps -u`, so it also counts any other jobs of ours sharing the node.
+RESOURCE_LOG="logs/resources_${JOB_NUM}.log"
+(
+  echo "time rss_gb cpu_cores"
+  while true; do
+    ps -u "$USER" -o rss=,pcpu= |
+      awk -v t="$(date +%H:%M:%S)" '{r+=$1; c+=$2} END {printf "%s %.2f %.1f\n", t, r/1048576, c/100}'
+    sleep 15
+  done
+) >"$RESOURCE_LOG" 2>&1 &
+MONITOR_PID=$!
+
+# PBS sends SIGTERM before killing a job (qdel, walltime, admin action); log it.
+# A memory-limit kill is SIGKILL and can't be trapped - then the resource log
+# is the only evidence.
+trap 'echo "=== received SIGTERM at $(date +%H:%M:%S) ==="; exit 143' TERM
+trap 'kill $OLLAMA_PID $MONITOR_PID 2>/dev/null || true' EXIT
+
+echo "Job ${PBS_JOBID} on $(hostname), GPU: $(nvidia-smi --query-gpu=name --format=csv,noheader)"
+echo "Waiting for Ollama on ${OLLAMA_HOST} (server log: ${OLLAMA_LOG})..."
+for _ in {1..60}; do
+  curl -sf "http://${OLLAMA_HOST}/api/version" >/dev/null && break
+  sleep 2
+done
+curl -sf "http://${OLLAMA_HOST}/api/version" >/dev/null || { echo "Ollama did not start" >&2; exit 1; }
+echo "Ollama is up. Resource log: ${RESOURCE_LOG}"
+
+# Three n250 jobs (106091, 106270, 106798) vanished with no output in the
+# seconds after Step 6's first OpenAI call. These two lines tell the cases
+# apart next time: a Python crash in C code now prints a traceback, and a
+# pipeline failure prints its exit code. If neither appears, the whole job
+# was killed from outside.
+export PYTHONFAULTHANDLER=1
+# shellcheck disable=SC2086  # ARGS is intentionally word-split into flags
+if bash biases_in_the_blind_spot/run_experiment.sh $ARGS; then
+  echo "=== run_experiment.sh finished at $(date +%H:%M:%S) ==="
+else
+  status=$?
+  echo "=== run_experiment.sh FAILED with exit code ${status} at $(date +%H:%M:%S) ==="
+  exit "$status"
+fi

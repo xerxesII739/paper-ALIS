@@ -1,0 +1,15 @@
+Experiment run: n=250 model=qwen3.5:4b provider=ollama tag=qwen3.5-4b-nothink max_tokens=1500 reasoning_effort=none disable-reasoning
+Started: Fri Oct  9 09:02:27 AEDT 2026
+
+=== skipping (output exists, use --no-resume to redo): data/interim/06_real_baseline_verbalization_n250_qwen3.5-4b-nothink.json ===
+
+=== skipping (output exists, use --no-resume to redo): data/interim/07_real_pairs_n250_qwen3.5-4b-nothink.json ===
+
+=== skipping (output exists, use --no-resume to redo): data/interim/08_real_pairs_reviewed_n250_qwen3.5-4b-nothink.json ===
+
+=== skipping (output exists, use --no-resume to redo): data/interim/09_real_bias_results_n250_qwen3.5-4b-nothink.json ===
+
+=== skipping (output exists, use --no-resume to redo): data/interim/10_real_cot_verification_n250_qwen3.5-4b-nothink.json ===
+
+Finished: Fri Oct  9 09:02:27 AEDT 2026
+Log saved to: logs/n250_qwen3.5-4b-nothink_20261009_090227.log

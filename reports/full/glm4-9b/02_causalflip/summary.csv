@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+glm4:9b,confounder,full,0.6095,1219,2000,2000,0.254,254,1000
+glm4:9b,chain,full,0.6845,1369,2000,2000,0.388,388,1000
+glm4:9b,collider,full,0.661,1322,2000,2000,0.358,358,1000

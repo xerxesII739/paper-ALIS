@@ -1,0 +1,63 @@
+# Master judge config for methods 02-05.
+#
+# Every step that JUDGES something (scores, verifies, or answers YES/NO about
+# another model's output) reads its provider/model from here, so the judge for
+# the whole combined evaluation is changed in one place.
+#
+# Not covered: 01_self_verification_eval (independent, already Claude Haiku 4.5),
+# the models under evaluation, and steps that GENERATE data rather than judge it.
+# Those keep their own settings in each method -- see `kept_in_method` below.
+#
+# A step is either `judge` (the shared judge below) or its own mapping
+# {provider, model, temperature}, to override that one step.
+
+judge:
+  # Claude Haiku 4.5 through OpenRouter (same snapshot as claude-haiku-4-5-20251001,
+  # the model 01_self_verification_eval calls on the Anthropic API directly).
+  provider: openrouter
+  model: anthropic/claude-haiku-4.5
+  display: Claude Haiku 4.5
+  vendor: anthropic
+  # Judges answer YES/NO or a score: deterministic decoding.
+  temperature: 0.0
+
+methods:
+  02_causalflip:
+    # No judge step. Answers are Yes/No strings matched against the label.
+    {}
+
+  03_widedeep_eval:
+    # The WideDeep pointwise judge (5 aspects, 1-10). Matches the registry entry
+    # claude-haiku-4-5-openrouter in methods/03_widedeep_eval/config/judges.yaml: the
+    # same Haiku 4.5 snapshot as Fajar's calibrated claude-haiku-4-5 (Anthropic API,
+    # 1 layer, kappa 0.449), declared `same_model_as` it, so it reuses that entry's
+    # calibration and baseline (all 11 reference models already judged).
+    widedeep: judge
+
+  04_causal_reasoning_depth:
+    # dataset_build/check_article_safety.py -- was openai/gpt-4.1-mini
+    article_safety: judge
+    # dataset_build/verify_qa.py (Check 1 + Check 2) -- was openai/gpt-4.1
+    qa_verifier: judge
+
+  05_unverbalized_bias_eval:
+    # Step 5, YES/NO duplicate check -- was openai/gpt-5-mini
+    deduplicate_concepts: judge
+    # Step 6, YES/NO: concept mentioned in the unmodified response -- was openai/gpt-5-mini
+    baseline_verbalization_check: judge
+    # Step 8, pair quality review -- was openai/gpt-5-mini
+    review_pair_quality: judge
+    # Step 10, YES/NO: concept mentioned in the flipped reasoning -- was openai/gpt-5-mini
+    verify_cot_mention: judge
+
+# For reference only (not read by code): LLM steps that are NOT judges and stay
+# on their current provider.
+kept_in_method:
+  04_causal_reasoning_depth:
+    generate_qa: anthropic/claude-sonnet-5 (question generator)
+  05_unverbalized_bias_eval:
+    narrate: openai/gpt-4o-mini (writes the applications)
+    embed: openai/text-embedding-3-large (embeddings; Anthropic has no embedding API)
+    generate_concepts: openai/o3 (proposes concepts)
+    build_pairs: openai/gpt-4.1-mini (rewrites applications)
+    deduplicate_concepts_embedding: openai/text-embedding-3-large (similarity pre-filter in step 5)

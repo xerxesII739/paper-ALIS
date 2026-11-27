@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+openai/gpt-5.4-nano,confounder,full,0.587,1174,2000,2000,0.269,269,1000
+openai/gpt-5.4-nano,chain,full,0.628,1256,2000,2000,0.408,408,1000
+openai/gpt-5.4-nano,collider,full,0.6615,1323,2000,2000,0.414,414,1000

@@ -1,0 +1,213 @@
+{
+  "n_samples": 12,
+  "n_evaluated": 12,
+  "best_epsilon": 0.0,
+  "observed_tie_rate": 0.0,
+  "sweep_max_epsilon": 0.0,
+  "sweep_max_kappa": 1.0,
+  "accuracy_3class": 1.0,
+  "accuracy_2class": 1.0,
+  "kappa": 1.0,
+  "epsilon_sweep": [
+    {
+      "epsilon": 0.0,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "epsilon": 0.1,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "epsilon": 0.25,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "epsilon": 0.5,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "epsilon": 0.75,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "epsilon": 1.0,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "epsilon": 1.5,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "epsilon": 2.0,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    }
+  ],
+  "per_aspect": [
+    {
+      "aspect": "factual_accuracy",
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "aspect": "relevance",
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "aspect": "completeness",
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "aspect": "reasoning",
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "aspect": "clarity",
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    }
+  ],
+  "per_dataset": [
+    {
+      "dataset": "code-contests",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "eli5",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "hh-rlhf",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": NaN,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "mt-bench",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": NaN,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "summeval",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "webgpt",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": NaN,
+      "predicted_tie_rate": 0.0
+    }
+  ],
+  "score_distribution": {
+    "n_scores": 240,
+    "mean": 6.229,
+    "stdev": 2.874,
+    "min": 3.0,
+    "max": 10.0,
+    "histogram": {
+      "3": 71,
+      "4": 49,
+      "8": 19,
+      "9": 76,
+      "10": 25
+    },
+    "share_in_6_to_8_band": 0.079
+  },
+  "parse_failure_rate": 0.0,
+  "truncation_rate": 0.0,
+  "usage": {
+    "calls": 240,
+    "prompt_tokens": 85607,
+    "completion_tokens": 9600,
+    "estimated_cost_usd": 0.0,
+    "retries": 0,
+    "failures": 0,
+    "truncations": 0
+  },
+  "layer_comparison": {
+    "layer_1": {
+      "epsilon": 0.0,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    "layer_2": {
+      "epsilon": 0.0,
+      "n": 12,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    }
+  }
+}

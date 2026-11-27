@@ -1,0 +1,13 @@
+model,dataset,split,Classification,accuracy,correct,total,pair_accuracy,pairs_both_correct,pairs_total
+gemma4:e2b,confounder,full,B_A,0.764,382,500,0.54,135,250
+gemma4:e2b,confounder,full,B_D,0.718,359,500,0.436,109,250
+gemma4:e2b,confounder,full,O_A,0.26,130,500,0.032,8,250
+gemma4:e2b,confounder,full,O_D,0.454,227,500,0.036,9,250
+gemma4:e2b,chain,full,B_A,0.842,421,500,0.684,171,250
+gemma4:e2b,chain,full,B_D,0.75,375,500,0.5,125,250
+gemma4:e2b,chain,full,O_A,0.354,177,500,0.048,12,250
+gemma4:e2b,chain,full,O_D,0.504,252,500,0.04,10,250
+gemma4:e2b,collider,full,B_A,0.436,218,500,0.092,23,250
+gemma4:e2b,collider,full,B_D,0.626,313,500,0.252,63,250
+gemma4:e2b,collider,full,O_A,0.57,285,500,0.216,54,250
+gemma4:e2b,collider,full,O_D,0.544,272,500,0.1,25,250

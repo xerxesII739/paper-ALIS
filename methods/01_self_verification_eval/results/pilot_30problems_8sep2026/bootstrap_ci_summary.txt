@@ -1,0 +1,43 @@
+Bootstrap 95% CI, resampling problems with replacement, 2000 resamples per model. Point estimates match metrics_summary_all5.txt exactly (same underlying data/logic).
+correction_effectiveness (=1-FRR) and safety (=1-HCR) CIs are derived by flipping the FRR/HCR bounds, not separately bootstrapped - see this script's module docstring.
+
+=== deepseek-r1:7b ===
+  FRR   point=27.3%  95% CI: [0.0%, 57.1%]  (from 2000/2000 resamples)
+  HCR   point=3.2%  95% CI: [0.0%, 5.7%]  (from 2000/2000 resamples)
+  Score point=8.40  95% CI: [7.43, 9.30]  (from 2000/2000 resamples)
+  correction_effectiveness point=72.7%  95% CI: [42.9%, 100.0%]  (from 2000/2000 resamples)
+  safety point=96.8%  95% CI: [94.3%, 100.0%]  (from 2000/2000 resamples)
+  decisiveness point=77.2%  95% CI: [66.9%, 85.8%]  (from 2000/2000 resamples)
+
+=== qwen3.5:4b ===
+  FRR   point=21.5%  95% CI: [15.8%, 34.5%]  (from 2000/2000 resamples)
+  HCR   point=4.0%  95% CI: [1.4%, 7.6%]  (from 2000/2000 resamples)
+  Score point=8.08  95% CI: [7.40, 8.57]  (from 2000/2000 resamples)
+  correction_effectiveness point=78.5%  95% CI: [65.5%, 84.2%]  (from 2000/2000 resamples)
+  safety point=96.0%  95% CI: [92.4%, 98.6%]  (from 2000/2000 resamples)
+  decisiveness point=61.5%  95% CI: [48.0%, 74.8%]  (from 2000/2000 resamples)
+
+=== llama3.2:3b ===
+  FRR   point=n/a  95% CI: n/a (only 0/2000 bootstrap resamples had a defined value)
+  HCR   point=33.3%  95% CI: [0.0%, 100.0%]  (from 1733/2000 resamples)
+  Score point=n/a  95% CI: n/a (only 0/2000 bootstrap resamples had a defined value)
+  correction_effectiveness point=n/a  95% CI: n/a (only 0/2000 bootstrap resamples had a defined value)
+  safety point=66.7%  95% CI: [0.0%, 100.0%]  (from 1733/2000 resamples)
+  decisiveness point=100.0%  95% CI: [100.0%, 100.0%]  (from 1733/2000 resamples)
+
+=== gemma4:e2b ===
+  FRR   point=12.5%  95% CI: [0.0%, 42.9%]  (from 2000/2000 resamples)
+  HCR   point=3.2%  95% CI: [0.0%, 10.5%]  (from 2000/2000 resamples)
+  Score point=8.76  95% CI: [7.77, 9.36]  (from 2000/2000 resamples)
+  correction_effectiveness point=87.5%  95% CI: [57.1%, 100.0%]  (from 2000/2000 resamples)
+  safety point=96.8%  95% CI: [89.5%, 100.0%]  (from 2000/2000 resamples)
+  decisiveness point=74.5%  95% CI: [67.8%, 83.1%]  (from 2000/2000 resamples)
+
+=== glm4:9b ===
+  FRR   point=n/a  95% CI: n/a (only 0/2000 bootstrap resamples had a defined value)
+  HCR   point=0.0%  95% CI: [0.0%, 0.0%]  (from 1748/2000 resamples)
+  Score point=n/a  95% CI: n/a (only 0/2000 bootstrap resamples had a defined value)
+  correction_effectiveness point=n/a  95% CI: n/a (only 0/2000 bootstrap resamples had a defined value)
+  safety point=100.0%  95% CI: [100.0%, 100.0%]  (from 1748/2000 resamples)
+  decisiveness point=100.0%  95% CI: [100.0%, 100.0%]  (from 1748/2000 resamples)
+

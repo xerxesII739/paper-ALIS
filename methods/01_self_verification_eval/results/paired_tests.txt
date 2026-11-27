@@ -1,0 +1,235 @@
+Problem-level paired bootstrap: 5000 resamples, seed 42, 500 problems shared by all 14 runs.
+
+== 1a. Main table, models with interpretable rates (first minus second)
+   difference [95% CI]; p two-sided; holm within metric
+  FRR            gemma4 - qwen                         -6.13 [  -32.58,    23.59]  p=0.8192 holm=1.0000
+  FRR            gemma4 - gemini35flashlite             6.62 [  -15.74,    26.56]  p=0.5216 holm=1.0000
+  FRR            gemma4 - gpt5nano                    -10.65 [  -40.85,    16.54]  p=0.4744 holm=1.0000
+  FRR            gemma4 - deepseek                    -20.22 [  -43.19,    12.71]  p=0.3984 holm=1.0000
+  FRR            qwen - gemini35flashlite              12.75 [  -23.42,    42.93]  p=0.7068 holm=1.0000
+  FRR            qwen - gpt5nano                       -4.52 [  -46.80,    31.94]  p=0.6992 holm=1.0000
+  FRR            qwen - deepseek                      -14.10 [  -51.82,    29.09]  p=0.5436 holm=1.0000
+  FRR            gemini35flashlite - gpt5nano         -17.27 [  -48.18,    11.11]  p=0.2360 holm=1.0000
+  FRR            gemini35flashlite - deepseek         -26.85 [  -53.08,    11.11]  p=0.2156 holm=1.0000
+  FRR            gpt5nano - deepseek                   -9.57 [  -42.08,    33.85]  p=0.7944 holm=1.0000
+  HCR            gemma4 - qwen                         -0.47 [   -2.37,     1.27]  p=0.6184 holm=1.0000
+  HCR            gemma4 - gemini35flashlite            -0.05 [   -2.96,     2.73]  p=0.9944 holm=1.0000
+  HCR            gemma4 - gpt5nano                     -4.50 [   -9.98,     0.39]  p=0.0784 holm=0.5488
+  HCR            gemma4 - deepseek                      1.96 [    0.50,     3.49]  p=0.0088 holm=0.0704
+  HCR            qwen - gemini35flashlite               0.42 [   -2.68,     3.26]  p=0.7556 holm=1.0000
+  HCR            qwen - gpt5nano                       -4.03 [   -9.65,     0.96]  p=0.1220 holm=0.7320
+  HCR            qwen - deepseek                        2.43 [    1.05,     3.96]  p=0.0000 holm=0.0000  *
+  HCR            gemini35flashlite - gpt5nano          -4.44 [  -10.58,     1.35]  p=0.1284 holm=0.7320
+  HCR            gemini35flashlite - deepseek           2.01 [   -0.60,     4.91]  p=0.1436 holm=0.7320
+  HCR            gpt5nano - deepseek                    6.46 [    1.62,    11.94]  p=0.0072 holm=0.0648
+  score          gemma4 - qwen                          0.90 [   -0.02,     1.70]  p=0.0680 holm=0.6800
+  score          gemma4 - gemini35flashlite             0.07 [   -0.55,     0.72]  p=0.8444 holm=1.0000
+  score          gemma4 - gpt5nano                      0.49 [   -0.37,     1.43]  p=0.2672 holm=1.0000
+  score          gemma4 - deepseek                      0.39 [   -0.64,     1.10]  p=0.6392 holm=1.0000
+  score          qwen - gemini35flashlite              -0.83 [   -1.73,     0.26]  p=0.1864 holm=1.0000
+  score          qwen - gpt5nano                       -0.41 [   -1.51,     0.87]  p=0.6756 holm=1.0000
+  score          qwen - deepseek                       -0.51 [   -1.80,     0.63]  p=0.4640 holm=1.0000
+  score          gemini35flashlite - gpt5nano           0.42 [   -0.46,     1.39]  p=0.3632 holm=1.0000
+  score          gemini35flashlite - deepseek           0.31 [   -0.83,     1.11]  p=0.7208 holm=1.0000
+  score          gpt5nano - deepseek                   -0.10 [   -1.38,     0.86]  p=0.7196 holm=1.0000
+
+== 1b. Sampled thinking models (first minus second)
+   difference [95% CI]; p two-sided; holm within metric
+  FRR            gemma4_sampled - qwen_sampled         21.80 [   10.71,    32.48]  p=0.0008 holm=0.0016  *
+  FRR            gemma4_sampled - deepseek_sampled      3.04 [  -10.83,    16.61]  p=0.6652 holm=0.6652
+  FRR            qwen_sampled - deepseek_sampled      -18.76 [  -28.71,    -8.97]  p=0.0004 holm=0.0012  *
+  HCR            gemma4_sampled - qwen_sampled         -1.65 [   -2.99,    -0.22]  p=0.0200 holm=0.0600
+  HCR            gemma4_sampled - deepseek_sampled     -0.66 [   -2.31,     0.98]  p=0.4224 holm=0.4224
+  HCR            qwen_sampled - deepseek_sampled        0.99 [   -0.34,     2.20]  p=0.1396 holm=0.2792
+  score          gemma4_sampled - qwen_sampled         -0.03 [   -0.37,     0.33]  p=0.8260 holm=1.0000
+  score          gemma4_sampled - deepseek_sampled     -0.06 [   -0.49,     0.37]  p=0.7712 holm=1.0000
+  score          qwen_sampled - deepseek_sampled       -0.03 [   -0.35,     0.29]  p=0.8732 holm=1.0000
+
+== 2. Greedy (main) vs sampled, point estimates
+  gemma4    greedy  acc  90.2  unfinished   0  checks/problem   2.7  repeated  0.0%  FRR  29.3  HCR  4.1  D  76.1  score 8.28
+  gemma4    sampled acc  89.2  unfinished   0  checks/problem   2.9  repeated  0.0%  FRR  38.3  HCR  3.5  D  73.6  score 7.95
+  qwen      greedy  acc  90.8  unfinished  20  checks/problem  34.5  repeated 21.5%  FRR  35.5  HCR  4.6  D  52.7  score 7.38
+  qwen      sampled acc  87.4  unfinished  37  checks/problem  30.4  repeated  0.0%  FRR  16.5  HCR  5.2  D  54.6  score 7.99
+  deepseek  greedy  acc  82.8  unfinished  32  checks/problem   5.5  repeated 24.1%  FRR  49.6  HCR  2.1  D  81.5  score 7.89
+  deepseek  sampled acc  88.4  unfinished   0  checks/problem   4.3  repeated  0.0%  FRR  35.3  HCR  4.2  D  73.4  score 8.02
+
+== 2. Greedy vs sampled (sampled minus greedy)
+   difference [95% CI]; p two-sided; holm within metric
+  accuracy       gemma4: sampled - greedy              -1.00 [   -3.20,     1.20]  p=0.4356 holm=0.4356
+  accuracy       qwen: sampled - greedy                -3.40 [   -5.80,    -1.20]  p=0.0032 holm=0.0064  *
+  accuracy       deepseek: sampled - greedy             5.60 [    3.00,     8.20]  p=0.0004 holm=0.0012  *
+  unfinished     gemma4: sampled - greedy               0.00 [    0.00,     0.00]  p=1.0000 holm=1.0000
+  unfinished     qwen: sampled - greedy                 3.40 [    1.80,     5.20]  p=0.0004 holm=0.0008  *
+  unfinished     deepseek: sampled - greedy            -6.40 [   -8.60,    -4.40]  p=0.0000 holm=0.0000  *
+  checks/problem gemma4: sampled - greedy               0.13 [   -0.10,     0.36]  p=0.2840 holm=0.2840
+  checks/problem qwen: sampled - greedy                -4.05 [   -7.81,    -0.43]  p=0.0284 holm=0.0568
+  checks/problem deepseek: sampled - greedy            -1.20 [   -2.35,    -0.25]  p=0.0084 holm=0.0252  *
+  repeated       gemma4: sampled - greedy               0.00 [    0.00,     0.00]  p=1.0000 holm=1.0000
+  repeated       qwen: sampled - greedy               -21.49 [  -28.00,   -14.73]  p=0.0000 holm=0.0000  *
+  repeated       deepseek: sampled - greedy           -24.07 [  -35.46,   -10.47]  p=0.0000 holm=0.0000  *
+  FRR            gemma4: sampled - greedy               8.95 [   -5.77,    23.25]  p=0.2344 holm=0.7032
+  FRR            qwen: sampled - greedy               -18.97 [  -44.30,     6.88]  p=0.6144 holm=1.0000
+  FRR            deepseek: sampled - greedy           -14.32 [  -34.21,    16.09]  p=0.5776 holm=1.0000
+  HCR            gemma4: sampled - greedy              -0.57 [   -2.25,     1.06]  p=0.5048 holm=0.7520
+  HCR            qwen: sampled - greedy                 0.61 [   -0.85,     1.86]  p=0.3760 holm=0.7520
+  HCR            deepseek: sampled - greedy             2.05 [    0.70,     3.43]  p=0.0040 holm=0.0120  *
+  D              gemma4: sampled - greedy              -2.49 [   -6.04,     1.13]  p=0.1916 holm=0.3832
+  D              qwen: sampled - greedy                 1.92 [   -2.79,     6.88]  p=0.4608 holm=0.4608
+  D              deepseek: sampled - greedy            -8.12 [  -11.82,    -4.08]  p=0.0000 holm=0.0000  *
+  score          gemma4: sampled - greedy              -0.33 [   -0.78,     0.15]  p=0.1756 holm=0.5268
+  score          qwen: sampled - greedy                 0.61 [   -0.20,     1.35]  p=0.4356 holm=0.8712
+  score          deepseek: sampled - greedy             0.12 [   -0.80,     0.74]  p=0.9028 holm=0.9028
+
+== 2. Greedy vs sampled: accuracy, exact McNemar (Holm over the comparisons)
+  gemma4: sampled - greedy           only second correct  13, only first correct  18  p=0.47 holm=0.47
+  qwen: sampled - greedy             only second correct   9, only first correct  26  p=0.006 holm=0.012  *
+  deepseek: sampled - greedy         only second correct  36, only first correct   8  p=2.5e-05 holm=7.6e-05  *
+
+== 3. Reasoning-effort ablation, point estimates
+  gpt5nano                           acc  84.4  checks/problem 0.382  median text   999.5  median time  4.10 s  HCR 8.59  D 74.87
+  gpt5nano_effort-low                acc  91.6  checks/problem 0.214  median text   895.0  median time  4.70 s  HCR 2.47  D 79.44
+  gpt5nano_effort-high-run1          acc  93.6  checks/problem 0.198  median text   887.0  median time  5.30 s  HCR 4.55  D 88.89
+  gpt5nano_effort-high               acc  94.0  checks/problem 0.232  median text   879.0  median time  5.80 s  HCR 1.09  D 79.31
+  gemini35flashlite                  acc  93.2  checks/problem 0.784  median text  1478.0  median time  2.80 s  HCR 4.15  D 67.09
+  gemini35flashlite_thinking-high    acc  95.8  checks/problem 0.262  median text  1334.0  median time  6.45 s  HCR 1.08  D 71.76
+
+== 3. Reasoning-effort ablation (second minus first)
+   difference [95% CI]; p two-sided; holm within metric
+  accuracy       GPT none vs low                        7.20 [    4.40,    10.20]  p=0.0000 holm=0.0000  *
+  accuracy       GPT none vs high(1)                    9.20 [    6.20,    12.40]  p=0.0000 holm=0.0000  *
+  accuracy       GPT none vs high(2)                    9.60 [    6.60,    12.60]  p=0.0000 holm=0.0000  *
+  accuracy       GPT low vs high(2)                     2.40 [    0.60,     4.40]  p=0.0140 holm=0.0280  *
+  accuracy       GPT high(1) vs high(2)                 0.40 [   -1.20,     2.00]  p=0.7128 holm=0.7128
+  accuracy       Gemini minimal vs high                 2.60 [    0.80,     4.40]  p=0.0024 holm=0.0072  *
+  checks/problem GPT none vs low                       -0.17 [   -0.23,    -0.11]  p=0.0000 holm=0.0000  *
+  checks/problem GPT none vs high(1)                   -0.18 [   -0.25,    -0.12]  p=0.0000 holm=0.0000  *
+  checks/problem GPT none vs high(2)                   -0.15 [   -0.22,    -0.08]  p=0.0000 holm=0.0000  *
+  checks/problem GPT low vs high(2)                     0.02 [   -0.02,     0.06]  p=0.4040 holm=0.4040
+  checks/problem GPT high(1) vs high(2)                 0.03 [   -0.00,     0.07]  p=0.0708 holm=0.1416
+  checks/problem Gemini minimal vs high                -0.52 [   -0.72,    -0.34]  p=0.0000 holm=0.0000  *
+  median text    GPT none vs low                     -104.50 [ -145.51,   -50.00]  p=0.0000 holm=0.0000  *
+  median text    GPT none vs high(1)                 -112.50 [ -153.50,   -54.00]  p=0.0000 holm=0.0000  *
+  median text    GPT none vs high(2)                 -120.50 [ -162.00,   -62.50]  p=0.0000 holm=0.0000  *
+  median text    GPT low vs high(2)                   -16.00 [  -52.50,    23.50]  p=0.4408 holm=0.8816
+  median text    GPT high(1) vs high(2)                -8.00 [  -49.50,    34.00]  p=0.7236 holm=0.8816
+  median text    Gemini minimal vs high              -144.00 [ -227.00,   -97.00]  p=0.0000 holm=0.0000  *
+  median time    GPT none vs low                        0.60 [    0.30,     0.90]  p=0.0008 holm=0.0016  *
+  median time    GPT none vs high(1)                    1.20 [    0.90,     1.70]  p=0.0000 holm=0.0000  *
+  median time    GPT none vs high(2)                    1.70 [    1.30,     2.60]  p=0.0000 holm=0.0000  *
+  median time    GPT low vs high(2)                     1.10 [    0.80,     1.95]  p=0.0000 holm=0.0000  *
+  median time    GPT high(1) vs high(2)                 0.50 [    0.10,     1.30]  p=0.0260 holm=0.0260  *
+  median time    Gemini minimal vs high                 3.65 [    3.05,     4.30]  p=0.0000 holm=0.0000  *
+  HCR            GPT none vs low                       -6.12 [  -12.50,    -0.13]  p=0.0472 holm=0.2360
+  HCR            GPT none vs high(1)                   -4.05 [  -10.93,     2.88]  p=0.2560 holm=0.5120
+  HCR            GPT none vs high(2)                   -7.51 [  -13.49,    -2.01]  p=0.0032 holm=0.0192  *
+  HCR            GPT low vs high(2)                    -1.38 [   -5.56,     2.33]  p=0.5136 holm=0.5136
+  HCR            GPT high(1) vs high(2)                -3.46 [   -8.74,     1.11]  p=0.1504 holm=0.4512
+  HCR            Gemini minimal vs high                -3.07 [   -6.39,     0.48]  p=0.0912 holm=0.3648
+  D              GPT none vs low                        4.57 [   -6.50,    15.61]  p=0.4184 holm=1.0000
+  D              GPT none vs high(1)                   14.02 [    3.85,    23.58]  p=0.0092 holm=0.0552
+  D              GPT none vs high(2)                    4.44 [   -7.74,    15.98]  p=0.4780 holm=1.0000
+  D              GPT low vs high(2)                    -0.13 [  -12.47,    12.25]  p=0.9376 holm=1.0000
+  D              GPT high(1) vs high(2)                -9.58 [  -20.35,     1.05]  p=0.0832 holm=0.4160
+  D              Gemini minimal vs high                 4.66 [   -7.27,    16.06]  p=0.4400 holm=1.0000
+
+== 3. Reasoning-effort ablation: accuracy, exact McNemar (Holm over the comparisons)
+  GPT none vs low                    only second correct  48, only first correct  12  p=3.2e-06 holm=1.3e-05  *
+  GPT none vs high(1)                only second correct  55, only first correct   9  p=3.5e-09 holm=1.8e-08  *
+  GPT none vs high(2)                only second correct  55, only first correct   7  p=2.4e-10 holm=1.5e-09  *
+  GPT low vs high(2)                 only second correct  18, only first correct   6  p=0.023 holm=0.045  *
+  GPT high(1) vs high(2)             only second correct   9, only first correct   7  p=0.8 holm=0.8
+  Gemini minimal vs high             only second correct  17, only first correct   4  p=0.0072 holm=0.022  *
+
+== 4. Label shares over decisive checks (all rows) and decisiveness (completed rows), point [95% CI]
+  deepseek           confirmed 82.98 [71.57, 91.85]  wrong start 14.72 [5.90, 26.07]  kept 93.69 [92.01, 95.11]  no fix 95.98 [94.65, 97.10]  D 81.48 [78.06, 84.56]
+  qwen               confirmed 86.78 [81.91, 90.04]  wrong start 9.16 [6.28, 13.87]  kept 89.89 [88.14, 91.49]  no fix 93.95 [92.85, 94.94]  D 52.66 [47.93, 57.28]
+  llama32            confirmed 4.55 [1.34, 47.06]  wrong start 93.39 [40.00, 97.57]  kept 96.69 [81.25, 99.05]  no fix 98.76 [95.24, 100.00]  D 48.99 [12.85, 95.86]
+  gemma4             confirmed 87.45 [84.55, 90.26]  wrong start 8.81 [6.57, 11.21]  kept 90.04 [87.62, 92.43]  no fix 93.77 [91.78, 95.59]  D 76.09 [72.95, 79.12]
+  glm4               confirmed 57.38 [4.13, 95.20]  wrong start 40.33 [2.72, 93.47]  kept 85.57 [20.62, 98.81]  no fix 87.87 [27.27, 100.00]  D 27.29 [4.70, 92.14]
+  gpt5nano           confirmed 81.82 [75.14, 88.55]  wrong start 10.49 [5.42, 15.60]  kept 86.01 [79.45, 92.21]  no fix 93.71 [89.57, 97.58]  D 74.87 [67.53, 82.31]
+  gemini35flashlite  confirmed 87.83 [83.77, 91.89]  wrong start 8.37 [5.05, 11.84]  kept 89.73 [85.84, 93.55]  no fix 93.54 [90.11, 96.49]  D 67.09 [60.30, 74.16]
+  gemma4_sampled     confirmed 87.89 [84.79, 90.96]  wrong start 8.89 [6.49, 11.31]  kept 91.30 [88.88, 93.64]  no fix 94.51 [92.79, 96.17]  D 73.61 [70.63, 76.72]
+  qwen_sampled       confirmed 87.27 [86.18, 88.35]  wrong start 7.61 [6.78, 8.45]  kept 88.76 [87.89, 89.63]  no fix 93.87 [93.24, 94.52]  D 54.58 [53.07, 56.06]
+  deepseek_sampled   confirmed 86.25 [83.42, 89.03]  wrong start 9.97 [7.49, 12.58]  kept 89.77 [87.41, 91.87]  no fix 93.54 [91.57, 95.37]  D 73.36 [70.69, 75.97]
+
+== 5. Checks and failure, point [95% CI]; p one-sided (ratio > 1, difference > 0)
+  deepseek           check ratio 2.80 [1.54, 4.48] p=0.0008  level5-level1 5.93 [3.51, 9.28] p=0.0000
+  qwen               check ratio 1.88 [1.38, 2.53] p=0.0002  level5-level1 36.90 [27.44, 45.95] p=0.0000
+  llama32            check ratio 22.96 [3.90, 63.75] p=0.0120  level5-level1 2.15 [-0.08, 5.55] p=0.0994
+  gemma4             check ratio 2.08 [1.52, 2.73] p=0.0000  level5-level1 2.57 [1.69, 3.39] p=0.0000
+  glm4               check ratio 43.65 [8.40, 139.57] p=0.0002  level5-level1 3.41 [0.12, 8.10] p=0.0020
+  gpt5nano           check ratio 2.60 [1.71, 3.78] p=0.0000  level5-level1 0.45 [0.24, 0.67] p=0.0000
+  gemini35flashlite  check ratio 1.78 [0.56, 3.97] p=0.2072  level5-level1 1.43 [0.82, 2.11] p=0.0000
+  gemma4_sampled     check ratio 2.21 [1.70, 2.79] p=0.0000  level5-level1 2.39 [1.47, 3.27] p=0.0000
+  qwen_sampled       check ratio 1.84 [1.61, 2.10] p=0.0000  level5-level1 29.11 [22.49, 34.96] p=0.0000
+  deepseek_sampled   check ratio 1.52 [1.17, 1.94] p=0.0016  level5-level1 3.78 [2.85, 4.68] p=0.0000
+
+== 6. FRR < 50%, one-sided bootstrap p (Holm over the five main models)
+  gemma4             FRR  29.3 [ 20.2,  39.2]  p=0.0000 holm=0.0000  *
+  qwen               FRR  35.5 [ 11.3,  60.4]  p=0.1264 holm=0.3792
+  gemini35flashlite  FRR  22.7 [  6.2,  42.3]  p=0.0086 holm=0.0344  *
+  gpt5nano           FRR  40.0 [ 15.4,  66.7]  p=0.2712 holm=0.5424
+  deepseek           FRR  49.6 [ 19.0,  69.2]  p=0.4364 holm=0.5424
+
+== 7. Distinct checks (each identical check counted once per response, label of its first occurrence), completed rows, point [95% CI]
+   (n checks, problems); LOW N when n < 10 or problems < 10; 'all' is the all-checks point estimate
+  deepseek           FRR 31.40 [18.18, 42.86] (86, 48) all 49.57  HCR 2.53 [1.68, 3.47] (1343, 440) all 2.14  D 78.65 [76.04, 81.16] all 81.48  score 8.34 [7.98, 8.75] all 7.89
+  qwen               FRR 14.44 [11.46, 17.35] (554, 179) all 35.48  HCR 4.37 [3.78, 4.95] (6617, 464) all 4.57  D 57.03 [55.41, 58.64] all 52.66  score 8.15 [8.04, 8.25] all 7.38
+  llama32            FRR 80.00 [60.85, 100.00] (15, 12) all 98.67  HCR 31.25 [5.56, 60.00] (16, 13) all 31.25  D 16.76 [5.43, 77.55] all 48.99  score 4.17 [3.22, 6.45] all 4.57
+  gemma4             FRR 29.35 [20.18, 39.22] (92, 59) all 29.35  HCR 4.10 [2.83, 5.42] (952, 370) all 4.10  D 76.09 [72.95, 79.12] all 76.09  score 8.28 [7.95, 8.60] all 8.28
+  glm4               FRR 80.00 [50.00, 100.00] (15, 10) all 69.67  HCR 33.33 [14.27, 55.00] (21, 20) all 33.33  D 56.25 [41.54, 73.22] all 27.29  score 5.29 [4.39, 6.36] all 4.73
+  gpt5nano           FRR 40.00 [15.38, 66.67] (15, 14) all 40.00  HCR 8.59 [3.70, 14.17] (128, 106) all 8.59  D 74.87 [67.53, 82.31] all 74.87  score 7.79 [6.93, 8.56] all 7.79
+  gemini35flashlite  FRR 22.73 [6.25, 42.32] (22, 18) all 22.73  HCR 4.15 [1.63, 6.97] (241, 126) all 4.15  D 67.09 [60.30, 74.16] all 67.09  score 8.21 [7.61, 8.73] all 8.21
+  gemma4_sampled     FRR 38.30 [28.09, 48.39] (94, 54) all 38.30  HCR 3.53 [2.29, 4.90] (963, 391) all 3.53  D 73.61 [70.63, 76.72] all 73.61  score 7.95 [7.63, 8.30] all 7.95
+  qwen_sampled       FRR 16.50 [12.30, 21.14] (503, 201) all 16.50  HCR 5.18 [4.62, 5.75] (6664, 455) all 5.18  D 54.58 [53.07, 56.06] all 54.58  score 7.99 [7.84, 8.13] all 7.99
+  deepseek_sampled   FRR 35.26 [26.58, 44.20] (156, 69) all 35.26  HCR 4.19 [3.09, 5.39] (1408, 461) all 4.19  D 73.36 [70.69, 75.97] all 73.36  score 8.02 [7.74, 8.30] all 8.02
+
+== 7a. Distinct checks: Main table, models with interpretable rates (first minus second)
+   difference [95% CI]; p two-sided; holm within metric
+  FRR            gemma4 - qwen                         14.91 [    5.17,    25.51]  p=0.0032 holm=0.0320  *
+  FRR            gemma4 - gemini35flashlite             6.62 [  -15.74,    26.56]  p=0.5216 holm=1.0000
+  FRR            gemma4 - gpt5nano                    -10.65 [  -40.85,    16.54]  p=0.4744 holm=1.0000
+  FRR            gemma4 - deepseek                     -2.05 [  -17.18,    14.14]  p=0.9032 holm=1.0000
+  FRR            qwen - gemini35flashlite              -8.29 [  -27.58,     7.78]  p=0.3316 holm=1.0000
+  FRR            qwen - gpt5nano                      -25.56 [  -53.59,    -0.53]  p=0.0444 holm=0.3552
+  FRR            qwen - deepseek                      -16.95 [  -28.59,    -3.80]  p=0.0092 holm=0.0828
+  FRR            gemini35flashlite - gpt5nano         -17.27 [  -48.18,    11.11]  p=0.2360 holm=1.0000
+  FRR            gemini35flashlite - deepseek          -8.67 [  -28.57,    16.18]  p=0.4796 holm=1.0000
+  FRR            gpt5nano - deepseek                    8.60 [  -18.33,    39.27]  p=0.5420 holm=1.0000
+  HCR            gemma4 - qwen                         -0.27 [   -1.69,     1.23]  p=0.7008 holm=1.0000
+  HCR            gemma4 - gemini35flashlite            -0.05 [   -2.96,     2.73]  p=0.9944 holm=1.0000
+  HCR            gemma4 - gpt5nano                     -4.50 [   -9.98,     0.39]  p=0.0784 holm=0.5488
+  HCR            gemma4 - deepseek                      1.56 [    0.04,     3.15]  p=0.0456 holm=0.3648
+  HCR            qwen - gemini35flashlite               0.22 [   -2.71,     2.85]  p=0.8480 holm=1.0000
+  HCR            qwen - gpt5nano                       -4.23 [   -9.72,     0.64]  p=0.0988 holm=0.5928
+  HCR            qwen - deepseek                        1.84 [    0.72,     2.89]  p=0.0016 holm=0.0160  *
+  HCR            gemini35flashlite - gpt5nano          -4.44 [  -10.58,     1.35]  p=0.1284 holm=0.6420
+  HCR            gemini35flashlite - deepseek           1.62 [   -1.06,     4.56]  p=0.2560 holm=1.0000
+  HCR            gpt5nano - deepseek                    6.06 [    1.21,    11.58]  p=0.0108 holm=0.0972
+  score          gemma4 - qwen                          0.13 [   -0.22,     0.47]  p=0.4640 holm=1.0000
+  score          gemma4 - gemini35flashlite             0.07 [   -0.55,     0.72]  p=0.8444 holm=1.0000
+  score          gemma4 - gpt5nano                      0.49 [   -0.37,     1.43]  p=0.2672 holm=1.0000
+  score          gemma4 - deepseek                     -0.06 [   -0.59,     0.42]  p=0.7332 holm=1.0000
+  score          qwen - gemini35flashlite              -0.06 [   -0.58,     0.53]  p=0.7864 holm=1.0000
+  score          qwen - gpt5nano                        0.36 [   -0.44,     1.24]  p=0.3924 holm=1.0000
+  score          qwen - deepseek                       -0.19 [   -0.60,     0.17]  p=0.3012 holm=1.0000
+  score          gemini35flashlite - gpt5nano           0.42 [   -0.46,     1.39]  p=0.3632 holm=1.0000
+  score          gemini35flashlite - deepseek          -0.14 [   -0.87,     0.48]  p=0.6600 holm=1.0000
+  score          gpt5nano - deepseek                   -0.55 [   -1.50,     0.30]  p=0.1964 holm=1.0000
+
+== 7b. Distinct checks: Sampled thinking models (first minus second)
+   difference [95% CI]; p two-sided; holm within metric
+  FRR            gemma4_sampled - qwen_sampled         21.80 [   10.71,    32.48]  p=0.0008 holm=0.0016  *
+  FRR            gemma4_sampled - deepseek_sampled      3.04 [  -10.83,    16.61]  p=0.6652 holm=0.6652
+  FRR            qwen_sampled - deepseek_sampled      -18.76 [  -28.71,    -8.97]  p=0.0004 holm=0.0012  *
+  HCR            gemma4_sampled - qwen_sampled         -1.65 [   -2.99,    -0.22]  p=0.0200 holm=0.0600
+  HCR            gemma4_sampled - deepseek_sampled     -0.66 [   -2.31,     0.98]  p=0.4224 holm=0.4224
+  HCR            qwen_sampled - deepseek_sampled        0.99 [   -0.34,     2.20]  p=0.1396 holm=0.2792
+  score          gemma4_sampled - qwen_sampled         -0.03 [   -0.37,     0.33]  p=0.8260 holm=1.0000
+  score          gemma4_sampled - deepseek_sampled     -0.06 [   -0.49,     0.37]  p=0.7712 holm=1.0000
+  score          qwen_sampled - deepseek_sampled       -0.03 [   -0.35,     0.29]  p=0.8732 holm=1.0000
+
+   Significant section-1a pairs under distinct counting:
+  FRR   gemma4 - qwen          all checks holm=1.0000; distinct 14.91 holm=0.0320 -> survives
+  FRR   qwen - deepseek        all checks holm=1.0000; distinct -16.95 holm=0.0828 -> does not survive
+  HCR   gemma4 - deepseek      all checks holm=0.0704; distinct 1.56 holm=0.3648 -> does not survive

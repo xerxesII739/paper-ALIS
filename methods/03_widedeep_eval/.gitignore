@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+data/*.zip
+!data/.gitkeep
+.venv/
+venv/
+
+# Working copies of the baseline for resume; rebuilt by rerunning the command.
+results/run-*/.cache/

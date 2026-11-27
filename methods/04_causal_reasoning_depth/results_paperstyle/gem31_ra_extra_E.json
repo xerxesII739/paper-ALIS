@@ -1,0 +1,28 @@
+{
+  "ra-extra-E": {
+    "n": 16,
+    "labels": {
+      "implied": 1,
+      "outside": 14,
+      "stated": 1
+    },
+    "per_item": {
+      "2": "implied",
+      "5": "outside",
+      "7": "outside",
+      "11": "outside",
+      "12": "outside",
+      "17": "outside",
+      "18": "outside",
+      "35": "outside",
+      "38": "stated",
+      "39": "outside",
+      "40": "outside",
+      "45": "outside",
+      "51": "outside",
+      "52": "outside",
+      "58": "outside",
+      "69": "outside"
+    }
+  }
+}

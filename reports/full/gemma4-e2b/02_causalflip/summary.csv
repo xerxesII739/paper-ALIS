@@ -1,0 +1,4 @@
+model,dataset,split,accuracy,correct,total,valid_yes_no,pair_accuracy,pairs_both_correct,pairs_total
+gemma4:e2b,confounder,full,0.549,1098,2000,2000,0.261,261,1000
+gemma4:e2b,chain,full,0.6125,1225,2000,2000,0.318,318,1000
+gemma4:e2b,collider,full,0.544,1088,2000,2000,0.165,165,1000

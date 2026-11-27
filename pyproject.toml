@@ -1,0 +1,20 @@
+[project]
+name = "capstone10-1-llm-evaluation"
+version = "0.0.1"
+description = "Open-source framework for evaluating the causal consistency of LLM responses through systematic paired-input testing. Each contributor's method lives independently under methods/."
+authors = [
+  { name = "10-1 Capstone Team" },
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ruff",
+]
+
+# Root project is not a package to build/install — it exists only to pin shared
+# dev tooling. Each methods/*/ folder manages its own dependencies independently.
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 99

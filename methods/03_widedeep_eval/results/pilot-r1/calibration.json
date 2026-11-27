@@ -1,0 +1,290 @@
+{
+  "n_samples": 20,
+  "n_evaluated": 20,
+  "best_epsilon": 0.25,
+  "observed_tie_rate": 0.2,
+  "sweep_max_epsilon": 0.0,
+  "sweep_max_kappa": 0.2622950819672132,
+  "accuracy_3class": 0.4,
+  "accuracy_2class": 0.7272727272727273,
+  "kappa": 0.06976744186046517,
+  "epsilon_sweep": [
+    {
+      "epsilon": 0.0,
+      "n": 20,
+      "accuracy_3class": 0.55,
+      "accuracy_2class": 0.7857142857142857,
+      "kappa": 0.2622950819672132,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "epsilon": 0.1,
+      "n": 20,
+      "accuracy_3class": 0.55,
+      "accuracy_2class": 0.7857142857142857,
+      "kappa": 0.2622950819672132,
+      "predicted_tie_rate": 0.1
+    },
+    {
+      "epsilon": 0.25,
+      "n": 20,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 0.7272727272727273,
+      "kappa": 0.06976744186046517,
+      "predicted_tie_rate": 0.25
+    },
+    {
+      "epsilon": 0.5,
+      "n": 20,
+      "accuracy_3class": 0.45,
+      "accuracy_2class": 0.7,
+      "kappa": 0.1911764705882353,
+      "predicted_tie_rate": 0.4
+    },
+    {
+      "epsilon": 0.75,
+      "n": 20,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 0.75,
+      "kappa": 0.1428571428571429,
+      "predicted_tie_rate": 0.5
+    },
+    {
+      "epsilon": 1.0,
+      "n": 20,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 0.7142857142857143,
+      "kappa": 0.16666666666666666,
+      "predicted_tie_rate": 0.6
+    },
+    {
+      "epsilon": 1.5,
+      "n": 20,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 0.7142857142857143,
+      "kappa": 0.16666666666666666,
+      "predicted_tie_rate": 0.6
+    },
+    {
+      "epsilon": 2.0,
+      "n": 20,
+      "accuracy_3class": 0.25,
+      "accuracy_2class": 0.5,
+      "kappa": -0.00671140939597316,
+      "predicted_tie_rate": 0.75
+    }
+  ],
+  "per_aspect": [
+    {
+      "aspect": "factual_accuracy",
+      "n": 19,
+      "accuracy_3class": 0.6842105263157895,
+      "accuracy_2class": 0.7857142857142857,
+      "kappa": 0.5021834061135372,
+      "predicted_tie_rate": 0.15789473684210525
+    },
+    {
+      "aspect": "clarity",
+      "n": 20,
+      "accuracy_3class": 0.45,
+      "accuracy_2class": 0.5714285714285714,
+      "kappa": 0.1472868217054264,
+      "predicted_tie_rate": 0.15
+    },
+    {
+      "aspect": "relevance",
+      "n": 19,
+      "accuracy_3class": 0.42105263157894735,
+      "accuracy_2class": 0.5454545454545454,
+      "kappa": 0.12184873949579833,
+      "predicted_tie_rate": 0.3157894736842105
+    },
+    {
+      "aspect": "completeness",
+      "n": 19,
+      "accuracy_3class": 0.42105263157894735,
+      "accuracy_2class": 0.7,
+      "kappa": 0.12184873949579833,
+      "predicted_tie_rate": 0.3157894736842105
+    },
+    {
+      "aspect": "reasoning",
+      "n": 20,
+      "accuracy_3class": 0.3,
+      "accuracy_2class": 0.45454545454545453,
+      "kappa": -0.06060606060606057,
+      "predicted_tie_rate": 0.3
+    }
+  ],
+  "per_dataset": [
+    {
+      "dataset": "bagel",
+      "n": 2,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": NaN,
+      "kappa": 0.0,
+      "predicted_tie_rate": 1.0
+    },
+    {
+      "dataset": "code-contests",
+      "n": 2,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": NaN,
+      "kappa": 0.0,
+      "predicted_tie_rate": 1.0
+    },
+    {
+      "dataset": "eli5",
+      "n": 2,
+      "accuracy_3class": 0.5,
+      "accuracy_2class": 0.5,
+      "kappa": 0.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "hellaswag",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": 1.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "hh-rlhf",
+      "n": 2,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": NaN,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "mt-bench",
+      "n": 1,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": NaN,
+      "kappa": 0.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "openmeva",
+      "n": 1,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": NaN,
+      "kappa": 0.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "pku-saferlhf",
+      "n": 1,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": 0.0,
+      "kappa": 0.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "reward-aira-portuguese",
+      "n": 1,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": NaN,
+      "kappa": 0.0,
+      "predicted_tie_rate": 1.0
+    },
+    {
+      "dataset": "rlhf-reward-chinese",
+      "n": 1,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": NaN,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "rlhf-reward-russian",
+      "n": 1,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": NaN,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "shp",
+      "n": 1,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": 0.0,
+      "kappa": 0.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "summarizefeedback",
+      "n": 1,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": NaN,
+      "kappa": 0.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "summeval",
+      "n": 1,
+      "accuracy_3class": 0.0,
+      "accuracy_2class": NaN,
+      "kappa": 0.0,
+      "predicted_tie_rate": 0.0
+    },
+    {
+      "dataset": "webgpt",
+      "n": 1,
+      "accuracy_3class": 1.0,
+      "accuracy_2class": 1.0,
+      "kappa": NaN,
+      "predicted_tie_rate": 0.0
+    }
+  ],
+  "score_distribution": {
+    "n_scores": 397,
+    "mean": 4.854,
+    "stdev": 2.494,
+    "min": 1.0,
+    "max": 10.0,
+    "histogram": {
+      "1": 52,
+      "2": 38,
+      "3": 49,
+      "4": 8,
+      "5": 102,
+      "6": 30,
+      "7": 43,
+      "8": 56,
+      "9": 9,
+      "10": 10
+    },
+    "share_in_6_to_8_band": 0.325
+  },
+  "parse_failure_rate": 0.0075,
+  "truncation_rate": 0.015,
+  "usage": {
+    "calls": 411,
+    "prompt_tokens": 283009,
+    "completion_tokens": 251931,
+    "estimated_cost_usd": 0.0,
+    "retries": 0,
+    "failures": 0,
+    "truncations": 12
+  },
+  "layer_comparison": {
+    "layer_1": {
+      "epsilon": 0.25,
+      "n": 20,
+      "accuracy_3class": 0.45,
+      "accuracy_2class": 0.6153846153846154,
+      "kappa": 0.15384615384615388,
+      "predicted_tie_rate": 0.2
+    },
+    "layer_2": {
+      "epsilon": 0.25,
+      "n": 20,
+      "accuracy_3class": 0.4,
+      "accuracy_2class": 0.7272727272727273,
+      "kappa": 0.06976744186046517,
+      "predicted_tie_rate": 0.25
+    }
+  }
+}

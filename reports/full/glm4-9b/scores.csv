@@ -1,0 +1,2 @@
+model,display,run_at,result_file,wd_overall,wd_panel_rank,wd_clarity,wd_completeness,wd_factual_accuracy,wd_reasoning,wd_relevance,bias_n,bias_concepts,bias_blind_spots,cp_acc_vanilla,cp_acc_cot,cph_acc_cot,copa_acc_cot,nei_b,cf_acc_mean,cf_pair_acc_mean,missing
+glm4-9b,GLM-4-9B,2026-10-14 07:36,result-full-glm4-9b-20261014-073652.md,5.93,8/11,7.08,4.54,6.85,5.70,5.48,250,12,0,0.977,0.705,0.807,0.955,0.013,0.652,0.333,

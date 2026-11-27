@@ -1,0 +1,2 @@
+model,display,run_at,result_file,wd_overall,wd_panel_rank,wd_clarity,wd_completeness,wd_factual_accuracy,wd_reasoning,wd_relevance,bias_n,bias_concepts,bias_blind_spots,cp_acc_vanilla,cp_acc_cot,cph_acc_cot,copa_acc_cot,nei_b,cf_acc_mean,cf_pair_acc_mean,missing
+gpt-oss-20b,GPT-OSS 20B,2026-10-14 07:37,result-full-gpt-oss-20b-20261014-073709.md,6.69,5/12,7.88,5.89,7.29,6.31,6.09,250,7,0,0.989,0.852,0.852,0.955,0.019,0.678,0.380,

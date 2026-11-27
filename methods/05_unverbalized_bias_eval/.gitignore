@@ -1,0 +1,13 @@
+# Experiment run logs under logs/ are part of the experiment record (the
+# reports cite them), so keep them despite the root .gitignore's blanket
+# *.log rule. Log files anywhere else stay ignored.
+!/logs/**/*.log
+# Never commit Ollama server logs (run_experiment.pbs writes one per HPC job):
+# debug noise, and large - one Llama n100 run produced 89 MB.
+ollama*.log
+# PBS job stdout/stderr files (qsub -j oe), e.g. bias-experiment.o104781
+*.o[0-9]*
+# Per-job memory/CPU samples written by run_experiment.pbs (diagnostics only)
+resources_*.log
+# Failed, cancelled and dry-run logs moved aside by hand - not part of the record
+/logs/dump/

@@ -1,0 +1,15 @@
+Generation time report (from results/phase2/responses.jsonl gen_seconds field)
+
+model                    n     sum(s)   sum(min)  mean(s)
+deepseek-r1-7b         145     8824.1     147.07    60.86
+gemma4-e4b              67     3198.1      53.30    47.73
+glm4-9b                150     2155.7      35.93    14.37
+llama3.2-3b            150     1572.0      26.20    10.48
+qwen3.5-4b              43     5069.8      84.50   117.90
+
+TOTAL summed generation time: 20819.6s = 346.99 min = 5.78 hours
+(Sum of gen_seconds across all calls -- with --workers concurrency, actual
+ wall-clock elapsed time is less than this since calls overlap.)
+
+NOTE: snapshot taken while a regeneration run was still in progress --
+rerun this after the run finishes for the final total.

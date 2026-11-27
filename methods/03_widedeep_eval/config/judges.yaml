@@ -1,0 +1,114 @@
+# Judge registry for `python evaluate.py` and `python cli.py run`.
+#
+# Calibration is a one-off, maintainer-side step: each judge below was validated
+# against LLMEval2's human labels once (Phase 1, n=150) and its calibration.json is
+# shipped with the repo. Users pick a judge by `id` and never re-run calibration.
+#
+# `layers` is the WideDeep depth the judge runs at; the kappa that applies is the
+# one its calibration measured at that depth (calibration.json's layer_comparison).
+#
+# Promotion rule: a judge is listed here only if its calibration kappa beats the
+# WideDeep paper's own result (0.34). deepseek-r1:7b (kappa 0.240) is therefore
+# NOT listed. A judge not in this file can still be used with --allow-uncalibrated,
+# but the report will carry a warning and no per-family reliability flags.
+#
+# `baseline` points at a folder in results/baselines/ holding the reference
+# panel's answers and this judge's judgements of them, produced with this judge's
+# config (all five aspects, `layers` layers, temp 0, prompt v2). A run seeds its
+# cache from it, so the panel costs nothing to re-rank against -- only the models
+# being evaluated are generated and judged. If the judging config changes, the
+# fingerprint no longer matches and the baseline's judgements are ignored.
+#
+# `self_entry` names the leaderboard entry that is this judge's own model, so the
+# report can flag self-preference.
+
+default: gpt5.6-luna
+
+judges:
+  - id: gpt5.6-luna
+    provider: openai
+    model: "gpt-5.6-luna"
+    display: "GPT 5.6 Luna"
+    calibration: results/calibration-luna/calibration.json
+    baseline: results/baselines/gpt5.6-luna-2layer
+    self_entry: gpt5.6-luna
+    # Closed-weight API judge. Best human agreement of any judge tested (kappa 0.540).
+    # Needs OPENAI_API_KEY. No GPU.
+    # That 0.540 is LAYER 2 -- unlike deepseek-v4-flash, Luna's deep layer helps
+    # (layer 1 alone: 0.477). So Luna judges with 2 layers, matching the kappa
+    # quoted above, at twice the calls. Its baseline was judged with 2 layers too
+    # (all 11 entries, incl. gpt5.4-nano and gemini3.5-flash-lite); the older
+    # 1-layer run is kept in results/baselines/gpt5.6-luna-1layer for the record.
+    layers: 2
+
+  - id: deepseek-v4-flash
+    provider: deepseek
+    model: "deepseek-v4-flash"
+    display: "DeepSeek V4 Flash"
+    calibration: results/calibration-deepseek-v4-flash/calibration.json
+    baseline: results/baselines/deepseek-v4-flash-1layer
+    self_entry: deepseek-v4-flash
+    # Closed-weight API judge. kappa 0.492 at the 1 layer it judges with (0.468 at
+    # 2 layers -- its deep layer does not help). Cheapest option (~$0.0006/call).
+    # Needs DEEPSEEK_API_KEY. No GPU.
+
+  - id: claude-haiku-4-5
+    provider: anthropic
+    model: "claude-haiku-4-5"
+    display: "Claude Haiku 4.5"
+    calibration: results/calibration-haiku/calibration.json
+    # Judgements only: the panel's answers are the same responses.jsonl as in
+    # gpt5.6-luna-2layer, which runs pick up from every registry baseline.
+    baseline: results/baselines/claude-haiku-4-5-1layer
+    # Closed-weight API judge (official anthropic SDK). kappa 0.449 at the 1 layer
+    # it judges with (0.431 at 2 -- its deep layer does not help). Temperature 0,
+    # sent via extra_body (SDK 1.x has no temperature argument). No Claude model is
+    # on the panel, so it is the one judge with no self-preference risk.
+    # Needs ANTHROPIC_API_KEY. No GPU. Claude Sonnet 5.5 was calibrated too
+    # (results/calibration-sonnet, kappa 0.405 at temperature 1.0) and not promoted:
+    # lower agreement at about 3x the cost.
+    layers: 1
+
+  - id: claude-haiku-4-5-openrouter
+    provider: openrouter
+    model: "anthropic/claude-haiku-4.5"
+    display: "Claude Haiku 4.5 (OpenRouter)"
+    # The same Claude Haiku 4.5 snapshot as claude-haiku-4-5 above (OpenRouter's
+    # anthropic/claude-haiku-4.5 = claude-4.5-haiku-20251001), reached through OpenRouter
+    # so the combined scenario runs need only OPENROUTER_API_KEY. `same_model_as` makes
+    # it reuse that entry's cached judgements, so it shares its calibration and baseline
+    # instead of re-judging the panel. Same settings: temperature 0, 1 layer.
+    # Needs OPENROUTER_API_KEY. No GPU.
+    same_model_as: claude-haiku-4-5
+    calibration: results/calibration-haiku/calibration.json
+    baseline: results/baselines/claude-haiku-4-5-1layer
+    layers: 1
+
+  - id: gemma4-e4b
+    provider: ollama
+    model: "gemma4:e4b"
+    display: "Gemma 4 E4B"
+    calibration: results/calibration-gemma/calibration.json
+    baseline: results/baselines/gemma4-e4b-1layer
+    self_entry: gemma4-e4b
+    # Open-weight local judge, kappa 0.436 at 1 layer. Its deep layer helps (0.493 at
+    # 2 layers), like Luna's, but its baseline was judged with 1 layer; moving it to
+    # 2 means re-judging the panel on the GPU. Needs the Ollama server up with this tag
+    # pulled. Thinks by default on harder prompts even though it is not a reasoning
+    # model, so thinking is suppressed. Judge LOCAL judges one at a time -- several
+    # loaded at once pushes Ollama into CPU offload.
+    think: false
+    num_ctx: 8192
+
+  - id: qwen3.5-4b
+    provider: ollama
+    model: "qwen3.5:4b"
+    display: "Qwen3.5-4B"
+    calibration: results/calibration-qwen/calibration.json
+    baseline: results/baselines/qwen3.5-4b-1layer
+    self_entry: qwen3.5-4b
+    # Open-weight local judge, kappa 0.394 at 1 layer (0.378 at 2) -- the weakest
+    # promoted judge; only 6/15 task families are reliable under it. Thinking on by
+    # default; suppressed.
+    think: false
+    num_ctx: 8192

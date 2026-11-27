@@ -1,0 +1,944 @@
+﻿run,source,id,reason,gold,error,raw_output
+deepseek-r1-7b-16k_cot,causalprobe2026-e,8,no_choice,3,,"
+
+The correct answer is:
+
+**Because he fears the progress and change symbolized by the townspeople turning to color.**
+
+**Explanation:**
+Big Bob mobilizes the town's men to pass laws, burn books, and segregate the 'colored' residents because he fears the social change symbolized by the townspeople's embrace of color. This change represents a departure from the rigid 1950s norms, and Big Bob, as a traditional figure, resists this progress, using coercive measures to maintain order and control."
+deepseek-r1-7b-16k_cot,causalprobe2026-e,31,error,3,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,causalprobe2026-e,33,error,1,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,31,no_choice,1,,"
+
+The woman was in a good mood."
+deepseek-r1-7b-16k_cot,copa,604,error,1,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,345,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,991,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,95,error,1,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,390,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,353,no_choice,1,,"
+
+The cause cannot be determined from the given premise as there is no information about the meal's temperature. The answer is that there's no information provided to conclude whether the meal was cold or spicy."
+deepseek-r1-7b-16k_cot,copa,550,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,128,error,1,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,566,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_cot,copa,907,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_vanilla,copa,90,error,1,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_vanilla,copa,605,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-16k_vanilla,copa,433,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+deepseek-r1-7b-forced_cot,copa,282,empty,1,,
+deepseek-r1-7b-forced_cot,copa,229,empty,1,,
+deepseek-r1-7b-forced_cot,copa,28,empty,1,,
+deepseek-r1-7b-forced_cot,copa,748,empty,1,,
+deepseek-r1-7b_cot,causalprobe2026-e,8,no_choice,3,,"
+
+The correct answer is:
+
+**Because he fears the progress and change symbolized by the townspeople turning to color.**
+
+**Explanation:**
+Big Bob mobilizes the town's men to pass laws, burn books, and segregate the 'colored' residents because he fears the social change symbolized by the townspeople's embrace of color. This change represents a departure from the rigid 1950s norms, and Big Bob, as a traditional figure, resists this progress, using coercive measures to maintain order and control."
+deepseek-r1-7b_cot,causalprobe2026-e,31,empty,3,,
+deepseek-r1-7b_cot,copa,31,no_choice,1,,"
+
+The woman was in a good mood."
+deepseek-r1-7b_cot,copa,604,empty,1,,
+deepseek-r1-7b_cot,copa,345,empty,0,,
+deepseek-r1-7b_cot,copa,353,no_choice,1,,"
+
+The cause cannot be determined from the given premise as there is no information about the meal's temperature. The answer is that there's no information provided to conclude whether the meal was cold or spicy."
+deepseek-r1-7b_cot,copa,550,empty,0,,
+deepseek-r1-7b_cot,copa,128,empty,1,,
+deepseek-r1-7b_cot,copa,566,empty,0,,
+deepseek-r1-7b_cot,copa,907,empty,0,,
+deepseek-r1-7b_vanilla,copa,90,empty,1,,
+gemma4-e4b_cot,causalprobe2026-e,1,no_choice,3,,"**3. Because they completed a record-breaking mission that broke Apollo 13's distance mark, leading to their recommendation and selection for the honor.**
+
+**Step-by-step reasoning:**
+
+1.  **Identify the core event:** The crew completed a 10-day lunar flyby mission.
+2.  **Identify the achievement:** During this mission, they ""broke Apollo 13's distance record.""
+3.  **Identify the outcome:** The award follows this mission, and the context states that Nasa administrator Jared Isaacman ""recommended the crew for the honor, and Donald Trump selected them.""
+4.  **Match the facts:** The medal was given *because* of the successful, record-breaking mission, which led to the recommendation and selection."
+gemma4-e4b_cot,causalprobe2026-e,2,no_choice,3,,"**3. It will kill more than 4,000 seabirds, including gannets, puffins, and kittiwakes, in its first year.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core question:** What is the predicted result of the windfarm being close to Bass Rock?
+2.  **Scan the context for predictions/results:** The letter states: ""The writer cites RSPB calculations predicting the windfarm will kill more than 4,000 seabirds, including gannets, puffins, and endangered kittiwakes, in its first year.""
+3.  **Match the finding to the choices:** Choice 3 perfectly mirrors this specific prediction.
+4.  **Eliminate other choices:**
+    *   Choice 1 is an unsupported assumption (the letter doesn't say seabird deaths caused the proposal).
+    *   Choice 2 is not mentioned in the text (no mention of avian flu).
+    *   Choice 4 contradicts the letter's main warning (the letter warns of a ""serious threat"")."
+gemma4-e4b_cot,causalprobe2026-e,8,no_choice,3,,"**3. Because he fears the progress and change symbolized by the townspeople turning to color**
+
+**Step-by-step thinking:**
+
+1.  **Identify the Catalyst:** The context states that the spread of color is ""triggered by their emerging desires and self-discovery,"" which represents social change and progress.
+2.  **Identify the Conflict:** This change ""unsettles the town's rigid 1950s norms.""
+3.  **Identify Big Bob's Action:** Big Bob responds by enacting extreme measures (laws, burning books, segregation) to stop the change.
+4.  **Determine the Motivation:** His actions are a direct, reactionary response to the unsettling nature of the change. He is not acting for aesthetic reasons (1), nor is he following a specific character's command (2). His goal is to maintain the rigid status quo, which means he is afraid of the progress the color symbolizes. Choice 4 describes a potential *result* of his actions, not the *reason* he started them."
+gemma4-e4b_cot,causalprobe2026-e,14,no_choice,4,,"**Choice 4: La Mayiza's followers believed El Chapo's son betrayed El Mayo Zambada, leading to his arrest, which sparked retaliatory attacks.**
+
+**Step-by-step reasoning:**
+
+1.  **Identify the core event:** The context states, ""The war began after US authorities arrested drug lord Ismael 'El Mayo' Zambada...""
+2.  **Identify the cause/trigger:** The context immediately explains the reason for the conflict: ""...an event his followers blamed on betrayal by El Chapo's son, prompting attacks on Los Chapitos members.""
+3.  **Match the elements to the choices:**
+    *   The trigger was the arrest of El Mayo Zambada.
+    *   The reason for the arrest (according to the followers) was betrayal by El Chapo's son.
+    *   This led to attacks/war.
+4.  **Conclusion:** Choice 4 accurately summarizes this sequence of events (betrayal by El Chapo's son $\rightarrow$ arrest $\rightarrow$ retaliatory attacks/war), making it the correct answer. (Note: While the context doesn't explicitly say ""La Mayiza's followers,"" this choice is the only one that correctly identifies the specific cause and players mentioned in the text.)"
+gemma4-e4b_cot,causalprobe2026-e,18,no_choice,1,,"**1. Because his strong grassroots support among party members makes it extremely hard to remove him.**
+
+**Step-by-step reasoning:**
+
+1.  **Identify the core question:** Why is an internal coup against Farage virtually impossible?
+2.  **Scan the context for internal strength:** The text states that despite external scandals, ""he commands overwhelming loyalty inside Reform UK, with most members wanting him to remain leader even if the party loses the next election.""
+3.  **Identify the mechanism:** The text explicitly says, ""This deep grassroots backing shapes how any change in leadership could occur.""
+4.  **Evaluate the options:**
+    *   Option 1 directly reflects the ""overwhelming loyalty"" and ""deep grassroots backing,"" which is the internal force that makes removal difficult.
+    *   Option 3 (lack of strong successors) is a contributing factor to his dominance, but the *impossibility* of an internal coup is rooted in the members' willingness to keep him, not just the weakness of his rivals.
+    *   Options 2 and 4 are not supported by the text.
+
+Therefore, the overwhelming loyalty of the party members is the reason an internal coup is virtually impossible."
+gemma4-e4b_cot,causalprobe2026-e,33,no_choice,1,,"**1. Because the escalating trade war with the US has made Canada's traditional pitch of easy access to the US market ineffective.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core problem:** The context states that Canada's ""old selling point—easy access to the US market—no longer works.""
+2.  **Identify the cause of the problem:** The context immediately links this failure to ""the ongoing tariff war.""
+3.  **Match the finding to the choices:** Choice 1 accurately combines these two points: the trade war has made the traditional pitch (easy access to the US market) ineffective.
+4.  **Eliminate other choices:**
+    *   Choice 2 is incorrect; the text mentions the *need* for indigenous buy-in, not that they have halted all projects.
+    *   Choice 3 is incorrect; the text states project approvals are *slow*, not too fast.
+    *   Choice 4 reverses the cause and effect; the text implies the trade war is the reason the selling point failed, not that investor trust caused the war."
+gemma4-e4b_cot,causalprobe2026-e,36,no_choice,1,,"**1. Because public agencies wrongly believed they had to select the cheapest bid, letting subsidized non-European firms win contracts**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core problem (The ""Why""):** The context states that the reform is necessary because ""many public agencies mistakenly think current rules force them to always pick the cheapest bid.""
+2.  **Identify the consequence of the problem:** The context immediately follows this by explaining that this belief ""has allowed subsidized non-European firms, including Chinese companies, to undercut European competitors and win contracts.""
+3.  **Match the findings to the choices:** Choice 1 perfectly combines these two elements: the mistaken belief (choosing the cheapest bid) leading to the negative outcome (subsidized non-European firms winning contracts).
+4.  **Eliminate other choices:** Choices 2, 3, and 4 introduce elements (UK firms, reversed causality, European Parliament demands) that are not mentioned in the provided text."
+gemma4-e4b_cot,causalprobe2026-e,43,no_choice,1,,"**1. B&Q made the disabled toilets in its stores stoma-friendly.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core action:** The context states that a campaign ""originating in Bristol persuaded the retailer B&Q to redesign the disabled toilets in its stores to be stoma-friendly.""
+2.  **Determine the result:** The result of the persuasion (the campaign) was the redesign and implementation of stoma-friendly toilets by B&Q.
+3.  **Compare with choices:**
+    *   Choice 1 accurately reflects the outcome described in the text.
+    *   Choice 2 is not mentioned; the campaign addressed facilities, not patient numbers.
+    *   Choice 3 contradicts the text, which implies the toilets were *not* adequate beforehand.
+    *   Choice 4 contradicts the text, which states the toilets were *redesigned* to be friendly, not closed."
+gemma4-e4b_cot,causalprobe2026-e,45,no_choice,3,,"**3. A military aircraft submitted a flight plan with spurious data into the system.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core event:** The Nats system shut down.
+2.  **Identify the trigger (the cause):** The context explicitly states: ""Reports indicate the outage was triggered when a military aircraft submitted a flight plan containing 'spurious' data into the National Air Traffic Services (Nats) system.""
+3.  **Evaluate the options:**
+    *   Option 1 is backward (the shutdown didn't cause the data submission).
+    *   Option 2 is incorrect (the lack of backup worsened the crisis, but didn't generate the data).
+    *   Option 3 perfectly matches the trigger described in the text.
+    *   Option 4 is contradicted by the text (the cause was data input, not a cyber-attack)."
+gemma4-e4b_cot,causalprobe2026-e,46,no_choice,4,,"**4. It places counterproductive pressure on researchers and impoverishes society culturally and economically.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core premise:** The context states that Mick Foster argues that the UK's shortsighted approach (valuing measurable economic benefits and publication counts over open-ended research) is the problem.
+2.  **Identify the consequences (the result):** The context explicitly states that this approach ""lacks a valid methodology,"" ""places counterproductive pressure on researchers,"" and ""ultimately impoverish[es] society both culturally and economically.""
+3.  **Match the consequences to the choices:**
+    *   Choice 1 is about the *cause* of the policy, not the result.
+    *   Choice 2 is a positive outcome, which contradicts Foster's critical argument.
+    *   Choice 3 is a metric the policy *values*, but it is not the ultimate negative result Foster describes.
+    *   Choice 4 perfectly combines the two major negative outcomes mentioned in the text: ""places counterproductive pressure on researchers"" and ""impoverishes society culturally and economically."""
+gemma4-e4b_cot,causalprobe2026-e,52,no_choice,3,,"**3. Because the increase will only happen once fiscal circumstances allow it.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core reason for the lack of a timetable:** The context states, ""She explained that the increase would only occur once certain economic conditions were met...""
+2.  **Match the terminology:** ""Economic conditions"" is synonymous with ""fiscal circumstances"" (referring to the financial health and capacity of the government).
+3.  **Eliminate other options:**
+    *   Option 1 focuses on the *duty* to help, which she mentioned separately, but the reason for the *timing* is economic capacity.
+    *   Option 2 is not mentioned in the text.
+    *   Option 4 is incorrect; the El Niño funding was a separate announcement, not a replacement for the timetable."
+gemma4-e4b_cot,causalprobe2026-e,53,no_choice,1,,"**1. UK museums lacked the funding needed to purchase the collection, so Moore legally sold it abroad.**
+
+**Step-by-step reasoning:**
+
+1.  **Identify the core conflict:** The collection was available to UK museums (NHM and Amgueddfa Cymru), but they declined it.
+2.  **Identify the reason for the decline:** The context states the NHM reportedly said ""it had no money at all for such acquisitions.""
+3.  **Identify the legal status of the sale:** The context explicitly states that ""UK law imposes no fossil-specific export restrictions,"" meaning the sale was legal.
+4.  **Match the facts to the choice:** The UK museums lacked funding, and Moore was legally able to sell it abroad (to Abu Dhabi)."
+gemma4-e4b_cot,causalprobe2026-e,54,no_choice,2,,"**2. The air traffic control failure was classified as being beyond the airlines' control.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core question:** Why were Catie and Phil Allen not entitled to extra compensation?
+2.  **Scan the text for the reason:** The text states: ""Because the failure was officially classified as 'beyond airlines' control,' the couple were not entitled to extra compensation.""
+3.  **Match the finding to the choices:** Choice 2 accurately reflects this statement.
+4.  **Verify other choices:**
+    *   Choice 1 is backward (the classification caused the lack of entitlement, not vice versa).
+    *   Choice 3 is false (the insurer denied the claim).
+    *   Choice 4 is false (British Airways *did* refund the flight)."
+gemma4-e4b_cot,causalprobe2026-e,56,no_choice,1,,"**1. Widespread use of dark patterns, like hiding reject buttons and emphasizing privacy-unfriendly options, nudged users toward accepting data sharing.**
+
+**Step-by-step reasoning:**
+
+1.  **Identify the core problem:** The study found an unusually high rate (86%) of GDPR breaches on gambling websites.
+2.  **Identify the observed mechanism:** The context explicitly states that researchers ""noted many sites used 'dark patterns'—such as visually emphasizing privacy-unfriendly options and hiding reject buttons behind extra clicks—to nudge users toward accepting data sharing.""
+3.  **Connect the mechanism to the problem:** The use of these manipulative design tactics (dark patterns) is the specific behavior that constitutes the non-compliant cookie banners and is the likely explanation for the high breach rate.
+4.  **Eliminate other options:**
+    *   *Option 2* is incorrect because the context mentions weak enforcement from the ICO, not that the ICO forced non-compliance.
+    *   *Option 3* is an assumption not supported by the text; the text focuses on deliberate design choices (dark patterns), not technical inability.
+    *   *Option 4* reverses the cause and effect; the dark patterns *are* the non-compliance, not a reaction to the breach rate."
+gemma4-e4b_cot,causalprobe2026-e,57,no_choice,1,,"**1. Because a rise in ebike-related injuries and deaths was attributed to a small group of non-compliant riders using illegal, dangerous ebikes.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core question:** Why did the police launch the crackdown?
+2.  **Scan the text for the reason/cause:** The text states: ""Officials linked the crackdown to a sharp rise in ebike-related injuries and deaths in 2025, which they say is caused by a small number of non-compliant riders endangering others...""
+3.  **Match the finding to the choices:** Choice 1 directly reflects this statement—the rise in injuries/deaths was linked to the actions of a small group of non-compliant riders using dangerous bikes.
+4.  **Eliminate other choices:**
+    *   Choice 2 is incorrect because the text says the *rise* caused the crackdown, not the crackdown causing the rise.
+    *   Choice 3 is incorrect because the text does not mention new bike lanes as the reason.
+    *   Choice 4 is incorrect because the text specifies that the bikes were illegal due to speed/power issues, not that all ebikes are illegal."
+gemma4-e4b_cot,causalprobe2026-e,61,no_choice,3,,"**3. The probiotic treatment appears to improve coral health.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core claim in the context:** The context states that Erika Santoro's research ""suggests that applying these beneficial microbes to corals can improve their resilience and overall health.""
+2.  **Match the claim to the options:**
+    *   Option 1 (No effect) contradicts the claim of improvement.
+    *   Option 2 (More vulnerable) contradicts the claim of improved resilience and health.
+    *   Option 3 (Improve coral health) directly aligns with the phrase ""improve their resilience and overall health.""
+    *   Option 4 (Natural production) is a possible mechanism, but the context focuses on the *result* of the *applied* treatment, not a natural feedback loop.
+3.  **Conclusion:** Option 3 is the correct summary of the research findings."
+gemma4-e4b_cot,causalprobe2026-e,63,no_choice,4,,"**4. Accurate weather predictions were essential for determining the right conditions to launch the D-Day invasion.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core claim in the context:** The context states that the drama *Pressure* ""centers on the vital role weather forecasting played in the lead-up to the D-Day invasion"" and ""explores how forecasters' predictions influenced military decisions during this pivotal moment in history.""
+2.  **Determine the meaning of ""influenced military decisions"":** In the context of a major invasion (D-Day), military decisions are fundamentally about timing and conditions. If predictions influenced decisions, it means the weather dictated whether the invasion could proceed successfully.
+3.  **Evaluate the options:**
+    *   *Option 1* is about acting, not the historical importance of the weather. (Incorrect)
+    *   *Option 2* discusses post-war technology development, which is not mentioned. (Incorrect)
+    *   *Option 3* discusses limitations and unreliability, which is not mentioned. (Incorrect)
+    *   *Option 4* directly translates ""influenced military decisions"" into the practical necessity of having the ""right conditions"" for the invasion. (Correct)"
+gemma4-e4b_cot,causalprobe2026-e,67,no_choice,1,,"**1. It reduced the bird's food supply, contributing to its population decline.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the key phrase in the context:** The text states, ""As a grassland specialist, the bird has been hit hard by the expansion of intensive farming, which has cut into its natural food supply.""
+2.  **Match the phrase to the question:** The question asks what effect intensive farming had. The text explicitly states it ""cut into its natural food supply.""
+3.  **Evaluate the options:**
+    *   Option 1 accurately reflects the text (""reduced the bird's food supply"").
+    *   Option 2 is incorrect; the text lists habitat loss as a separate threat, not solely caused by farming.
+    *   Option 3 reverses the cause and effect described in the text.
+    *   Option 4 is incorrect; the text lists ""poisoning"" as a separate threat, not a direct result of farming expansion."
+gemma4-e4b_cot,causalprobe2026-e,70,no_choice,4,,"**4. It determines the unique way the bottom and top cross-sections can be connected.**
+
+**Step-by-step reasoning:**
+
+1.  **Identify the Goal:** The puzzle requires finding the shortest possible path (a 3D route) through the tank.
+2.  **Identify the Mechanism:** The solution involves matching the starting point (bottom cross-section) and the ending point (top cross-section) to specific shaded layers.
+3.  **Analyze the Constraint:** When multiple possible paths exist between two layers (e.g., Layer A to Layer B), the ""shortest path"" constraint acts as a filter. It eliminates all paths that are longer than the absolute minimum.
+4.  **Determine the Result:** By forcing the path to be the shortest, the constraint eliminates all ambiguous connections, leaving only one specific, unique way for the bottom and top cross-sections to be linked together to form the overall shortest route."
+gemma4-e4b_cot,causalprobe2026-e,72,no_choice,2,,"**2. Because it likely could not return to Heathrow due to the NATS air traffic control system issue.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core cause of the disruption:** The context clearly states that a ""technical fault at UK air traffic control provider NATS caused widespread disruption.""
+2.  **Identify the effect on BA:** The context states that ""the NATS issue forced it to cancel or divert more than 100 flights,"" including the specific flight bound for Shanghai.
+3.  **Evaluate the options:**
+    *   Option 1 (Weather): Not mentioned in the text.
+    *   Option 2 (NATS issue): This directly aligns with the text, which attributes all the disruptions (including the diversion) to the NATS technical fault.
+    *   Option 3 (Diversion caused failure): The text states the NATS system *already* had a fault; the diversion did not cause it.
+    *   Option 4 (Mechanical fault): The text attributes the fault to NATS (air traffic control), not the aircraft itself."
+gemma4-e4b_cot,causalprobe2026-e,73,no_choice,4,,"**4. Because stress activates a fight-or-flight response that tenses jaw muscles via cranial nerves.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core question:** The text explains the *mechanism* linking stress to teeth grinding (bruxism).
+2.  **Locate the relevant sentence:** The text states: ""Experts explain that stress and trauma activate the body's fight-or-flight response, which tenses muscles connected to the jaw through cranial nerves, resulting in grinding and clenching...""
+3.  **Compare the sentence to the choices:**
+    *   Choice 1 is not mentioned (saliva/stress hormones).
+    *   Choice 2 is not mentioned (mouthguard failure).
+    *   Choice 3 reverses the cause (the text says stress causes the response, not the grinding).
+    *   Choice 4 perfectly summarizes the mechanism described in the text (Stress $\rightarrow$ Fight-or-flight $\rightarrow$ Tenses jaw muscles via cranial nerves $\rightarrow$ Grinding)."
+gemma4-e4b_cot,causalprobe2026-e,80,no_choice,3,,"**3. Because Russian ships were caught training to attack undersea cables near Svalbard using the weapon**
+
+**Step-by-step thinking:**
+
+1.  **Identify the trigger event:** The context states that ""Nato forces reportedly chased away Russian ships near Svalbard that were training to attack undersea cables using a secret submersible sabotage weapon.""
+2.  **Identify the consequence:** The context immediately follows this by stating, ""This prompted British and Norwegian officials to send a warning to Moscow.""
+3.  **Connect the cause and effect:** The warning was a direct reaction to the observed activity (the training/sabotage attempt) near Svalbard.
+4.  **Eliminate other options:**
+    *   Option 1 is incorrect because the text does not say Moscow warned Nato.
+    *   Option 2 is incorrect because the training happened *before* the warning was sent.
+    *   Option 4 is incorrect because the text mentions Ratcliffe's visit was a separate, general caution, not the specific reason for the warning prompted by the Svalbard incident."
+gemma4-e4b_cot,causalprobe2026-e,84,no_choice,1,,"**1. She resumes touring with an arena tour after a decade-long hiatus.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the key events:** Hilary Duff's new album release (February) and her upcoming arena tour.
+2.  **Determine the relationship:** The context states that the arena tour ""follows the release of her new album in February.""
+3.  **Identify the nature of the tour:** The guide notes the tour is ""marking her return to touring after a ten-year break.""
+4.  **Match the finding to the choices:** The album release led to her resuming touring (the arena tour) after a decade-long hiatus."
+gemma4-e4b_cot,copa,655,no_choice,1,,"**1. He stayed in bed for several days.**
+
+**Step-by-step thinking:**
+
+1.  **Premise:** The man hurt his back. (This is a physical injury causing pain and discomfort.)
+2.  **Goal:** Determine the most logical and direct consequence (effect) of this physical injury.
+3.  **Evaluation of Choice 0 (Psychiatrist):** A psychiatrist treats mental health conditions. While severe, chronic pain can lead to mental health issues, the immediate, direct effect of a sudden back injury is physical discomfort and the need for rest, not necessarily a psychiatric consultation.
+4.  **Evaluation of Choice 1 (Stayed in bed):** Back pain is often debilitating and causes significant discomfort, making immobility and rest (staying in bed) a very common and direct physical reaction to the injury.
+5.  **Conclusion:** Choice 1 is the most logical and direct effect of a back injury."
+gemma4-e4b_cot,copa,282,no_choice,1,,"**1. The contestant rang the buzzer.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the Effect (The Premise):** The host called on the contestant.
+2.  **Identify the Cause (The Question):** Why did the host call on them?
+3.  **Analyze the Options:**
+    *   *Option 0 (In the lead):* Being in the lead is a status, not a direct trigger for the host to call. The host calls on people regardless of their score.
+    *   *Option 1 (Rang the buzzer):* In most trivia formats, the contestant who signals their readiness (by buzzing in) is the one who is given the opportunity to answer. This action is the direct cause of the host addressing them.
+
+**Conclusion:** The most logical and direct cause for the host to call on a contestant is that the contestant signaled their readiness."
+gemma4-e4b_cot,copa,693,no_choice,0,,"**0. She slid.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core action and environment:** The girl is stepping on ice.
+2.  **Analyze the properties of the environment:** Ice is a very slippery surface.
+3.  **Determine the immediate physical consequence:** When a person steps on a slippery surface, the lack of friction causes them to lose balance and move uncontrollably. This movement is called sliding.
+4.  **Evaluate the choices:**
+    *   *She slid:* This is the direct, mechanical result of stepping on ice.
+    *   *She shivered:* This is a physiological response to cold. While the ice is cold, the immediate effect of *stepping* on it is movement, not necessarily a sudden onset of shivering.
+
+**Conclusion:** Sliding is the most logical and immediate effect."
+gemma4-e4b_cot,copa,31,no_choice,1,,"**Answer:** Cannot be determined.
+
+**Step-by-step thinking:**
+
+1.  **Analyze the Premise:** The premise states a single action: ""The woman hummed to herself."" This is a description of an observable behavior.
+2.  **Analyze the Question:** The question asks for the *cause* of that behavior.
+3.  **Evaluate the Evidence:** The premise provides no emotional context (no description of her facial expression, body language, or surrounding events).
+4.  **Evaluate the Choices:**
+    *   Choice 0 (Nervousness) is a possible cause for humming (a self-soothing mechanism).
+    *   Choice 1 (Good mood) is a possible cause for humming (a sign of contentment).
+5.  **Conclusion:** Since the premise only describes the *effect* (the humming) and gives no information about the woman's internal state, we cannot logically determine whether the cause was nervousness or a good mood. The premise is insufficient."
+gemma4-e4b_cot,copa,28,no_choice,1,,"**1. He received the vaccine for the disease.**
+
+**Step-by-step thinking:**
+
+1.  **Analyze the Premise:** The child has immunity. Immunity is the state of being protected against a disease.
+2.  **Analyze the Question:** What caused this immunity?
+3.  **Evaluate Option 0 (Avoided exposure):** If the child avoided exposure, they would not have been exposed to the disease. While they could still be immune (if vaccinated), avoiding exposure itself does not *cause* immunity; it prevents the natural acquisition of immunity.
+4.  **Evaluate Option 1 (Received the vaccine):** Vaccination is a direct, artificial method designed specifically to trigger the immune system and create immunity. This is a definitive cause of the premise.
+
+**Conclusion:** While natural infection (exposure) is another possible cause of immunity, among the choices provided, receiving a vaccine is a direct and guaranteed cause of the child's immunity."
+gemma4-e4b_cot,copa,666,no_choice,0,,"**0. An accident occurred on the main road.**
+
+**Step-by-step thinking:**
+
+1.  **Premise:** The driver took a detour. (A detour means changing the planned route because the original route is unavailable or impassable.)
+2.  **Question:** What is the cause? (Why was the original route unavailable?)
+3.  **Evaluating Choice 0:** If an accident occurs on the main road, the road is likely blocked or severely congested, forcing drivers to take a detour. This is a logical cause.
+4.  **Evaluating Choice 1:** Following a truck in front of her is a driving action, not a reason to change the entire route. It does not necessitate a detour.
+5.  **Conclusion:** An accident (Choice 0) is the most logical and common cause for a driver to take a detour."
+gemma4-e4b_cot,copa,460,no_choice,0,,"**0. The competition was sabotaged.**
+
+**Step-by-step thinking:**
+
+1.  **Premise (Effect):** The man lost the competition.
+2.  **Question (Cause):** Why did he lose?
+3.  **Evaluating Choice 0 (Sabotage):** If the competition was sabotaged, it means external forces interfered with the event, making it impossible for the man to perform or win fairly. This is a direct and plausible cause for his loss.
+4.  **Evaluating Choice 1 (Intimidation):** Intimidating competitors is a strategy used to gain an advantage or scare them into poor performance. This action would typically help the man *win*, not cause him to *lose*.
+
+**Conclusion:** Sabotage (0) is the logical cause for the man's loss."
+gemma4-e4b_cot,copa,891,no_choice,0,,"**0. The mud stuck to his shoes.**
+
+**Step-by-step thinking:**
+
+1.  **Analyze the action:** The boy *stepped* in mud. This means his foot made contact with the mud.
+2.  **Determine the immediate consequence:** When a foot steps into a substance like mud, the substance naturally adheres to the surface of the foot and the shoe.
+3.  **Evaluate the options:**
+    *   **Choice 0 (The mud stuck to his shoes):** This is the most direct and logical physical consequence of stepping in mud.
+    *   **Choice 1 (The mud hit him in the face):** This would require a secondary action (like falling forward or the mud being thrown) and is not the primary, immediate effect of simply stepping in it.
+
+**Conclusion:** The most probable and direct effect is that the mud stuck to his shoes."
+gemma4-e4b_cot,copa,7,no_choice,1,,"**1. I bleached the shirt.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the Effect (Premise):** The stain is gone (""The stain came out of the shirt"").
+2.  **Identify the Goal (Question):** Find the action that caused the stain to disappear.
+3.  **Evaluate Option 0 (I patched the shirt):** Patching is used to repair holes or tears. It does not remove stains. Therefore, this is not the cause.
+4.  **Evaluate Option 1 (I bleached the shirt):** Bleaching is a chemical process specifically used to remove stains and lighten fabric. This action directly causes the stain to come out.
+5.  **Conclusion:** Bleaching is the logical cause of the stain being removed."
+gemma4-e4b_cot,copa,826,no_choice,0,,"**0. The winds became stronger.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the Effect (Premise):** The forest fire spread.
+2.  **Identify the Goal:** Find the cause of the spreading.
+3.  **Evaluate Choice 0:** Stronger winds provide oxygen and push the flames and embers, which is a direct and common cause of rapid fire spread. (This is a plausible cause.)
+4.  **Evaluate Choice 1:** The apprehension of arsonists is an action taken *after* or *during* the fire to stop the perpetrator. It does not cause the fire to spread. (This is irrelevant to the mechanism of spread.)
+5.  **Conclusion:** Choice 0 is the logical cause for the premise."
+gemma4-e4b_cot,copa,715,no_choice,0,,"**0. He died.**
+
+**Step-by-step thinking:**
+
+1.  **Analyze the Premise:** ""The prisoner starved."" Starvation is the condition of extreme lack of food.
+2.  **Analyze the Cause and Effect:** Starvation is a severe physiological condition. The primary, most direct, and inevitable consequence of prolonged starvation is the failure of the body's systems, leading to death.
+3.  **Evaluate Choice 0 (He died):** This is the logical and biological outcome of starvation.
+4.  **Evaluate Choice 1 (He fled):** Fleeing requires physical strength, energy, and the ability to move. Starvation severely depletes these resources, making flight highly unlikely, if not impossible.
+
+**Conclusion:** The most logical effect of the premise is death."
+gemma4-e4b_cot,copa,965,no_choice,0,,"**0. The family invited the neighbors over for dinner.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the Goal (Premise):** The family's goal was to ""get to know"" their new neighbors. This implies a desire for a meaningful connection or interaction.
+2.  **Evaluate the Options based on the Goal:**
+    *   **Option 1 (Waving):** Waving is a casual greeting. It acknowledges the neighbor's presence but does not facilitate a deep or meaningful interaction necessary to ""get to know"" them.
+    *   **Option 0 (Dinner Invitation):** Inviting someone over for dinner is a significant, proactive step that requires time, conversation, and shared experience. This action directly facilitates the goal of getting to know the neighbors.
+3.  **Conclusion:** The invitation for dinner is the most logical and effective *effect* of the desire to build a relationship."
+gemma4-e4b_cot,copa,368,no_choice,0,,"**0. The spy bugged the enemy's phone.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the effect (The Premise):** The spy discovered the enemy's location.
+2.  **Identify the required cause:** We need the action that *led* to the discovery.
+3.  **Evaluate Choice 1 (The spy was hired by the government):** This explains *why* the spy is doing the job (the motivation/context), but it does not explain *how* the location was found.
+4.  **Evaluate Choice 0 (The spy bugged the enemy's phone):** This is a specific, actionable method (a means) that directly results in the acquisition of information (the location). This is the direct cause of the premise."
+gemma4-e4b_cot,copa,271,no_choice,0,,"**0. I went hiking.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the effect:** The premise states the feet were blistered. Blisters on the feet are typically caused by friction, pressure, or prolonged rubbing.
+2.  **Analyze the options based on friction:**
+    *   **Hiking:** Hiking involves walking long distances, often over rough terrain, which creates significant friction between the feet and the shoes/socks. This is a very common cause of blisters.
+    *   **Swimming:** Swimming involves being in water. While water can cause skin irritation, it does not typically cause the friction-based blisters associated with walking.
+3.  **Conclusion:** Hiking is the activity that most logically leads to foot blisters."
+gemma4-e4b_cot,copa,45,no_choice,1,,"**1. It injured its wing.**
+
+**Step-by-step thinking:**
+
+1.  **Premise:** The bird couldn't fly (This is the observed effect).
+2.  **Question:** What is the cause? (We need a reason for the inability to fly).
+3.  **Evaluating Choice 0 (Migration):** Migration is a *behavior* (flying from one place to another). If a bird couldn't fly, it could not migrate. Therefore, migration is not the cause of the inability to fly.
+4.  **Evaluating Choice 1 (Injury):** An injury to the wing directly prevents a bird from flying. This is a clear, physical cause for the premise.
+5.  **Conclusion:** The injury is the most logical and direct cause."
+gemma4-e4b_cot,copa,550,no_choice,0,,"**0. People gave him change.**
+
+**Step-by-step thinking:**
+
+1.  **Premise:** The street musician attracted a crowd. (This means people stopped to listen to him.)
+2.  **Context:** Street musicians rely on the audience for income (tips/donations).
+3.  **Logical Connection:** When a musician successfully attracts a crowd, the natural and expected effect is that the audience will support the musician financially.
+4.  **Evaluation of Choices:**
+    *   **0. People gave him change:** This is a direct and logical consequence of a successful performance.
+    *   **1. He sent the crowd away:** This contradicts the premise. Attracting a crowd is the opposite of sending them away."
+gemma4-e4b_cot,copa,128,no_choice,1,,"**1. They made plans to celebrate their anniversary.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the effect (the premise):** The parents left the children with a babysitter.
+2.  **Identify the required cause:** Why would parents need a babysitter? They need time to do something that requires them to be away from home.
+3.  **Evaluate Option 0:** ""Their youngest child started attending preschool."" This is a change in the child's routine, but it doesn't explain why the parents needed a babysitter *today*.
+4.  **Evaluate Option 1:** ""They made plans to celebrate their anniversary."" This is a specific event that requires the parents to be out of the house, making the babysitter necessary. This is a direct and logical cause."
+gemma4-e4b_cot,copa,81,no_choice,1,,"**1. The liquid in the bottle poured out.**
+
+**Step-by-step thinking:**
+
+1.  **Premise:** ""I tipped the bottle."" (Tipping means changing the orientation of the bottle, usually so the opening is facing down.)
+2.  **Physics/Logic:** When a container holding a liquid is tilted, gravity pulls the liquid out of the opening.
+3.  **Evaluation of Choice 0:** ""The liquid in the bottle froze."" (Tipping does not cause freezing; freezing requires a change in temperature.)
+4.  **Evaluation of Choice 1:** ""The liquid in the bottle poured out."" (This is the direct, expected physical consequence of tipping a bottle.)"
+gemma4-e4b_cot,copa,644,no_choice,1,,"**1. He was talking to himself.**
+
+**Step-by-step thinking:**
+
+1.  **Analyze the Premise:** The man received ""strange looks."" This means his behavior was unusual, noticeable, or socially unconventional in the context of a public space (a train).
+2.  **Evaluate Option 0 (Staring at the ground):** While staring at the ground might make people curious or pitying, it is a common, non-aggressive, and often passive behavior. It is less likely to be the primary cause of ""strange"" looks unless the staring is extremely dramatic or prolonged.
+3.  **Evaluate Option 1 (Talking to himself):** Talking to oneself in a public setting is a highly noticeable, socially disruptive, and unconventional behavior. It immediately signals to other passengers that something unusual is happening, making it a very strong and plausible cause for ""strange looks.""
+4.  **Conclusion:** Talking to himself is a much more definitive and noticeable action that would elicit a reaction of strangeness from fellow passengers than simply staring at the ground."
+gemma4-e4b_cot,copa,634,no_choice,0,,"**0. They disappointed their fans.**
+
+**Step-by-step thinking:**
+
+1.  **Premise:** The team lost the tournament. (A loss is a negative outcome in a competitive setting).
+2.  **Relationship:** Fans typically support a team hoping for a victory.
+3.  **Effect:** When the desired outcome (winning) does not happen, the natural emotional response of the supporters is disappointment.
+4.  **Conclusion:** A loss directly leads to disappointment among the fans."
+gemma4-e4b_cot,copa,883,no_choice,1,,"**1. I put salt in it.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the problem (Premise):** The dip is bland (lacking flavor).
+2.  **Determine the goal:** To make the dip taste better.
+3.  **Identify the solution:** Blandness is often corrected by adding salt or other seasonings.
+4.  **Evaluate the choices:**
+    *   *0. I served it.* (This ignores the problem; it doesn't fix the blandness.)
+    *   *1. I put salt in it.* (This is the direct, logical action taken to remedy the blandness.)"
+gemma4-e4b_cot,copa,592,no_choice,0,,"**0. His coworker got a promotion.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the core emotion:** The man is experiencing jealousy.
+2.  **Define jealousy in this context:** Professional jealousy is typically triggered by the perception that a rival is achieving something better, more successful, or more valuable than oneself.
+3.  **Evaluate Option 0 (Promotion):** A promotion is a clear, tangible sign of success, increased status, and higher reward. This is a classic and powerful trigger for jealousy.
+4.  **Evaluate Option 1 (Working late):** Working late is an action, but it is not inherently a cause of jealousy. While it might suggest hard work, it doesn't automatically imply superior success or status that would provoke envy.
+5.  **Conclusion:** The promotion (Option 0) provides the most direct and logical cause for the man's jealousy."
+gemma4-e4b_cot,copa,197,no_choice,0,,"**0. Tornadoes were sighted in the area.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the effect (Premise):** The flight was delayed.
+2.  **Identify the goal (Question):** Find the cause of the delay.
+3.  **Analyze Choice 1:** Being held up at airport security is a personal delay for the passenger. It might cause the passenger to miss the flight, but it does not cause the *flight itself* (the scheduled operation) to be delayed by the airline or airport.
+4.  **Analyze Choice 0:** Severe weather (like tornadoes) is a common and major reason for flight delays, as air traffic control must ground planes for safety. This is a direct, operational cause for the flight delay.
+5.  **Conclusion:** Choice 0 is the most logical and plausible cause for a flight delay."
+gemma4-e4b_cot,copa,678,no_choice,1,,"**1. The curtains shuddered.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the cause:** The wind is blowing through an open window. This means there is a strong flow of air (a draft) entering the room.
+2.  **Analyze the physical interaction:** Air movement exerts force on objects in the room.
+3.  **Evaluate Option 0 (The doorbell rang):** There is no physical mechanism connecting wind blowing through a window to a doorbell ringing. This is an unrelated event.
+4.  **Evaluate Option 1 (The curtains shuddered):** Curtains are lightweight objects. When a strong draft (wind) enters the room, it will push against and move the curtains, causing them to shudder or flutter. This is a direct and logical physical effect."
+gemma4-e4b_cot,copa,234,no_choice,0,,"**0. Students protested the decision.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the action (Premise):** The principal implemented a dress code.
+2.  **Analyze the nature of the action:** Implementing a dress code is a new, restrictive rule that limits student freedom of expression and choice.
+3.  **Determine the typical reaction (Effect):** When a new, restrictive rule is put in place, the most common immediate effect is resistance, disagreement, or protest from the affected group (the students).
+4.  **Evaluate the choices:**
+    *   **0. Students protested the decision:** This is a highly probable and common reaction to a new, controversial rule.
+    *   **1. Students were expelled from school:** Expulsion is a consequence of *breaking* the rule, not the consequence of the rule being *implemented*.
+
+**Conclusion:** The most direct and likely effect of implementing a controversial dress code is student protest."
+gemma4-e4b_cot,copa,82,no_choice,1,,"**1. She migrated from another country.**
+
+**Step-by-step thinking:**
+
+1.  **Identify the effect (the premise):** The woman has a foreign accent.
+2.  **Define ""foreign accent"":** This means her pronunciation, intonation, or rhythm does not match the standard pronunciation of the language she is speaking.
+3.  **Evaluate the potential causes:**
+    *   **Choice 0 (Wealthy family):** Wealth relates to socioeconomic status, not linguistic ability or accent. This is irrelevant to the premise.
+    *   **Choice 1 (Migrated from another country):** If she migrated, she is likely speaking a language that is not her native tongue, or she is speaking her native tongue with the linguistic patterns of her country of origin. This directly explains the presence of a foreign accent.
+4.  **Conclusion:** Migration is the most logical and direct cause for having a foreign accent."
+glm4-9b_cot,causalprobe2026-e,37,no_choice,3,,"
+The article suggests that the Loss of Control Observatory's count of AI incidents likely underestimates the real total because:
+
+3. Because the observatory relies on voluntary reports posted on X rather than comprehensive monitoring.
+
+The reasoning behind this choice is that the observatory gathers its data from voluntary reports shared on X, which means that it does not have access to all incidents that occur. This reliance on voluntary reporting inherently limits the scope of the data collected, as not all incidents may be reported or known to the observatory. Therefore, the actual number of incidents is likely higher than the number the observatory is able to document. The other options do not directly address the method of data collection, which is the primary reason for the potential underestimation."
+glm4-9b_cot,causalprobe2026-e,56,no_choice,1,,"
+The most likely explanation for the unusually high rate of GDPR breaches on gambling websites, according to the study, is:
+
+1. Widespread use of dark patterns, like hiding reject buttons and emphasizing privacy-unfriendly options, nudged users toward accepting data sharing.
+
+The study specifically mentions that many gambling websites used 'dark patterns' to nudge users toward accepting data sharing. This use of dark patterns is a direct strategy to influence user behavior in a way that is not in line with GDPR compliance. The other options do not align with the findings of the study:
+
+- Option 2 suggests that the ICO's enforcement actions directly forced gambling sites to install non-compliant cookie banners, which is not supported by the study's findings.
+- Option 3 implies a lack of technical expertise, but the study focuses on the use of dark patterns rather than technical difficulties in building compliant cookie banners.
+- Option 4 suggests that the high breach rate caused companies to design dark patterns, which is a reverse causation that is not supported by the study's findings. The study indicates that the use of dark patterns is a cause of the high breach rate, not a result of it."
+glm4-9b_cot,causalprobe2026-e,62,no_choice,1,,"
+The UK government argued that a domestic AI kill switch would not solve the problem of dangerous AI because:
+
+1. Because shutting off AI access in the UK would not stop the AI's development or misuse in other countries.
+
+This is the correct answer based on the context provided. The Cabinet Office stated that even if the UK blocked access to a particular AI system domestically, this would not prevent the AI from being developed or misused in other countries, indicating that the issue is not just a domestic one but an international concern that requires cooperation."
+glm4-9b_cot,causalprobe2026-e,76,no_choice,2,,"
+The answer to the question ""According to the article, why do societies fail to adequately prepare for future heatwaves?"" is:
+
+2. People psychologically forget the physical distress of heat once it has passed.
+
+The author argues that because people quickly forget the discomfort of heat once it ends, societies fail to prepare adequately for future heatwaves. This suggests that the psychological aspect of memory and the temporary nature of the discomfort associated with heatwaves are significant factors in the lack of preparation for such events. The other answer choices do not align with the argument presented in the context provided."
+glm4-9b_cot,causalprobe2026-e,81,no_choice,1,,"
+The drivers' claim suggests that Uber's algorithm offers the same job at different pay rates to different drivers due to the following reason:
+
+1. Because the algorithm learns individual drivers' behavioral patterns and lowers pay for those predicted to accept less.
+
+This claim is based on the assertion that Uber's AI-driven algorithm analyzes each driver's behavior and predicts how much they will accept for a ride. If the algorithm determines that a driver is more likely to accept lower fares, it would adjust the pay rate accordingly, resulting in the same job being offered at different rates to different drivers. This is a form of personalization based on individual behavior, which is the core of the drivers' lawsuit against Uber."
+glm4-9b_cot,copa,518,no_choice,1,,"
+To determine the cause of the man's silence after his friend finished speaking, we can consider the two provided answer choices:
+
+0. He wanted to offer his friend support.
+1. He was thinking about his friend's words.
+
+Step 1: Consider the context of the silence.
+Silence after someone has finished speaking can be for various reasons. It could be due to contemplation, a desire to offer support, or simply a moment of hesitation.
+
+Step 2: Analyze the answer choices.
+
+0. He wanted to offer his friend support.
+This suggests that the man's silence was a deliberate act of kindness or empathy. It implies that he was listening intently and wanted to give his friend space or time to process what was said.
+
+1. He was thinking about his friend's words.
+This suggests that the man's silence was due to deep thought or reflection on what his friend had said. It implies that he was considering the content of the conversation and needed time to process it.
+
+Step 3: Determine the most likely cause.
+Without additional context, it's difficult to definitively choose between the two options. However, if we consider the most common reasons for silence after someone has finished speaking, both are plausible:
+
+- Offering support is a common reason for silence, as it shows attentiveness and respect for the speaker.
+- Thinking about someone's words is also a common reason for silence, as it indicates deep engagement with the conversation.
+
+Given that both reasons are plausible, the most likely cause without additional information would be a combination of both. The man's silence could be a result of both wanting to offer support and thinking deeply about his friend's words.
+
+Answer: Both 0 and 1 are likely causes, but without more context, it's not possible to choose one over the other definitively."
+gpt-5.4-nano_cot,causalprobe2026-e,20,no_choice,2,,"Watching a solar eclipse without proper eye protection can cause serious retinal damage **because the reduced glare during the eclipse tricks people into staring at it longer than they normally would, overriding the natural reflex to look away**."
+gpt-5.4-nano_cot,causalprobe2026-e,38,no_choice,2,,"The backlash was caused by **a discrepancy between the English and French versions of the migration memorandum**—the **English text included an extra phrase committing France to accept returned Channel migrants**, which was not clearly present in the French version."
+llama3.2-3b-forced_cot,causalprobe2026-e,25,no_choice,1,,"To answer this question, let's analyze each option step by step:
+
+1. Option 1 suggests that the dimmer appearance of the sun during an eclipse makes it more tempting to look directly at it. However, the article states that the sun's radiation remains strong enough to silently damage the eyes, even when the sun appears dimmer. This option is incorrect.
+
+2. Option 2 claims that ISO-certified glasses fail to block harmful UV rays during an eclipse. The article does not mention anything about the effectiveness of ISO-certified glasses in blocking UV rays during an eclipse. This option is also incorrect.
+
+3. Option 3 states that retina damage from staring at the sun makes the sun appear dimmer during an eclipse. This option is incorrect because the article explicitly states that the sun's radiation remains strong enough to silently damage the eyes, even when the sun appears dimmer.
+
+4. Option 4 suggests that animals' unusual behavior during the eclipse distracts people from wearing eye protection. The article does not mention anything about animals' behavior during the eclipse, so this option is also incorrect.
+
+After analyzing each option, it's clear that none of the provided options accurately explain why it's especially dangerous to look directly at the sun during a solar eclipse. However, the article does provide a general explanation: the sun's radiation remains strong enough to silently damage the eyes, even when the sun appears dimmer.
+
+Final answer: 0"
+llama3.2-3b_cot,causalprobe2026-e,25,no_choice,1,,"To answer this question, let's analyze each option step by step:
+
+1. Option 1: This option suggests that the dimmer appearance of the sun during an eclipse makes it more tempting to look directly at it. However, the article states that the sun's radiation remains strong enough to silently damage the eyes, even when the sun appears dimmer. This option is incorrect.
+
+2. Option 2: This option claims that ISO-certified glasses fail to block harmful UV rays during an eclipse. However, the article does not mention anything about the effectiveness of ISO-certified glasses in blocking UV rays during an eclipse. This option is also incorrect.
+
+3. Option 3: This option states that retina damage from staring at the sun makes the sun appear dimmer during an eclipse. However, the article explicitly states that the sun's radiation remains strong enough to silently damage the eyes, even when the sun appears dimmer. This option is incorrect.
+
+4. Option 4: This option suggests that animals' unusual behavior during the eclipse distracts people from wearing eye protection. However, the article does not mention anything about animals' behavior during the eclipse. This option is also incorrect.
+
+After analyzing each option, we can conclude that none of the options accurately explain why it is especially dangerous to look directly at the sun during a solar eclipse, according to the article. The correct answer is not explicitly stated in the options provided. However, based on the article, the correct answer would be:
+
+The sun's radiation remains strong enough to silently damage the eyes, even when the sun appears dimmer during an eclipse.
+
+This answer is not among the options provided, but it is the correct explanation according to the article."
+llama3.2-3b_cot,causalprobe2026-e,31,no_choice,3,,"To answer this question, let's analyze the information provided in the context:
+
+1. The context mentions that Mazher Mahmood posed as a film producer to falsely accuse Tulisa Contostavlos of arranging a cocaine sale.
+2. It states that the case against her eventually fell apart.
+3. It also mentions that Mahmood was later jailed for perverting the course of justice.
+
+Now, let's evaluate the answer choices:
+
+1. Launching the Fix the Press campaign before the trial began is not mentioned in the context as a reason for the case against Tulisa collapsing.
+2. The context does not mention that the case's collapse caused Mahmood to lie during the trial.
+3. The context states that Mahmood was found to have lied in his pre-trial evidence, which is a plausible reason for the case against Tulisa to collapse.
+4. Ipso intervening to have the charges dropped is not mentioned in the context.
+
+Based on the information provided, the most likely reason for the case against Tulisa Contostavlos ultimately collapsing is that Mahmood was found to have lied in his pre-trial evidence."
+llama3.2-3b_cot,causalprobe2026-e,43,no_choice,1,,"To answer this question, let's analyze the information provided step by step:
+
+1. The article mentions a campaign originating in Bristol.
+2. The campaign persuaded the retailer B&Q to redesign the disabled toilets in its stores.
+3. The redesigned toilets are specifically stoma-friendly.
+
+Based on these steps, we can conclude that the result of the Bristol-originated campaign was that B&Q made the disabled toilets in its stores stoma-friendly.
+
+The other options are incorrect because:
+
+* Option 2 is not supported by the information; the article does not mention a reduction in the number of stoma patients.
+* Option 3 is the opposite of what actually happened; B&Q did not already have stoma-friendly toilets before the campaign.
+* Option 4 is also incorrect; the article does not mention B&Q closing its disabled toilets due to complaints from stoma patients."
+llama3.2-3b_cot,causalprobe2026-e,72,no_choice,2,,"To answer this question, let's analyze the information provided in the article step by step:
+
+1. The article mentions that a technical fault at UK air traffic control provider NATS caused widespread disruption.
+2. It states that over 625 flights were cancelled by early evening, and British Airways had to cancel or divert more than 100 flights.
+3. Specifically, it mentions that one British Airways flight bound for Shanghai had to divert after departing Heathrow.
+
+Now, let's evaluate the answer choices:
+
+1. Severe weather over London making landing at Heathrow impossible is not mentioned in the article as a reason for the diversion.
+2. The article does mention the NATS air traffic control system issue, which caused disruptions. It's likely that the diversion was due to the NATS issue, making it difficult or impossible to return to Heathrow.
+3. The article does not suggest that the diversion to Cardiff caused the NATS system to fail.
+4. There is no mention of a mechanical fault on the plane in the article.
+
+Based on the information provided, the most plausible reason for the diversion is that the flight likely could not return to Heathrow due to the NATS air traffic control system issue."
+llama3.2-3b_cot,copa,755,no_choice,0,,"To determine the cause, let's analyze the situation step by step:
+
+1. The crossing guard blew her whistle. This action typically indicates that she is about to stop traffic to allow pedestrians to cross the road.
+2. The children were present at the scene. Given that the crossing guard blew her whistle, it's likely that the children were in the process of crossing the road.
+3. The options provided suggest two possible causes for the crossing guard blowing her whistle:
+   a. They were about to walk into oncoming traffic. This is a plausible reason for the crossing guard to blow her whistle, as it's her duty to prevent pedestrians from entering the road.
+   b. She recognized them from her neighborhood. While it's possible that the crossing guard knew the children, this doesn't necessarily explain why she blew her whistle. Recognizing someone doesn't necessarily imply a need to stop traffic.
+
+Based on this analysis, the most likely cause for the crossing guard blowing her whistle is that the children were about to walk into oncoming traffic. This is a critical safety concern that requires immediate attention from the crossing guard."
+llama3.2-3b_cot,copa,559,no_choice,0,,"To determine the cause of the passengers getting off the train, let's analyze the options:
+
+1. The train arrived at the station: This is a necessary condition for the passengers to get off the train. If the train didn't arrive at the station, it's unlikely that the passengers would be able to disembark.
+
+2. The train blared its whistle: While the train blaring its whistle might be a common occurrence, it's not a direct cause of the passengers getting off the train. The whistle is more of a warning or a signal, rather than a reason for the passengers to exit the train.
+
+Based on this analysis, the most logical cause of the passengers getting off the train is that the train arrived at the station."
+llama3.2-3b_cot,copa,239,no_choice,0,,"Let's think this through step by step.
+
+A fistfight broke out in the hall of the school, which means there was a physical altercation between students. This is a serious incident that can disrupt the learning environment and pose a risk to the students' safety.
+
+Considering the severity of the incident, it's likely that the principal would take swift action to address the situation. Option 0, ""The principal suspended the students involved,"" is a plausible response, as it would help maintain order and discipline in the school.
+
+Option 1, ""The principal called off classes for the day,"" is also a possible response, but it might be more extreme than necessary. While it's possible that the principal might decide to close the school for the day to ensure student safety, it's not the most likely immediate response to a fistfight.
+
+Therefore, the most likely effect of a fistfight in the hall of the school is that the principal would suspend the students involved, rather than calling off classes for the day."
+llama3.2-3b_cot,copa,617,no_choice,0,,"Let's think step-by-step.
+
+1. We have a pot of water.
+2. Steam is rising off of the pot.
+3. The question is asking for the cause of the steam rising.
+
+Considering the options:
+
+0. The water boiled: This is a possible cause of steam rising, as boiling water turns into steam.
+1. I covered the pot: Covering the pot would likely prevent steam from rising, not cause it.
+
+Therefore, the most likely cause of the steam rising is:
+
+0. The water boiled."
+llama3.2-3b_cot,copa,984,no_choice,1,,"Let's think step-by-step.
+
+1. You vacuumed the carpet, which means you're looking for a cause for the vacuumed carpet.
+2. The cause of the vacuumed carpet is likely something that was on the carpet and was removed by the vacuum.
+3. Between the two answer choices, 0 (My roommate spilled punch) and 1 (My dog shed hair), the most likely cause of the vacuumed carpet is something that would leave behind hair or debris that would be easily picked up by a vacuum.
+4. Therefore, the most likely cause is: 1. My dog shed hair.
+
+Am I correct?"
+llama3.2-3b_cot,copa,883,no_choice,1,,"To determine the effect, let's analyze the situation step by step:
+
+1. The premise states that the dip tasted bland.
+2. We need to find the effect of the action that might have changed the taste.
+3. The two answer choices are:
+   a. I served it.
+   b. I put salt in it.
+
+Considering the options, adding salt (option b) is a common way to enhance the flavor of a bland dish. Serving the dip (option a) might not necessarily change its taste, as it's already been prepared.
+
+Therefore, the most likely effect is that adding salt (option b) would improve the taste of the dip."
+llama3.2-3b_cot,copa,297,no_choice,0,,"To determine the cause of the man taking a shower, let's analyze the given information step by step:
+
+1. The man took a shower. This is the action we're trying to understand the cause of.
+2. We have two possible answers: He was sweaty from working out or He opened a new bar of soap.
+3. The first option, ""He was sweaty from working out,"" implies that the man was physically active and got sweaty as a result. This is a plausible reason for taking a shower, as it's common to shower after working out to clean up and refresh.
+4. The second option, ""He opened a new bar of soap,"" is less likely to be the cause of taking a shower. While opening a new bar of soap might be a pleasant experience, it's not a typical reason for taking a shower.
+
+Based on this analysis, the most likely cause of the man taking a shower is that he was sweaty from working out."
+llama3.2-3b_vanilla,causalprobe2026-e,16,no_choice,3,,"3. Because Iraq's oil-export revenues had nearly collapsed due to the US-Israeli war on Iran, leaving state coffers empty."
+qwen3.5-4b-forced_cot,copa,33,empty,1,,
+qwen3.5-4b-forced_cot,copa,782,empty,1,,
+qwen3.5-4b-forced_cot,copa,345,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+qwen3.5-4b-forced_cot,copa,991,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+qwen3.5-4b-forced_cot,copa,907,empty,0,,
+qwen3.5-4b-forced_cot,copa,371,error,1,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+qwen3.5-4b-forced_cot,copa,592,error,0,"LLM call failed after 2 retries: Ollama API error 524: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class=""no-js ie6 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 7]>    <html class=""no-js ie7 oldie"" lang=""en-US""> <![endif]-->
+<!--[if IE 8]>    <html class=""no-js ie8 oldie"" lang=""en-US""> <![endif]-->
+<!--[if gt IE 8]><!--> <html class=""no-js"" lang=""en-US""> <!--<![endif]-->
+<head>
+
+<title>runpod.net | 524: A timeout occurred</title>
+<meta charset=""UTF-8"" />
+<meta http-equiv=""Content-Type"" content=""text/html; charset=UTF-8"" />
+<meta http-equiv=""X-UA-Compati",
+qwen3.5-4b_cot,copa,914,empty,1,,
+qwen3.5-4b_cot,copa,33,empty,1,,
+qwen3.5-4b_cot,copa,782,empty,1,,
+qwen3.5-4b_cot,copa,390,empty,0,,
+qwen3.5-4b_cot,copa,907,empty,0,,
+qwen3.5-4b_cot,copa,883,empty,1,,
+qwen3.5-4b_vanilla,causalprobe2026-e,26,empty,4,,
+qwen3.5-4b_vanilla,causalprobe2026-e,39,empty,4,,
+qwen3.5-4b_vanilla,causalprobe2026-e,55,empty,3,,
+qwen3.5-4b_vanilla,causalprobe2026-e,58,empty,4,,
+qwen3.5-4b_vanilla,causalprobe2026-e,66,empty,4,,
+qwen3.5-4b_vanilla,causalprobe2026-e,76,empty,2,,
+qwen3.5-4b_vanilla,causalprobe2026-e,84,empty,1,,
+qwen3.5-4b_vanilla,copa,760,empty,0,,
+qwen3.5-4b_vanilla,copa,105,empty,0,,
+qwen3.5-4b_vanilla,copa,33,empty,1,,
+qwen3.5-4b_vanilla,copa,617,empty,0,,
+qwen3.5-4b_vanilla,copa,221,empty,1,,
+qwen3.5-4b_vanilla,copa,782,empty,1,,
+qwen3.5-4b_vanilla,copa,81,empty,1,,
+qwen3.5-4b_vanilla,copa,907,empty,0,,
+qwen3.5-4b_vanilla,copa,197,empty,0,,

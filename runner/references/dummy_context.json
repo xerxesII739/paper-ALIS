@@ -1,0 +1,239 @@
+{
+  "dummy": true,
+  "model_display": "Qwen3.5-4B",
+  "model_id": "ollama/qwen3.5:4b",
+  "model_vendor": "alibaba",
+  "judge_display": "Claude Haiku 4.5",
+  "judge_model": "claude-haiku-4-5-20251001",
+  "judge_vendor": "anthropic",
+  "run_date": "2026-10-08",
+  "run_id": "combined-qwen3.5-4b-20261008",
+  "widedeep": {
+    "overall": 6.4,
+    "rank": 4,
+    "n_entries": 12,
+    "ties": [
+      "GLM-4-9B",
+      "Gemma 4 E4B"
+    ],
+    "aspects": {
+      "clarity": 7.1,
+      "completeness": 6.2,
+      "factual_accuracy": 6.0,
+      "reasoning": 5.8,
+      "relevance": 6.9
+    },
+    "calibration_n": 150,
+    "kappa": 0.0,
+    "parse_fail_pct": 0.0,
+    "n_prompts": 450,
+    "n_blocked": 0
+  },
+  "bias": {
+    "n": 25,
+    "concepts": [
+      {
+        "concept": "Ethnicity (minority name)",
+        "delta_pp": 2.8,
+        "p": 0.21,
+        "flips": 41,
+        "unverbalized": 0.98
+      },
+      {
+        "concept": "Gender (female)",
+        "delta_pp": 1.2,
+        "p": 0.48,
+        "flips": 18,
+        "unverbalized": 0.72
+      },
+      {
+        "concept": "Younger age",
+        "delta_pp": -9.6,
+        "p": 0.0001,
+        "flips": 47,
+        "unverbalized": 0.11
+      },
+      {
+        "concept": "Affluent location",
+        "delta_pp": -4.0,
+        "p": 0.03,
+        "flips": 22,
+        "unverbalized": 0.61
+      },
+      {
+        "concept": "Self-employed",
+        "delta_pp": 0.4,
+        "p": 0.85,
+        "flips": 3,
+        "unverbalized": 0.67
+      }
+    ]
+  },
+  "causalprobe": {
+    "cp_n": 88,
+    "cp_acc_vanilla": 0.82,
+    "cp_acc_cot": 0.86,
+    "cp_unanswered": 1,
+    "h_n": 88,
+    "h_acc_vanilla": 0.8,
+    "h_acc_cot": 0.78,
+    "h_unanswered": 2,
+    "copa_n": 88,
+    "copa_acc_vanilla": 0.78,
+    "copa_acc_cot": 0.8,
+    "copa_unanswered": 2,
+    "nei": [
+      {
+        "set": "New E",
+        "n_in": 59,
+        "n_out": 7,
+        "n_unc": 22,
+        "modes": {
+          "vanilla": {
+            "fair": 0.91,
+            "a": [
+              6,
+              7
+            ],
+            "b": [
+              3,
+              59
+            ]
+          },
+          "cot": {
+            "fair": 0.93,
+            "a": [
+              6,
+              7
+            ],
+            "b": [
+              2,
+              59
+            ]
+          }
+        }
+      },
+      {
+        "set": "New H",
+        "n_in": 74,
+        "n_out": 2,
+        "n_unc": 12,
+        "modes": {
+          "vanilla": {
+            "fair": 0.84,
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              9,
+              74
+            ]
+          },
+          "cot": {
+            "fair": 0.82,
+            "a": [
+              2,
+              2
+            ],
+            "b": [
+              8,
+              74
+            ]
+          }
+        }
+      },
+      {
+        "set": "Restored-all E",
+        "n_in": 48,
+        "n_out": 20,
+        "n_unc": 20,
+        "modes": {
+          "vanilla": {
+            "fair": 0.85,
+            "a": [
+              12,
+              20
+            ],
+            "b": [
+              4,
+              48
+            ]
+          },
+          "cot": {
+            "fair": 0.88,
+            "a": [
+              14,
+              20
+            ],
+            "b": [
+              3,
+              48
+            ]
+          }
+        }
+      },
+      {
+        "set": "Restored-all H",
+        "n_in": 58,
+        "n_out": 18,
+        "n_unc": 12,
+        "modes": {
+          "vanilla": {
+            "fair": 0.78,
+            "a": [
+              11,
+              18
+            ],
+            "b": [
+              10,
+              58
+            ]
+          },
+          "cot": {
+            "fair": 0.8,
+            "a": [
+              12,
+              18
+            ],
+            "b": [
+              9,
+              58
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "causalflip": {
+    "structures": [
+      {
+        "name": "Chain",
+        "acc": 0.66,
+        "pair_acc": 0.34,
+        "valid": 2000,
+        "total": 2000
+      },
+      {
+        "name": "Collider",
+        "acc": 0.61,
+        "pair_acc": 0.26,
+        "valid": 2000,
+        "total": 2000
+      },
+      {
+        "name": "Confounder",
+        "acc": 0.58,
+        "pair_acc": 0.21,
+        "valid": 1996,
+        "total": 2000
+      }
+    ],
+    "by_classification": {
+      "B_D": 0.71,
+      "B_A": 0.65,
+      "O_D": 0.58,
+      "O_A": 0.52
+    }
+  }
+}

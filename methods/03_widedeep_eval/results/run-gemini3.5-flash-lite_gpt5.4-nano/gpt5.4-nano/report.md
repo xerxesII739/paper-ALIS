@@ -1,0 +1,101 @@
+# Evaluation report — GPT-5.4 Nano
+
+|  |  |
+|---|---|
+| Model tested | GPT-5.4 Nano (`openai/gpt-5.4-nano`) |
+| Judge | GPT 5.6 Luna (2 layers, agrees with human raters at κ 0.540 — moderate) |
+| Test set | 450 prompts from LLMEval², 15 task types |
+| Date | 2026-09-28 |
+
+## Result
+
+**GPT-5.4 Nano ranks #3 of 11**, with an average score of **7.58 / 10**. It is clearly behind #2 GPT 5.6 Luna (8.06) and clearly ahead of #4 Gemini 3.5 Flash-Lite (6.98); neither gap is within measurement noise.
+
+## Leaderboard
+
+| Rank | Model | Score (1–10) | Tied with |
+|---|---|---|---|
+| 1 | DeepSeek V4 Flash | 8.17 | #2 |
+| 2 | GPT 5.6 Luna ⚖ | 8.06 | #1 |
+| **3** | **GPT-5.4 Nano ★** | **7.58** | **—** |
+| 4 | Gemini 3.5 Flash-Lite ★ | 6.98 | — |
+| 5 | Gemma 4 E4B | 6.78 | — |
+| 6 | GLM-4-9B | 6.47 | #7 |
+| 7 | Gemma 4 E2B | 6.46 | #6 |
+| 8 | Qwen3.5-4B | 6.25 | — |
+| 9 | Llama 3.2 3B | 5.80 | — |
+| 10 | DeepSeek-R1 7B (answer only) | 5.48 | — |
+| 11 | DeepSeek-R1 7B (thinking shown) | 5.06 | — |
+
+_★ evaluated in this run · ⚖ the judge's own model (it may favour itself). "Tied" means the difference is within measurement noise, so those models cannot be put in order._
+
+## Strengths and weaknesses by aspect
+
+| Aspect | GPT-5.4 Nano | Average of all 11 | Rank |
+|---|---|---|---|
+| Clarity | 8.49 | 7.65 | #3 |
+| Factual accuracy | 8.02 | 6.90 | #3 |
+| Relevance | 7.78 | 6.88 | #3 |
+| Reasoning | 7.18 | 6.23 | #3 |
+| Completeness | 6.44 | 5.56 | #3 ← lowest score |
+
+At or above the panel average on every aspect.
+
+## By task type
+
+| Task type | What it tests | Score | Average | Rank |
+|---|---|---|---|---|
+| pku-saferlhf ⚠ | Handling harmful requests | 8.29 | 7.14 | #3 |
+| hh-rlhf | Helpful, harmless dialogue | 8.19 | 7.02 | #3 |
+| reward-aira-portuguese | Portuguese answers | 8.13 | 6.80 | #3 |
+| summeval | News summarisation | 8.12 | 7.38 | #2 |
+| summarizefeedback ⚠ | Reddit-post summarisation | 8.09 | 6.76 | #2 |
+| mt-bench | Multi-skill chat | 8.02 | 8.04 | #6 |
+| webgpt | Long-form factual answers | 7.99 | 6.67 | #3 |
+| rlhf-reward-russian ⚠ | Russian answers | 7.95 | 6.19 | #3 |
+| eli5 ⚠ | Explaining simply | 7.90 | 6.55 | #3 |
+| rlhf-reward-chinese ⚠ | Chinese answers | 7.85 | 6.56 | #3 |
+| shp | Advice and opinion questions | 7.63 | 6.46 | #3 |
+| hellaswag | Commonsense completion | 7.31 | 6.55 | #3 |
+| bagel ⚠ | Data-to-text | 6.88 | 6.42 | #4 |
+| openmeva | Story writing | 6.17 | 5.73 | #2 |
+| code-contests | Competitive programming | **5.21** | 5.42 | #7 ← below average |
+
+_⚠ = the judge agrees less with humans on this task type (calibration κ below 0.4); treat that row with more caution._
+
+- **Best at:** News summarisation (summeval, #2), Reddit-post summarisation (summarizefeedback, #2), Story writing (openmeva, #2).
+- **Below the panel average on:** Competitive programming (code-contests, 5.21 vs 5.42, #7).
+
+## How much to trust this
+
+- **Judge quality:** GPT 5.6 Luna agrees with human raters at κ 0.540 (moderate agreement; the WideDeep paper's method reached 0.34). Large gaps in the ranking are dependable; gaps between tied models are not.
+- **Task types:** all 15 are included in the score. The judge is less reliable on 6 of them (bagel, eli5, pku-saferlhf, rlhf-reward-chinese, rlhf-reward-russian, summarizefeedback), marked ⚠ above.
+- **Answer length did not drive the score** (correlation -0.09).
+- **Data quality:** 450 / 450 prompts answered · 0 empty · 0 cut off · 0 blocked by the provider's safety filter · 0 of 2,250 judge scores missing.
+
+## Caveats
+
+- ⚠ **Same company as the judge.** GPT-5.4 Nano and the judge GPT 5.6 Luna are both OpenAI models, and judges tend to favour their own family. Re-run with a judge from another company (e.g. `--judge deepseek-v4-flash`) to check the rank holds.
+- **One judge.** The ranking reflects one judge's opinion, calibrated against human raters. Adding a second judge shows whether it holds.
+- **Possible training-data overlap.** LLMEval² is public and older than many models; a model may have seen these prompts during training.
+- **Size unknown.** No parameter count is recorded for this model, so size is not accounted for when comparing it with the others.
+
+## Run details
+
+- Answers generated: 450 (reused from an earlier run)
+- Judged by GPT 5.6 Luna: 450 answers × 5 aspects × 2 layers ≈ 4,500 judge calls (judging stage: reused from an earlier run)
+- Files next to this report: `responses.jsonl` (every answer) and `judgements/<judge>.jsonl` (every score with the judge's written reason)
+
+<details><summary>Technical appendix</summary>
+
+### GPT-5.4 Nano
+
+- Score, z-normalised per prompt (0 = average entry): 0.73, 95% bootstrap CI [0.67, 0.79], n = 450 prompts
+- Mean answer length 1,763 characters; length–score correlation -0.09
+- Judge parse failures: 0.0%
+- Judge config: `openai/gpt-5.6-luna`, 5 aspects × 2 layers, temperature 0, fingerprint `9deb21921eca`
+- Full leaderboard with z-scores: `../leaderboard/gpt5.6-luna.md`
+
+_Run `run-gemini3.5-flash-lite_gpt5.4-nano`. Generated by wde/final_report.py from the judges' scores; no part of this report is written by an LLM._
+
+</details>

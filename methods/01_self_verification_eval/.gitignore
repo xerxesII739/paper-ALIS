@@ -1,0 +1,11 @@
+# run artefacts that should never be committed
+results/smoke/
+*.lock
+*.bak.csv
+run_log*.txt
+__pycache__/
+*.log
+.env
+.venv/
+# transfer archives from runpodctl
+results/*.zip

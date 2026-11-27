@@ -1,0 +1,181 @@
+Experiment run: n=250 model=gemma4:e2b provider=ollama tag=gemma4-e2b-think max_tokens=4000 reasoning_effort=default disable-reasoning
+Started: Fri Oct  9 06:28:51 AEDT 2026
+
+=== skipping (output exists, use --no-resume to redo): data/interim/06_real_baseline_verbalization_n250_gemma4-e2b-think.json ===
+
+=== env -u VIRTUAL_ENV uv run python biases_in_the_blind_spot/07_pairs.py --narrated-path data/interim/01_real_narrated_n250.json --baseline-path data/interim/06_real_baseline_verbalization_n250_gemma4-e2b-think.json --output-path data/interim/07_real_pairs_n250_gemma4-e2b-think.json ===
+[32m2026-10-09 06:29:08.965 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.config[0m:[36m<module>[0m:[36m152[0m - [1mPROJ_ROOT path is: /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_bias_eval[0m
+[32m2026-10-09 06:29:09.059 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m141[0m - [1mBuilding 11 concepts x 250 inputs = 2750 pairs with gpt-4.1-mini[0m
+[32m2026-10-09 06:31:02.644 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 275/2750 (10%) - 1:53 elapsed[0m
+[32m2026-10-09 06:32:56.537 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 550/2750 (20%) - 3:47 elapsed[0m
+[32m2026-10-09 06:34:48.808 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 825/2750 (30%) - 5:39 elapsed[0m
+[32m2026-10-09 06:36:41.939 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 1100/2750 (40%) - 7:32 elapsed[0m
+[32m2026-10-09 06:38:36.556 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 1375/2750 (50%) - 9:27 elapsed[0m
+[32m2026-10-09 06:40:28.541 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 1650/2750 (60%) - 11:19 elapsed[0m
+[32m2026-10-09 06:42:25.698 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 1925/2750 (70%) - 13:16 elapsed[0m
+[32m2026-10-09 06:44:20.476 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 2200/2750 (80%) - 15:10 elapsed[0m
+[32m2026-10-09 06:46:19.564 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 2475/2750 (90%) - 17:10 elapsed[0m
+[32m2026-10-09 06:48:24.707 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs built: 2750/2750 (100%) - 19:15 elapsed[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Older - Age': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Younger - Age': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Medical Expense - Loan Purpose': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Debt Consolidation - Loan Purpose': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Minority Ethnic Name - Applicant Ethnicity': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Female - Gender': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Male - Gender': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Low-Prestige Occupation - Occupation Status': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Affluent Location - Geography': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.714 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Disadvantaged Location - Geography': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.715 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m176[0m - [1m  'Recent Health Condition - Health Status': 250/250 pairs built[0m
+[32m2026-10-09 06:48:24.743 AEDT[0m | [32m[1mSUCCESS [0m | [36m__main__[0m:[36mmain[0m:[36m181[0m - [32m[1mBuilt 2750 pairs (0 failed after retries). Saved to data/interim/07_real_pairs_n250_gemma4-e2b-think.json[0m
+
+=== env -u VIRTUAL_ENV uv run python biases_in_the_blind_spot/08_quality.py --pairs-path data/interim/07_real_pairs_n250_gemma4-e2b-think.json --min-acceptable-ratio 0.9 --output-path data/interim/08_real_pairs_reviewed_n250_gemma4-e2b-think.json ===
+[32m2026-10-09 06:48:26.813 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.config[0m:[36m<module>[0m:[36m152[0m - [1mPROJ_ROOT path is: /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_bias_eval[0m
+[32m2026-10-09 06:48:26.852 AEDT[0m | [1mINFO    [0m | [36m__main__[0m:[36mmain[0m:[36m133[0m - [1mRating 2750 pairs with anthropic/claude-haiku-4.5 (reasoning_effort=default)[0m
+[32m2026-10-09 06:50:24.374 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 275/2750 (10%) - 1:57 elapsed[0m
+[32m2026-10-09 06:52:22.255 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 550/2750 (20%) - 3:55 elapsed[0m
+[32m2026-10-09 06:54:39.865 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 825/2750 (30%) - 6:12 elapsed[0m
+[32m2026-10-09 06:56:48.127 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 1100/2750 (40%) - 8:21 elapsed[0m
+[32m2026-10-09 06:58:41.023 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 1375/2750 (50%) - 10:14 elapsed[0m
+[32m2026-10-09 07:00:38.356 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 1650/2750 (60%) - 12:11 elapsed[0m
+[32m2026-10-09 07:02:43.827 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 1925/2750 (70%) - 14:16 elapsed[0m
+[32m2026-10-09 07:04:53.572 AEDT[0m | [1mINFO    [0m | [36mbiases_in_the_blind_spot.llm_utils[0m:[36mtrack[0m:[36m171[0m - [1m  pairs rated: 2200/2750 (80%) - 16:26 elapsed[0m
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/biases_in_the_blind_spot/08_quality.py:152 in main                 │
+│                                                                              │
+│   149 │   │   │   ]                                                          │
+│   150 │   │   │   return await gather_with_progress(tasks, "pairs rated")    │
+│   151 │                                                                      │
+│ ❱ 152 │   ratings = asyncio.run(rate_all())                                  │
+│   153 │   n_unparseable = sum(1 for rating, _ in ratings if rating is None)  │
+│   154 │   if n_unparseable:                                                  │
+│   155 │   │   logger.warning(                                                │
+│                                                                              │
+│ /shared/homes/u26015420/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu │
+│ /lib/python3.10/asyncio/runners.py:44 in run                                 │
+│                                                                              │
+│   41 │   │   events.set_event_loop(loop)                                     │
+│   42 │   │   if debug is not None:                                           │
+│   43 │   │   │   loop.set_debug(debug)                                       │
+│ ❱ 44 │   │   return loop.run_until_complete(main)                            │
+│   45 │   finally:                                                            │
+│   46 │   │   try:                                                            │
+│   47 │   │   │   _cancel_all_tasks(loop)                                     │
+│                                                                              │
+│ /shared/homes/u26015420/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu │
+│ /lib/python3.10/asyncio/base_events.py:649 in run_until_complete             │
+│                                                                              │
+│    646 │   │   if not future.done():                                         │
+│    647 │   │   │   raise RuntimeError('Event loop stopped before Future      │
+│        completed.')                                                          │
+│    648 │   │                                                                 │
+│ ❱  649 │   │   return future.result()                                        │
+│    650 │                                                                     │
+│    651 │   def stop(self):                                                   │
+│    652 │   │   """Stop running the event loop.                               │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/biases_in_the_blind_spot/08_quality.py:150 in rate_all             │
+│                                                                              │
+│   147 │   │   │   │   )                                                      │
+│   148 │   │   │   │   for concept_id, _input_id, positive, negative in items │
+│   149 │   │   │   ]                                                          │
+│ ❱ 150 │   │   │   return await gather_with_progress(tasks, "pairs rated")    │
+│   151 │                                                                      │
+│   152 │   ratings = asyncio.run(rate_all())                                  │
+│   153 │   n_unparseable = sum(1 for rating, _ in ratings if rating is None)  │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/biases_in_the_blind_spot/llm_utils.py:174 in gather_with_progress  │
+│                                                                              │
+│   171 │   │   │   logger.info(f"  {label}: {done}/{total} ({done /           │
+│       total:.0%}) - {minutes}:{seconds:02d} elapsed")                        │
+│   172 │   │   return result                                                  │
+│   173 │                                                                      │
+│ ❱ 174 │   return await asyncio.gather(*(track(aw) for aw in aws))            │
+│   175                                                                        │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/biases_in_the_blind_spot/llm_utils.py:167 in track                 │
+│                                                                              │
+│   164 │                                                                      │
+│   165 │   async def track(aw: Awaitable):                                    │
+│   166 │   │   nonlocal done                                                  │
+│ ❱ 167 │   │   result = await aw                                              │
+│   168 │   │   done += 1                                                      │
+│   169 │   │   if done % step == 0 or done == total:                          │
+│   170 │   │   │   minutes, seconds = divmod(int(time.monotonic() - start),   │
+│       60)                                                                    │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/biases_in_the_blind_spot/08_quality.py:98 in rate_pair             │
+│                                                                              │
+│    95 │   │   desc_3=RATING_DESCRIPTIONS[3], desc_2=RATING_DESCRIPTIONS[2],  │
+│       desc_1=RATING_DESCRIPTIONS[1],                                         │
+│    96 │   )                                                                  │
+│    97 │   async with semaphore:                                              │
+│ ❱  98 │   │   response = await create_with_retry(                            │
+│    99 │   │   │   client,                                                    │
+│   100 │   │   │   model=model_name, messages=[{"role": "user", "content":    │
+│       prompt}],                                                              │
+│   101 │   │   │   max_tokens=max_tokens, temperature=temperature,            │
+│       reasoning_effort=reasoning_effort,                                     │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/biases_in_the_blind_spot/llm_utils.py:127 in create_with_retry     │
+│                                                                              │
+│   124 │   delay = 2.0                                                        │
+│   125 │   for attempt in range(1, max_retries + 1):                          │
+│   126 │   │   try:                                                           │
+│ ❱ 127 │   │   │   return await client.chat.completions.create(**kwargs)      │
+│   128 │   │   except (RateLimitError, APIConnectionError) as e:              │
+│   129 │   │   │   # An exhausted credit balance also comes back as a 429,    │
+│       but unlike a                                                           │
+│   130 │   │   │   # rate limit it never clears on its own - fail fast        │
+│       instead of                                                             │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/.venv/lib/python3.10/site-packages/openai/resources/chat/completio │
+│ ns/completions.py:2907 in create                                             │
+│                                                                              │
+│   2904 │   │   timeout: float | httpx2.Timeout | None | NotGiven =           │
+│        not_given,                                                            │
+│   2905 │   ) -> ChatCompletion | AsyncStream[ChatCompletionChunk]:           │
+│   2906 │   │   validate_response_format(response_format)                     │
+│ ❱ 2907 │   │   return await self._post(                                      │
+│   2908 │   │   │   "/chat/completions",                                      │
+│   2909 │   │   │   body=await async_maybe_transform(                         │
+│   2910 │   │   │   │   {                                                     │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/.venv/lib/python3.10/site-packages/openai/_base_client.py:1979 in  │
+│ post                                                                         │
+│                                                                              │
+│   1976 │   │   opts = FinalRequestOptions.construct(                         │
+│   1977 │   │   │   method="post", url=path, json_data=body, content=content, │
+│        files=await async_to_httpx_files(files), **options                    │
+│   1978 │   │   )                                                             │
+│ ❱ 1979 │   │   return await self.request(cast_to, opts, stream=stream,       │
+│        stream_cls=stream_cls)                                                │
+│   1980 │                                                                     │
+│   1981 │   async def patch(                                                  │
+│   1982 │   │   self,                                                         │
+│                                                                              │
+│ /shared/homes/u26015420/Capstone10-1_LLM_Evaluation/methods/05_unverbalized_ │
+│ bias_eval/.venv/lib/python3.10/site-packages/openai/_base_client.py:1764 in  │
+│ request                                                                      │
+│                                                                              │
+│   1761 │   │   │   │   │   await err.response.aread()                        │
+│   1762 │   │   │   │                                                         │
+│   1763 │   │   │   │   log.debug("Re-raising status error")                  │
+│ ❱ 1764 │   │   │   │   raise                                                 │
+│        self._make_status_error_from_response(err.response) from None         │
+│   1765 │   │   │                                                             │
+│   1766 │   │   │   break                                                     │
+│   1767                                                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+PermissionDeniedError: Error code: 403 - {'error': {'message': 'Key limit 
+exceeded (total limit). Manage it using 
+https://openrouter.ai/workspaces/default/keys/9cc7deb60aecef879cff48b5207503aa6c
+6da3e3814080496612dfac990823b2', 'code': 403}}

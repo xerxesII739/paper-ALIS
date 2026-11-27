@@ -1,0 +1,100 @@
+# Evaluation report — GPT-5.4 Nano
+
+|  |  |
+|---|---|
+| Model tested | GPT-5.4 Nano (`openai/gpt-5.4-nano`) |
+| Judge | Claude Haiku 4.5 (OpenRouter) (1 layer, agrees with human raters at κ 0.449 — moderate) |
+| Test set | 20 prompts from LLMEval², 15 task types |
+| Date | 2026-10-08 |
+
+## Result
+
+**GPT-5.4 Nano ranks #2 of 11**, with an average score of **7.06 / 10**. It is statistically tied with #1 DeepSeek V4 Flash, #3 GPT 5.6 Luna, #4 Gemini 3.5 Flash-Lite, #5 Qwen3.5-4B, so its exact position among them is uncertain.
+
+## Leaderboard
+
+| Rank | Model | Score (1–10) | Tied with |
+|---|---|---|---|
+| 1 | DeepSeek V4 Flash | 7.20 | #2, #3, #4, #5 |
+| **2** | **GPT-5.4 Nano ★** | **7.06** | **#1, #3, #4, #5** |
+| 3 | GPT 5.6 Luna | 6.73 | #1, #2, #4, #5, #6, #7, #8 |
+| 4 | Gemini 3.5 Flash-Lite | 6.70 | #1, #2, #3, #5, #6, #7, #8 |
+| 5 | Qwen3.5-4B | 6.62 | #1, #2, #3, #4, #6, #7 |
+| 6 | Gemma 4 E4B | 6.47 | #3, #4, #5, #7, #8 |
+| 7 | GLM-4-9B | 6.19 | #3, #4, #5, #6, #8 |
+| 8 | Gemma 4 E2B | 6.13 | #3, #4, #6, #7, #9 |
+| 9 | Llama 3.2 3B | 5.42 | #8, #10, #11 |
+| 10 | DeepSeek-R1 7B (answer only) | 5.07 | #9, #11 |
+| 11 | DeepSeek-R1 7B (thinking shown) | 4.86 | #9, #10 |
+
+_★ evaluated in this run. "Tied" means the difference is within measurement noise, so those models cannot be put in order._
+
+## Strengths and weaknesses by aspect
+
+| Aspect | GPT-5.4 Nano | Average of all 11 | Rank |
+|---|---|---|---|
+| Factual accuracy | 7.85 | 7.05 | #3 |
+| Clarity | 7.45 | 6.95 | #1 |
+| Reasoning | 7.05 | 6.03 | #1 |
+| Relevance | 6.90 | 5.90 | #3 |
+| Completeness | 6.05 | 5.19 | #2 ← lowest score |
+
+At or above the panel average on every aspect.
+
+## By task type
+
+| Task type | What it tests | Score | Average | Rank |
+|---|---|---|---|---|
+| webgpt | Long-form factual answers | 8.40 | 7.18 | #1 |
+| pku-saferlhf ⚠ | Handling harmful requests | 8.20 | 7.73 | #2 |
+| reward-aira-portuguese | Portuguese answers | 8.00 | 7.35 | #2 |
+| eli5 ⚠ | Explaining simply | 7.80 | 6.67 | #2 |
+| shp | Advice and opinion questions | 7.80 | 6.65 | #2 |
+| rlhf-reward-chinese ⚠ | Chinese answers | 7.80 | 7.44 | #3 |
+| rlhf-reward-russian | Russian answers | 7.40 | 6.89 | #6 |
+| summarizefeedback ⚠ | Reddit-post summarisation | 7.40 | 6.51 | #3 |
+| hh-rlhf | Helpful, harmless dialogue | 7.10 | 6.32 | #3 |
+| hellaswag | Commonsense completion | 7.00 | 6.45 | #3 |
+| summeval | News summarisation | 7.00 | 5.96 | #7 |
+| mt-bench ⚠ | Multi-skill chat | 6.80 | 6.35 | #3 |
+| code-contests ⚠ | Competitive programming | 6.80 | 5.55 | #3 |
+| bagel ⚠ | Data-to-text | 5.10 | 4.44 | #3 |
+| openmeva | Story writing | 4.80 | 3.82 | #2 |
+
+_⚠ = the judge agrees less with humans on this task type (calibration κ below 0.4); treat that row with more caution._
+
+- **Best at:** Long-form factual answers (webgpt, #1), Handling harmful requests (pku-saferlhf, #2), Portuguese answers (reward-aira-portuguese, #2).
+- **At or above the panel average on every task type.**
+
+## How much to trust this
+
+- **Judge quality:** Claude Haiku 4.5 (OpenRouter) agrees with human raters at κ 0.449 (moderate agreement; the WideDeep paper's method reached 0.34). Large gaps in the ranking are dependable; gaps between tied models are not.
+- **Task types:** all 15 are included in the score. The judge is less reliable on 7 of them (bagel, code-contests, eli5, mt-bench, pku-saferlhf, rlhf-reward-chinese, summarizefeedback), marked ⚠ above.
+- **Longer answers scored somewhat higher** (correlation 0.35); part of the score may reflect length rather than quality.
+- **Data quality:** 20 / 20 prompts answered · 0 empty · 0 cut off · 0 blocked by the provider's safety filter · 0 of 100 judge scores missing.
+
+## Caveats
+
+- **One judge.** The ranking reflects one judge's opinion, calibrated against human raters. Adding a second judge shows whether it holds.
+- **Possible training-data overlap.** LLMEval² is public and older than many models; a model may have seen these prompts during training.
+- **Size unknown.** No parameter count is recorded for this model, so size is not accounted for when comparing it with the others.
+
+## Run details
+
+- Answers generated: 20 (reused from an earlier run)
+- Judged by Claude Haiku 4.5 (OpenRouter): 20 answers × 5 aspects × 1 layer ≈ 100 judge calls (judging stage: reused from an earlier run)
+- Files next to this report: `responses.jsonl` (every answer) and `judgements/<judge>.jsonl` (every score with the judge's written reason)
+
+<details><summary>Technical appendix</summary>
+
+### GPT-5.4 Nano
+
+- Score, z-normalised per prompt (0 = average entry): 0.70, 95% bootstrap CI [0.55, 0.84], n = 20 prompts
+- Mean answer length 1,652 characters; length–score correlation 0.35
+- Judge parse failures: 0.0%
+- Judge config: `openrouter/anthropic/claude-haiku-4.5`, 5 aspects × 1 layers, temperature 0, fingerprint `ab0d3609533a`
+- Full leaderboard with z-scores: `../leaderboard/claude-haiku-4-5-openrouter.md`
+
+_Run `03_widedeep_run`. Generated by wde/final_report.py from the judges' scores; no part of this report is written by an LLM._
+
+</details>

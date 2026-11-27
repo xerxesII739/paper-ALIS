@@ -1,0 +1,18 @@
+# Raw fetched articles and intermediate safety-check output -- large,
+# regenerable via dataset_build/fetch_guardian.py + fetch_bbc_rss.py +
+# check_article_safety.py, not needed in version control.
+dataset_build/data/
+
+# Real API keys -- never commit. The group repo's own root .gitignore
+# already covers .env/__pycache__ at any depth, but this branch doesn't
+# have that merged in yet, so these are here as a local safety net too.
+.env
+__pycache__/
+*.pyc
+
+# Scratch output of the paper-style runs: partial files, run logs, failed attempts, and the local archive
+*.partial.jsonl
+*.log
+attempt1*
+failed_attempt*
+_archive/

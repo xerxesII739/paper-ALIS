@@ -1,0 +1,14 @@
+# Items that break the team's three review rules (7 items), used to pre-fill the yellow
+# "Team Decision" / "Team Reason" columns of the H control sheet with Drop. Reviewers confirm
+# or change them. Rules: (1) the answer must be stated in the context; (2) an abbreviation in
+# the question/answer must be explained in the context, otherwise drop; (3) key words of the
+# question or marked answer that are not in the context -> drop.
+# (#25 and #37 are NOT here: their marked answers are stated in the context, the problem is a
+# wrong cause, which GPT-4.1 and Claude's check caught.)
+16   # [Rule 2] The question uses the abbreviation "RNC", which the context never explains.
+32   # [Rule 3] The question mentions "news of a subdued property market", which is not in the context.
+82   # [Rule 3] The question says the Met police launched an investigation, but the context only says "investigators became concerned".
+143  # [Rule 2] The question uses the abbreviation "AfD", which the context never expands (it only says "the party").
+154  # [Rule 3] The marked answer says "house arrest", which the context never says (it says the family was confined and barred from leaving).
+158  # [Rule 1] The marked answer adds details the context does not state (full biological sisters, same parents).
+159  # [Rule 1] The marked answer is not what the context says (it says a proper assessment might have led the force to reconsider its allocation).

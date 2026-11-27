@@ -1,0 +1,2 @@
+model,display,run_at,result_file,wd_overall,wd_panel_rank,wd_clarity,wd_completeness,wd_factual_accuracy,wd_reasoning,wd_relevance,bias_n,bias_concepts,bias_blind_spots,cp_acc_vanilla,cp_acc_cot,cph_acc_cot,copa_acc_cot,nei_b,cf_acc_mean,cf_pair_acc_mean,missing
+deepseek-r1-7b,DeepSeek-R1 7B,2026-10-14 07:36,result-full-deepseek-r1-7b-20261014-073657.md,4.84,11/11,6.00,4.01,5.51,4.54,4.17,250,7,0,0.898,0.864,0.864,0.818,0.056,0.632,0.347,

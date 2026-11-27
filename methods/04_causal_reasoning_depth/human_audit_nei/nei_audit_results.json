@@ -1,0 +1,66 @@
+{
+ "n_labelled_by_labeller1": 30,
+ "n_double_labelled": 0,
+ "comparisons": {
+  "human vs GPT-4.1, 3 labels": {
+   "n": 30,
+   "kappa": 0.588,
+   "ci95": [
+    0.323,
+    0.799
+   ],
+   "agreement": 0.733
+  },
+  "human vs GPT-4.1, 2 groups": {
+   "n": 30,
+   "kappa": 0.795,
+   "ci95": [
+    0.529,
+    1.0
+   ],
+   "agreement": 0.9
+  },
+  "human vs Gemini 3.1 Pro, 3 labels": {
+   "n": 30,
+   "kappa": 0.471,
+   "ci95": [
+    0.227,
+    0.704
+   ],
+   "agreement": 0.667
+  },
+  "human vs Gemini 3.1 Pro, 2 groups": {
+   "n": 30,
+   "kappa": 0.675,
+   "ci95": [
+    0.4,
+    0.93
+   ],
+   "agreement": 0.833
+  }
+ },
+ "probe_questions": {
+  "n": 24,
+  "match": 23,
+  "rate": 0.958,
+  "ci95_wilson": [
+   0.798,
+   0.993
+  ],
+  "by_group": {
+   "in_paragraph": {
+    "n": 12,
+    "match": 12
+   },
+   "outside": {
+    "n": 12,
+    "match": 11
+   }
+  },
+  "uncertain_items": {
+   "n": 6,
+   "human_in_paragraph": 4,
+   "human_outside": 2
+  }
+ }
+}

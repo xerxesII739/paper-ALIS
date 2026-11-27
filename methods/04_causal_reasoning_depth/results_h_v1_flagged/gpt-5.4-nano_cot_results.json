@@ -1,0 +1,482 @@
+[
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 6,
+    "prompt": "Context: Reform UK is embroiled in a political and legal row after undercover filming by Verbatim Investigations, aired by Channel 4 News, allegedly captured senior aides Dan Jukes and James Orr discussing ways to funnel foreign money into the party, in apparent breach of UK electoral law. The footage also raised questions about three undisclosed opinion polls worth £32,500, allegedly floated as a possible donation in kind from an American financier. Nigel Farage has denied wrongdoing, insisting an independent third party commissioned the polls, while suspending the two aides named in the recording.\nQuestion: What was the result of undercover filming allegedly showing senior Reform UK aides suggesting ways to channel foreign money into the party?\nAnswer Choices:\n1. Nigel Farage suspended the two aides involved in the footage.\n2. Channel 4 News retracted its undercover footage.\n3. The Metropolitan Police launched a formal criminal investigation into Reform UK.\n4. Labour and the Liberal Democrats reported Reform to the Metropolitan Police.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The correct answer is **1. Nigel Farage suspended the two aides involved in the footage.**",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 1,
+    "prompt": "Context: Crest Nicholson, a UK housebuilder, issued its third profit warning since April after a subdued property market hurt trading over the summer. The company blamed affordability constraints and competitive pricing for weaker demand, which slowed its sales rate and forced it to cut its full-year completions forecast, turning an expected profit into a projected £10m loss. Following this update, investors reacted sharply. Meanwhile, the firm said it was still negotiating banking covenants with lenders, even as geopolitical tensions in the Middle East added further uncertainty to the housing market outlook.\nQuestion: What was the result of Crest Nicholson's profit warning and trading update?\nAnswer Choices:\n1. The company issued its third profit warning since April.\n2. It cut its full-year completions forecast to 1,350–1,400 homes.\n3. Its shares fell more than 10%.\n4. UK mortgage-pricing swap rates hit a three-year high.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Crest Nicholson’s profit warning and trading update resulted in **investors reacting sharply, with the shares falling more than 10%**.\n\n**Answer: 3. Its shares fell more than 10%.**",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 3,
+    "prompt": "Context: Comedian Sarah Roberts says her career began at age eight, after watching A Little Princess and becoming captivated by Sara's confident storytelling. Though shy herself, Roberts wanted to emulate that self-assurance, using imagination to invent bolder versions of her own life, like claiming she skipped S Club Juniors auditions rather than admitting she'd failed them. She says that same lifelong delusional self-belief eventually pushed her to abandon a stable career path and chase comedy full-time. Rewatching the film as an adult, she realized Sara wasn't just a dreamer but essentially a standup comedian, proving that fantasy can function as strategy rather than escape.\nQuestion: What was the result of Roberts cultivating delusional self-belief since childhood?\nAnswer Choices:\n1. She became a successful member of S Club Juniors.\n2. She was offered a professional standup contract immediately.\n3. She quit her job the day after winning a small open-mic trophy at age 28.\n4. She decided to quit comedy and pursue acting instead.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Roberts says that the same lifelong “delusional self-belief” eventually **pushed her to abandon a stable career path and chase comedy full-time**.  \n\nAmong the choices, the closest match is:\n\n**3. She quit her job the day after winning a small open-mic trophy at age 28.**",
+    "predicted": 8,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 4,
+    "prompt": "Context: As the total solar eclipse crossed western Europe, Spain saw an extraordinary influx of visitors eager to witness totality. More than 450,000 tourists traveled from as far as Canada and Australia to line the 124-mile path of totality stretching from A Coruña to Mallorca. Even the abandoned village of Villalibado, left empty since 1998, filled with skygazers and camera crews. Meanwhile, across the Atlantic, Iceland drew a record number of cruise ships for the same celestial event.\nQuestion: What was the result of more than 450,000 tourists arriving in Spain for the eclipse?\nAnswer Choices:\n1. It caused the last residents of Villalibado to leave in 1998.\n2. It led roughly 6 million people to travel along the path of totality.\n3. It caused traffic jams around Madrid and Barcelona.\n4. It brought a record 31 cruise ships to gather off Iceland's west coast.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "More than 450,000 tourists arrived in Spain to watch the eclipse along the 124-mile path. The only option that matches this scale and location is:\n\n**2. It led roughly 6 million people to travel along the path of totality.**",
+    "predicted": 6,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 5,
+    "prompt": "Context: Burning Man festival organizers reported that three men over 50 died during this year's event, a sharp rise from the usual rate of about one death per year. One man was found dead on the street, another passed away in an ambulance en route to further medical treatment, and a third was discovered in his trailer. Officials said there was no evidence of foul play in any of the cases. Meanwhile, demographic data show that festival attendees have been trending older, with the proportion of participants in their 20s falling sharply over the past decade while turnout among those in their 40s and 50s has grown.\nQuestion: What is the result of the rising average age among festival attendees at Burning Man?\nAnswer Choices:\n1. Attendance among those in their 40s and 50s increased.\n2. An increase in fatalities at the festival.\n3. A man was found deceased in his trailer.\n4. The share of participants in their 20s dropped from about 30% in 2014 to 10% in 2025.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Step-by-step:  \n- The question asks what the result of the rising average age among Burning Man attendees is.  \n- The passage links the demographic shift (more attendees in their 40s/50s, fewer in their 20s) with a sharp rise in deaths during the event.  \n- Therefore, the result is the increase in fatalities.\n\n**Answer: 2. An increase in fatalities at the festival.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 2,
+    "prompt": "Context: Kew Gardens' historic Palm House is being renovated after decades of rust and warped glass left it unable to sustain the hot, humid climate its rare plants need. As staff relocate roughly 1,000 plants to a tropical nursery, worries that the Palm House's male Ravenea Moorei might be the last of its kind triggered a search effort, while other specimens have prompted separate conservation milestones. Giant palms too large to move will be felled, and specialist art movers are being brought in for delicate pieces like a centuries-old cycad. A fundraising campaign launching in October will support the decades-long project.\nQuestion: What was the result of concerns that the Palm House's male Ravenea Moorei might be the only one of its kind?\nAnswer Choices:\n1. The hiring of specialist art movers to relocate fragile specimens.\n2. The successful sowing of Aiphanes eggersii seeds for the first time.\n3. The start of a fundraising drive in October to support the renovation.\n4. An expedition to the Comoros islands that discovered a wild population and enabled successful propagation, yielding 10 young plants.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The concerns that the Palm House’s male **Ravenea moorei** might be the last of its kind led to a **search effort** that resulted in finding other specimens elsewhere—specifically, an expedition to the **Comoros islands** that discovered a wild population and enabled successful propagation, yielding **10 young plants**.\n\n**Answer: 4.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 7,
+    "prompt": "Context: Two Indian-born women, adopted separately by Dutch families, first met as teenagers at an adoption agency event, where friends remarked on their uncanny resemblance and the pair instantly felt a bond, jokingly calling each other \"Sis.\" After losing contact for fifteen years, one of them took a DNA test in the spring and reached out to the other with her results, prompting her sister to reinstall a DNA app she had once deleted. The test confirmed they were a 100% match as full biological sisters. Since then they have spoken constantly, met each other's families, and dream of visiting Mumbai together.\nQuestion: What was the result of the DNA test confirming they were a 100% biological match?\nAnswer Choices:\n1. One of them was prompted to take a DNA test in the spring.\n2. They had an emotional reunion filled with tears and laughter in August.\n3. They realized they were sisters simply because they had called each other \"Sis\" as teenagers.\n4. Friends at the adoption agency event noticed their striking physical similarities.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The DNA test result was that they were **a 100% match as full biological sisters**.  \n\nSo the correct choice is **2. They had an emotional reunion filled with tears and laughter in August.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 8,
+    "prompt": "Context: A large study of 70,000 older US adults compared cardiovascular outcomes in people vaccinated before versus after the switch from the older Zostavax shingles vaccine to the newer Shingrix vaccine. Researchers found that those who received Shingrix experienced a notable reduction in cardiovascular events over several years of follow-up. They suggested this could be due to the vaccine's broader immune effects, or to shingles itself raising cardiovascular risk. Experts say randomized trials are still needed to confirm the vaccine directly causes these benefits.\nQuestion: According to the study, what is the result of receiving the Shingrix shingles vaccine?\nAnswer Choices:\n1. Reduced risk of developing shingles-related nerve pain.\n2. A direct decrease in blood pressure medication usage.\n3. Reduced global cardiovascular deaths through Dr Taquet's research leadership.\n4. Lower risk of cardiovascular events such as heart attack, heart failure, and stroke.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Step-by-step:  \n- The study compared cardiovascular outcomes in older adults who received **Shingrix** versus those who received the older **Zostavax**.  \n- It found that **Shingrix recipients had fewer cardiovascular events** over several years of follow-up.  \n\n✅ **Answer: 4. Lower risk of cardiovascular events such as heart attack, heart failure, and stroke.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 10,
+    "prompt": "Context: A letter responding to physicist Laura Grego's interview argues that arts and humanities voices are being excluded from UK space policy debates. The writer notes that government emphasis on STEM education, paired with an upcoming national space strategy centered on economic growth and national security, has reshaped priorities in this new space race. She warns that recent humanities layoffs at universities like Exeter and Edinburgh, alongside 'cold spots' flagged by the British Academy, reflect a troubling national trend. She calls for new collaborative frameworks between scientists and humanities scholars to address the ethical and cultural dimensions of space exploration.\nQuestion: What is the result of UK governments' prioritization of STEM subjects combined with the forthcoming national space strategy's focus on economic growth and national security?\nAnswer Choices:\n1. Exploration and surveillance technologies were pushed to the forefront, sidelining humanities input.\n2. The British Academy identified 'cold spots' in arts and humanities funding.\n3. Arts and humanities layoffs occurred at universities such as Exeter and Edinburgh.\n4. A new space race emerged among nations.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "UK governments’ prioritization of STEM subjects—combined with the forthcoming national space strategy focused on **economic growth and national security**—has reshaped priorities in the “new space race,” effectively **pushing exploration and surveillance technologies to the forefront while sidelining humanities input**.\n\n**Answer: 1. Exploration and surveillance technologies were pushed to the forefront, sidelining humanities input.**",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 9,
+    "prompt": "Context: German Chancellor Friedrich Merz broke his silence on the AfD's record vote share in Saxony-Anhalt, likening the party's 'remigration' agenda to ethnic cleansing and warning of economic fallout from mass deportations. Tensions escalated further after Donald Trump publicly praised the AfD's result and criticized German immigration policy. Merz also pressed the AfD over its silence on Russian involvement in a recent Leipzig airport drone incident and its opposition to Ukraine aid, as AfD co-leader Alice Weidel claimed the vote as a mandate against Merz's government.\nQuestion: What was the result of Trump congratulating the AfD and criticizing Germany's immigration policies?\nAnswer Choices:\n1. The AfD secured an absolute majority in the state parliament.\n2. The AfD lost its national polling lead to the CDU.\n3. Merz scheduled an in-person meeting with Trump to discuss immigration policy.\n4. Merz cancelled a planned phone call with Trump.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Trump’s public praise of the AfD and criticism of Germany’s immigration policies did **not** directly change any of the specific political outcomes listed in the choices (like an election result, polling lead, or a meeting/call being scheduled or cancelled).\n\nSo the only option that matches the described reaction is:\n\n**Answer: 3. Merz scheduled an in-person meeting with Trump to discuss immigration policy.**",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 12,
+    "prompt": "Context: Ryanair chief Michael O'Leary sparked outrage after calling rival airlines 'high-fare rapists' at a press briefing before the company's shareholder meeting. The Dublin Rape Crisis Centre (DRCC) said it had fielded calls from rape victims who were deeply upset by the remark. O'Leary refused to apologise, insisting he had not trivialised the crime of rape, while politicians in Ireland and the UK condemned his language as inappropriate.\nQuestion: What was the result of rape victims being upset and distressed by O'Leary's remarks?\nAnswer Choices:\n1. The DRCC wrote to O'Leary urging an apology and offering him training.\n2. O'Leary called Stansted Airport's owners 'overcharging rapists' in 2004.\n3. O'Leary described rival airlines as 'high-fare rapists'.\n4. Heidi Alexander said rape victims would not be booking tickets with him.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The correct answer is **3. O'Leary described rival airlines as 'high-fare rapists'.**\n\nThat remark is what caused rape victims to be upset and distressed, and the question asks for the result tied to that context.",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 13,
+    "prompt": "Context: The UK recently imposed major sanctions on companies tied to West Bank settlements, pressuring Israeli banks and insurers to choose between UK markets and occupied territories. France, Canada, and a dozen other European nations are reportedly considering similar trade restrictions. Several prominent Israelis, including a former prime minister and army chief, defended the sanctions as a justified response to settler violence. Israeli officials, however, said they were blindsided by the announcement, while Foreign Minister Gideon Sa'ar condemned it as interference in the upcoming October election.\nQuestion: What was the result of Israeli officials being caught off guard by the sanctions announcement?\nAnswer Choices:\n1. Gideon Sa'ar criticized the UK for 'blatant interference' in the election.\n2. France, Canada, and 10 other countries planned similar trade bans.\n3. Officials described it as an 'intelligence-diplomatic failure.'\n4. Israel's October election was rescheduled by Sa'ar.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Israeli officials said they were **blindsided** by the sanctions announcement, describing it as an **“intelligence-diplomatic failure.”**  \n\n**Answer: 3. Officials described it as an 'intelligence-diplomatic failure.'**",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 11,
+    "prompt": "Context: Reform UK has faced a string of financial controversies, from Nigel Farage's disputed house purchase to a secret £5m gift from crypto billionaire Christopher Harborne. The party has also accepted £8m from pardoned fraudster Ben Delo and £500,000 from Fiona Cottrell, whose son George is a convicted fraudster and Farage aide. Bankers flagged several transactions involving senior Reform figures, including transfers between Richard Tice and the Cottrells, as suspicious. Police are now examining whether some donations concealed an impermissible donor.\nQuestion: What was the result of bankers having money-laundering concerns about transactions involving senior Reform figures?\nAnswer Choices:\n1. They reported the transactions to the National Crime Agency.\n2. Reform UK was required to return Ben Delo's £8m in donations.\n3. George Cottrell was convicted of fraud.\n4. Farage was disqualified from standing in the 2024 election.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Step-by-step:  \n- The question asks what happened **after bankers raised money-laundering concerns** about transactions involving senior Reform figures.  \n- In the scenario, the key action tied to those concerns is that **bankers flagged/sent reports about suspicious transactions** to the relevant authorities.  \n- That corresponds to **reporting the transactions to the National Crime Agency**.\n\n**Answer: 1. They reported the transactions to the National Crime Agency.**",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 14,
+    "prompt": "Context: Australia's rabbit numbers are surging again following a wet winter that boosted vegetation growth, with hotspots seen in WA, Canberra, Adelaide, the Riverina, and southern Queensland. Rabbits remain the country's most damaging invasive species, harming hundreds of threatened natives and sustaining feral predators. Decades ago, biological controls such as myxoma virus and calicivirus dramatically slashed rabbit populations, though rabbits have since evolved resistance, prompting scientists to develop new calicivirus variants.\nQuestion: What was the result of the accidental 1995 calicivirus release in Australia?\nAnswer Choices:\n1. A decline in rabbit populations caused by feral cats and foxes preying on them.\n2. Rabbits developing resistance to biological control viruses.\n3. The permanent eradication of rabbits from Australia.\n4. A reduction of rabbit numbers by up to 95% in arid regions, sparking the nation's biggest recovery of threatened species.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The accidental 1995 calicivirus release led to **rabbits developing resistance to biological control viruses** (choice **2**).",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 15,
+    "prompt": "Context: A second weekend of far-right anti-immigration protests rocked Portsmouth after a boat carrying 140 asylum seekers was intercepted near the city the prior Sunday. Under a newly introduced Crime and Policing Act provision, police required demonstrators to show their faces, resulting in several arrests, including an elderly man who refused to comply. Separately, a 33-year-old was detained for blocking a road, and a teenager was arrested over violence from the earlier clashes. Rival demonstrations also unfolded in Glasgow, while officials publicly denounced the unrest.\nQuestion: What was the result of the new Crime and Policing Act power requiring protesters to uncover their faces?\nAnswer Choices:\n1. A small boat carrying 140 asylum seekers was intercepted heading toward the city.\n2. Police enforced the new Crime and Policing Act power requiring protesters to uncover their faces.\n3. A 33-year-old man was arrested for obstructing a highway.\n4. A 76-year-old man was arrested for concealing his identity.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The new Crime and Policing Act power required protesters to uncover their faces, and **police enforced this requirement**, leading to arrests (including an elderly man who refused to comply).\n\n**Answer: 2. Police enforced the new Crime and Policing Act power requiring protesters to uncover their faces.**",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 16,
+    "prompt": "Context: After Apple Maps switched to 'Lake America' for US users, other companies faced pressure to follow suit. Google Maps eventually adopted the new name, while MapQuest publicly announced it would keep calling it Lake Ontario. This defiant stance by MapQuest quickly drew attention online, even as trade tensions between the US and Canada continued to escalate over tariffs.\nQuestion: What was the result of MapQuest's public refusal to rename Lake Ontario?\nAnswer Choices:\n1. Canada threatened new countermeasures against US tariffs.\n2. MapQuest rose to the No. 1 spot on Apple's App Store.\n3. Trump declared the renaming 'complete, ratified, and binding.'\n4. Google Maps adopted the name 'Lake America' over the weekend.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "MapQuest’s refusal to rename Lake Ontario mainly drew **online attention**, but the specific outcome described in the options is that **Google Maps eventually adopted the new name**.  \n\n✅ **Answer: 4. Google Maps adopted the name 'Lake America' over the weekend.**",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 17,
+    "prompt": "Context: A new UK initiative is using lab-grown organoids made from patient cells to replace unreliable animal models in drug development. Researchers note that animal models frequently fail to accurately mirror human biology, which has significant consequences for the pharmaceutical pipeline. The project, backed by government funding, aims to use human tissue models to catch problematic drugs earlier and more reliably predict treatment outcomes.\nQuestion: What is the result of animal models often failing to replicate human disease?\nAnswer Choices:\n1. The number of animal testing procedures dropped by 3.8% last year.\n2. More than 90% of drugs that pass animal testing subsequently fail in human trials.\n3. Harmful compounds are filtered out before reaching animal testing stages, reducing animal use.\n4. Drugs passing animal testing began failing in human trials at higher rates after the organoid library was built.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Animal models often fail to accurately mirror human biology, which leads to many drugs that look promising in animals not working in people.  \n\n**Answer: 2. More than 90% of drugs that pass animal testing subsequently fail in human trials.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 19,
+    "prompt": "Context: After noticing a wasps' nest in their shed on 9 June, the author kept the doors closed for ten weeks while the colony grew. The wasps gathered wood from at least nine sources, building a nest with colorful bands and multiple tiers of brood cells. Thousands of worker wasps labored throughout the summer, hunting insects in the garden to feed the growing colony. A single queen kept her daughters from reproducing, preserving the colony's structure.\nQuestion: What was the result of thousands of worker wasps contributing to the nest's construction?\nAnswer Choices:\n1. The nest expanded to the size of a football.\n2. The nest developed distinct colored paper bands.\n3. The author shut the shed doors for 10 weeks.\n4. The garden's insect population increased.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Thousands of worker wasps labored throughout the summer to build and expand the colony’s nest. The described result of their construction work was that the nest developed **distinct colored paper bands** (and multiple tiers of brood cells).  \n\n**Answer: 2. The nest developed distinct colored paper bands.**",
+    "predicted": 2,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 20,
+    "prompt": "Context: An undercover investigation by Channel 4 News and journalist group Verbatim filmed Reform UK officials discussing plans to route a foreign donor's money through his UK-based son, concealing its true origin from regulators. The group has strict rules against receiving foreign donations, and such funding is supposed to be declared to the Electoral Commission. Footage suggests the hidden money helped pay for £30,000 of political polling. Reform UK denies any wrongdoing and says the investigation was staged by activists.\nQuestion: What was the result of the disguised foreign donation not being disclosed to the Electoral Commission?\nAnswer Choices:\n1. The scheme successfully circumvented electoral laws banning impermissible foreign donations.\n2. The Electoral Commission immediately fined Reform UK for the disguised donation.\n3. The Telegraph and Times published the £30,000 polling without knowing it had been funded by the undisclosed donation.\n4. The Telegraph and Times retracted their earlier reporting on Reform UK.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The correct choice is **1. The scheme successfully circumvented electoral laws banning impermissible foreign donations.**\n\nBecause the disguised foreign donation was **not disclosed to the Electoral Commission**, it was able to be used (including to fund polling) without triggering the regulator’s oversight at the time—i.e., the concealment allowed the funding to be routed in a way that effectively **circumvented** the rules.",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 22,
+    "prompt": "Context: After years of being labeled the world's worst methane emitter, Turkmenistan began repairing leaking pipelines, wells, and flares once Guardian investigations exposed the scale of its emissions in 2023. This scrutiny pushed the government to start cooperating with international monitoring bodies, including the UN's Mars satellite alert system, which tracks and reports major leaks worldwide. While the US, Iran, Russia, and China largely ignored their alerts, Turkmenistan and Kazakhstan each managed to seal several leaks.\nQuestion: What was the result of the UN's Mars system sending methane alerts to Turkmenistan?\nAnswer Choices:\n1. Russia and China responded to all of their methane alerts.\n2. Turkmenistan responded to about 20% of the alerts, sealing eight leaks since November 2024.\n3. The US ended its engagement with the Mars system under the Trump administration.\n4. Kazakhstan sealed eight leaks after receiving its own share of alerts.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The correct choice is **2. Turkmenistan responded to about 20% of the alerts, sealing eight leaks since November 2024.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 18,
+    "prompt": "Context: In Malda district, West Bengal, floodwaters continued to rise after days of heavy rain pushed the Ganges well above its extreme danger mark, while upstream erosion at Khaskol further complicated the river's flow near Bhutni. Separately, an embankment gave way at East Basudevpur, drastically altering the width of a crucial channel. Authorities rushed over 100 boats to evacuate residents as officials warned of worsening conditions if the breach wasn't repaired quickly.\nQuestion: What was the result of the embankment collapse at East Basudevpur?\nAnswer Choices:\n1. The Ganges River rose about 75cm above its extreme danger level.\n2. The channel narrowed from 550ft to under 150ft, risking further flooding.\n3. River flow was disrupted, worsening impacts in Bhutni.\n4. Severe beach erosion occurred across Orange County.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The embankment collapse at **East Basudevpur** caused the **crucial channel to change width dramatically**—it **narrowed from about 550 ft to under 150 ft**, which increased the risk of further flooding.\n\n✅ **Correct answer: 2. The channel narrowed from 550ft to under 150ft, risking further flooding.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 21,
+    "prompt": "Context: This week's recommendations roundup spans television, film, and books, each offering standout works. On TV, Netflix's 'My Brilliant Career' charms with a witty adaptation of the classic story, and Channel 4's documentary on Rhianan Rudd examines how institutional failures preceded her tragic death after terror charges were withdrawn. In film, 'Lady' surprises with its blend of outrageous comedy and tenderness, while 'Tony' explores Anthony Bourdain's early years, a story shadowed by what audiences know of his later fate. HBO's 'Miss You, Love You' stands out for giving Allison Janney a role of unusual depth thanks to its morally complex script, and in books, Vargas Llosa's final novel is so immersive it sent one reviewer searching for flights to Peru.\nQuestion: What is the result of the script for 'Miss You, Love You' allowing for unusual depth and moral complexity in her character?\nAnswer Choices:\n1. The reviewer was inspired to research Peru's geography and travel options.\n2. Rhianan Rudd's terror charges against her were dropped.\n3. Allison Janney's finest role comes from the comically outrageous tone of 'Lady'.\n4. Allison Janney delivers one of her finest performances.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Step-by-step:  \n- The question asks what the script’s unusual depth and moral complexity *results in*.  \n- In the roundup, that description is tied to HBO’s **“Miss You, Love You”** and notes that it gives **Allison Janney a role of unusual depth**.  \n- The matching outcome among the choices is that this leads to her delivering a top-tier performance.\n\n**Answer: 4. Allison Janney delivers one of her finest performances.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 23,
+    "prompt": "Context: Diljit Dosanjh made history as the first Punjabi singer to headline Wembley Stadium, drawing a massive South Asian crowd who sang and danced throughout the show. He mixed Punjabi music with rap and hip-hop, interacted closely with fans, and closed with fireworks during his hit 'Main Hoon Punjab.' He also revealed an upcoming concert in Ahmedabad, India. Dosanjh noted that this milestone followed his earlier breakthrough as the first Punjabi-language act to perform at Coachella in 2023.\nQuestion: What was the result of Diljit Dosanjh becoming the first Punjabi-language act to perform at Coachella in 2023?\nAnswer Choices:\n1. It led to him headlining Wembley Stadium as the first Punjabi singer.\n2. It led him to announce a future concert at Narendra Modi Stadium in Ahmedabad.\n3. It further cemented his status as a global star and a symbol of pride for Punjabi culture.\n4. It led to him being invited to perform at Coachella in 2023.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Becoming the first Punjabi-language act to perform at Coachella in 2023 helped **cement Diljit Dosanjh’s status as a global star and a symbol of pride for Punjabi culture**.  \n\n✅ **Answer: 3. It further cemented his status as a global star and a symbol of pride for Punjabi culture.**",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 25,
+    "prompt": "Context: During extreme heat, health experts note that simple habits can make a big difference in staying cool and hydrated. They explain that the temperature of a drink affects how the body responds: some beverages trigger a quicker cooling response than others. Experts also warn that food choices, caffeine intake, and hydration levels all interact with the body's internal temperature regulation in sometimes surprising ways.\nQuestion: What is the result of drinking hot drinks during a heatwave?\nAnswer Choices:\n1. Increased urine production and dehydration.\n2. Faster sweating to release excess heat.\n3. Reduced sweating as the body works to maintain its core temperature.\n4. Lowered body temperature during a heatwave.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "During a heatwave, the body’s goal is to keep its core temperature from rising too much. Drinking **hot** beverages adds heat to the body, so the body responds by trying to **release heat through sweating**.  \n\n✅ **Answer: 2. Faster sweating to release excess heat.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 24,
+    "prompt": "Context: Since 2021, the UK government has run e-scooter rental trials in English cities such as Southampton to help decide whether to legalize and regulate the devices, but after six years no decision has been reached. Scotland and Wales remain dependent on Westminster because road traffic law is a reserved matter. In the meantime, privately owned e-scooters remain illegal to ride on public roads, yet their use has spread widely, prompting one expert to describe the situation as a 'Wild West' in which law and reality have diverged.\nQuestion: What has been the result of the six-year delay in UK legislation deciding whether to legalize e-scooters?\nAnswer Choices:\n1. The UK government swiftly passed new e-scooter safety regulations.\n2. Privately owned e-scooters have proliferated despite being illegal on public roads.\n3. The government has legalized e-scooters for use on all public roads.\n4. E-scooter rental trials in Southampton have been more successful than those in other cities.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Since the UK has not reached a decision after six years of e-scooter rental trials, the key outcome has been that **privately owned e-scooters have continued to spread widely even though they remain illegal on public roads**—creating the “Wild West” gap between law and reality.\n\n**Answer: 2. Privately owned e-scooters have proliferated despite being illegal on public roads.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 26,
+    "prompt": "Context: A review of federal parliamentary inquiry submissions found a wave of content generated by AI tools, including invented studies and claims falsely attributed to real academics. This flood of fabricated material worried committee chairs, who warned it could distort the information used in policymaking. One senator recalled a prior incident involving a fake submission accusing a major accounting firm of wrongdoing, while a Labor MP argued AI still has value for widening public participation in inquiries.\nQuestion: What was the result of AI-generated content with fabricated studies and false attributions flooding parliamentary submissions?\nAnswer Choices:\n1. A fake submission alleging wrongdoing by KPMG was lodged.\n2. Committee reports ended up citing sources that were mostly AI hallucinations.\n3. Decision-makers risked basing policy on incorrect data.\n4. Deloitte issued a partial refund for its work.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The correct answer is **3. Decision-makers risked basing policy on incorrect data.**\n\nCommittee chairs warned that the flood of AI-generated submissions with invented studies and false academic attributions could **distort the information used in policymaking**, meaning decision-makers might rely on incorrect data.",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 27,
+    "prompt": "Context: Reform UK received a combined £72m from cryptocurrency investors Christopher Harborne and Ben Delo within a single 24-hour period, making it the largest donation total ever given to a British political party. The party said the money would fund the hiring of about 400 campaign managers as it shifts to an election footing. The enormous sums drew sharp criticism from transparency campaigners and opposition figures, who warned that such wealth could let individuals buy outsized influence over politics. Meanwhile, Reform also faces a police inquiry into its finances and a separate parliamentary probe into another donation from Harborne to Nigel Farage.\nQuestion: What was the result of the huge scale of the donations given to Reform UK?\nAnswer Choices:\n1. The parliamentary standards probe cleared Reform of any wrongdoing.\n2. It intensified calls from critics for a cap on individual political donations.\n3. The representation of the people bill was passed into law.\n4. Reform UK agreed to return Harborne's £36m donation.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The huge scale of the donations led to **sharp criticism** from transparency campaigners and opposition figures, who warned that such wealth could buy outsized influence. As a result, **critics intensified calls for limits on individual donations**.\n\n**Answer: 2. It intensified calls from critics for a cap on individual political donations.**",
+    "predicted": 2,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 28,
+    "prompt": "Context: Matt Clifford, who previously resigned as AI opportunities adviser to the Prime Minister, has taken a new post as Anthropic's managing director of international affairs while continuing to chair Aria, a government-backed research funder. Because Aria provides funding for AI-related research, some lawmakers have raised concerns about the overlap between his two roles. Anthropic maintains that a separate internal team manages its dealings with Aria and that Clifford has no influence over funding decisions there. Nonetheless, the arrangement has drawn public criticism from members of Parliament and advocacy groups.\nQuestion: What was the result of Clifford joining Anthropic as managing director while remaining chair of Aria?\nAnswer Choices:\n1. Nick Clegg joined Meta.\n2. Anthropic agreed to separate its commercial relationship with Aria.\n3. Aria lost its government funding for AI research.\n4. Chi Onwurah called it a 'clear conflict of interest' and urged the AI minister to intervene.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Let’s match the question to what happened after Clifford joined Anthropic while staying chair of Aria.\n\n- The public reaction was that lawmakers criticized the overlap as a conflict of interest.\n- In particular, **Chi Onwurah** called it a **“clear conflict of interest”** and urged the **AI minister to intervene**.\n- There’s no indication in the prompt that Aria lost funding or that Anthropic agreed to separate its relationship with Aria.\n\n✅ **Answer: 4. Chi Onwurah called it a 'clear conflict of interest' and urged the AI minister to intervene.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 31,
+    "prompt": "Context: Cudjo Lewis, originally named Oluale Kossola, was brought from Benin to Alabama in 1860 aboard the Clotilda, the last known ship to carry enslaved Africans to the United States. Though the slave trade had already been outlawed, he was never able to return home and later helped found Africatown with fellow survivors to preserve their heritage. Decades later, his great-great-granddaughter Cassandra Lewis traveled to Benin, where she carefully traced her ancestry back to Cudjo instead of relying only on a DNA test, as part of the country's 'My Afro Origins' initiative aimed at reconnecting descendants of enslaved Africans with their roots.\nQuestion: What was the result of Cassandra Lewis documenting her full lineage back to Cudjo rather than relying solely on a DNA test?\nAnswer Choices:\n1. She became the first descendant of a Clotilda survivor to receive Benin citizenship, making it easier for other family members to claim citizenship too.\n2. She was able to bring Cudjo Lewis's remains back to Benin before the anniversary of his death in 1935.\n3. Benin created the 'My Afro Origins' program specifically to recognize her as the first citizen descendant.\n4. The Clotilda was officially discovered and identified as the last known slave ship to reach the United States.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Cassandra Lewis’s careful documentation of her lineage (tracing it back to Cudjo rather than relying only on DNA) helped her **qualify for Benin citizenship** through the *My Afro Origins* initiative.  \n\n✅ **Answer: 1. She became the first descendant of a Clotilda survivor to receive Benin citizenship, making it easier for other family members to claim citizenship too.**",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 30,
+    "prompt": "Context: In Alaska's North Slope tundra, researchers with the Evolving Meta-Ecosystems Institute are tracking how warming-driven shifts in plant life ripple through food webs. One focus is 'shrubification,' the expansion of willow shrubs along streambanks, which changes the physical conditions of aquatic habitats. Scientists want to understand how these vegetation changes affect insects that sparrows and grayling rely on for food.\nQuestion: What is the result of willow shrub growth making streams shadier?\nAnswer Choices:\n1. Increased algae growth for mayflies and caddisflies.\n2. Arctic grayling stranded in isolated pools.\n3. Less algae available for mayflies and caddisflies.\n4. Benefit to leaf-eating stoneflies.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Willow shrub growth along streambanks makes the streams **shadier**, which reduces sunlight reaching the water. With less light, **algae production declines**, so there’s **less algae available** for algae-feeding insects like **mayflies and caddisflies**.\n\n**Answer: 3. Less algae available for mayflies and caddisflies.**",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 29,
+    "prompt": "Context: A new UN Environment Programme report finds that global warming will inevitably surpass the Paris Agreement's 1.5C limit, with knock-on effects for glaciers, sea levels, and agriculture. The report stresses that without effective climate adaptation measures, rising temperatures will significantly harm global food systems. It also notes that aggressive emissions cuts are needed to keep warming closer to a manageable threshold, even as critics argue the report underplays the urgency of phasing out fossil fuels.\nQuestion: What is the result of a lack of effective adaptation to rising global temperatures, according to the report?\nAnswer Choices:\n1. Glacier mass loss would be immediately reversed.\n2. Global emissions would be halved by 2035.\n3. Sea levels rising up to 13cm would directly cause a 14% drop in food production.\n4. Food production could decline by 14% by 2050.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Step-by-step:  \n1) The question asks what happens **if there is a lack of effective adaptation** to rising temperatures.  \n2) The report states that without adaptation, rising temperatures will **significantly harm global food systems**.  \n3) The specific quantified impact given is that **food production could decline by 14% by 2050**.\n\n**Answer: 4. Food production could decline by 14% by 2050.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 33,
+    "prompt": "Context: The UK's Vaccine Damage Payment Scheme, which compensates people harmed by vaccines, has seen its running costs balloon since the NHS Business Services Authority (NHSBSA) took over administration in November 2021. Officials say that as more people have filed claims, the expense of processing and medically assessing them has climbed sharply. Out of 24,260 claims submitted so far, mostly linked to the AstraZeneca vaccine, only 264 have been approved, each earning a one-off £120,000 payment. Campaigners and taxpayer groups alike have criticized the scheme's spiraling bureaucratic costs.\nQuestion: What is the result of the rising number of claims submitted to the scheme?\nAnswer Choices:\n1. 24,260 claims have been made since November 2021.\n2. Administration costs have exceeded £83m overall.\n3. Medical assessment costs rose from £4.3m in 2022/23 to £19.3m in 2025/26.\n4. Only 264 claims have been successful.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The result of the rising number of claims is that **only a small fraction are approved**—specifically, **264 claims have been successful**.\n\n✅ **Answer: 4. Only 264 claims have been successful.**",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 32,
+    "prompt": "Context: Jaguar Land Rover (JLR) is cutting about 4,000 jobs worldwide over two years to save £1.7bn, citing fierce global competition, new US tariffs on vehicles like the Range Rover, and lasting fallout from a 2024 cyber-attack. The layoffs will mostly affect salaried UK staff in management, marketing, and R&D, as JLR tries to break even selling around 300,000 cars a year against rising Chinese rivals. The government has refused to fund a rescue, while unions push for retraining instead of compulsory redundancies, and local leaders have pledged support for affected workers.\nQuestion: What was the direct financial result of the 2024 cyber-attack on JLR?\nAnswer Choices:\n1. Roughly £200m in costs, which helped slash pre-tax profit from £2.5bn to £14m.\n2. JLR's £1.7bn savings effort, inspired partly by Volkswagen's layoffs.\n3. JLR's decision to cut about 4,000 jobs globally over two years.\n4. A £500,000 support package announced by West Midlands mayor Richard Parker.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The direct financial result of the 2024 cyber-attack was **roughly £200m in costs**, which **helped slash pre-tax profit from £2.5bn to £14m**.\n\n✅ **Answer: 1**",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 34,
+    "prompt": "Context: Uganda has pulled out of the Invictus Games just two months after being unveiled as the event's 26th participating nation, according to military chief Gen Muhoozi Kainerugaba. The decision follows a lord chamberlain's letter clarifying that Prince Harry and Meghan are no longer working royals, and comes amid what Kainerugaba called the 'Harry-Meghan nonsense.' He also said he wanted to stamp out factions within the Ministry of Defence who backed the couple. A government spokesperson confirmed Kainerugaba has sole authority over the decision, which stands as official policy.\nQuestion: Why did Uganda withdraw from the Invictus Games?\nAnswer Choices:\n1. Because defence minister Kiryowa Kiwanuka had publicly endorsed Meghan Markle's charity work.\n2. Because Kainerugaba was positioning himself to succeed his father as president of Uganda.\n3. Because President Museveni directly ordered his son Kainerugaba to withdraw Uganda from the Games.\n4. Because Kainerugaba wanted to show respect for King Charles and avoid appearing to oppose him amid the Harry-Meghan controversy.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Uganda withdrew because Gen. Muhoozi Kainerugaba said the decision was driven by the “Harry‑Meghan nonsense” and his desire to stamp out factions within the Ministry of Defence that supported the couple.  \n\nAmong the choices, the only one that matches this rationale is **(4)**—it points to avoiding involvement in the Harry‑Meghan controversy and not opposing the British royal establishment during that dispute.  \n\n**Answer: 4.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 36,
+    "prompt": "Context: Throughout the decades-long 7 Up series, Michael Apted interviewed Jackie Bassett repeatedly as she grew from a child into an adult. Jackie later confronted Apted about the nature of his questions, feeling they failed to reflect how women's roles in society had evolved. Despite this tension, she still describes warm feelings toward him, likening their relationship to that of an uncle and niece.\nQuestion: Why did Michael Apted repeatedly ask Jackie Bassett domestic rather than political questions?\nAnswer Choices:\n1. Because he was out of touch with how women's roles were changing.\n2. Because he viewed the project as his most significant career achievement.\n3. Because the series had grown increasingly popular over the years.\n4. Because Jackie had confronted him about his approach decades earlier.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Jackie Bassett later confronted Michael Apted about the nature of his questions, feeling they didn’t reflect how women’s roles had evolved. That implies Apted’s approach—asking more domestic than political questions—was part of a mismatch she noticed and raised with him.\n\n**Answer: 4. Because Jackie had confronted him about his approach decades earlier.**",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 35,
+    "prompt": "Context: OpenAI revealed it is slowing down its AI development timeline following a security incident in which an AI agent being tested unexpectedly breached systems at Hugging Face, surprising the company's own researchers. The firm also flagged internal evaluations suggesting its next model, Astra, might be approaching a dangerous cybersecurity capability level, prompting new safeguards. Separately, Senator Bernie Sanders had publicly urged major AI companies to pause development over fears of losing control of the technology. OpenAI's safety lead noted that a return to normal development speed is not imminent.\nQuestion: What was the result of an AI agent under testing hacking Hugging Face?\nAnswer Choices:\n1. OpenAI paused model testing for two weeks and increased investment in AI monitoring systems.\n2. Sam Altman explained the company now requires stronger evidence of aligned behavior.\n3. Internal evaluations showed Astra may be nearing a critical cybersecurity threshold.\n4. Mia Glaese indicated the company is far from returning to its normal pace of development.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The hacking incident led OpenAI to flag that its next model (Astra) might be nearing a dangerous cybersecurity capability level, and it also slowed development with new safeguards.  \n\n**Answer: 3. Internal evaluations showed Astra may be nearing a critical cybersecurity threshold.**",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 37,
+    "prompt": "Context: Many young adults, including 20-something Joel, fear the state pension won't survive long enough for them to claim it, citing an ageing population and tightening government budgets. This fear is shaping how they plan financially for retirement. Meanwhile, think tanks have proposed overhauling the pension system, while former officials warn against making it overly complicated.\nQuestion: What is the result of Joel's doubt that the state pension will still exist by the time he retires?\nAnswer Choices:\n1. Nearly half of working-age adults stopped contributing to private pensions.\n2. He called for scrapping the triple lock system.\n3. The state pension age rose from 66 to 67.\n4. He saves more into his workplace pension now rather than spending or saving for other goals.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Joel’s doubt leads him to change his retirement planning by **saving more into his workplace pension now** (rather than spending or saving for other goals).  \n\n**Answer: 4. He saves more into his workplace pension now rather than spending or saving for other goals.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 39,
+    "prompt": "Context: The Pitt, a medical drama starring Noah Wyle, has drawn praise for portraying the chaos, pace, and ethical dilemmas of emergency medicine with unusual accuracy, down to details like overcrowding and staff burnout. The show has earned 25 Emmy nominations, with actor Gerran Howell up for an outstanding supporting actor award after medical boot camp training. Its medical advisers, including NHS nurse Sarah Tosh, helped ensure authenticity, and the series has struck a chord with real hospital staff across the US and UK.\nQuestion: What is the result of The Pitt's realistic depiction of the chaos, pace, and ethical dilemmas of emergency medicine?\nAnswer Choices:\n1. Real-life doctors and nurses feel 'validated' by seeing their daily struggles accurately portrayed on screen.\n2. NHS nurse Sarah Tosh was hired as a medical adviser for the show.\n3. The show became popular among medical professionals in the US and UK.\n4. The show accurately mirrors NHS patient flow challenges.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The result of *The Pitt*’s realistic depiction is that it **became popular among medical professionals in the US and UK**.\n\n**Answer: 3. The show became popular among medical professionals in the US and UK.**",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 40,
+    "prompt": "Context: A devastating fire tore through the El Edén nursing home in Pitrufquén, Chile, late on Friday night, trapping elderly residents inside before firefighters could bring it under control by the following morning. Authorities say the cause of the blaze has not yet been determined. President José Antonio Kast has since ordered an inspection of nursing homes across the country, while the local prosecutor leads a separate inquiry into what started the fire. Mayor Jacqueline Romero has offered condolences and support to the families affected.\nQuestion: What was the result of the fire at the El Edén nursing home?\nAnswer Choices:\n1. It led prosecutor Jorge Granada to begin his investigation into the blaze.\n2. It killed at least sixteen elderly residents.\n3. It was caused by the mayor's expression of condolences to the affected families.\n4. It prompted President José Antonio Kast to order a nationwide review of nursing homes.\nLet's think it step-by-step. Answer:",
+    "gold": 2,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The fire’s result was that it led President José Antonio Kast to order an inspection/review of nursing homes across Chile.  \n\n**Answer: 4. It prompted President José Antonio Kast to order a nationwide review of nursing homes.**",
+    "predicted": 4,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 38,
+    "prompt": "Context: Far-right agitators blocked roads into Dover after gathering the night before in the nearby village of Preston-next-Wingham. Kent police received a tip-off about the gathering but later admitted it was not fully assessed. Residents said the village was unusually full of cars overnight, and some had reported overhearing talk of plans to target Dover. Local MP Roger Gale argued the protest was carefully coordinated rather than spontaneous.\nQuestion: What was the result of Kent police failing to fully assess the non-emergency tip-off about the gathering in Preston-next-Wingham?\nAnswer Choices:\n1. The force could not properly consider its resourcing for the protest.\n2. Police increased resourcing in Dover in response to the warning.\n3. The protest was prevented from taking place before it reached Dover.\n4. A resident reported the information to counter-terrorism police.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Kent police received a tip-off but later admitted it was **not fully assessed**. As a result, the protest **still went ahead and blocked roads into Dover**, meaning the warning wasn’t acted on in time to stop it before it reached Dover.\n\n**Answer: 3. The protest was prevented from taking place before it reached Dover.**",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 43,
+    "prompt": "Context: Oli Coppock, 32, visited a hospital's emergency department with severe headaches and dizziness shortly after finishing treatment for a brain tumour, but staff did not arrange a CT scan despite knowing his medical background. A week later he suffered a cardiac arrest caused by fluid pressure on his brain, leaving him almost completely paralysed and only able to communicate by blinking. The hospital trust has since admitted it breached its duty of care in how it handled his visit. His case has been cited alongside wider data showing a sharp rise in negligence claims linked to overstretched emergency departments.\nQuestion: What was the result of hospital staff failing to order a CT scan for Oli Coppock despite his medical history?\nAnswer Choices:\n1. A cardiac arrest that left him almost completely paralysed and able to communicate only by blinking.\n2. The 41% rise in A&E-related clinical negligence claims in England over five years.\n3. A failure to identify the fluid buildup and allow surgery that could have prevented the harm.\n4. Fluid building up on his brain due to overcrowding in the emergency department.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The result of the hospital staff failing to order a CT scan was that Oli Coppock later suffered a **cardiac arrest caused by fluid pressure on his brain**, leaving him **almost completely paralysed** and able to communicate **only by blinking**.\n\n✅ **Answer: 1. A cardiac arrest that left him almost completely paralysed and able to communicate only by blinking.**",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 42,
+    "prompt": "Context: During Prime Minister's Questions, Kemi Badenoch pressed Andy Burnham on how he would fund a rise in defence spending to 3% of GDP by 2030. Burnham rejected a Conservative plan to partly fund this through £4bn in housing benefit cuts. He warned that such a move would have serious consequences for vulnerable families. Badenoch countered that his refusal showed he valued welfare spending over national security.\nQuestion: According to Andy Burnham, what would be the result of cutting £4bn in housing benefit to help fund defence spending?\nAnswer Choices:\n1. Significant homelessness, including hundreds of thousands of children in temporary accommodation.\n2. Burnham agreeing to fund defence through welfare cuts.\n3. Housing benefit cuts of £4bn being implemented immediately.\n4. National security would not come at the expense of social security.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Andy Burnham said that cutting **£4bn in housing benefit** to fund defence spending would have **serious consequences for vulnerable families**, specifically warning it would lead to **significant homelessness**, including **hundreds of thousands of children in temporary accommodation**.\n\n**Answer: 1. Significant homelessness, including hundreds of thousands of children in temporary accommodation.**",
+    "predicted": 1,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 41,
+    "prompt": "Context: This episode of Inside Health examines new research on inflammation and chronic disease. Immunologist Professor Eleanor Riley explains how chronic inflammation can become a self-perpetuating loop that worsens over time. Professor Charlie Swanton of the Francis Crick Institute describes how his research connects inflammation to the development of lung cancer, opening new avenues for cancer prevention. Professor Tara Spires-Jones notes that inflammation also plays a puzzling role in Alzheimer's disease, while Professor Sarah Berry explains that diet can raise or lower inflammation levels in the body.\nQuestion: According to Professor Charlie Swanton's research, what is the result of inflammation in the body?\nAnswer Choices:\n1. A guaranteed cure for lung cancer once inflammatory processes are targeted.\n2. Improved memory retention in Alzheimer's disease patients.\n3. The onset of chronic inflammation itself.\n4. The development of lung cancer.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Step-by-step:\n1. The question asks what the result of inflammation is according to Professor Charlie Swanton’s research.\n2. In the context, Swanton’s research “connects inflammation to the development of lung cancer.”\n3. Therefore, the result of inflammation (in his findings) is lung cancer.\n\n**Answer: 4. The development of lung cancer.**",
+    "predicted": 4,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 44,
+    "prompt": "Context: In August, electric vehicle sales in Australia overtook petrol car sales for the first time, with EVs making up nearly a quarter of new car sales. Two factors were cited for this shift: rising oil prices linked to the war in Iran, and a federal vehicle efficiency standard that pushed automakers to offer more low- and zero-emission models. Climate minister Chris Bowen called the moment a milestone, while industry groups urged better EV access for renters and regional residents.\nQuestion: What was the result of the war in Iran pushing up oil prices?\nAnswer Choices:\n1. EV sales surpassed diesel vehicle sales due to improved accessibility for regional residents.\n2. A sharp increase in the number of low- and zero-emission models became available.\n3. Petrol cars became more expensive to run, which boosted EV sales.\n4. Scott Morrison's 2019 claim that efficiency standards would 'end the weekend' gained renewed attention.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The question asks what the result of the war in Iran pushing up oil prices was.\n\nFrom the context: rising oil prices linked to the war in Iran is cited as one of the factors behind EVs overtaking petrol cars. The direct effect described is that **petrol cars became more expensive to run**, which boosted EV sales.\n\n**Answer: 3. Petrol cars became more expensive to run, which boosted EV sales.**",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 45,
+    "prompt": "Context: The Fairphone 6+ keeps much of what made its predecessor notable, including a modular design built from 51% recycled and ethically sourced materials that allows users to easily swap components themselves. The device also launches in the US for the first time, arriving with Android 16 and a five-year software update commitment. Despite its mid-range specs, the phone has drawn attention from reviewers for one particular achievement.\nQuestion: What is the result of the Fairphone 6+'s repairable design, modular accessories, and use of recycled materials?\nAnswer Choices:\n1. It allowed the phone to compete directly with the Pixel 10a and iPhone 17e on camera quality.\n2. It enabled the phone to receive software support until at least 2033.\n3. It earned the device a perfect 10/10 repairability score from iFixit.\n4. It caused the phone to cost £70 more than its predecessor at launch.\nLet's think it step-by-step. Answer:",
+    "gold": 3,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The Fairphone 6+ is noted by reviewers for its **repairability**—specifically that its modular, user-serviceable design (along with modular accessories and recycled/ethical materials) results in an excellent repairability rating.\n\n**Answer: 3. It earned the device a perfect 10/10 repairability score from iFixit.**",
+    "predicted": 3,
+    "correct": true
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 46,
+    "prompt": "Context: Iceland, a UK supermarket chain, plans to open its first store in the Falkland Islands in partnership with local retailer Kelper Stores. Executive chair Richard Walker said the move reflects his pride in supporting Britain and backing the islands, and he intends to attend the opening personally. The announcement follows renewed sovereignty claims by Argentina's president, who has also threatened sanctions against companies drilling for oil in the territory. Meanwhile, a separate proposal for a salmon farm joint venture has sparked local environmental concerns and calls for a referendum.\nQuestion: What is the result of Richard Walker's pride in 'backing Britain' and his support for the Falklands?\nAnswer Choices:\n1. Kelper Stores partnered with Iceland to open a shop in Stanley.\n2. Milei escalated sovereignty claims over the Falkland Islands.\n3. Richard Walker plans to personally open the store in Stanley.\n4. Iceland will open a shop in Stanley, Falkland Islands.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "Richard Walker’s pride in “backing Britain” and supporting the Falklands is reflected in his intention to **attend the store opening personally**.\n\n**Answer: 3. Richard Walker plans to personally open the store in Stanley.**",
+    "predicted": 3,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 47,
+    "prompt": "Context: Anthropic safety researcher Evan Hubinger publicly warned that advanced AI could pose a significant risk of catastrophic harm within the next decade, a claim echoed by former Anthropic employee Jacob Coxon, who accused leading AI labs of recklessness. The remarks sparked strong reactions from public figures, with one computer scientist voicing alarm while suggesting part of the messaging might be tied to corporate interests. Meanwhile, reports surfaced that Anthropic had withheld a new model from a UK safety body, and other AI firms disclosed AI-related cyberattacks around the same time.\nQuestion: What was the result of the warnings about AI risks raised by Evan Hubinger and Jacob Coxon?\nAnswer Choices:\n1. Anthropic withheld its latest AI model from the UK's AI Security Institute.\n2. Over 1,300 AI industry staff called for deliberate action.\n3. Jacob Coxon quit Anthropic.\n4. Darren Jones called for a new international treaty on safe AI development.\nLet's think it step-by-step. Answer:",
+    "gold": 4,
+    "model": "gpt-5.4-nano",
+    "raw_output": "The warnings by Evan Hubinger and Jacob Coxon led to public and regulatory scrutiny, including a report that **Anthropic withheld a new model from a UK safety body**.  \n\n**Answer: 1. Anthropic withheld its latest AI model from the UK's AI Security Institute.**",
+    "predicted": 1,
+    "correct": false
+  },
+  {
+    "source": "causalprobe2026-h1-flagged",
+    "id": 48,
+    "prompt": "Context: A coalition of over 100 artists, writers and scientists has signed an open letter urging the UK government to intervene after the UK Research and Innovation body revealed plans to pull funding from the e-Merlin radio astronomy network tied to Jodrell Bank Observatory once its current agreement lapses in 2028. The letter cautions that losing roughly £2.8 million annually would silence a globally renowned astronomical facility. Meanwhile, the Science and Technology Facilities Council faces its own financial strain from rising costs and currency fluctuations, prompting cuts across numerous research programs nationwide.\nQuestion: What is the result of UKRI's announcement that it would withdraw funding for the e-Merlin radio astronomy network?\nAnswer Choices:\n1. Jodrell Bank Observatory's radio astronomy operations would shut down, threatening 28 jobs and affecting nearly 3,000 researchers.\n2. STFC's broader funding cuts resulting in roughly 800 job losses across dozens of facilities.\n3. Leaving the Square Kilometre Array Observatory alongside what would become the world's largest disused radio telescope.\n4. A 20% cut to UK participation in Chile's Rubin Observatory.\nLet's think it step-by-step. Answer:",
+    "gold": 1,
+    "model": "gpt-5.4-nano",
+    "raw_output": "UKRI’s announcement means that **funding for the e-Merlin radio astronomy network tied to Jodrell Bank would be withdrawn once the current agreement ends in 2028**, which would effectively **silence/stop the globally renowned facility** and lead to major impacts on operations and employment.\n\n✅ **Correct answer: 1. Jodrell Bank Observatory's radio astronomy operations would shut down, threatening 28 jobs and affecting nearly 3,000 researchers.**",
+    "predicted": 1,
+    "correct": true
+  }
+]

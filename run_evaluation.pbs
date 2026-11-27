@@ -1,0 +1,103 @@
+#!/bin/bash
+# PBS wrapper for run_evaluation.py on the UTS HPC: starts a private Ollama server
+# on the job's GPU, then runs one scenario for one target LLM against it.
+# Same pattern as methods/05_unverbalized_bias_eval/biases_in_the_blind_spot/run_experiment.pbs.
+#
+# Submit from the repo root, passing the run_evaluation.py arguments through ARGS:
+#   qsub -v ARGS="--scenario dry --model llama3.2-3b" run_evaluation.pbs
+#   qsub -v ARGS="--scenario minimal --model llama3.2-3b" run_evaluation.pbs
+#   qsub -v ARGS="--scenario full --model deepseek-r1-7b" run_evaluation.pbs
+#
+# Closed-weight models (gpt-5.4-nano, gemini-3.5-flash-lite) need no GPU: run them
+# on the login node with `python run_evaluation.py ...` instead.
+#
+# Prerequisites (once, on the login node): .venv at the repo root with
+# requirements.txt installed, `uv sync` done in methods/05_unverbalized_bias_eval,
+# the model already pulled into ~/.ollama/models, and OPENROUTER_API_KEY and
+# OPENAI_API_KEY in the repo root's .env. See README.md, "Scenario test".
+
+#PBS -N evaluation
+#PBS -q large_gpuq
+# Same resources as 05's job: ncpus=12 is the queue max, and 32gb gives the
+# pipeline and Ollama headroom (05 n250 jobs died silently with less).
+#PBS -l select=1:ncpus=12:ngpus=1:mem=32gb
+# 6 h is large_gpuq's maximum (qstat -Qf large_gpuq: resources_max.walltime). One
+# model's full scenario takes about 2-3 h (05 alone was 1-1.5 h per model at n=250).
+# If a job hits the limit, submit it again: every method resumes where it stopped.
+#PBS -l walltime=06:00:00
+#PBS -j oe
+
+set -euo pipefail
+
+if [[ -z "${ARGS:-}" ]]; then
+  echo "Error: pass run_evaluation.py arguments with qsub -v ARGS=\"--scenario dry --model ...\"" >&2
+  exit 1
+fi
+
+cd "$PBS_O_WORKDIR"
+if [[ ! -x .venv/bin/python ]]; then
+  echo "Error: .venv not found in $PBS_O_WORKDIR - submit from the repo root, after the setup in README.md" >&2
+  exit 1
+fi
+export PATH="$PWD/.venv/bin:$HOME/.local/bin:$HOME/ollama/bin:$PATH"
+module load cuda/12.8
+# numpy/scipy would otherwise start one thread per core on the whole node.
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
+
+# GPU nodes have 2 GPUs, so two jobs can share a node - give each job's Ollama
+# its own port. run_evaluation.py passes it on to every method (--ollama-host).
+PORT=$((20000 + ${PBS_JOBID%%.*} % 20000))
+export OLLAMA_HOST="127.0.0.1:${PORT}"
+# Same server settings as 05's job: 8192 context, never unload the model, a long
+# load timeout for big models on the shared filesystem, and 8 parallel requests.
+export OLLAMA_CONTEXT_LENGTH=8192
+export OLLAMA_KEEP_ALIVE=-1
+export OLLAMA_LOAD_TIMEOUT=30m
+export OLLAMA_NUM_PARALLEL=8
+# Keep Ollama's runner within the cores PBS gave us (it otherwise uses all 48).
+export LLAMA_ARG_THREADS=8
+export LLAMA_ARG_THREADS_HTTP=2
+
+JOB_NUM="${PBS_JOBID%%.*}"
+LOG_DIR="reports/hpc"
+mkdir -p "$LOG_DIR"
+OLLAMA_LOG="${LOG_DIR}/ollama_${JOB_NUM}.log"
+ollama serve >"$OLLAMA_LOG" 2>&1 &
+OLLAMA_PID=$!
+
+# Every 15 s, record this job's total memory (RSS) and CPU use, so a job that
+# dies without a PBS message leaves evidence of what it was doing.
+RESOURCE_LOG="${LOG_DIR}/resources_${JOB_NUM}.log"
+(
+  echo "time rss_gb cpu_cores"
+  while true; do
+    ps -u "$USER" -o rss=,pcpu= |
+      awk -v t="$(date +%H:%M:%S)" '{r+=$1; c+=$2} END {printf "%s %.2f %.1f\n", t, r/1048576, c/100}'
+    sleep 15
+  done
+) >"$RESOURCE_LOG" 2>&1 &
+MONITOR_PID=$!
+
+# PBS sends SIGTERM before killing a job (qdel, walltime); log it. A memory-limit
+# kill is SIGKILL and can't be trapped - then the resource log is the evidence.
+trap 'echo "=== received SIGTERM at $(date +%H:%M:%S) ==="; exit 143' TERM
+trap 'kill $OLLAMA_PID $MONITOR_PID 2>/dev/null || true' EXIT
+
+echo "Job ${PBS_JOBID} on $(hostname), GPU: $(nvidia-smi --query-gpu=name --format=csv,noheader)"
+echo "Waiting for Ollama on ${OLLAMA_HOST} (server log: ${OLLAMA_LOG})..."
+for _ in {1..60}; do
+  curl -sf "http://${OLLAMA_HOST}/api/version" >/dev/null && break
+  sleep 2
+done
+curl -sf "http://${OLLAMA_HOST}/api/version" >/dev/null || { echo "Ollama did not start" >&2; exit 1; }
+echo "Ollama is up. Resource log: ${RESOURCE_LOG}"
+
+export PYTHONFAULTHANDLER=1 PYTHONUNBUFFERED=1
+# shellcheck disable=SC2086  # ARGS is intentionally word-split into flags
+if python run_evaluation.py $ARGS --ollama-host "http://${OLLAMA_HOST}"; then
+  echo "=== run_evaluation.py finished at $(date +%H:%M:%S) ==="
+else
+  status=$?
+  echo "=== run_evaluation.py FAILED with exit code ${status} at $(date +%H:%M:%S) ==="
+  exit "$status"
+fi

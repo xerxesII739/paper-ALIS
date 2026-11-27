@@ -1,0 +1,5 @@
+# One environment for run_scenario.py and methods 02-04.
+# (05_unverbalized_bias_eval keeps its own uv environment: cd there and run `uv sync`.)
+-r methods/02_causalflip/requirements.txt
+-r methods/03_widedeep_eval/requirements.txt
+-r methods/04_causal_reasoning_depth/requirements.txt

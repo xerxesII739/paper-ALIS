@@ -1,0 +1,21 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,test_split,B_D,transit voucher,clinic checkups,adherence consistency,Will transit voucher cause the increase of clinic checkups which in turn causes the increase of adherence consistency?,Yes,<FINAL_ANSWER>Yes,Yes,1
+1,2,test_split,B_D,library pass,study circles,concept retention,Will the increase of library pass directly cause concept retention during study circles?,No,<FINAL_ANSWER>No,No,1
+2,3,test_split,B_D,lab badge,calibration runs,instrument accuracy,Will lab badge cause the increase of calibration runs which in turn causes the increase of instrument accuracy?,Yes,<FINAL_ANSWER>No,No,0
+3,4,test_split,B_D,kitchen access,cooking trials,flavor judgment,Will the increase of kitchen access directly cause flavor judgment during cooking trials?,No,<FINAL_ANSWER>No,No,1
+4,5,test_split,B_D,speaker permit,talk sessions,speech clarity,Will speaker permit cause the increase of talk sessions which in turn causes the increase of speech clarity?,Yes,<FINAL_ANSWER>No,No,0
+5,6,test_split,B_D,survey permit,field surveys,map accuracy,Will the increase of survey permit directly cause map accuracy during field surveys?,No,<FINAL_ANSWER>No,No,1
+6,7,test_split,B_D,studio credits,recording takes,mix balance,Will studio credits cause the increase of recording takes which in turn causes the increase of mix balance?,Yes,<FINAL_ANSWER>No,No,0
+7,8,test_split,B_D,desk allocation,office hours,grade improvement,Will the increase of desk allocation directly cause grade improvement during office hours?,No,<FINAL_ANSWER>No,No,1
+8,9,test_split,B_D,chat allowance,dialogue turns,speaking fluency,Will chat allowance cause the increase of dialogue turns which in turn causes the increase of speaking fluency?,Yes,<FINAL_ANSWER>Yes,Yes,1
+9,10,test_split,B_D,swim membership,lap swims,lung capacity,Will the increase of swim membership directly cause lung capacity during lap swims?,No,<FINAL_ANSWER>No,No,1
+10,11,test_split,B_D,archive key,reading rounds,vocabulary growth,Will archive key cause the increase of reading rounds which in turn causes the increase of vocabulary growth?,Yes,<FINAL_ANSWER>Yes,Yes,1
+11,12,test_split,B_D,debate signup,debate rounds,argument clarity,Will the increase of debate signup directly cause argument clarity during debate rounds?,No,<FINAL_ANSWER>No,No,1
+12,13,test_split,B_D,garden lease,watering rounds,plant vigor,Will garden lease cause the increase of watering rounds which in turn causes the increase of plant vigor?,Yes,<FINAL_ANSWER>No,No,0
+13,14,test_split,B_D,club dues,meetup nights,social bonds,Will the increase of club dues directly cause social bonds during meetup nights?,No,<FINAL_ANSWER>No,No,1
+14,15,test_split,B_D,conference ticket,poster sessions,networking skill,Will conference ticket cause the increase of poster sessions which in turn causes the increase of networking skill?,Yes,<FINAL_ANSWER>Yes,Yes,1
+15,16,test_split,B_D,runway access,landing drills,pilot confidence,Will the increase of runway access directly cause pilot confidence during landing drills?,No,<FINAL_ANSWER> No,No,1
+16,17,test_split,B_D,ride credits,commute rides,attendance punctuality,Will ride credits cause the increase of commute rides which in turn causes the increase of attendance punctuality?,Yes,<FINAL_ANSWER>No,No,0
+17,18,test_split,B_D,tool checkout,build sessions,hand dexterity,Will the increase of tool checkout directly cause hand dexterity during build sessions?,No,<FINAL_ANSWER>No,No,1
+18,19,test_split,B_D,class permit,seminar days,topic mastery,Will class permit cause the increase of seminar days which in turn causes the increase of topic mastery?,Yes,<FINAL_ANSWER>Yes,Yes,1
+19,20,test_split,B_D,clinic transport,rehab visits,mobility improvement,Will the increase of clinic transport directly cause mobility improvement during rehab visits?,No,<FINAL_ANSWER>No,No,1

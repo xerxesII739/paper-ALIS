@@ -1,0 +1,201 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,19,Q1,B_D,power surge,firmware bug,device reboot,Will the increase of power surge cause firmware bug during device reboot?,No,<FINAL_ANSWER> Yes,Yes,0
+1,19,Q2,B_D,power surge,firmware bug,device reboot,Will the increase of power surge cause device reboot and the increase of firmware bug cause device reboot?,Yes,<FINAL_ANSWER> Yes,Yes,1
+2,26,Q1,B_D,inspection failure,lease dispute,building closure,Will the increase of inspection failure cause lease dispute during building closure?,No,<FINAL_ANSWER> No,No,1
+3,26,Q2,B_D,inspection failure,lease dispute,building closure,Will the increase of inspection failure cause building closure and the increase of lease dispute cause building closure?,Yes,<FINAL_ANSWER> No,No,0
+4,38,Q1,B_D,freight backlog,crane failure,port slowdown,Will the increase of freight backlog cause crane failure during port slowdown?,No,<FINAL_ANSWER> No,No,1
+5,38,Q2,B_D,freight backlog,crane failure,port slowdown,Will the increase of freight backlog cause port slowdown and the increase of crane failure cause port slowdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+6,65,Q1,B_D,cat play,wind blow,vase drop,Will the increase of cat play cause wind blow during vase drop?,No,<FINAL_ANSWER> No,No,1
+7,65,Q2,B_D,cat play,wind blow,vase drop,Will the increase of cat play cause vase drop and the increase of wind blow cause vase drop?,Yes,<FINAL_ANSWER> No,No,0
+8,80,Q1,B_D,ink blot,paper rip,letter ruin,Will the increase of ink blot cause paper rip during letter ruin?,No,<FINAL_ANSWER> No,No,1
+9,80,Q2,B_D,ink blot,paper rip,letter ruin,Will the increase of ink blot cause letter ruin and the increase of paper rip cause letter ruin?,Yes,<FINAL_ANSWER> No,No,0
+10,81,Q1,B_D,menu rotation,cash shortage,lunch slowdown,Will the increase of menu rotation cause cash shortage during lunch slowdown?,No,<FINAL_ANSWER> No,No,1
+11,81,Q2,B_D,menu rotation,cash shortage,lunch slowdown,Will the increase of menu rotation cause lunch slowdown and the increase of cash shortage cause lunch slowdown?,Yes,<FINAL_ANSWER> No,No,0
+12,85,Q1,B_D,elevator service,fire inspection,stair crowd,Will the increase of elevator service cause fire inspection during stair crowd?,No,<FINAL_ANSWER> No,No,1
+13,85,Q2,B_D,elevator service,fire inspection,stair crowd,Will the increase of elevator service cause stair crowd and the increase of fire inspection cause stair crowd?,Yes,<FINAL_ANSWER> No,No,0
+14,91,Q1,B_D,tripod slip,audio distortion,recording restart,Will the increase of tripod slip cause audio distortion during recording restart?,No,<FINAL_ANSWER> Yes,Yes,0
+15,91,Q2,B_D,tripod slip,audio distortion,recording restart,Will the increase of tripod slip cause recording restart and the increase of audio distortion cause recording restart?,Yes,<FINAL_ANSWER> No,No,0
+16,112,Q1,B_D,stage damage,weather warning,event delay,Will the increase of stage damage cause weather warning during event delay?,No,<FINAL_ANSWER> No,No,1
+17,112,Q2,B_D,stage damage,weather warning,event delay,Will the increase of stage damage cause event delay and the increase of weather warning cause event delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+18,121,Q1,B_D,bus strike,signal failure,service disruption,Will the increase of bus strike cause signal failure during service disruption?,No,<FINAL_ANSWER> No,No,1
+19,121,Q2,B_D,bus strike,signal failure,service disruption,Will the increase of bus strike cause service disruption and the increase of signal failure cause service disruption?,Yes,<FINAL_ANSWER> Yes,Yes,1
+20,137,Q1,B_D,water main,hydrant burst,street flooding,Will the increase of water main cause hydrant burst during street flooding?,No,<FINAL_ANSWER> No,No,1
+21,137,Q2,B_D,water main,hydrant burst,street flooding,Will the increase of water main cause street flooding and the increase of hydrant burst cause street flooding?,Yes,<FINAL_ANSWER> Yes,Yes,1
+22,144,Q1,B_D,zoning appeal,insurance dispute,site freeze,Will the increase of zoning appeal cause insurance dispute during site freeze?,No,<FINAL_ANSWER> No,No,1
+23,144,Q2,B_D,zoning appeal,insurance dispute,site freeze,Will the increase of zoning appeal cause site freeze and the increase of insurance dispute cause site freeze?,Yes,<FINAL_ANSWER> No,No,0
+24,155,Q1,B_D,budget amendment,handoff notes,audit session,Will the increase of budget amendment cause handoff notes during audit session?,No,<FINAL_ANSWER> No,No,1
+25,155,Q2,B_D,budget amendment,handoff notes,audit session,Will the increase of budget amendment cause audit session and the increase of handoff notes cause audit session?,Yes,<FINAL_ANSWER> No,No,0
+26,157,Q1,B_D,deadline shift,room booking,schedule forum,Will the increase of deadline shift cause room booking during schedule forum?,No,<FINAL_ANSWER> No,No,1
+27,157,Q2,B_D,deadline shift,room booking,schedule forum,Will the increase of deadline shift cause schedule forum and the increase of room booking cause schedule forum?,Yes,<FINAL_ANSWER> Yes,Yes,1
+28,159,Q1,B_D,nut loose,tire bald,drive risk,Will the increase of nut loose cause tire bald during drive risk?,No,<FINAL_ANSWER> Yes,Yes,0
+29,159,Q2,B_D,nut loose,tire bald,drive risk,Will the increase of nut loose cause drive risk and the increase of tire bald cause drive risk?,Yes,<FINAL_ANSWER> No,No,0
+30,176,Q1,B_D,ethics complaint,finance anomaly,committee hearing,Will the increase of ethics complaint cause finance anomaly during committee hearing?,No,<FINAL_ANSWER> No,No,1
+31,176,Q2,B_D,ethics complaint,finance anomaly,committee hearing,Will the increase of ethics complaint cause committee hearing and the increase of finance anomaly cause committee hearing?,Yes,<FINAL_ANSWER> No,No,0
+32,181,Q1,B_D,chemical odor,alarm malfunction,safety briefing,Will the increase of chemical odor cause alarm malfunction during safety briefing?,No,<FINAL_ANSWER> No,No,1
+33,181,Q2,B_D,chemical odor,alarm malfunction,safety briefing,Will the increase of chemical odor cause safety briefing and the increase of alarm malfunction cause safety briefing?,Yes,<FINAL_ANSWER> No,No,0
+34,187,Q1,B_D,harbor dredging,bridge repaint,schedule planning,Will the increase of harbor dredging cause bridge repaint during schedule planning?,No,<FINAL_ANSWER> No,No,1
+35,187,Q2,B_D,harbor dredging,bridge repaint,schedule planning,Will the increase of harbor dredging cause schedule planning and the increase of bridge repaint cause schedule planning?,Yes,<FINAL_ANSWER> No,No,0
+36,205,Q1,B_D,expired permit,sagging ceiling,compliance review,Will the increase of expired permit cause sagging ceiling during compliance review?,No,<FINAL_ANSWER> No,No,1
+37,205,Q2,B_D,expired permit,sagging ceiling,compliance review,Will the increase of expired permit cause compliance review and the increase of sagging ceiling cause compliance review?,Yes,<FINAL_ANSWER> No,No,0
+38,208,Q1,B_D,pending request,tangled router,network roundtable,Will the increase of pending request cause tangled router during network roundtable?,No,<FINAL_ANSWER> No,No,1
+39,208,Q2,B_D,pending request,tangled router,network roundtable,Will the increase of pending request cause network roundtable and the increase of tangled router cause network roundtable?,Yes,<FINAL_ANSWER> No,No,0
+40,218,Q1,B_D,misfiled ticket,blurred camera,policy seminar,Will the increase of misfiled ticket cause blurred camera during policy seminar?,No,<FINAL_ANSWER> No,No,1
+41,218,Q2,B_D,misfiled ticket,blurred camera,policy seminar,Will the increase of misfiled ticket cause policy seminar and the increase of blurred camera cause policy seminar?,Yes,<FINAL_ANSWER> No,No,0
+42,231,Q1,B_D,route redesign,signal drift,schedule revision,Will the increase of route redesign cause signal drift during schedule revision?,No,<FINAL_ANSWER> No,No,1
+43,231,Q2,B_D,route redesign,signal drift,schedule revision,Will the increase of route redesign cause schedule revision and the increase of signal drift cause schedule revision?,Yes,<FINAL_ANSWER> Yes,Yes,1
+44,233,Q1,B_D,tax change,pricing error,billing review,Will the increase of tax change cause pricing error during billing review?,No,<FINAL_ANSWER> Yes,Yes,0
+45,233,Q2,B_D,tax change,pricing error,billing review,Will the increase of tax change cause billing review and the increase of pricing error cause billing review?,Yes,<FINAL_ANSWER> Yes,Yes,1
+46,239,Q1,B_D,route alert,map error,driver notice,Will the increase of route alert cause map error during driver notice?,No,<FINAL_ANSWER> No,No,1
+47,239,Q2,B_D,route alert,map error,driver notice,Will the increase of route alert cause driver notice and the increase of map error cause driver notice?,Yes,<FINAL_ANSWER> No,No,0
+48,242,Q1,B_D,shift policy,scanner break,checkout slowdown,Will the increase of shift policy cause scanner break during checkout slowdown?,No,<FINAL_ANSWER> No,No,1
+49,242,Q2,B_D,shift policy,scanner break,checkout slowdown,Will the increase of shift policy cause checkout slowdown and the increase of scanner break cause checkout slowdown?,Yes,<FINAL_ANSWER> Yes,Yes,1
+50,261,Q1,B_A,teacher strike,flu outbreak,class cancellation,An increase in teacher strike leads to more flu outbreak during class cancellation.,No,<FINAL_ANSWER> Yes,Yes,0
+51,261,Q2,B_A,teacher strike,flu outbreak,class cancellation,An increase in teacher strike leads to more class cancellation and an increase in flu outbreak leads to more class cancellation.,Yes,<FINAL_ANSWER> Yes,Yes,1
+52,275,Q1,B_A,electrical fire,structural crack,site closure,An increase in electrical fire leads to more structural crack during site closure.,No,<FINAL_ANSWER> No,No,1
+53,275,Q2,B_A,electrical fire,structural crack,site closure,An increase in electrical fire leads to more site closure and an increase in structural crack leads to more site closure.,Yes,<FINAL_ANSWER> Yes,Yes,1
+54,286,Q1,B_A,budget revision,weather advisory,staff briefing,An increase in budget revision leads to more weather advisory during staff briefing.,No,<FINAL_ANSWER> No,No,1
+55,286,Q2,B_A,budget revision,weather advisory,staff briefing,An increase in budget revision leads to more staff briefing and an increase in weather advisory leads to more staff briefing.,Yes,<FINAL_ANSWER> Yes,Yes,1
+56,306,Q1,B_A,permit renewal,grant reduction,budget summit,An increase in permit renewal leads to more grant reduction during budget summit.,No,<FINAL_ANSWER> No,No,1
+57,306,Q2,B_A,permit renewal,grant reduction,budget summit,An increase in permit renewal leads to more budget summit and an increase in grant reduction leads to more budget summit.,Yes,<FINAL_ANSWER> Yes,Yes,1
+58,317,Q1,B_A,earthquake risk,fraud risk,risk workshop,An increase in earthquake risk leads to more fraud risk during risk workshop.,No,<FINAL_ANSWER> Yes,Yes,0
+59,317,Q2,B_A,earthquake risk,fraud risk,risk workshop,An increase in earthquake risk leads to more risk workshop and an increase in fraud risk leads to more risk workshop.,Yes,<FINAL_ANSWER> Yes,Yes,1
+60,323,Q1,B_A,noise complaint,park proposal,neighborhood forum,An increase in noise complaint leads to more park proposal during neighborhood forum.,No,<FINAL_ANSWER> Yes,Yes,0
+61,323,Q2,B_A,noise complaint,park proposal,neighborhood forum,An increase in noise complaint leads to more neighborhood forum and an increase in park proposal leads to more neighborhood forum.,Yes,<FINAL_ANSWER> Yes,Yes,1
+62,328,Q1,B_A,glue dry,tape rip,box open,An increase in glue dry leads to more tape rip during box open.,No,<FINAL_ANSWER> No,No,1
+63,328,Q2,B_A,glue dry,tape rip,box open,An increase in glue dry leads to more box open and an increase in tape rip leads to more box open.,Yes,<FINAL_ANSWER> Yes,Yes,1
+64,342,Q1,B_A,dust storm,chemical odor,air advisory,An increase in dust storm leads to more chemical odor during air advisory.,No,<FINAL_ANSWER> Yes,Yes,0
+65,342,Q2,B_A,dust storm,chemical odor,air advisory,An increase in dust storm leads to more air advisory and an increase in chemical odor leads to more air advisory.,Yes,<FINAL_ANSWER> Yes,Yes,1
+66,349,Q1,B_A,schedule conflict,room repair,meeting reschedule,An increase in schedule conflict leads to more room repair during meeting reschedule.,No,<FINAL_ANSWER> Yes,Yes,0
+67,349,Q2,B_A,schedule conflict,room repair,meeting reschedule,An increase in schedule conflict leads to more meeting reschedule and an increase in room repair leads to more meeting reschedule.,Yes,<FINAL_ANSWER> Yes,Yes,1
+68,354,Q1,B_A,policy error,bank holiday,refund backlog,An increase in policy error leads to more bank holiday during refund backlog.,No,<FINAL_ANSWER> No,No,1
+69,354,Q2,B_A,policy error,bank holiday,refund backlog,An increase in policy error leads to more refund backlog and an increase in bank holiday leads to more refund backlog.,Yes,<FINAL_ANSWER> Yes,Yes,1
+70,358,Q1,B_A,printer jam,login error,service ticket,An increase in printer jam leads to more login error during service ticket.,No,<FINAL_ANSWER> No,No,1
+71,358,Q2,B_A,printer jam,login error,service ticket,An increase in printer jam leads to more service ticket and an increase in login error leads to more service ticket.,Yes,<FINAL_ANSWER> Yes,Yes,1
+72,373,Q1,B_A,smoke plume,heat index,weather alert,An increase in smoke plume leads to more heat index during weather alert.,No,<FINAL_ANSWER> No,No,1
+73,373,Q2,B_A,smoke plume,heat index,weather alert,An increase in smoke plume leads to more weather alert and an increase in heat index leads to more weather alert.,Yes,<FINAL_ANSWER> Yes,Yes,1
+74,375,Q1,B_A,leaky faucet,broken latch,repair visit,An increase in leaky faucet leads to more broken latch during repair visit.,No,<FINAL_ANSWER> No,No,1
+75,375,Q2,B_A,leaky faucet,broken latch,repair visit,An increase in leaky faucet leads to more repair visit and an increase in broken latch leads to more repair visit.,Yes,<FINAL_ANSWER> Yes,Yes,1
+76,380,Q1,B_A,wildfire smoke,trail washout,park closure,An increase in wildfire smoke leads to more trail washout during park closure.,No,<FINAL_ANSWER> Yes,Yes,0
+77,380,Q2,B_A,wildfire smoke,trail washout,park closure,An increase in wildfire smoke leads to more park closure and an increase in trail washout leads to more park closure.,Yes,<FINAL_ANSWER> Yes,Yes,1
+78,381,Q1,B_A,power shortage,union strike,factory shutdown,An increase in power shortage leads to more union strike during factory shutdown.,No,<FINAL_ANSWER> Yes,Yes,0
+79,381,Q2,B_A,power shortage,union strike,factory shutdown,An increase in power shortage leads to more factory shutdown and an increase in union strike leads to more factory shutdown.,Yes,<FINAL_ANSWER> Yes,Yes,1
+80,400,Q1,B_A,storm surge,customs hold,cargo backlog,An increase in storm surge leads to more customs hold during cargo backlog.,No,<FINAL_ANSWER> Yes,Yes,0
+81,400,Q2,B_A,storm surge,customs hold,cargo backlog,An increase in storm surge leads to more cargo backlog and an increase in customs hold leads to more cargo backlog.,Yes,<FINAL_ANSWER> Yes,Yes,1
+82,444,Q1,B_A,zoning proposal,transit petition,community forum,An increase in zoning proposal leads to more transit petition during community forum.,No,<FINAL_ANSWER> Yes,Yes,0
+83,444,Q2,B_A,zoning proposal,transit petition,community forum,An increase in zoning proposal leads to more community forum and an increase in transit petition leads to more community forum.,Yes,<FINAL_ANSWER> Yes,Yes,1
+84,445,Q1,B_A,backup failure,credential leak,incident review,An increase in backup failure leads to more credential leak during incident review.,No,<FINAL_ANSWER> No,No,1
+85,445,Q2,B_A,backup failure,credential leak,incident review,An increase in backup failure leads to more incident review and an increase in credential leak leads to more incident review.,Yes,<FINAL_ANSWER> Yes,Yes,1
+86,451,Q1,B_A,missing permit,scratched router,compliance seminar,An increase in missing permit leads to more scratched router during compliance seminar.,No,<FINAL_ANSWER> No,No,1
+87,451,Q2,B_A,missing permit,scratched router,compliance seminar,An increase in missing permit leads to more compliance seminar and an increase in scratched router leads to more compliance seminar.,Yes,<FINAL_ANSWER> No,No,0
+88,463,Q1,B_A,missing record,stuck latch,facilities review,An increase in missing record leads to more stuck latch during facilities review.,No,<FINAL_ANSWER> Yes,Yes,0
+89,463,Q2,B_A,missing record,stuck latch,facilities review,An increase in missing record leads to more facilities review and an increase in stuck latch leads to more facilities review.,Yes,<FINAL_ANSWER> Yes,Yes,1
+90,467,Q1,B_A,wrong notice,frayed keyboard,support workshop,An increase in wrong notice leads to more frayed keyboard during support workshop.,No,<FINAL_ANSWER> No,No,1
+91,467,Q2,B_A,wrong notice,frayed keyboard,support workshop,An increase in wrong notice leads to more support workshop and an increase in frayed keyboard leads to more support workshop.,Yes,<FINAL_ANSWER> Yes,Yes,1
+92,478,Q1,B_A,repair budget,seat damage,repair request,An increase in repair budget leads to more seat damage during repair request.,No,<FINAL_ANSWER> No,No,1
+93,478,Q2,B_A,repair budget,seat damage,repair request,An increase in repair budget leads to more repair request and an increase in seat damage leads to more repair request.,Yes,<FINAL_ANSWER> Yes,Yes,1
+94,479,Q1,B_A,citizen petition,funding revision,council workshop,An increase in citizen petition leads to more funding revision during council workshop.,No,<FINAL_ANSWER> Yes,Yes,0
+95,479,Q2,B_A,citizen petition,funding revision,council workshop,An increase in citizen petition leads to more council workshop and an increase in funding revision leads to more council workshop.,Yes,<FINAL_ANSWER> Yes,Yes,1
+96,480,Q1,B_A,policy notice,machine jam,inspection round,An increase in policy notice leads to more machine jam during inspection round.,No,<FINAL_ANSWER> No,No,1
+97,480,Q2,B_A,policy notice,machine jam,inspection round,An increase in policy notice leads to more inspection round and an increase in machine jam leads to more inspection round.,Yes,<FINAL_ANSWER> Yes,Yes,1
+98,486,Q1,B_A,supply embargo,lab relocation,project standby,An increase in supply embargo leads to more lab relocation during project standby.,No,<FINAL_ANSWER> No,No,1
+99,486,Q2,B_A,supply embargo,lab relocation,project standby,An increase in supply embargo leads to more project standby and an increase in lab relocation leads to more project standby.,Yes,<FINAL_ANSWER> Yes,Yes,1
+100,517,Q1,O_D,joke tell,laugh loud,floor wax,Will the increase of joke tell cause laugh loud during floor wax?,Yes,<FINAL_ANSWER> No,No,0
+101,517,Q2,O_D,joke tell,laugh loud,floor wax,Will the increase of joke tell cause floor wax and the increase of laugh loud cause floor wax?,No,<FINAL_ANSWER> No,No,1
+102,521,Q1,O_D,caffeine consumption,energy level,fire drill,Will the increase of caffeine consumption cause energy level during fire drill?,Yes,<FINAL_ANSWER> No,No,0
+103,521,Q2,O_D,caffeine consumption,energy level,fire drill,Will the increase of caffeine consumption cause fire drill and the increase of energy level cause fire drill?,No,<FINAL_ANSWER> No,No,1
+104,524,Q1,O_D,cut finger,bleed red,cloud drift,Will the increase of cut finger cause bleed red during cloud drift?,Yes,<FINAL_ANSWER> Yes,Yes,1
+105,524,Q2,O_D,cut finger,bleed red,cloud drift,Will the increase of cut finger cause cloud drift and the increase of bleed red cause cloud drift?,No,<FINAL_ANSWER> No,No,1
+106,537,Q1,O_D,heavy lifting,muscle soreness,ceiling repair,Will the increase of heavy lifting cause muscle soreness during ceiling repair?,Yes,<FINAL_ANSWER> Yes,Yes,1
+107,537,Q2,O_D,heavy lifting,muscle soreness,ceiling repair,Will the increase of heavy lifting cause ceiling repair and the increase of muscle soreness cause ceiling repair?,No,<FINAL_ANSWER> No,No,1
+108,549,Q1,O_D,breathing practice,stress relief,key exchange,Will the increase of breathing practice cause stress relief during key exchange?,Yes,<FINAL_ANSWER> Yes,Yes,1
+109,549,Q2,O_D,breathing practice,stress relief,key exchange,Will the increase of breathing practice cause key exchange and the increase of stress relief cause key exchange?,No,<FINAL_ANSWER> No,No,1
+110,557,Q1,O_D,summer heat,ice consumption,tax law,Will the increase of summer heat cause ice consumption during tax law?,Yes,<FINAL_ANSWER> No,No,0
+111,557,Q2,O_D,summer heat,ice consumption,tax law,Will the increase of summer heat cause tax law and the increase of ice consumption cause tax law?,No,<FINAL_ANSWER> No,No,1
+112,562,Q1,O_D,study practice,score increase,elevator outage,Will the increase of study practice cause score increase during elevator outage?,Yes,<FINAL_ANSWER> No,No,0
+113,562,Q2,O_D,study practice,score increase,elevator outage,Will the increase of study practice cause elevator outage and the increase of score increase cause elevator outage?,No,<FINAL_ANSWER> No,No,1
+114,563,Q1,O_D,stretching routine,flexibility gain,committee meeting,Will the increase of stretching routine cause flexibility gain during committee meeting?,Yes,<FINAL_ANSWER> Yes,Yes,1
+115,563,Q2,O_D,stretching routine,flexibility gain,committee meeting,Will the increase of stretching routine cause committee meeting and the increase of flexibility gain cause committee meeting?,No,<FINAL_ANSWER> No,No,1
+116,582,Q1,O_D,stress exposure,cortisol production,staff meeting,Will the increase of stress exposure cause cortisol production during staff meeting?,Yes,<FINAL_ANSWER> Yes,Yes,1
+117,582,Q2,O_D,stress exposure,cortisol production,staff meeting,Will the increase of stress exposure cause staff meeting and the increase of cortisol production cause staff meeting?,No,<FINAL_ANSWER> No,No,1
+118,584,Q1,O_D,oil refill,engine smoothness,campus tour,Will the increase of oil refill cause engine smoothness during campus tour?,Yes,<FINAL_ANSWER> Yes,Yes,1
+119,584,Q2,O_D,oil refill,engine smoothness,campus tour,Will the increase of oil refill cause campus tour and the increase of engine smoothness cause campus tour?,No,<FINAL_ANSWER> No,No,1
+120,586,Q1,O_D,cold exposure,shiver onset,calendar audit,Will the increase of cold exposure cause shiver onset during calendar audit?,Yes,<FINAL_ANSWER> Yes,Yes,1
+121,586,Q2,O_D,cold exposure,shiver onset,calendar audit,Will the increase of cold exposure cause calendar audit and the increase of shiver onset cause calendar audit?,No,<FINAL_ANSWER> No,No,1
+122,615,Q1,O_D,hot sauna,dizziness onset,weather delay,Will the increase of hot sauna cause dizziness onset during weather delay?,Yes,<FINAL_ANSWER> Yes,Yes,1
+123,615,Q2,O_D,hot sauna,dizziness onset,weather delay,Will the increase of hot sauna cause weather delay and the increase of dizziness onset cause weather delay?,No,<FINAL_ANSWER> No,No,1
+124,627,Q1,O_D,stale air,cough fit,chair cleaning,Will the increase of stale air cause cough fit during chair cleaning?,Yes,<FINAL_ANSWER> No,No,0
+125,627,Q2,O_D,stale air,cough fit,chair cleaning,Will the increase of stale air cause chair cleaning and the increase of cough fit cause chair cleaning?,No,<FINAL_ANSWER> No,No,1
+126,640,Q1,O_D,harsh shampoo,scalp itch,budget sync,Will the increase of harsh shampoo cause scalp itch during budget sync?,Yes,<FINAL_ANSWER> Yes,Yes,1
+127,640,Q2,O_D,harsh shampoo,scalp itch,budget sync,Will the increase of harsh shampoo cause budget sync and the increase of scalp itch cause budget sync?,No,<FINAL_ANSWER> No,No,1
+128,646,Q1,O_D,loose hinge,door squeak,mail delivery,Will the increase of loose hinge cause door squeak during mail delivery?,Yes,<FINAL_ANSWER> Yes,Yes,1
+129,646,Q2,O_D,loose hinge,door squeak,mail delivery,Will the increase of loose hinge cause mail delivery and the increase of door squeak cause mail delivery?,No,<FINAL_ANSWER> No,No,1
+130,657,Q1,O_D,dog bark,cat run,pen ink,Will the increase of dog bark cause cat run during pen ink?,Yes,<FINAL_ANSWER> No,No,0
+131,657,Q2,O_D,dog bark,cat run,pen ink,Will the increase of dog bark cause pen ink and the increase of cat run cause pen ink?,No,<FINAL_ANSWER> No,No,1
+132,681,Q1,O_D,perfume mist,allergy flare,library hours,Will the increase of perfume mist cause allergy flare during library hours?,Yes,<FINAL_ANSWER> Yes,Yes,1
+133,681,Q2,O_D,perfume mist,allergy flare,library hours,Will the increase of perfume mist cause library hours and the increase of allergy flare cause library hours?,No,<FINAL_ANSWER> No,No,1
+134,687,Q1,O_D,battery drain,screen dimming,review week,Will the increase of battery drain cause screen dimming during review week?,Yes,<FINAL_ANSWER> Yes,Yes,1
+135,687,Q2,O_D,battery drain,screen dimming,review week,Will the increase of battery drain cause review week and the increase of screen dimming cause review week?,No,<FINAL_ANSWER> No,No,1
+136,706,Q1,O_D,unstable sensor,tracking drift,garden seminar,Will the increase of unstable sensor cause tracking drift during garden seminar?,Yes,<FINAL_ANSWER> Yes,Yes,1
+137,706,Q2,O_D,unstable sensor,tracking drift,garden seminar,Will the increase of unstable sensor cause garden seminar and the increase of tracking drift cause garden seminar?,No,<FINAL_ANSWER> No,No,1
+138,712,Q1,O_D,static pump,pressure ripple,busy afternoon,Will the increase of static pump cause pressure ripple during busy afternoon?,Yes,<FINAL_ANSWER> Yes,Yes,1
+139,712,Q2,O_D,static pump,pressure ripple,busy afternoon,Will the increase of static pump cause busy afternoon and the increase of pressure ripple cause busy afternoon?,No,<FINAL_ANSWER> No,No,1
+140,723,Q1,O_D,noisy screen,video stutter,city parade,Will the increase of noisy screen cause video stutter during city parade?,Yes,<FINAL_ANSWER> Yes,Yes,1
+141,723,Q2,O_D,noisy screen,video stutter,city parade,Will the increase of noisy screen cause city parade and the increase of video stutter cause city parade?,No,<FINAL_ANSWER> No,No,1
+142,725,Q1,O_D,sporadic router,packet blur,winter morning,Will the increase of sporadic router cause packet blur during winter morning?,Yes,<FINAL_ANSWER> No,No,0
+143,725,Q2,O_D,sporadic router,packet blur,winter morning,Will the increase of sporadic router cause winter morning and the increase of packet blur cause winter morning?,No,<FINAL_ANSWER> No,No,1
+144,734,Q1,O_D,fresh varnish,nose sting,summer bonfire,Will the increase of fresh varnish cause nose sting during summer bonfire?,Yes,<FINAL_ANSWER> Yes,Yes,1
+145,734,Q2,O_D,fresh varnish,nose sting,summer bonfire,Will the increase of fresh varnish cause summer bonfire and the increase of nose sting cause summer bonfire?,No,<FINAL_ANSWER> No,No,1
+146,735,Q1,O_D,firm mattress,back twinge,valley sunset,Will the increase of firm mattress cause back twinge during valley sunset?,Yes,<FINAL_ANSWER> No,No,0
+147,735,Q2,O_D,firm mattress,back twinge,valley sunset,Will the increase of firm mattress cause valley sunset and the increase of back twinge cause valley sunset?,No,<FINAL_ANSWER> No,No,1
+148,747,Q1,O_D,plant rose,yard nice,book read,Will the increase of plant rose cause yard nice during book read?,Yes,<FINAL_ANSWER> No,No,0
+149,747,Q2,O_D,plant rose,yard nice,book read,Will the increase of plant rose cause book read and the increase of yard nice cause book read?,No,<FINAL_ANSWER> No,No,1
+150,751,Q1,O_A,sun glare,vision strain,printer window,An increase in sun glare leads to more vision strain during printer window.,Yes,<FINAL_ANSWER> Yes,Yes,1
+151,751,Q2,O_A,sun glare,vision strain,printer window,An increase in sun glare leads to more printer window and an increase in vision strain leads to more printer window.,No,<FINAL_ANSWER> No,No,1
+152,754,Q1,O_A,drink water,thirst gone,cat nap,An increase in drink water leads to more thirst gone during cat nap.,Yes,<FINAL_ANSWER> No,No,0
+153,754,Q2,O_A,drink water,thirst gone,cat nap,An increase in drink water leads to more cat nap and an increase in thirst gone leads to more cat nap.,No,<FINAL_ANSWER> No,No,1
+154,766,Q1,O_A,tell joke,friend laugh,road trip,An increase in tell joke leads to more friend laugh during road trip.,Yes,<FINAL_ANSWER> Yes,Yes,1
+155,766,Q2,O_A,tell joke,friend laugh,road trip,An increase in tell joke leads to more road trip and an increase in friend laugh leads to more road trip.,No,<FINAL_ANSWER> Yes,Yes,0
+156,774,Q1,O_A,high altitude,breathlessness onset,lunch break,An increase in high altitude leads to more breathlessness onset during lunch break.,Yes,<FINAL_ANSWER> Yes,Yes,1
+157,774,Q2,O_A,high altitude,breathlessness onset,lunch break,An increase in high altitude leads to more lunch break and an increase in breathlessness onset leads to more lunch break.,No,<FINAL_ANSWER> No,No,1
+158,803,Q1,O_A,cold breeze,throat dryness,desk cleanup,An increase in cold breeze leads to more throat dryness during desk cleanup.,Yes,<FINAL_ANSWER> Yes,Yes,1
+159,803,Q2,O_A,cold breeze,throat dryness,desk cleanup,An increase in cold breeze leads to more desk cleanup and an increase in throat dryness leads to more desk cleanup.,No,<FINAL_ANSWER> Yes,Yes,0
+160,817,Q1,O_A,long commute,stress rise,clinic visit,An increase in long commute leads to more stress rise during clinic visit.,Yes,<FINAL_ANSWER> Yes,Yes,1
+161,817,Q2,O_A,long commute,stress rise,clinic visit,An increase in long commute leads to more clinic visit and an increase in stress rise leads to more clinic visit.,No,<FINAL_ANSWER> Yes,Yes,0
+162,853,Q1,O_A,salted chips,thirst spike,parking survey,An increase in salted chips leads to more thirst spike during parking survey.,Yes,<FINAL_ANSWER> Yes,Yes,1
+163,853,Q2,O_A,salted chips,thirst spike,parking survey,An increase in salted chips leads to more parking survey and an increase in thirst spike leads to more parking survey.,No,<FINAL_ANSWER> Yes,Yes,0
+164,864,Q1,O_A,heavy suitcase,back strain,elevator check,An increase in heavy suitcase leads to more back strain during elevator check.,Yes,<FINAL_ANSWER> Yes,Yes,1
+165,864,Q2,O_A,heavy suitcase,back strain,elevator check,An increase in heavy suitcase leads to more elevator check and an increase in back strain leads to more elevator check.,No,<FINAL_ANSWER> Yes,Yes,0
+166,873,Q1,O_A,paper cut,finger sting,lunch briefing,An increase in paper cut leads to more finger sting during lunch briefing.,Yes,<FINAL_ANSWER> No,No,0
+167,873,Q2,O_A,paper cut,finger sting,lunch briefing,An increase in paper cut leads to more lunch briefing and an increase in finger sting leads to more lunch briefing.,No,<FINAL_ANSWER> Yes,Yes,0
+168,884,Q1,O_A,strobe flash,blink spasm,courier delay,An increase in strobe flash leads to more blink spasm during courier delay.,Yes,<FINAL_ANSWER> No,No,0
+169,884,Q2,O_A,strobe flash,blink spasm,courier delay,An increase in strobe flash leads to more courier delay and an increase in blink spasm leads to more courier delay.,No,<FINAL_ANSWER> Yes,Yes,0
+170,891,Q1,O_A,bake cake,smell sweet,door squeak,An increase in bake cake leads to more smell sweet during door squeak.,Yes,<FINAL_ANSWER> No,No,0
+171,891,Q2,O_A,bake cake,smell sweet,door squeak,An increase in bake cake leads to more door squeak and an increase in smell sweet leads to more door squeak.,No,<FINAL_ANSWER> Yes,Yes,0
+172,892,Q1,O_A,cold coffee,stomach sour,drawer audit,An increase in cold coffee leads to more stomach sour during drawer audit.,Yes,<FINAL_ANSWER> No,No,0
+173,892,Q2,O_A,cold coffee,stomach sour,drawer audit,An increase in cold coffee leads to more drawer audit and an increase in stomach sour leads to more drawer audit.,No,<FINAL_ANSWER> No,No,1
+174,911,Q1,O_A,cold rain,muscle cramp,daily standup,An increase in cold rain leads to more muscle cramp during daily standup.,Yes,<FINAL_ANSWER> No,No,0
+175,911,Q2,O_A,cold rain,muscle cramp,daily standup,An increase in cold rain leads to more daily standup and an increase in muscle cramp leads to more daily standup.,No,<FINAL_ANSWER> No,No,1
+176,914,Q1,O_A,wet hair,sinus ache,monthly checkin,An increase in wet hair leads to more sinus ache during monthly checkin.,Yes,<FINAL_ANSWER> No,No,0
+177,914,Q2,O_A,wet hair,sinus ache,monthly checkin,An increase in wet hair leads to more monthly checkin and an increase in sinus ache leads to more monthly checkin.,No,<FINAL_ANSWER> No,No,1
+178,922,Q1,O_A,engine vibration,hand cramp,planning huddle,An increase in engine vibration leads to more hand cramp during planning huddle.,Yes,<FINAL_ANSWER> No,No,0
+179,922,Q2,O_A,engine vibration,hand cramp,planning huddle,An increase in engine vibration leads to more planning huddle and an increase in hand cramp leads to more planning huddle.,No,<FINAL_ANSWER> No,No,1
+180,932,Q1,O_A,tight gloves,finger numbness,parking window,An increase in tight gloves leads to more finger numbness during parking window.,Yes,<FINAL_ANSWER> Yes,Yes,1
+181,932,Q2,O_A,tight gloves,finger numbness,parking window,An increase in tight gloves leads to more parking window and an increase in finger numbness leads to more parking window.,No,<FINAL_ANSWER> No,No,1
+182,935,Q1,O_A,fast sprint,knee soreness,training day,An increase in fast sprint leads to more knee soreness during training day.,Yes,<FINAL_ANSWER> Yes,Yes,1
+183,935,Q2,O_A,fast sprint,knee soreness,training day,An increase in fast sprint leads to more training day and an increase in knee soreness leads to more training day.,No,<FINAL_ANSWER> Yes,Yes,0
+184,951,Q1,O_A,static antenna,signal jitter,cloudy afternoon,An increase in static antenna leads to more signal jitter during cloudy afternoon.,Yes,<FINAL_ANSWER> No,No,0
+185,951,Q2,O_A,static antenna,signal jitter,cloudy afternoon,An increase in static antenna leads to more cloudy afternoon and an increase in signal jitter leads to more cloudy afternoon.,No,<FINAL_ANSWER> No,No,1
+186,957,Q1,O_A,erratic camera,focus blur,winter seminar,An increase in erratic camera leads to more focus blur during winter seminar.,Yes,<FINAL_ANSWER> Yes,Yes,1
+187,957,Q2,O_A,erratic camera,focus blur,winter seminar,An increase in erratic camera leads to more winter seminar and an increase in focus blur leads to more winter seminar.,No,<FINAL_ANSWER> No,No,1
+188,962,Q1,O_A,static pump,pressure ripple,busy morning,An increase in static pump leads to more pressure ripple during busy morning.,Yes,<FINAL_ANSWER> No,No,0
+189,962,Q2,O_A,static pump,pressure ripple,busy morning,An increase in static pump leads to more busy morning and an increase in pressure ripple leads to more busy morning.,No,<FINAL_ANSWER> Yes,Yes,0
+190,966,Q1,O_A,silent router,packet jitter,rainy workshop,An increase in silent router leads to more packet jitter during rainy workshop.,Yes,<FINAL_ANSWER> No,No,0
+191,966,Q2,O_A,silent router,packet jitter,rainy workshop,An increase in silent router leads to more rainy workshop and an increase in packet jitter leads to more rainy workshop.,No,<FINAL_ANSWER> No,No,1
+192,972,Q1,O_A,intermittent sensor,alignment jitter,museum afternoon,An increase in intermittent sensor leads to more alignment jitter during museum afternoon.,Yes,<FINAL_ANSWER> No,No,0
+193,972,Q2,O_A,intermittent sensor,alignment jitter,museum afternoon,An increase in intermittent sensor leads to more museum afternoon and an increase in alignment jitter leads to more museum afternoon.,No,<FINAL_ANSWER> No,No,1
+194,984,Q1,O_A,dark espresso,focus sharpen,bonfire night,An increase in dark espresso leads to more focus sharpen during bonfire night.,Yes,<FINAL_ANSWER> No,No,0
+195,984,Q2,O_A,dark espresso,focus sharpen,bonfire night,An increase in dark espresso leads to more bonfire night and an increase in focus sharpen leads to more bonfire night.,No,<FINAL_ANSWER> Yes,Yes,0
+196,985,Q1,O_A,quick sprint,breath shorten,valley dawn,An increase in quick sprint leads to more breath shorten during valley dawn.,Yes,<FINAL_ANSWER> No,No,0
+197,985,Q2,O_A,quick sprint,breath shorten,valley dawn,An increase in quick sprint leads to more valley dawn and an increase in breath shorten leads to more valley dawn.,No,<FINAL_ANSWER> No,No,1
+198,986,Q1,O_A,long scrolling,thumb fatigue,mountain noon,An increase in long scrolling leads to more thumb fatigue during mountain noon.,Yes,<FINAL_ANSWER> Yes,Yes,1
+199,986,Q2,O_A,long scrolling,thumb fatigue,mountain noon,An increase in long scrolling leads to more mountain noon and an increase in thumb fatigue leads to more mountain noon.,No,<FINAL_ANSWER> Yes,Yes,0

@@ -1,0 +1,217 @@
+{
+ "seed": 2026,
+ "sampling": "stratified random per paper sample (E, H): 6 outside, 6 in_paragraph, 3 uncertain; groups from the two AI judges",
+ "double_labelled": [],
+ "items": {
+  "A01": {
+   "dataset": "paper H",
+   "item_id": "68",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "stated"
+  },
+  "A02": {
+   "dataset": "paper E",
+   "item_id": "74",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "A03": {
+   "dataset": "paper E",
+   "item_id": "48",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A04": {
+   "dataset": "paper H",
+   "item_id": "65",
+   "group": "uncertain",
+   "gpt41": "implied",
+   "gemini31pro": "outside"
+  },
+  "A05": {
+   "dataset": "paper E",
+   "item_id": "72",
+   "group": "uncertain",
+   "gpt41": "implied",
+   "gemini31pro": "outside"
+  },
+  "A06": {
+   "dataset": "paper E",
+   "item_id": "80",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A07": {
+   "dataset": "paper E",
+   "item_id": "63",
+   "group": "uncertain",
+   "gpt41": "stated",
+   "gemini31pro": "outside"
+  },
+  "A08": {
+   "dataset": "paper E",
+   "item_id": "4",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A09": {
+   "dataset": "paper E",
+   "item_id": "25",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A10": {
+   "dataset": "paper E",
+   "item_id": "87",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A11": {
+   "dataset": "paper H",
+   "item_id": "60",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A12": {
+   "dataset": "paper H",
+   "item_id": "63",
+   "group": "uncertain",
+   "gpt41": "implied",
+   "gemini31pro": "outside"
+  },
+  "A13": {
+   "dataset": "paper H",
+   "item_id": "45",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "A14": {
+   "dataset": "paper H",
+   "item_id": "67",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A15": {
+   "dataset": "paper E",
+   "item_id": "75",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "stated"
+  },
+  "A16": {
+   "dataset": "paper H",
+   "item_id": "6",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "implied"
+  },
+  "A17": {
+   "dataset": "paper E",
+   "item_id": "55",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "A18": {
+   "dataset": "paper H",
+   "item_id": "11",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A19": {
+   "dataset": "paper H",
+   "item_id": "26",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A20": {
+   "dataset": "paper H",
+   "item_id": "28",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "A21": {
+   "dataset": "paper E",
+   "item_id": "70",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "A22": {
+   "dataset": "paper E",
+   "item_id": "62",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A23": {
+   "dataset": "paper H",
+   "item_id": "14",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A24": {
+   "dataset": "paper H",
+   "item_id": "50",
+   "group": "outside",
+   "gpt41": "outside",
+   "gemini31pro": "outside"
+  },
+  "A25": {
+   "dataset": "paper H",
+   "item_id": "27",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "implied"
+  },
+  "A26": {
+   "dataset": "paper E",
+   "item_id": "82",
+   "group": "uncertain",
+   "gpt41": "implied",
+   "gemini31pro": "outside"
+  },
+  "A27": {
+   "dataset": "paper H",
+   "item_id": "1",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "A28": {
+   "dataset": "paper H",
+   "item_id": "40",
+   "group": "uncertain",
+   "gpt41": "implied",
+   "gemini31pro": "outside"
+  },
+  "A29": {
+   "dataset": "paper E",
+   "item_id": "86",
+   "group": "in_paragraph",
+   "gpt41": "stated",
+   "gemini31pro": "stated"
+  },
+  "A30": {
+   "dataset": "paper E",
+   "item_id": "7",
+   "group": "in_paragraph",
+   "gpt41": "implied",
+   "gemini31pro": "stated"
+  }
+ }
+}

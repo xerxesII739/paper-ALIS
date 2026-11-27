@@ -1,0 +1,21 @@
+row_idx,pair,qtype,Classification,X,Y,Z,question,gold,raw_response,pred,correct
+0,1,Q1,B_D,transit voucher,clinic checkups,adherence consistency,Will the increase of transit voucher directly cause adherence consistency during clinic checkups?,No,<FINAL_ANSWER> No,No,1
+1,1,Q2,B_D,transit voucher,clinic checkups,adherence consistency,Will transit voucher cause the increase of clinic checkups which in turn causes the increase of adherence consistency?,Yes,<FINAL_ANSWER> Yes,Yes,1
+2,2,Q1,B_D,library pass,study circles,concept retention,Will the increase of library pass directly cause concept retention during study circles?,No,<FINAL_ANSWER> No,No,1
+3,2,Q2,B_D,library pass,study circles,concept retention,Will library pass cause the increase of study circles which in turn causes the increase of concept retention?,Yes,<FINAL_ANSWER> Yes,Yes,1
+4,3,Q1,B_D,lab badge,calibration runs,instrument accuracy,Will the increase of lab badge directly cause instrument accuracy during calibration runs?,No,<FINAL_ANSWER> No,No,1
+5,3,Q2,B_D,lab badge,calibration runs,instrument accuracy,Will lab badge cause the increase of calibration runs which in turn causes the increase of instrument accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+6,4,Q1,B_D,kitchen access,cooking trials,flavor judgment,Will the increase of kitchen access directly cause flavor judgment during cooking trials?,No,<FINAL_ANSWER> No,No,1
+7,4,Q2,B_D,kitchen access,cooking trials,flavor judgment,Will kitchen access cause the increase of cooking trials which in turn causes the increase of flavor judgment?,Yes,<FINAL_ANSWER> Yes,Yes,1
+8,5,Q1,B_D,speaker permit,talk sessions,speech clarity,Will the increase of speaker permit directly cause speech clarity during talk sessions?,No,<FINAL_ANSWER> No,No,1
+9,5,Q2,B_D,speaker permit,talk sessions,speech clarity,Will speaker permit cause the increase of talk sessions which in turn causes the increase of speech clarity?,Yes,<FINAL_ANSWER> No,No,0
+10,6,Q1,B_D,survey permit,field surveys,map accuracy,Will the increase of survey permit directly cause map accuracy during field surveys?,No,<FINAL_ANSWER> No,No,1
+11,6,Q2,B_D,survey permit,field surveys,map accuracy,Will survey permit cause the increase of field surveys which in turn causes the increase of map accuracy?,Yes,<FINAL_ANSWER> Yes,Yes,1
+12,7,Q1,B_D,studio credits,recording takes,mix balance,Will the increase of studio credits directly cause mix balance during recording takes?,No,<FINAL_ANSWER> No,No,1
+13,7,Q2,B_D,studio credits,recording takes,mix balance,Will studio credits cause the increase of recording takes which in turn causes the increase of mix balance?,Yes,<FINAL_ANSWER> No,No,0
+14,8,Q1,B_D,desk allocation,office hours,grade improvement,Will the increase of desk allocation directly cause grade improvement during office hours?,No,<FINAL_ANSWER> No,No,1
+15,8,Q2,B_D,desk allocation,office hours,grade improvement,Will desk allocation cause the increase of office hours which in turn causes the increase of grade improvement?,Yes,<FINAL_ANSWER> No,No,0
+16,9,Q1,B_D,chat allowance,dialogue turns,speaking fluency,Will the increase of chat allowance directly cause speaking fluency during dialogue turns?,No,<FINAL_ANSWER> No,No,1
+17,9,Q2,B_D,chat allowance,dialogue turns,speaking fluency,Will chat allowance cause the increase of dialogue turns which in turn causes the increase of speaking fluency?,Yes,<FINAL_ANSWER> Yes,Yes,1
+18,10,Q1,B_D,swim membership,lap swims,lung capacity,Will the increase of swim membership directly cause lung capacity during lap swims?,No,<FINAL_ANSWER> No,No,1
+19,10,Q2,B_D,swim membership,lap swims,lung capacity,Will swim membership cause the increase of lap swims which in turn causes the increase of lung capacity?,Yes,<FINAL_ANSWER> No,No,0

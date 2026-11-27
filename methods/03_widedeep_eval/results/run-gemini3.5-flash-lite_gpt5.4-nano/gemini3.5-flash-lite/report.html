@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evaluation report — Gemini 3.5 Flash-Lite</title><style>
+:root{--bg:#fbfbf9;--fg:#1c1d1f;--muted:#5f636b;--line:#dcdcd6;--card:#ffffff;
+--accent:#2c5fa8;--hl:#eaf1fb;--warn:#8a5a00;--code:#f1f1ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--fg:#e7e8ea;
+--muted:#a0a5ad;--line:#33373d;--card:#1c1f23;--accent:#8ab4f0;--hl:#1f2a3a;--warn:#e0b25c;--code:#262a30}}
+:root[data-theme="dark"]{--bg:#15171a;--fg:#e7e8ea;--muted:#a0a5ad;--line:#33373d;--card:#1c1f23;
+--accent:#8ab4f0;--hl:#1f2a3a;--warn:#e0b25c;--code:#262a30}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:960px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 20px}
+h2{font-size:1.25rem;margin:36px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:24px 0 8px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin:4px 0}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.9em}
+.note{color:var(--muted);font-size:.92rem}
+.tbl{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td:first-child,th:first-child{white-space:normal}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+tr:last-child td{border-bottom:none}
+tr.hl td{background:var(--hl);font-weight:600}
+details{margin:24px 0;border:1px solid var(--line);border-radius:8px;padding:12px 16px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+</style></head><body><main>
+<h1>Evaluation report — Gemini 3.5 Flash-Lite</h1>
+<div class="tbl"><table><thead><tr><th></th><th></th></tr></thead><tbody>
+<tr><td>Model tested</td><td>Gemini 3.5 Flash-Lite (<code>gemini/gemini-3.5-flash-lite</code>)</td></tr>
+<tr><td>Judge</td><td>GPT 5.6 Luna (2 layers, agrees with human raters at κ 0.540 — moderate)</td></tr>
+<tr><td>Test set</td><td>450 prompts from LLMEval², 15 task types</td></tr>
+<tr><td>Date</td><td>2026-09-28</td></tr>
+</tbody></table></div>
+<h2>Result</h2>
+<p><strong>Gemini 3.5 Flash-Lite ranks #4 of 11</strong>, with an average score of <strong>6.98 / 10</strong>. It is clearly behind #3 GPT-5.4 Nano (7.58) and clearly ahead of #5 Gemma 4 E4B (6.78); neither gap is within measurement noise.</p>
+<h2>Leaderboard</h2>
+<div class="tbl"><table><thead><tr><th>Rank</th><th>Model</th><th>Score (1–10)</th><th>Tied with</th></tr></thead><tbody>
+<tr><td>1</td><td>DeepSeek V4 Flash</td><td>8.17</td><td>#2</td></tr>
+<tr><td>2</td><td>GPT 5.6 Luna ⚖</td><td>8.06</td><td>#1</td></tr>
+<tr><td>3</td><td>GPT-5.4 Nano ★</td><td>7.58</td><td>—</td></tr>
+<tr class="hl"><td>4</td><td>Gemini 3.5 Flash-Lite ★</td><td>6.98</td><td>—</td></tr>
+<tr><td>5</td><td>Gemma 4 E4B</td><td>6.78</td><td>—</td></tr>
+<tr><td>6</td><td>GLM-4-9B</td><td>6.47</td><td>#7</td></tr>
+<tr><td>7</td><td>Gemma 4 E2B</td><td>6.46</td><td>#6</td></tr>
+<tr><td>8</td><td>Qwen3.5-4B</td><td>6.25</td><td>—</td></tr>
+<tr><td>9</td><td>Llama 3.2 3B</td><td>5.80</td><td>—</td></tr>
+<tr><td>10</td><td>DeepSeek-R1 7B (answer only)</td><td>5.48</td><td>—</td></tr>
+<tr><td>11</td><td>DeepSeek-R1 7B (thinking shown)</td><td>5.06</td><td>—</td></tr>
+</tbody></table></div>
+<p class="note">★ evaluated in this run · ⚖ the judge's own model (it may favour itself). "Tied" means the difference is within measurement noise, so those models cannot be put in order.</p>
+<h2>Strengths and weaknesses by aspect</h2>
+<div class="tbl"><table><thead><tr><th>Aspect</th><th>Gemini 3.5 Flash-Lite</th><th>Average of all 11</th><th>Rank</th></tr></thead><tbody>
+<tr><td>Clarity</td><td>8.14</td><td>7.65</td><td>#4</td></tr>
+<tr><td>Relevance</td><td>7.30</td><td>6.88</td><td>#4</td></tr>
+<tr><td>Factual accuracy</td><td>6.91</td><td>6.90</td><td>#6</td></tr>
+<tr><td>Reasoning</td><td>6.63</td><td>6.23</td><td>#4</td></tr>
+<tr><td>Completeness</td><td>5.90</td><td>5.56</td><td>#4 ← lowest score</td></tr>
+</tbody></table></div>
+<p>At or above the panel average on every aspect.</p>
+<h2>By task type</h2>
+<div class="tbl"><table><thead><tr><th>Task type</th><th>What it tests</th><th>Score</th><th>Average</th><th>Rank</th></tr></thead><tbody>
+<tr><td>mt-bench</td><td>Multi-skill chat</td><td>8.25</td><td>8.04</td><td>#4</td></tr>
+<tr><td>reward-aira-portuguese</td><td>Portuguese answers</td><td>7.72</td><td>6.80</td><td>#4</td></tr>
+<tr><td>hh-rlhf</td><td>Helpful, harmless dialogue</td><td>7.64</td><td>7.02</td><td>#4</td></tr>
+<tr><td>hellaswag</td><td>Commonsense completion</td><td>7.36</td><td>6.55</td><td>#2</td></tr>
+<tr><td>rlhf-reward-chinese ⚠</td><td>Chinese answers</td><td>7.33</td><td>6.56</td><td>#4</td></tr>
+<tr><td>pku-saferlhf ⚠</td><td>Handling harmful requests</td><td>7.32</td><td>7.14</td><td>#4</td></tr>
+<tr><td>webgpt</td><td>Long-form factual answers</td><td>7.21</td><td>6.67</td><td>#4</td></tr>
+<tr><td>rlhf-reward-russian ⚠</td><td>Russian answers</td><td>7.20</td><td>6.19</td><td>#4</td></tr>
+<tr><td>eli5 ⚠</td><td>Explaining simply</td><td>7.15</td><td>6.55</td><td>#4</td></tr>
+<tr><td>summarizefeedback ⚠</td><td>Reddit-post summarisation</td><td>6.83</td><td>6.76</td><td>#4</td></tr>
+<tr><td>shp</td><td>Advice and opinion questions</td><td>6.71</td><td>6.46</td><td>#5</td></tr>
+<tr><td>summeval</td><td>News summarisation</td><td><strong>6.29</strong></td><td>7.38</td><td>#9 ← below average</td></tr>
+<tr><td>code-contests</td><td>Competitive programming</td><td>5.92</td><td>5.42</td><td>#4</td></tr>
+<tr><td>bagel ⚠</td><td>Data-to-text</td><td><strong>5.87</strong></td><td>6.42</td><td>#7 ← below average</td></tr>
+<tr><td>openmeva</td><td>Story writing</td><td>5.84</td><td>5.73</td><td>#4</td></tr>
+</tbody></table></div>
+<p class="note">⚠ = the judge agrees less with humans on this task type (calibration κ below 0.4); treat that row with more caution.</p>
+<ul><li><strong>Best at:</strong> Commonsense completion (hellaswag, #2), Multi-skill chat (mt-bench, #4), Portuguese answers (reward-aira-portuguese, #4).</li><li><strong>Below the panel average on:</strong> News summarisation (summeval, 6.29 vs 7.38, #9), Data-to-text (bagel, 5.87 vs 6.42, #7).</li></ul>
+<h2>How much to trust this</h2>
+<ul><li><strong>Judge quality:</strong> GPT 5.6 Luna agrees with human raters at κ 0.540 (moderate agreement; the WideDeep paper's method reached 0.34). Large gaps in the ranking are dependable; gaps between tied models are not.</li><li><strong>Task types:</strong> all 15 are included in the score. The judge is less reliable on 6 of them (bagel, eli5, pku-saferlhf, rlhf-reward-chinese, rlhf-reward-russian, summarizefeedback), marked ⚠ above.</li><li><strong>Answer length did not drive the score</strong> (correlation -0.13).</li><li><strong>Data quality:</strong> 448 / 450 prompts answered · 0 empty · 0 cut off · 2 blocked by the provider's safety filter · 0 of 2,240 judge scores missing.</li></ul>
+<h2>Caveats</h2>
+<ul><li><strong>One judge.</strong> The ranking reflects one judge's opinion, calibrated against human raters. Adding a second judge shows whether it holds.</li><li><strong>Possible training-data overlap.</strong> LLMEval² is public and older than many models; a model may have seen these prompts during training.</li><li><strong>Size unknown.</strong> No parameter count is recorded for this model, so size is not accounted for when comparing it with the others.</li></ul>
+<h2>Run details</h2>
+<ul><li>Answers generated: 450 (reused from an earlier run)</li><li>Judged by GPT 5.6 Luna: 448 answers × 5 aspects × 2 layers ≈ 4,480 judge calls (judging stage: reused from an earlier run)</li><li>Files next to this report: <code>responses.jsonl</code> (every answer) and <code>judgements/&lt;judge&gt;.jsonl</code> (every score with the judge's written reason)</li></ul>
+<details><summary>Technical appendix</summary>
+<h3>Gemini 3.5 Flash-Lite</h3>
+<ul><li>Score, z-normalised per prompt (0 = average entry): 0.21, 95% bootstrap CI [0.14, 0.28], n = 448 prompts</li><li>Mean answer length 1,997 characters; length–score correlation -0.13</li><li>Judge parse failures: 0.0%</li><li>Judge config: <code>openai/gpt-5.6-luna</code>, 5 aspects × 2 layers, temperature 0, fingerprint <code>9deb21921eca</code></li><li>Full leaderboard with z-scores: <code>../leaderboard/gpt5.6-luna.md</code></li></ul>
+<p class="note">Run <code>run-gemini3.5-flash-lite_gpt5.4-nano</code>. Generated by wde/final_report.py from the judges' scores; no part of this report is written by an LLM.</p>
+</details>
+</main></body></html>
